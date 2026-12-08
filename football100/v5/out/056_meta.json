@@ -1,0 +1,103 @@
+{
+ "no": 56,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/056_napoli_coach_allegri_sent_off_in_3_3.mp4",
+ "total": 36.7,
+ "outro_start": 31.41,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.566666666666666,
+   "end": 7.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 9.1,
+   "end": 10.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 13.766666666666667,
+   "end": 15.766666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "STATS",
+   "start": 16.566666666666666,
+   "end": 18.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 18.9,
+   "end": 20.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 23.2,
+   "end": 24.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 26.833333333333332,
+   "end": 28.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/056/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Monza, then Juventus",
+   "a": 24.833333333333332,
+   "b": 26.566666666666666
+  }
+ ],
+ "caption_sprites": 92,
+ "whoosh": [
+  0.0,
+  5.416666666666666,
+  8.95,
+  13.616666666666667,
+  16.416666666666668,
+  18.75,
+  23.05,
+  26.683333333333334,
+  31.31
+ ],
+ "shots": 12
+}

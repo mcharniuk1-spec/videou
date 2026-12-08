@@ -1,0 +1,62 @@
+{
+  "master": "167-motion-first.mp4",
+  "sha256": "3a4216def192e283341273815f7838ac5c1ff5f5cea8ef37d4bb2f6fdee0e333",
+  "fps": 24,
+  "frames": 739,
+  "real_motion_ranges": [
+    [
+      0,
+      30
+    ],
+    [
+      30,
+      83
+    ],
+    [
+      83,
+      199
+    ],
+    [
+      199,
+      273
+    ],
+    [
+      273,
+      358
+    ],
+    [
+      358,
+      411
+    ],
+    [
+      411,
+      458
+    ],
+    [
+      458,
+      539
+    ],
+    [
+      539,
+      613
+    ],
+    [
+      613,
+      700
+    ],
+    [
+      700,
+      739
+    ]
+  ],
+  "generated_ranges": [
+    [
+      469,
+      509
+    ]
+  ],
+  "real_motion_frames": 739,
+  "generated_frames": 40,
+  "real_motion_pct": 100.0,
+  "generated_pct": 5.4127
+}

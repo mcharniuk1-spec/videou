@@ -1,0 +1,26 @@
+{
+  "master": "107-mbeumo-united.mp4",
+  "sha256": "92c917a37df74b4aa96e3a00aee08562857f665ff5978bf84a84fcafc5355056",
+  "fps": 24,
+  "frames": 680,
+  "real_motion_ranges": [
+    [
+      10,
+      79
+    ],
+    [
+      99,
+      680
+    ]
+  ],
+  "generated_ranges": [
+    [
+      79,
+      99
+    ]
+  ],
+  "real_motion_frames": 650,
+  "generated_frames": 20,
+  "real_motion_pct": 95.5882,
+  "generated_pct": 2.9412
+}

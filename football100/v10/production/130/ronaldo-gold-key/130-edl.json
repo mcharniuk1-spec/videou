@@ -1,0 +1,364 @@
+{
+  "fps": 24,
+  "frames": 738,
+  "cuts": [
+    {
+      "first": 10,
+      "end": 47,
+      "camera": "white-house-colonnade.mp4",
+      "source": 0.08,
+      "source_out": 1.621667,
+      "layout": "portrait",
+      "filter": "fps=24,crop=576:502:0:93,scale=1080:940:flags=lanczos",
+      "area": [
+        0,
+        270,
+        1080,
+        940
+      ],
+      "description": "Ronaldo and Trump on the West Colonnade"
+    },
+    {
+      "first": 47,
+      "end": 78,
+      "camera": "white-house-colonnade.mp4",
+      "source": 1.65,
+      "source_out": 2.941667,
+      "layout": "portrait-close",
+      "filter": "fps=24,crop=498:434:35:116,scale=1080:940:flags=lanczos",
+      "area": [
+        0,
+        270,
+        1080,
+        940
+      ],
+      "description": "Ronaldo looks across and smiles"
+    },
+    {
+      "first": 78,
+      "end": 110,
+      "camera": "white-house-visit.mp4",
+      "source": 0.22,
+      "source_out": 1.553333,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "White House facade and flags on the same visit"
+    },
+    {
+      "first": 110,
+      "end": 142,
+      "camera": "white-house-colonnade.mp4",
+      "source": 3.08,
+      "source_out": 4.413333,
+      "layout": "portrait",
+      "filter": "fps=24,crop=576:502:0:93,scale=1080:940:flags=lanczos",
+      "area": [
+        0,
+        270,
+        1080,
+        940
+      ],
+      "description": "The two continue down the Colonnade"
+    },
+    {
+      "first": 142,
+      "end": 171,
+      "camera": "white-house-visit.mp4",
+      "source": 43.94,
+      "source_out": 45.148333,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "View along the Colonnade during the Saudi visit"
+    },
+    {
+      "first": 171,
+      "end": 208,
+      "camera": "white-house-colonnade.mp4",
+      "source": 4.66,
+      "source_out": 6.201667,
+      "layout": "portrait-close",
+      "filter": "fps=24,crop=498:434:35:116,scale=1080:940:flags=lanczos",
+      "area": [
+        0,
+        270,
+        1080,
+        940
+      ],
+      "description": "Georgina Rodr\u00edguez appears beside Ronaldo"
+    },
+    {
+      "first": 208,
+      "end": 244,
+      "camera": "white-house-colonnade.mp4",
+      "source": 6.24,
+      "source_out": 7.74,
+      "layout": "portrait",
+      "filter": "fps=24,crop=576:502:0:93,scale=1080:940:flags=lanczos",
+      "area": [
+        0,
+        270,
+        1080,
+        940
+      ],
+      "description": "The three walk together"
+    },
+    {
+      "first": 244,
+      "end": 277,
+      "camera": "white-house-visit.mp4",
+      "source": 15.18,
+      "source_out": 16.555,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "Same-day exterior outside the White House"
+    },
+    {
+      "first": 277,
+      "end": 305,
+      "camera": "white-house-visit.mp4",
+      "source": 81.68,
+      "source_out": 82.846667,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "Candles and preparations at the Saudi state dinner"
+    },
+    {
+      "first": 305,
+      "end": 333,
+      "camera": "white-house-visit.mp4",
+      "source": 83.06,
+      "source_out": 84.226667,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "East Room tables before the dinner begins"
+    },
+    {
+      "first": 333,
+      "end": 366,
+      "camera": "white-house-visit.mp4",
+      "source": 88.77,
+      "source_out": 90.145,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "United States and Saudi flags at the entrance"
+    },
+    {
+      "first": 366,
+      "end": 405,
+      "camera": "white-house-visit.mp4",
+      "source": 96.3,
+      "source_out": 97.925,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "Wide view as the presidential party enters the East Room"
+    },
+    {
+      "first": 405,
+      "end": 441,
+      "camera": "white-house-dinner.mp4",
+      "source": 216.95,
+      "source_out": 218.45,
+      "layout": "dinner",
+      "filter": "fps=24,crop=1280:862:325:10,scale=1080:728:flags=lanczos",
+      "area": [
+        0,
+        300,
+        1080,
+        728
+      ],
+      "description": "The president begins introducing guests"
+    },
+    {
+      "first": 441,
+      "end": 487,
+      "camera": "white-house-dinner.mp4",
+      "source": 229.66,
+      "source_out": 231.576667,
+      "layout": "dinner",
+      "filter": "fps=24,crop=1280:862:325:10,scale=1080:728:flags=lanczos",
+      "area": [
+        0,
+        300,
+        1080,
+        728
+      ],
+      "description": "Original quote in sync, wide crop"
+    },
+    {
+      "first": 487,
+      "end": 543,
+      "camera": "white-house-dinner.mp4",
+      "source": 231.57666666666665,
+      "source_out": 233.91,
+      "layout": "dinner-close",
+      "filter": "fps=24,crop=1190:802:405:5,scale=1080:728:flags=lanczos",
+      "area": [
+        0,
+        300,
+        1080,
+        728
+      ],
+      "description": "Original quote in sync, a tighter editorial crop"
+    },
+    {
+      "first": 543,
+      "end": 575,
+      "camera": "white-house-colonnade.mp4",
+      "source": 7.83,
+      "source_out": 9.163333,
+      "layout": "portrait-close",
+      "filter": "fps=24,crop=498:434:35:116,scale=1080:940:flags=lanczos",
+      "area": [
+        0,
+        270,
+        1080,
+        940
+      ],
+      "description": "Ronaldo smiles beside the other guests that day"
+    },
+    {
+      "first": 575,
+      "end": 611,
+      "camera": "white-house-visit.mp4",
+      "source": 46.55,
+      "source_out": 48.05,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "The Colonnade during the same visit"
+    },
+    {
+      "first": 611,
+      "end": 641,
+      "camera": "white-house-colonnade.mp4",
+      "source": 9.18,
+      "source_out": 10.43,
+      "layout": "portrait",
+      "filter": "fps=24,crop=576:502:0:93,scale=1080:940:flags=lanczos",
+      "area": [
+        0,
+        270,
+        1080,
+        940
+      ],
+      "description": "Ronaldo, Trump and Rodr\u00edguez on the Colonnade"
+    },
+    {
+      "first": 641,
+      "end": 673,
+      "camera": "white-house-visit.mp4",
+      "source": 76.5,
+      "source_out": 77.833333,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "The White House the same evening"
+    },
+    {
+      "first": 673,
+      "end": 703,
+      "camera": "white-house-visit.mp4",
+      "source": 105.6,
+      "source_out": 106.85,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "White House colonnade entrance at the end of the dinner"
+    },
+    {
+      "first": 703,
+      "end": 738,
+      "camera": "white-house-visit.mp4",
+      "source": 103.15,
+      "source_out": 104.608333,
+      "layout": "landscape",
+      "filter": "fps=24,null,scale=1080:608:flags=lanczos",
+      "area": [
+        0,
+        365,
+        1080,
+        608
+      ],
+      "description": "The guests in the East Room"
+    }
+  ],
+  "cover": [
+    0,
+    10
+  ],
+  "generated": [
+    80,
+    107
+  ],
+  "photo_inset": [
+    592,
+    617
+  ],
+  "quote": {
+    "original": [
+      229.66,
+      233.91
+    ],
+    "output": [
+      18.375,
+      22.625
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "master": "106-archive-review.mp4",
+  "event_key": "ucl-2026-11-24-real-madrid-psv",
+  "duration_seconds": 52.083333333333336,
+  "timeline_frames": 1250,
+  "source_mode_counts": {
+    "real_archive_photo": 1118,
+    "original_animation": 132
+  },
+  "moving_archive_seconds": 0.0,
+  "moving_archive_trim_ranges": [],
+  "exact_psv_match_frames": 0,
+  "uppercase_cues_verified": 19,
+  "verified_archive_sha256_files": 3,
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -2.2,
+  "visual_frames_verified_separately": true
+}

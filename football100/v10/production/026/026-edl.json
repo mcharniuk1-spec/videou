@@ -1,0 +1,159 @@
+{
+  "fps": 24,
+  "total_frames": 1138,
+  "shots": [
+    {
+      "first": 0,
+      "end": 14,
+      "beat": 1,
+      "visual": "poster",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 14,
+      "end": 72,
+      "beat": 1,
+      "visual": "match",
+      "source_type": "local_match_excerpt",
+      "source": "footage/026/c0.mp4",
+      "time_in": 7.03,
+      "time_out": 9.4467,
+      "description": "BRAZIL CELEBRATE",
+      "source_picture": "full 4:3 active picture preserved"
+    },
+    {
+      "first": 72,
+      "end": 120,
+      "beat": 1,
+      "visual": "ronaldinho",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 120,
+      "end": 195,
+      "beat": 2,
+      "visual": "ecopa",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 195,
+      "end": 261,
+      "beat": 2,
+      "visual": "ronaldinho",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 261,
+      "end": 317,
+      "beat": 2,
+      "visual": "match",
+      "source_type": "local_match_excerpt",
+      "source": "footage/026/c0.mp4",
+      "time_in": 10.13,
+      "time_out": 12.4633,
+      "description": "SEAMAN  /  AFTER THE GOAL",
+      "source_picture": "full 4:3 active picture preserved"
+    },
+    {
+      "first": 317,
+      "end": 365,
+      "beat": 2,
+      "visual": "seaman",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 365,
+      "end": 423,
+      "beat": 3,
+      "visual": "match",
+      "source_type": "local_match_excerpt",
+      "source": "footage/026/c0.mp4",
+      "time_in": 0.3,
+      "time_out": 2.7167,
+      "description": "SEAMAN  /  AFTER THE GOAL",
+      "source_picture": "full 4:3 active picture preserved"
+    },
+    {
+      "first": 423,
+      "end": 500,
+      "beat": 3,
+      "visual": "flight",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 500,
+      "end": 566,
+      "beat": 3,
+      "visual": "match",
+      "source_type": "local_match_excerpt",
+      "source": "footage/026/c0.mp4",
+      "time_in": 3.48,
+      "time_out": 6.23,
+      "description": "BRAZIL CELEBRATE",
+      "source_picture": "full 4:3 active picture preserved"
+    },
+    {
+      "first": 566,
+      "end": 626,
+      "beat": 4,
+      "visual": "beckham",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 626,
+      "end": 691,
+      "beat": 5,
+      "visual": "ronaldinho",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 691,
+      "end": 752,
+      "beat": 5,
+      "visual": "aim",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 752,
+      "end": 809,
+      "beat": 5,
+      "visual": "seaman",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 809,
+      "end": 878,
+      "beat": 6,
+      "visual": "red",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 878,
+      "end": 954,
+      "beat": 7,
+      "visual": "pair",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 954,
+      "end": 1035,
+      "beat": 7,
+      "visual": "ecopa",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 1035,
+      "end": 1089,
+      "beat": 8,
+      "visual": "pair",
+      "source_type": "archive_photo"
+    },
+    {
+      "first": 1089,
+      "end": 1138,
+      "beat": 8,
+      "visual": "cta",
+      "source_type": "archive_photo"
+    }
+  ]
+}

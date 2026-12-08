@@ -1,0 +1,145 @@
+{
+  "id": "091",
+  "state": "blocked_on_authentic_assets",
+  "runtime": 53,
+  "fps": 24,
+  "voice": "091-voice.wav",
+  "captions": "091.srt",
+  "poster_seconds": 0.5,
+  "planned_drawn_inserts": [
+    {
+      "shot": "091-vote",
+      "from": 15.5,
+      "to": 17.5,
+      "cut": "match cut from authorised player interview to generic illustration and back"
+    },
+    {
+      "shot": "091-kit",
+      "from": 41.75,
+      "to": 43.75,
+      "cut": "match cut from genuine No. 6 detail to generic illustration and back"
+    }
+  ],
+  "endcard_seconds": 1.0,
+  "projected_real_picture_seconds": 47.5,
+  "verified_real_picture_seconds": 0,
+  "beats": [
+    {
+      "id": 1,
+      "from": 0.0,
+      "to": 2.29,
+      "narration": "Fans chose six.",
+      "overlay": "FANS PICKED HIS SHIRT",
+      "picture_request": "real portrait",
+      "source_ids": [
+        "GE",
+        "FTF"
+      ]
+    },
+    {
+      "id": 2,
+      "from": 2.29,
+      "to": 8.23,
+      "narration": "Sérgio Barboza wore six. His followers had a very specific reason.",
+      "overlay": "SÉRGIO BARBOZA · NO. 6",
+      "picture_request": "real No. 6 close-up",
+      "source_ids": [
+        "FTF",
+        "GE"
+      ]
+    },
+    {
+      "id": 3,
+      "from": 8.23,
+      "to": 13.87,
+      "narration": "In October, the Brazilian winger made his debut for Tohie'a on Moorea.",
+      "overlay": "MOOREA · 4 OCT 2026",
+      "picture_request": "real stadium establishing or dated player arrival",
+      "source_ids": [
+        "FTF",
+        "OFC",
+        "GE"
+      ]
+    },
+    {
+      "id": 4,
+      "from": 13.87,
+      "to": 19.435,
+      "narration": "He told ge his community helped find the club, then voted for his number.",
+      "overlay": "THE COMMUNITY FOUND THE CLUB",
+      "picture_request": "real interview with 2-second vote insert",
+      "source_ids": [
+        "GE",
+        "TNTV"
+      ]
+    },
+    {
+      "id": 5,
+      "from": 19.435,
+      "to": 25.075,
+      "narration": "Six was for the sixth FIFA confederation on his record, Oceania.",
+      "overlay": "NO. 6 · OCEANIA",
+      "picture_request": "real player archive plus original route overlay",
+      "source_ids": [
+        "GE",
+        "OFC"
+      ]
+    },
+    {
+      "id": 6,
+      "from": 25.075,
+      "to": 30.815,
+      "narration": "At thirteen minutes, number six scored. At sixty-five, he scored again.",
+      "overlay": "13′ + 65′",
+      "picture_request": "real main match source at 13′ and 65′",
+      "source_ids": [
+        "FTF"
+      ]
+    },
+    {
+      "id": 7,
+      "from": 30.815,
+      "to": 35.38,
+      "narration": "Barboza told ge he set up a goal on debut as well.",
+      "overlay": "TWO GOALS · ONE ASSIST",
+      "picture_request": "real 10′ contribution or licensed interview",
+      "source_ids": [
+        "GE",
+        "OFC"
+      ]
+    },
+    {
+      "id": 8,
+      "from": 35.38,
+      "to": 41.42,
+      "narration": "The federation's match sheet lists a six one win against Tamarii Tapuhute.",
+      "overlay": "TOHIE’A 6–1 TAPUHUTE",
+      "picture_request": "real final-whistle moment",
+      "source_ids": [
+        "FTF"
+      ]
+    },
+    {
+      "id": 9,
+      "from": 41.42,
+      "to": 45.81,
+      "narration": "The shirt number went from a vote to a result on the pitch.",
+      "overlay": "FROM THE VOTE TO THE PITCH",
+      "picture_request": "real No. 6 detail with 2-second kit insert",
+      "source_ids": [
+        "FTF",
+        "GE"
+      ]
+    },
+    {
+      "id": 10,
+      "from": 45.81,
+      "to": 53,
+      "narration": "Would you let your fans choose your next move? Find the match numbers at About Football dot UK.",
+      "overlay": "WHO PICKS YOUR NEXT MOVE?",
+      "picture_request": "real portrait with 1-second paid-off endcard",
+      "source_ids": []
+    }
+  ],
+  "notes": "Real shot selection remains pending. Tighten real shots to 1.8–3.5 s without hiding source marks. Overlay facts as spoken and at least 2 s."
+}

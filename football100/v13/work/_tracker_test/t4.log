@@ -1,0 +1,10 @@
+[prep] tracking ...
+[track] seed frame pts=6.0 size=1920x1080 fps=25.0
+[track fwd] frames=55 tracked=48 det=7 hold=0
+[track bwd] frames=26 tracked=23 det=3 hold=0
+[prep] tracking took 0.7s
+[prep] output 86 frames = 2.87s (source 2.00s)
+[render] 30/86  1.5s
+[render] 60/86  3.3s
+[render] done 86 frames in 4.7s (mask hits 47, fails 13, vt used 78, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v13/work/_tracker_test/t4_goal_wide.mp4  (2.87s, 8.4s total, 2.9 s/out-s, upscale x2.27)

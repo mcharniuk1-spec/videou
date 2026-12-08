@@ -1,0 +1,19 @@
+{
+  "duration_s": 32.5,
+  "total_frames": 780,
+  "moving_source_frames": 780,
+  "still_only_frames": 0,
+  "all_overlay_frames": 60,
+  "all_overlay_pct": 7.6923076923076925,
+  "generated_overlay_frames": 31,
+  "generated_overlay_pct": 3.9743589743589745,
+  "clean_motion_frames": 720,
+  "clean_motion_pct": 92.3076923076923,
+  "near_identical_source_frames": [
+    314,
+    315,
+    316
+  ],
+  "strictly_changed_clean_pct": 91.92307692307692,
+  "master_sha256": "5fe4ba6f2d46c6a10b7fa7dca790132bb3ea5e37960bafdaef1cdbf7c81c48b1"
+}

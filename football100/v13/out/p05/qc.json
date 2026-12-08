@@ -1,0 +1,110 @@
+{
+ "id": "p05",
+ "master": "<VIDEO_OPS>/research/football100/v13/out/p05/p05-v13.mp4",
+ "size_mb": 146.42,
+ "duration_s": 57.733,
+ "video_duration_s": 57.733,
+ "audio_duration_s": 57.733,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 20003,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 277,
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.5
+ },
+ "black_intervals": [
+  [
+   "10.333333",
+   "10.5"
+  ],
+  [
+   "36.966667",
+   "37.1"
+  ],
+  [
+   "44.2",
+   "44.333333"
+  ]
+ ],
+ "cuts_planned_total": 17,
+ "cuts_planned_hard": 16,
+ "cuts_scene_detected_gt0.30": 6,
+ "dissolves_planned": 1,
+ "beats_snapped": 3,
+ "music_vs_voice_db_in_speech": -9.96,
+ "music_vs_voice_db_in_pauses": -5.51,
+ "sfx_count": 1,
+ "gfx_overlay_applied": true,
+ "captions": 38,
+ "hud_items": 22,
+ "plan_warnings": [
+  "line 9 (lock_in): gap_s 0.1 forced to 0 so the think silence is exactly hold_s",
+  "line 11 (reveal): lead_s 0.05 forced to 0 so the think silence is exactly hold_s",
+  "line 10 shot 1 (clip 11, 3.50s) is 2.37s too short for its 2.50s slot: freeze_last. Give the story a longer clip or another shot."
+ ],
+ "upload": {
+  "path": "<VIDEO_OPS>/research/football100/v13/out/p05/p05-v13-upload.mp4",
+  "size_bytes": 9077287,
+  "size_mb": 9.077,
+  "le_9_4MB": true,
+  "video_kbps_target": 1110
+ },
+ "black_designed": [
+  {
+   "black": [
+    10.333333,
+    10.5
+   ],
+   "len_s": 0.167,
+   "cover": "transition:halftone:cover"
+  },
+  {
+   "black": [
+    36.966667,
+    37.1
+   ],
+   "len_s": 0.133,
+   "cover": "transition:hourglass:cover"
+  },
+  {
+   "black": [
+    44.2,
+    44.333333
+   ],
+   "len_s": 0.133,
+   "cover": "quiz think+reveal pinch"
+  }
+ ],
+ "black_unplanned": [],
+ "srt": {
+  "cues": 24,
+  "errors": []
+ },
+ "loop_echo": {
+  "mean_abs_diff": 1.24,
+  "mask_frac": 0.292,
+  "target": "< 6",
+  "pass": true
+ },
+ "warnings": [],
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_unplanned_black_frames": true,
+  "srt_valid": true,
+  "duration_<=58s": true,
+  "sfx_<=2": true,
+  "upload_<=9.4MB": true,
+  "music_audible_speech_-9..-11": true
+ },
+ "pass": true
+}

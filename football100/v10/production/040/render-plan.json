@@ -1,0 +1,306 @@
+{
+  "id": "040",
+  "event_key": "ucl-2026-11-03-barcelona-aston-villa",
+  "title": "YAMAL NEEDED SEVEN MINUTES TO PUT VILLA BEHIND",
+  "style": "comic realism",
+  "poster": "poster.png",
+  "poster_4k": "poster-4k.jpg",
+  "release_status": "internal proof only · no approved documentary footage of this fixture",
+  "duration_window_s": [
+    45,
+    58
+  ],
+  "chapter_max_shot_s": 3.5,
+  "fps": 24,
+  "beats": [
+    {
+      "narration": "Yamal put Villa behind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026-214.jpg",
+          "label": "SPAIN ARCHIVE · 19 JUL 2026",
+          "overlay": "7′ · LAMINE YAMAL",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "Three Champions League wins from three. Villa had not trailed once. At the Camp Nou, that lasted seven minutes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/villa-park-2023.jpg",
+          "label": "VILLA PARK ARCHIVE · 2 AUG 2023",
+          "overlay": "VILLA · 3 WINS FROM 3",
+          "weight": 1,
+          "source": "Arne Müseler / www.arne-mueseler.com · CC BY-SA 3.0 DE · VILLA PARK ARCHIVE · 2 AUG 2023 · https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026.jpg",
+          "label": "SPAIN ARCHIVE · 19 JUL 2026",
+          "overlay": "CHAMPIONS LEAGUE",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026-143.jpg",
+          "label": "SPAIN ARCHIVE · 14 JUL 2026",
+          "overlay": "FIRST TIME BEHIND",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 14 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-143.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "A wayward pass after a goal kick found Yamal in the box. He curled it into the far corner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026.jpg",
+          "label": "SPAIN ARCHIVE · 19 JUL 2026",
+          "overlay": "WAYWARD PASS",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144.jpg"
+        },
+        {
+          "kind": "animation",
+          "asset": "art/s01.mp4",
+          "label": "AI ILLUSTRATION",
+          "overlay": "7′ · FAR CORNER",
+          "weight": 1,
+          "start": 0,
+          "end": 3,
+          "source": "About Football original ImageGen-assisted illustration. This is a stylised explanation, not documentary footage."
+        },
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026-214.jpg",
+          "label": "SPAIN ARCHIVE · 19 JUL 2026",
+          "overlay": "BARCELONA 1–0 VILLA",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.fcbarcelona.com/en/news/4603860/fc-barcelona-3-0-aston-villa-three-goals-three-points",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "Villa still threatened. Joan García denied Johan Manzambi. It was only one nil at half-time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/garcia-2026.jpg",
+          "label": "SPAIN ARCHIVE · 19 JUL 2026",
+          "overlay": "JOAN GARCÍA",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Joan_Garcia_Argentina_v_Spain_19_July_2026-009.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026-143.jpg",
+          "label": "SPAIN ARCHIVE · 14 JUL 2026",
+          "overlay": "1–0 AT HALF-TIME",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 14 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-143.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.fcbarcelona.com/en/news/4603860/fc-barcelona-3-0-aston-villa-three-goals-three-points",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "On fifty-two minutes, Fermín found Raphinha. His low shot took a deflection and made it two.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/fermin-2025.jpg",
+          "label": "SPAIN ARCHIVE · 4 SEP 2025",
+          "overlay": "52′ · FERMÍN FINDS RAPHINHA",
+          "weight": 1,
+          "source": "Biso · CC BY 4.0 · SPAIN ARCHIVE · 4 SEP 2025 · https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg"
+        },
+        {
+          "kind": "animation",
+          "asset": "art/s02.mp4",
+          "label": "AI ILLUSTRATION",
+          "overlay": "LOW SHOT · DEFLECTION",
+          "weight": 1,
+          "start": 0,
+          "end": 3,
+          "source": "About Football original ImageGen-assisted illustration. This is a stylised explanation, not documentary footage."
+        },
+        {
+          "kind": "photo",
+          "asset": "media/raphinha-125-2026.jpg",
+          "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+          "overlay": "2–0",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.fcbarcelona.com/en/news/4603860/fc-barcelona-3-0-aston-villa-three-goals-three-points",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "Twelve minutes later, a very different finish.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/raphinha-151-2026.jpg",
+          "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+          "overlay": "52′ → 64′",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.fcbarcelona.com/en/news/4603860/fc-barcelona-3-0-aston-villa-three-goals-three-points",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "João Cancelo supplied the pass. Raphinha turned it in from close range.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/cancelo-2026.jpg",
+          "label": "PORTUGAL ARCHIVE · 31 MAR 2026",
+          "overlay": "64′ · JOÃO CANCELO",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · PORTUGAL ARCHIVE · 31 MAR 2026 · https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Cancelo_USMNT_v_Portugal_Mar_31_2026-102.jpg"
+        },
+        {
+          "kind": "animation",
+          "asset": "art/s03.mp4",
+          "label": "AI ILLUSTRATION",
+          "overlay": "CLOSE-RANGE FINISH",
+          "weight": 1,
+          "start": 0,
+          "end": 3,
+          "source": "About Football original ImageGen-assisted illustration. This is a stylised explanation, not documentary footage."
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.fcbarcelona.com/en/news/4603860/fc-barcelona-3-0-aston-villa-three-goals-three-points",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "A deflection and a close-range touch. Two answers to the same question.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/raphinha-125-2026.jpg",
+          "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+          "overlay": "52′ · DEFLECTION",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/raphinha-151-2026.jpg",
+          "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+          "overlay": "64′ · CLOSE RANGE",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.fcbarcelona.com/en/news/4603860/fc-barcelona-3-0-aston-villa-three-goals-three-points"
+      ]
+    },
+    {
+      "narration": "Three nil. One loose pass opened the door. Raphinha shut it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026.jpg",
+          "label": "SPAIN ARCHIVE · 19 JUL 2026",
+          "overlay": "7′ · YAMAL",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/raphinha-151-2026.jpg",
+          "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+          "overlay": "BARCELONA 3–0 VILLA",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.avfc.co.uk/news/2026/november/03/report-barcelona-v-aston-villa/",
+        "https://www.uefa.com/newsfiles/UCL/2027/2049607_FR.pdf"
+      ]
+    },
+    {
+      "narration": "What did the damage? See the full numbers at aboutfootball dot UK.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/raphinha-125-2026.jpg",
+          "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+          "overlay": "THE FIRST ERROR OR THE DOUBLE?",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/yamal-2026-214.jpg",
+          "label": "SPAIN ARCHIVE · 19 JUL 2026",
+          "overlay": "ABOUTFOOTBALL.UK",
+          "weight": 1,
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214.jpg"
+        }
+      ]
+    }
+  ],
+  "brief_notes": {
+    "pose_inserts": [
+      {
+        "shot": "s01",
+        "position": "after reception, moving right",
+        "effect": "curl path and ball wipe exit",
+        "poses": 6
+      },
+      {
+        "shot": "s02",
+        "position": "after Fermín’s pass",
+        "effect": "ball path changes after the strike, subtle impact flash",
+        "poses": 6
+      },
+      {
+        "shot": "s03",
+        "position": "after Cancelo’s pass",
+        "effect": "compact redirection then final-score cut",
+        "poses": 6
+      }
+    ],
+    "exact_match_footage_seconds": 0,
+    "montage_fallback": "Labelled archival stills for full timing review. Every photo slot is replaceable with clean, traced match footage once cleared."
+  }
+}

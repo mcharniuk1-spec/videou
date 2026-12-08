@@ -1,0 +1,20 @@
+{
+  "duration_s": 28.25,
+  "total_frames": 678,
+  "cuts": 21,
+  "closer_native_windows": 13,
+  "source_matched_frames": 678,
+  "still_only_frames": 0,
+  "all_overlay_frames": 51,
+  "clean_moving_frames": 627,
+  "clean_moving_percent": 92.47787610619469,
+  "generated_overlay_frames": 37,
+  "generated_overlay_percent": 5.457227138643068,
+  "near_identical_clean_frames": [],
+  "srt_cues": 35,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.1,
+  "true_peak_dbfs": -1.5,
+  "master_sha256": "74f591253bf32c3dad216b4c6fc88c012aa8a1219126f10030ef47e7f928c627"
+}

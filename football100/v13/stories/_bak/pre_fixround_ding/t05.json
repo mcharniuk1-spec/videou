@@ -1,0 +1,896 @@
+{
+ "id": "t05",
+ "title": "Haaland's contract runs to 2034. Why is Pérez reportedly confident?",
+ "hook": "HAALAND'S DEAL RUNS TO 2034. MADRID'S PRESIDENT REPORTEDLY THINKS OTHERWISE.",
+ "topic": "MADRID RUMOUR",
+ "status": {
+  "tag": "RUMOUR",
+  "color": "#FF5620"
+ },
+ "news_date": "2026-12-05",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.1
+ },
+ "music": {
+  "track": "dot-brainiac",
+  "start_s": 4.069,
+  "level": 0
+ },
+ "style": {
+  "renderer": "dot",
+  "drift": 0.03
+ },
+ "lead_s": 0.05,
+ "gap_s": 0.25,
+ "quiz": {
+  "type": "number",
+  "question": "HAALAND TO MADRID: WHISPERS SCORE?",
+  "question_short": "WHISPERS SCORE / 100",
+  "options": [
+   {
+    "key": "A",
+    "text": "38 / 100"
+   },
+   {
+    "key": "B",
+    "text": "12 / 100"
+   },
+   {
+    "key": "C",
+    "text": "64 / 100"
+   }
+  ],
+  "correct": "A",
+  "answer_text": "38 / 100",
+  "answer_source": "Football Whispers Index, 29 Nov 2026",
+  "trigger_words": {
+   "card": "Haaland",
+   "A": "thirty-eight",
+   "B": "twelve",
+   "C": "sixty-four"
+  },
+  "think_s": 2.5
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Haaland's deal runs to twenty thirty-four. Madrid's president reportedly thinks otherwise.",
+   "shots": [
+    {
+     "clip": "01",
+     "dur_s": 2.9,
+     "anchor": "talk"
+    },
+    {
+     "clip": "02",
+     "into": "cut"
+    }
+   ],
+   "hi": [
+    "twenty",
+    "thirty-four"
+   ],
+   "lead_s": 0.1,
+   "gap_s": 0.1
+  },
+  {
+   "role": "quiz_q",
+   "beat": 1,
+   "vo": "Haaland to Madrid: Football Whispers' score out of one hundred? A, thirty-eight. B, twelve. C, sixty-four.",
+   "shots": [
+    {
+     "clip": "03",
+     "dur_s": 3.2,
+     "anchor": "strike"
+    },
+    {
+     "clip": "04",
+     "anchor": "strike"
+    }
+   ],
+   "gap_s": 0.1,
+   "speed": 1.12
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "Born in Leeds, just after his father joined City. Now: three Golden Boots.",
+   "shots": [
+    {
+     "clip": "05",
+     "dur_s": 3.0,
+     "anchor": "strike"
+    },
+    {
+     "clip": "06",
+     "anchor": "strike",
+     "into": "dissolve",
+     "into_frames": 6
+    }
+   ],
+   "hi": [
+    "three"
+   ],
+   "transition_in": {
+    "kind": "halftone",
+    "anchor": {
+     "x": 540,
+     "y": 900
+    },
+    "theme": "ink",
+    "hold": 0.067
+   },
+   "hero": {
+    "kicker": "Golden Boots",
+    "word": "3",
+    "sub": "Premier League · 24 May 2026",
+    "dot": "none",
+    "trigger_word": "three",
+    "len": 2.0,
+    "pos": "upper"
+   },
+   "items": [
+    {
+     "type": "lower_third",
+     "t_offset": 0.6,
+     "len": 2.3,
+     "props": {
+      "name": "Haaland v Leeds",
+      "role": "100th Etihad goal · 2 Dec 2026"
+     }
+    },
+    {
+     "type": "lower_third",
+     "t_offset": 3.05,
+     "len": 1.95,
+     "props": {
+      "name": "Haaland v Arsenal",
+      "role": "2025/26 season · 27 league goals"
+     }
+    }
+   ],
+   "gap_s": 0.1
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "Florentino Pérez is reportedly confident of signing him next season.",
+   "shots": [
+    {
+     "clip": "07",
+     "dur_s": 2.0,
+     "anchor": "talk"
+    },
+    {
+     "clip": "08",
+     "anchor": "celebration"
+    }
+   ],
+   "hi": [
+    "next",
+    "season"
+   ],
+   "items": [
+    {
+     "type": "lower_third",
+     "t_offset": 0.3,
+     "len": 1.7,
+     "props": {
+      "name": "Santiago Bernabéu",
+      "role": "Real Madrid v PSV · file footage"
+     }
+    },
+    {
+     "type": "rumour_card",
+     "at_word": "confident",
+     "len": 2.3,
+     "props": {
+      "status": "REPORTED",
+      "player": "Erling Haaland",
+      "from": {
+       "code": "MCI",
+       "color": "#6CABDD"
+      },
+      "to": {
+       "code": "RMA",
+       "color": "#FEBE10"
+      },
+      "headline": "Pérez 'increasingly confident' Haaland joins next season",
+      "source": "Nick Harris via Goal",
+      "date": "17 Nov 2026"
+     }
+    }
+   ],
+   "gap_s": 0.1
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Source: a contact who lunched with Pérez. Earlier this year, his camp called Madrid talk untrue.",
+   "shots": [
+    {
+     "clip": "09",
+     "dur_s": 2.8
+    },
+    {
+     "clip": "10"
+    }
+   ],
+   "transition_in": {
+    "kind": "dot_wipe",
+    "anchor": {
+     "x": 540,
+     "y": 960
+    },
+    "theme": "ink"
+   },
+   "hero": {
+    "kicker": "The source",
+    "word": "LUNCH",
+    "sub": "Nick Harris via Goal · 17 Nov 2026",
+    "dot": "none",
+    "trigger_word": "lunched",
+    "len": 2.2,
+    "pos": "upper"
+   },
+   "gap_s": 0.1,
+   "items": [
+    {
+     "type": "lower_third",
+     "len": 2.0,
+     "props": {
+      "name": "His camp · summer 2026",
+      "role": "Denied election-campaign claims · via Romano"
+     },
+     "t_offset": 3.81
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "City were found guilty on 114 of 115 charges.",
+   "shots": [
+    {
+     "clip": "11",
+     "dur_s": 2.5
+    },
+    {
+     "clip": "12"
+    }
+   ],
+   "transition_in": {
+    "kind": "streak",
+    "label": "GUILTY",
+    "theme": "ink",
+    "frames": 28,
+    "hold": 0.067
+   },
+   "gap_s": 0.1,
+   "items": [
+    {
+     "type": "interlude",
+     "at_word": "114",
+     "len": 2.6,
+     "props": {
+      "theme": "paper",
+      "kicker": "Found guilty on",
+      "hero": "114/115",
+      "sub": "Commission verdict · Sep 2026",
+      "dot": "none",
+      "rule": true,
+      "trigger_word": "114"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "The appeal reportedly opens mid-December, ruling expected next year.",
+   "shots": [
+    {
+     "clip": "13"
+    }
+   ],
+   "hero": {
+    "kicker": "Appeal hearing",
+    "word": "MID-DEC",
+    "sub": "Reported by The Times · 4 Dec 2026",
+    "dot": "none",
+    "trigger_word": "mid-December,",
+    "len": 2.2,
+    "pos": "upper"
+   },
+   "gap_s": 0.1
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "City reportedly expect him to stay, barring serious sanctions. My read: he stays in 2027.",
+   "shots": [
+    {
+     "clip": "14",
+     "dur_s": 3.9,
+     "anchor": "talk"
+    },
+    {
+     "clip": "15",
+     "anchor": "strike"
+    }
+   ],
+   "transition_in": {
+    "kind": "hourglass",
+    "theme": "ink",
+    "hold": 0.067
+   },
+   "hero": {
+    "kicker": "My read",
+    "word": "STAY",
+    "sub": "Basis: TEAMtalk via Yahoo · 1 Dec 2026",
+    "dot": "none",
+    "trigger_word": "stays",
+    "len": 1.9,
+    "pos": "upper"
+   },
+   "gap_s": 0.1
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "shots": [
+    {
+     "clip": "16"
+    }
+   ],
+   "gap_s": 0.1
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "shots": [
+    {
+     "clip": "17"
+    }
+   ],
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "It's A. Thirty-eight. Unlikely.",
+   "shots": [
+    {
+     "clip": "18"
+    }
+   ],
+   "hi": [
+    "Thirty-eight"
+   ],
+   "lead_s": 0.1,
+   "gap_s": 0.15,
+   "sfx": [
+    {
+     "name": "ding",
+     "at_word": "It's",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Lunch is not a contract. Did you pick A?",
+   "shots": [
+    {
+     "clip": "19"
+    }
+   ],
+   "gap_s": 0.1
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Football Whispers Index scores a 2027 Haaland-to-Real-Madrid move 38/100, label 'Unlikely' (quiz answer); contract runs to June 2034",
+   "url": "https://footballwhispers.com/blog/erling-haaland-to-real-madrid-football-whispers-index/",
+   "name": "Football Whispers",
+   "date": "2026-11-29",
+   "show": true
+  },
+  {
+   "claim": "Report: Nick Harris (Sporting Intelligence, X post, quoted by Goal) says Madrid president Florentino Perez is 'increasingly confident' Haaland will play for Madrid next season, via a contact who recently had lunch with Perez. Separately, earlier in summer 2026 (Madrid presidential campaign) Haaland's father and agent were quoted by Romano: 'all very entertaining, but not true', and City called Riquelme's claims false; these denials are NOT replies to Harris's post",
+   "url": "https://www.goal.com/en/news/president-florentino-perez-reportedly-confident-will-erling-haaland-move-to-real-madrid/blt474e2938ca183677",
+   "name": "Goal (quoting Nick Harris / Sporting Intelligence and Fabrizio Romano)",
+   "date": "2026-11-17",
+   "show": true
+  },
+  {
+   "claim": "Commission found City guilty on 114 of 115 charges (verdict published 29 Sep 2026 per this page); appeal due to be heard in private from mid-December; The Times (4 Dec) says it starts 'next week'; ruling expected in the new year; sanctions hearing only if City lose",
+   "url": "https://premierleaguenewsnow.com/2026/12/05/man-city-stripped-titles-115-charges-explained/",
+   "name": "Premier League News Now (citing The Times, 4 Dec)",
+   "date": "2026-12-05",
+   "show": false
+  },
+  {
+   "claim": "114 of 115 counts upheld (BBC Sport); FT earlier reported the appeal hearing expected mid-December with a decision likely in the new year (article 4 Dec 2026)",
+   "url": "https://www.caughtoffside.com/2026/12/04/government-officials-prepare-for-man-city-to-lose-appeal/",
+   "name": "CaughtOffside (citing BBC Sport and FT)",
+   "date": "2026-12-04",
+   "show": false
+  },
+  {
+   "claim": "City found guilty on every count barring one; City will appeal (verdict reported 25-30 Sep 2026)",
+   "url": "https://www.aljazeera.com/sports/2026/9/30/what-will-happen-to-man-city-after-the-premier-leagues-guilty-verdict",
+   "name": "Al Jazeera",
+   "date": "2026-09-30",
+   "show": false
+  },
+  {
+   "claim": "City reportedly (TEAMtalk, h/t SPORT) expect Haaland not to leave in 2027 'unless they end up facing serious sanctions'; contract to 2034",
+   "url": "https://sports.yahoo.com/soccer/articles/manchester-city-fully-confident-erling-100000637.html",
+   "name": "Yahoo Sports / Madrid Universal (citing TEAMtalk, SPORT)",
+   "date": "2026-12-01",
+   "show": false
+  },
+  {
+   "claim": "Haaland scored his 100th Etihad goal in Man City 2-0 Leeds on 2 Dec 2026",
+   "url": "https://www.si.com/soccer/erling-haaland-insane-goal-milestones-victory-leeds",
+   "name": "Sports Illustrated",
+   "date": "2026-12-03",
+   "show": false
+  },
+  {
+   "claim": "Haaland won the 2025/26 Premier League Golden Boot with 27 goals, his third",
+   "url": "https://www.premierleague.com/en/news/4591856/haaland-wins-202526-premier-league-golden-boot-award",
+   "name": "Premier League",
+   "date": "2026-05-24",
+   "show": false
+  },
+  {
+   "claim": "Haaland was born in Leeds on 21 July (2000), weeks after his father Alf-Inge left Leeds for Manchester City in June 2000",
+   "url": "https://www.fourfourtwo.com/competition/where-was-erling-haaland-born",
+   "name": "FourFourTwo (page accessed 6 Dec 2026)",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Man City 2-1 Arsenal, 19 Apr 2026, Haaland 65' winner (footage label)",
+   "url": "https://www.aljazeera.com/sports/2026/4/19/man-city-beat-arsenal-2-1-cut-premier-league-race-to-three-points",
+   "name": "Al Jazeera",
+   "date": "2026-04-19",
+   "show": false
+  },
+  {
+   "claim": "Real Madrid 5-1 PSV, Bernabeu, 24 Nov 2026 (footage label)",
+   "url": "https://www.aljazeera.com/sports/2026/11/24/bellingham-stunner-mbappe-brace-help-real-madrid-rout-psv",
+   "name": "Al Jazeera",
+   "date": "2026-11-24",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Man City (official YouTube channel), HIGHLIGHTS Man City 2-0 Leeds, uploaded 3 Dec 2026: moments m01, m03, m04, m05 (clips 05, 10, 01, 08, 14, 16, 17, 19, 11, 12)",
+  "Man City (official YouTube channel), Man City 2-4 PSG highlights, uploaded 15 Oct 2026: moments m06, m07 (clips 03, 04, 15)",
+  "Man City (official YouTube channel), Man City 2-1 Arsenal highlights, uploaded 19 Apr 2026: moments m09, m11 (clips 06, 18, 02, 13)",
+  "Real Madrid (official YouTube channel), Real Madrid v PSV, uploaded 24 Nov 2026: moment m12 (clips 07, 09)",
+  "All footage is uncleared third-party broadcast footage used for commentary/news reporting; rights are not licensed. Stand-ins (no footage of the legal case or of Perez exists): clips 11 and 12 under the charges line, clips 07 and 09 (Bernabeu atmosphere)."
+ ],
+ "publish": {
+  "title": "Haaland's contract runs to 2034. Why is Pérez reportedly confident?",
+  "description": "Haaland's deal runs to 2034, yet Madrid's president is reportedly confident. How likely is it? Pick A, B or C.\n\nREPORTED, not confirmed: Nick Harris (Sporting Intelligence) posted on X, per Goal, 17 Nov 2026, that Madrid president Florentino Perez is \"increasingly confident\" Haaland will play for Madrid next season, via a contact who recently had lunch with him. Earlier this year (summer 2026, during Madrid's presidential campaign), Haaland's father and agent were quoted by Fabrizio Romano calling separate Madrid claims \"not true\" (via Goal). That was not a reply to this report.\n\nFootball Whispers Index, 29 Nov 2026: a model score for the move, snapshot only; the answer is in the video. City were found guilty on 114 of 115 charges (Commission verdict, Sep 2026). The appeal is reportedly due mid-December, with a ruling expected in 2027 (The Times, 4 Dec 2026; FT via CaughtOffside, 4 Dec 2026). City reportedly expect Haaland to stay in 2027 unless serious sanctions follow (TEAMtalk via Yahoo, 1 Dec 2026).\n\nWhich one did you pick?\n\nFootage: uncleared third-party broadcast footage from the Man City and Real Madrid YouTube channels, used for commentary/news reporting; narration is AI-generated (synthetic voice); odds are bookmaker/market snapshots, not advice.\nMusic: \"Brainiac\" by Alejandro Magana, Mixkit.\n\nMore football news and stories: https://aboutfootball.uk\n#Shorts #Haaland #ManCity",
+  "tags": [
+   "Haaland",
+   "Erling Haaland",
+   "Real Madrid",
+   "Manchester City",
+   "Florentino Perez",
+   "football shorts",
+   "transfer rumour",
+   "Premier League"
+  ],
+  "pinned_comment": "Which did you pick, A, B or C, and why?",
+  "category": "Sports"
+ },
+ "clips_plan": [
+  {
+   "clip": "01",
+   "moment": "m04",
+   "in_s": 3.0,
+   "out_s": 5.4,
+   "subject_t": 3.8,
+   "subject_box": [
+    0.4078,
+    0.1361,
+    0.4346,
+    0.856
+   ],
+   "event_t": null,
+   "event_kind": "talk",
+   "zoom_punch": null,
+   "slowmo": null,
+   "blur": 1.0,
+   "why": "Face close-up of Haaland (captain's armband, Etihad shirt): shown on 'Haaland's deal runs to 2034'. Opening frame / hero crop, echoed by clips 16-19. Burned-in scorebug is top-left, outside the crop."
+  },
+  {
+   "clip": "02",
+   "moment": "m11",
+   "in_s": 0.0,
+   "out_s": 1.25,
+   "subject_t": 0.7,
+   "subject_box": [
+    0.3172,
+    0.1917,
+    0.4096,
+    0.8005
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": null,
+   "slowmo": "0.0:1.25:0.55",
+   "blur": 1.0,
+   "why": "Haaland (#9, 'Haaland 9' nameplate) walking back, calm: Haaland on screen under 'Madrid's president reportedly thinks otherwise'. The picture makes no claim. Slot is about 3.3 s: use the full 2.4 s window (1.35x stretch). Same moment as clip 13 (different zoom): thin footage base. | CLIPS-LANE EDIT 2026-12-07: window 0.0-1.25 at 0.55x, zoom 1.5 + anchor_y 0.46 so the lower-left \"Haaland 9\" nameplate tab (appears from about 1.0 s in m11) stays out of the crop; clip 13 keeps the 0.0-1.4 window (m11 is only 2.4 s long, 2 clips share it).",
+   "zoom_base": 1.5,
+   "anchor_y": 0.46
+  },
+  {
+   "clip": "03",
+   "moment": "m06",
+   "in_s": 2.4,
+   "out_s": 3.8,
+   "subject_t": 3.2,
+   "subject_box": [
+    0.1906,
+    0.2472,
+    0.1456,
+    0.3755
+   ],
+   "event_t": 3.2,
+   "event_kind": "strike",
+   "zoom_punch": 1.3,
+   "slowmo": "2.9:3.6:0.45",
+   "blur": 1.0,
+   "why": "Haaland (#9, armband) rises for the header v PSG, UCL league phase (Man City video 15 Oct 2026). Backdrop under the quiz question. Target clip length about 2.5 s (slot 3.2 s). Keep the crop on Haaland (x 0.10-0.42): the bet365 board sits at the right/top edge in later frames and must stay out of frame; do not run past 4.0 s."
+  },
+  {
+   "clip": "04",
+   "moment": "m07",
+   "in_s": 0.9,
+   "out_s": 2.3,
+   "subject_t": 1.9,
+   "subject_box": [
+    0.5453,
+    0.2389,
+    0.1721,
+    0.5755
+   ],
+   "event_t": 1.9,
+   "event_kind": "strike",
+   "zoom_punch": 1.5,
+   "slowmo": null,
+   "blur": 1.0,
+   "why": "Haaland (#9) low finish v PSG from behind the goal; backdrop under options A/B/C. zoom_base 1.4 keeps the burned-in 'Subscribed' pill (x 0.76-0.94, y 0.06-0.17) out of the crop.",
+   "zoom_base": 1.4
+  },
+  {
+   "clip": "05",
+   "moment": "m03",
+   "in_s": 2.4,
+   "out_s": 4.6,
+   "subject_t": 3.85,
+   "subject_box": [
+    0.4594,
+    0.2361,
+    0.1471,
+    0.6116
+   ],
+   "event_t": 3.85,
+   "event_kind": "strike",
+   "zoom_punch": 1.3,
+   "slowmo": null,
+   "blur": 1.0,
+   "why": "Haaland (#9) beats the keeper v Leeds, 2 Dec 2026 (side replay, clean grass, no boards). Under 'Born in Leeds' with the HUD lower third 'Haaland v Leeds, 100th Etihad goal, 2 Dec 2026' naming what is shown. Replay carries a 2-0 scorebug top-left (outside the crop): never under a '1-0' sentence."
+  },
+  {
+   "clip": "06",
+   "moment": "m09",
+   "in_s": 4.5,
+   "out_s": 6.0,
+   "subject_t": 5.3,
+   "subject_box": [
+    0.3719,
+    0.2389,
+    0.344,
+    0.3338
+   ],
+   "event_t": 5.3,
+   "event_kind": "strike",
+   "zoom_punch": 1.3,
+   "slowmo": "5.0:5.7:0.5",
+   "blur": 1.0,
+   "why": "Haaland slides in the winner v Arsenal, 19 Apr 2026, in his 2025/26 Golden Boot season (27 league goals). 50 fps source: true slow-mo. Under 'three Golden Boots' with the lower third naming match and season."
+  },
+  {
+   "clip": "07",
+   "moment": "m12",
+   "in_s": 0.55,
+   "out_s": 2.0,
+   "subject_t": 1.5,
+   "subject_box": [
+    0.245,
+    0.44,
+    0.045,
+    0.14
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": null,
+   "slowmo": null,
+   "blur": 1.0,
+   "why": "Bernabeu atmosphere, Real Madrid v PSV 24 Nov 2026 (official Real Madrid channel). Generic crowd shot under 'Madrid's president'; the HUD lower third says what it is. WEAK (1080p30, upscale 1.8x): static crop at x 0.02-0.336 (left of the 'NO IMPUNITY FOR NEGREIRA' banner, which starts at x 0.33, and clear of the crest watermark at x 0.91-0.96). No tracked subject: use a fixed box / --track-json with a constant box.",
+   "fixed_crop_x": [
+    0.02,
+    0.336
+   ]
+  },
+  {
+   "clip": "08",
+   "moment": "m04",
+   "in_s": 0.3,
+   "out_s": 2.7,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.1859,
+    0.1778,
+    0.5721,
+    0.8116
+   ],
+   "event_t": 1.0,
+   "event_kind": "celebration",
+   "zoom_punch": null,
+   "slowmo": null,
+   "blur": 1.0,
+   "why": "Haaland from behind, 'HAALAND 9' on the shirt: identifies 'him' in 'signing him next summer'. The scorebug in this clip reads 1-0 (broadcast lag): do not say any score under it."
+  },
+  {
+   "clip": "09",
+   "moment": "m12",
+   "in_s": 2.0,
+   "out_s": 3.0,
+   "subject_t": 2.7,
+   "subject_box": [
+    0.245,
+    0.44,
+    0.045,
+    0.14
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": null,
+   "slowmo": "2.1:3.7:0.7",
+   "blur": 1.0,
+   "why": "STAND-IN (no Perez footage exists): Bernabeu atmosphere, Real Madrid v PSV 24 Nov 2026 (official Real Madrid channel), under 'Source: a contact who lunched with Perez'. It shows Madrid, not Perez or the contact; the HUD hero LUNCH and the REPORTED card carry the claim. Later window of m12 than clip 07, same static left crop x 0.02-0.336 (left of the 'NO IMPUNITY FOR NEGREIRA' banner, which starts at about x 0.33-0.39 in this window; check on a rendered frame; clear of the crest watermark at x 0.91-0.96). 1080p30: target clip length about 2.3 s (slot 2.8 s).",
+   "fixed_crop_x": [
+    0.02,
+    0.336
+   ],
+   "zoom_base": 1.25
+  },
+  {
+   "clip": "10",
+   "moment": "m03",
+   "in_s": 0.35,
+   "out_s": 2.4,
+   "subject_t": 1.5,
+   "subject_box": [
+    0.47,
+    0.18,
+    0.28,
+    0.7
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": null,
+   "slowmo": "0.2:2.4:0.65",
+   "blur": 1.0,
+   "why": "Haaland (#9) dribbling past Leeds #30 (manual box), calm atmosphere under 'Earlier this year, his camp called Madrid talk untrue' ('his' = Haaland; HUD lower third gives the camp's context). Different window from clip 05 (2.4-4.6). Target clip length about 3.4 s (slot 3.5 s)."
+  },
+  {
+   "clip": "11",
+   "moment": "m05",
+   "in_s": 0.0,
+   "out_s": 1.1,
+   "subject_t": 0.6,
+   "subject_box": [
+    0.45,
+    0.42,
+    0.06,
+    0.1
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": null,
+   "slowmo": "0.0:1.1:0.45",
+   "blur": 1.0,
+   "why": "STAND-IN (no footage of the legal case exists): ball rolling slowly on empty grass beside the post, goal-line camera, Etihad (Man City video 3 Dec 2026). Stop BEFORE the ball enters the net (about 1.5 s) so it does not read as a goal. No player, no board. The 2-0 scorebug (x 0.05-0.24, y 0.10-0.20) is outside the crop. Target clip length about 2.4 s (slot 2.5 s). Under 'City were found guilty' (words 0-1.1 s) before the 114/115 interlude card covers the picture.",
+   "fixed_crop_x": [
+    0.26,
+    0.576
+   ]
+  },
+  {
+   "clip": "12",
+   "moment": "m01",
+   "in_s": 0.3,
+   "out_s": 1.9,
+   "subject_t": 0.3,
+   "subject_box": [
+    0.4,
+    0.4,
+    0.05,
+    0.2
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": null,
+   "slowmo": "0.3:1.9:0.6",
+   "blur": 1.0,
+   "why": "STAND-IN: wide Etihad match play, City v Leeds 2 Dec 2026 (Man City video), pre-goal build-up only: players tiny, no name caption, no Haaland close-up. Replaces the face close-up under the charges line. Crop zoom 1.6 centred at y about 0.62 removes the betway boards (y 0.10-0.20) and the 1-0 scorebug (x 0.05-0.24); soft (about 1.4x upscale of a 4K crop): judge on the rendered frame. Stop at 1.9 s (goal comes at about 3.4 s). Target clip length about 2.7 s (slot 2.6 s).",
+   "zoom_base": 1.6,
+   "fixed_crop_x": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "clip": "13",
+   "moment": "m11",
+   "in_s": 0.0,
+   "out_s": 1.4,
+   "subject_t": 0.7,
+   "subject_box": [
+    0.3172,
+    0.1917,
+    0.4096,
+    0.8005
+   ],
+   "event_t": null,
+   "event_kind": "talk",
+   "zoom_punch": null,
+   "slowmo": "0.0:1.4:0.42",
+   "blur": 1.0,
+   "why": "Haaland close-up (nameplate 'Haaland 9' cropped out by zoom 1.5), calm and serious, under 'The appeal reportedly opens mid-December, ruling expected next year' (the ruling decides his future, so his face is on topic). Replaces the PSG header. Slow 0.6x: target clip length about 4.0 s (slot 4.6 s). Same moment as clip 02, tighter crop. | CLIPS-LANE EDIT: window 0.0-1.4 at 0.42x (m11 has only 2.4 s; src 1.0-2.4 tried and rejected: tracker slid off the face and the nameplate tab showed).",
+   "zoom_base": 1.5
+  },
+  {
+   "clip": "14",
+   "moment": "m04",
+   "in_s": 3.0,
+   "out_s": 5.0,
+   "subject_t": 3.8,
+   "subject_box": [
+    0.4078,
+    0.1361,
+    0.4346,
+    0.856
+   ],
+   "event_t": null,
+   "event_kind": "talk",
+   "zoom_punch": null,
+   "slowmo": "3.0:5.0:0.55",
+   "blur": 1.0,
+   "why": "Haaland face (same moment as clip 01, zoom 1.2) under 'City reportedly expect him to stay, barring serious sanctions' ('him' = Haaland). Target clip length about 3.7 s (slot 3.9 s). | CLIPS-LANE EDIT: head-centred waypoints (body-centred box cut half of the face at zoom 1.2), window 3.0-5.0 at 0.55x, ends before Leeds #30 enters.",
+   "zoom_base": 1.2
+  },
+  {
+   "clip": "15",
+   "moment": "m07",
+   "in_s": 1.45,
+   "out_s": 2.55,
+   "subject_t": 1.9,
+   "subject_box": [
+    0.5453,
+    0.2389,
+    0.1721,
+    0.5755
+   ],
+   "event_t": 1.9,
+   "event_kind": "strike",
+   "zoom_punch": 1.5,
+   "slowmo": "1.45:2.55:0.5",
+   "blur": 1.0,
+   "why": "Haaland (#9) low finish v PSG, behind the goal, under 'My read: he stays in 2027' (Haaland in a City shirt, scoring). Replaces the smirk close-up (m10), which implied an attitude. zoom_base 1.4 keeps the burned-in 'Subscribed' pill (x 0.76-0.94, y 0.06-0.17) out of the crop. Slot about 3.3 s, clip about 2.9 s. | CLIPS-LANE EDIT: window 1.45-2.55 at 0.5x. Start earlier than 1.45 tracks teammate #7 instead of Haaland; end later than about 2.6 Haaland walks under the burned-in Subscribed pill. Clip is 2.07 s (slot about 3.3 s: builder slows to its floor and freezes about 0.4 s).",
+   "zoom_base": 1.4,
+   "punch_lead": 0.45
+  },
+  {
+   "clip": "16",
+   "moment": "m04",
+   "in_s": 3.0,
+   "out_s": 4.0,
+   "subject_t": 3.8,
+   "subject_box": [
+    0.4078,
+    0.1361,
+    0.4346,
+    0.856
+   ],
+   "event_t": null,
+   "event_kind": "talk",
+   "zoom_punch": null,
+   "slowmo": "3.0:4.0:0.5",
+   "blur": 1.0,
+   "why": "Hero face for 'Lock in your answer.' (same crop as clip 01). | CLIPS-LANE EDIT: 0.5x slow-mo added (1.0 s source -> 1.87 s) so the clip covers the \"Lock in your answer.\" slot."
+  },
+  {
+   "clip": "17",
+   "moment": "m04",
+   "in_s": 4.0,
+   "out_s": 5.1,
+   "subject_t": 4.6,
+   "subject_box": [
+    0.4078,
+    0.1361,
+    0.4346,
+    0.856
+   ],
+   "event_t": 5.0,
+   "event_kind": "talk",
+   "zoom_punch": 1.12,
+   "slowmo": "4.0:5.1:0.45",
+   "blur": 1.0,
+   "why": "Think pause: the hero face in slow motion (1.2 s source at 0.5x = 2.4 s) followed by a short hold; slow push-in only, no cut. The hourglass window covers the centre. | CLIPS-LANE EDIT: window 4.0-5.1 at 0.45x with head-centred waypoints and slow push-in 1.0 -> 1.12 (no cut); ends before Leeds #30 walks into frame at src 5.0+. 2.27 s.",
+   "zoom_base": 1.0
+  },
+  {
+   "clip": "18",
+   "moment": "m09",
+   "in_s": 4.3,
+   "out_s": 6.0,
+   "subject_t": 5.3,
+   "subject_box": [
+    0.3719,
+    0.2389,
+    0.344,
+    0.3338
+   ],
+   "event_t": 5.3,
+   "event_kind": "strike",
+   "zoom_punch": 1.3,
+   "slowmo": "4.3:6.0:0.62",
+   "blur": 1.0,
+   "why": "REUSE of the m09 winner under the reveal (the quiz card is the picture: dimmed). Any sharp, calm Haaland picture works. | CLIPS-LANE EDIT: window 4.3-6.0 (slow-mo 0.62 over the whole window) so the clip covers the reveal slot (2.67 s); ends at 6.0 where the broadcast cuts to the keeper."
+  },
+  {
+   "clip": "19",
+   "moment": "m04",
+   "in_s": 3.0,
+   "out_s": 5.0,
+   "subject_t": 3.8,
+   "subject_box": [
+    0.4078,
+    0.1361,
+    0.4346,
+    0.856
+   ],
+   "event_t": null,
+   "event_kind": "talk",
+   "zoom_punch": null,
+   "slowmo": "3.0:5.0:0.52",
+   "blur": 1.0,
+   "why": "Closer: the same face crop as clip 01 so the last frame echoes frame 1 (loop). | CLIPS-LANE EDIT: window 3.0-5.0 at 0.52x (blend) = 3.70 s for the closer slot; frame 1 is identical to clip 01 (same crop and start). Ends before Leeds #30 enters (only a sliver at the last frame).",
+   "slowmo_method": "blend"
+  }
+ ],
+ "auto": {
+  "source_card": false
+ },
+ "hook_props": {
+  "kicker": "Haaland's deal runs to 2034. Madrid's president",
+  "hero": "REPORTEDLY THINKS OTHERWISE",
+  "sub": "Nick Harris via Goal · 17 Nov 2026"
+ }
+}

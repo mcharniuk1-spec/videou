@@ -1,0 +1,142 @@
+{
+  "duration_s": 29.125,
+  "frame_count": 699,
+  "cuts": 15,
+  "frame_counts": {
+    "archive": 634,
+    "first": 30,
+    "second": 35
+  },
+  "real_motion_visible_s": 29.125,
+  "real_only_s": 26.416667,
+  "real_only_pct": 90.701,
+  "generated_overlap_frames": 65,
+  "generated_overlap_pct": 9.299,
+  "thumbnail_s": 0.4166666666666667,
+  "source_clips": [
+    {
+      "first": 0,
+      "end": 25,
+      "source_in": 26.42,
+      "source_out": 27.461667,
+      "rate": 1,
+      "full_picture_ssim": 0.990204
+    },
+    {
+      "first": 25,
+      "end": 72,
+      "source_in": 14.0,
+      "source_out": 15.82125,
+      "rate": 0.93,
+      "full_picture_ssim": 0.983059
+    },
+    {
+      "first": 72,
+      "end": 110,
+      "source_in": 0.42,
+      "source_out": 2.003333,
+      "rate": 1,
+      "full_picture_ssim": 0.990969
+    },
+    {
+      "first": 110,
+      "end": 130,
+      "source_in": 19.32,
+      "source_out": 20.153333,
+      "rate": 1,
+      "full_picture_ssim": 0.965525
+    },
+    {
+      "first": 130,
+      "end": 160,
+      "source_in": 15.92,
+      "source_out": 17.17,
+      "rate": 1,
+      "full_picture_ssim": 0.989542
+    },
+    {
+      "first": 160,
+      "end": 184,
+      "source_in": 12.02,
+      "source_out": 13.02,
+      "rate": 1,
+      "full_picture_ssim": 0.968834
+    },
+    {
+      "first": 184,
+      "end": 219,
+      "source_in": 23.01,
+      "source_out": 24.468333,
+      "rate": 1,
+      "full_picture_ssim": 0.988128
+    },
+    {
+      "first": 219,
+      "end": 259,
+      "source_in": 21.67,
+      "source_out": 23.336667,
+      "rate": 1,
+      "full_picture_ssim": 0.978411
+    },
+    {
+      "first": 259,
+      "end": 294,
+      "source_in": 17.45,
+      "source_out": 18.908333,
+      "rate": 1,
+      "full_picture_ssim": 0.972226
+    },
+    {
+      "first": 294,
+      "end": 349,
+      "source_in": 3.57,
+      "source_out": 5.861667,
+      "rate": 1,
+      "full_picture_ssim": 0.976479
+    },
+    {
+      "first": 349,
+      "end": 419,
+      "source_in": 24.43,
+      "source_out": 26.325833,
+      "rate": 0.65,
+      "full_picture_ssim": 0.987082
+    },
+    {
+      "first": 419,
+      "end": 475,
+      "source_in": 26.38,
+      "source_out": 27.383333,
+      "rate": 0.43,
+      "full_picture_ssim": 0.980832
+    },
+    {
+      "first": 475,
+      "end": 539,
+      "source_in": 30.01,
+      "source_out": 32.356667,
+      "rate": 0.88,
+      "full_picture_ssim": 0.970851
+    },
+    {
+      "first": 539,
+      "end": 618,
+      "source_in": 27.54,
+      "source_out": 29.942917,
+      "rate": 0.73,
+      "full_picture_ssim": 0.987494
+    },
+    {
+      "first": 618,
+      "end": 699,
+      "source_in": 32.45,
+      "source_out": 33.935,
+      "rate": 0.44,
+      "full_picture_ssim": 0.983846
+    }
+  ],
+  "captions": 54,
+  "audio_hz": 44100,
+  "source_sha1": "baefb0a7775b081ad26ce2888a111f22acd4820b",
+  "master_sha256": "b8b6bff4e5f836a8c56f6a506662cc94b5a961a9d9dd7fe7dab3ee110bf419c2"
+}

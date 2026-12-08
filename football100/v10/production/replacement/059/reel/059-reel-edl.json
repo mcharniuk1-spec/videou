@@ -1,0 +1,171 @@
+{
+  "fps": 24,
+  "duration": 29.125,
+  "shots": [
+    {
+      "scene": "archive",
+      "first": 0,
+      "end": 25,
+      "art": "",
+      "fixed": "TWO IN EIGHT",
+      "headline": "",
+      "source_in": 26.42,
+      "source_out": 27.461667,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "first": 25,
+      "end": 72,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 14.0,
+      "source_out": 15.82125,
+      "rate": 0.93
+    },
+    {
+      "scene": "archive",
+      "first": 72,
+      "end": 110,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 0.42,
+      "source_out": 2.003333,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "first": 110,
+      "end": 130,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 19.32,
+      "source_out": 20.153333,
+      "rate": 1
+    },
+    {
+      "scene": "first",
+      "first": 130,
+      "end": 160,
+      "art": "first",
+      "fixed": "",
+      "headline": "",
+      "source_in": 15.92,
+      "source_out": 17.17,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "first": 160,
+      "end": 184,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 12.02,
+      "source_out": 13.02,
+      "rate": 1
+    },
+    {
+      "scene": "second",
+      "first": 184,
+      "end": 219,
+      "art": "second",
+      "fixed": "",
+      "headline": "",
+      "source_in": 23.01,
+      "source_out": 24.468333,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "first": 219,
+      "end": 259,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 21.67,
+      "source_out": 23.336667,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "first": 259,
+      "end": 294,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 17.45,
+      "source_out": 18.908333,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "first": 294,
+      "end": 349,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 3.57,
+      "source_out": 5.861667,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "first": 349,
+      "end": 419,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 24.43,
+      "source_out": 26.325833,
+      "rate": 0.65
+    },
+    {
+      "scene": "archive",
+      "first": 419,
+      "end": 475,
+      "art": "",
+      "fixed": "",
+      "headline": "THE GOLDEN BALL.",
+      "source_in": 26.38,
+      "source_out": 27.383333,
+      "rate": 0.43
+    },
+    {
+      "scene": "archive",
+      "first": 475,
+      "end": 539,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 30.01,
+      "source_out": 32.356667,
+      "rate": 0.88
+    },
+    {
+      "scene": "archive",
+      "first": 539,
+      "end": 618,
+      "art": "",
+      "fixed": "",
+      "headline": "",
+      "source_in": 27.54,
+      "source_out": 29.942917,
+      "rate": 0.73
+    },
+    {
+      "scene": "archive",
+      "first": 618,
+      "end": 699,
+      "art": "",
+      "fixed": "",
+      "headline": "REECE JAMES LIFTS IT.",
+      "source_in": 32.45,
+      "source_out": 33.935,
+      "rate": 0.44
+    }
+  ]
+}

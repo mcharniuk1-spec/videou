@@ -1,0 +1,212 @@
+{
+  "total_frames": 692,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.364558,
+      "spoken": "Inter walked into Milan's home derby and walked out with a second star."
+    },
+    {
+      "start": 4.666666666666667,
+      "end": 10.928209,
+      "spoken": "Francesco Archiebi headed them ahead. Then Marcus Taram cut inside and drilled in number two."
+    },
+    {
+      "start": 11.25,
+      "end": 17.478095,
+      "spoken": "Tamori pulled one back. It finished two one. No Milan Derby had ever clinched a Ceri a title."
+    },
+    {
+      "start": 17.958333333333332,
+      "end": 24.731259,
+      "spoken": "Now Inter had 20, six days later, this was the parade. The bus took seven hours to reach the Duomo."
+    },
+    {
+      "start": 25.041666666666668,
+      "end": 26.866179,
+      "spoken": "Two stars, one city."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.98,
+      "text": "INTER WALKED INTO",
+      "beat": 0
+    },
+    {
+      "start": 0.98,
+      "end": 2.26,
+      "text": "MILAN’S HOME DERBY.",
+      "beat": 0
+    },
+    {
+      "start": 2.26,
+      "end": 3.16,
+      "text": "AND WALKED OUT",
+      "beat": 0
+    },
+    {
+      "start": 3.16,
+      "end": 3.54,
+      "text": "WITH A",
+      "beat": 0
+    },
+    {
+      "start": 3.54,
+      "end": 4.3646,
+      "text": "SECOND STAR.",
+      "beat": 0
+    },
+    {
+      "start": 4.6667,
+      "end": 5.9667,
+      "text": "FRANCESCO ACERBI",
+      "beat": 1
+    },
+    {
+      "start": 5.9667,
+      "end": 7.3667,
+      "text": "HEADED THEM AHEAD.",
+      "beat": 1
+    },
+    {
+      "start": 7.3667,
+      "end": 8.3867,
+      "text": "THEN MARCUS THURAM",
+      "beat": 1
+    },
+    {
+      "start": 8.3867,
+      "end": 9.0467,
+      "text": "CUT INSIDE",
+      "beat": 1
+    },
+    {
+      "start": 9.0467,
+      "end": 10.2467,
+      "text": "AND DRILLED IN",
+      "beat": 1
+    },
+    {
+      "start": 10.2467,
+      "end": 10.9282,
+      "text": "NUMBER TWO.",
+      "beat": 1
+    },
+    {
+      "start": 11.25,
+      "end": 12.01,
+      "text": "TOMORI PULLED",
+      "beat": 2
+    },
+    {
+      "start": 12.01,
+      "end": 12.99,
+      "text": "ONE BACK.",
+      "beat": 2
+    },
+    {
+      "start": 12.99,
+      "end": 13.35,
+      "text": "IT FINISHED",
+      "beat": 2
+    },
+    {
+      "start": 13.35,
+      "end": 14.43,
+      "text": "2–1.",
+      "beat": 2
+    },
+    {
+      "start": 14.43,
+      "end": 15.43,
+      "text": "NO MILAN DERBY",
+      "beat": 2
+    },
+    {
+      "start": 15.43,
+      "end": 16.21,
+      "text": "HAD EVER CLINCHED",
+      "beat": 2
+    },
+    {
+      "start": 16.21,
+      "end": 16.91,
+      "text": "A SERIE A",
+      "beat": 2
+    },
+    {
+      "start": 16.91,
+      "end": 17.4781,
+      "text": "TITLE.",
+      "beat": 2
+    },
+    {
+      "start": 17.9583,
+      "end": 18.8183,
+      "text": "NOW INTER HAD",
+      "beat": 3
+    },
+    {
+      "start": 18.8183,
+      "end": 19.6183,
+      "text": "20.",
+      "beat": 3
+    },
+    {
+      "start": 19.6183,
+      "end": 20.7783,
+      "text": "SIX DAYS LATER,",
+      "beat": 3
+    },
+    {
+      "start": 20.7783,
+      "end": 21.1583,
+      "text": "THIS WAS",
+      "beat": 3
+    },
+    {
+      "start": 21.1583,
+      "end": 22.2383,
+      "text": "THE PARADE.",
+      "beat": 3
+    },
+    {
+      "start": 22.2383,
+      "end": 22.7783,
+      "text": "THE BUS TOOK",
+      "beat": 3
+    },
+    {
+      "start": 22.7783,
+      "end": 23.4983,
+      "text": "7 HOURS",
+      "beat": 3
+    },
+    {
+      "start": 23.4983,
+      "end": 23.9783,
+      "text": "TO REACH",
+      "beat": 3
+    },
+    {
+      "start": 23.9783,
+      "end": 24.7313,
+      "text": "THE DUOMO.",
+      "beat": 3
+    },
+    {
+      "start": 25.0417,
+      "end": 25.9817,
+      "text": "TWO STARS.",
+      "beat": 4
+    },
+    {
+      "start": 25.9817,
+      "end": 26.8662,
+      "text": "ONE CITY.",
+      "beat": 4
+    }
+  ]
+}

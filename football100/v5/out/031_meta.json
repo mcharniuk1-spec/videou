@@ -1,0 +1,98 @@
+{
+ "no": 31,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/031_west_ham_sack_nuno_after_13_months_a.mp4",
+ "total": 47.63333333333333,
+ "outro_start": 41.38,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/031/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.4,
+   "end": 6.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/031/s02.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.266666666666667,
+   "end": 13.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/031/s03.mp4",
+   "clip_dur": 2.767,
+   "frames": 66
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 18.266666666666666,
+   "end": 19.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/031/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 24.5,
+   "end": 26.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/031/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 33.03333333333333,
+   "end": 34.53333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/031/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "NEWS",
+   "start": 38.86666666666667,
+   "end": 40.63333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/031/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Three promotions",
+   "a": 26.4,
+   "b": 27.466666666666665
+  },
+  {
+   "text": "Back home",
+   "a": 34.666666666666664,
+   "b": 36.0
+  }
+ ],
+ "caption_sprites": 120,
+ "whoosh": [
+  0.0,
+  4.25,
+  10.116666666666667,
+  18.116666666666667,
+  24.35,
+  32.88333333333333,
+  38.71666666666667,
+  41.279999999999994
+ ],
+ "shots": 15
+}

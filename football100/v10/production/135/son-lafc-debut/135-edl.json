@@ -1,0 +1,526 @@
+{
+  "fps": 24,
+  "frames": 702,
+  "normalised_source_size": [
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 34,
+      "camera": "unveiling",
+      "source_in": 1719.42,
+      "source_out": 1720.836667,
+      "scene": "Son at the microphone says I’m here to win",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        273,
+        0,
+        1080,
+        509
+      ],
+      "picture_window": [
+        0,
+        318,
+        1080,
+        680
+      ]
+    },
+    {
+      "first": 34,
+      "end": 62,
+      "camera": "unveiling",
+      "source_in": 2754.21,
+      "source_out": 2755.376667,
+      "scene": "Son holds up his new number seven shirt in Los Angeles",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        260,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        800
+      ]
+    },
+    {
+      "first": 62,
+      "end": 90,
+      "camera": "unveiling",
+      "source_in": 2620.13,
+      "source_out": 2621.296667,
+      "scene": "Club executives applaud as the player smiles",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        226,
+        0,
+        1080,
+        510
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        644
+      ]
+    },
+    {
+      "first": 90,
+      "end": 118,
+      "camera": "unveiling",
+      "source_in": 1670.74,
+      "source_out": 1671.906667,
+      "scene": "Tight head and shoulders as Son listens",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        312,
+        0,
+        1080,
+        508
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        716
+      ]
+    },
+    {
+      "first": 118,
+      "end": 146,
+      "camera": "unveiling",
+      "source_in": 2572.63,
+      "source_out": 2573.796667,
+      "scene": "The new signing poses with Bennett Rosenthal and John Thorrington",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        196,
+        0,
+        1080,
+        510
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        624
+      ]
+    },
+    {
+      "first": 146,
+      "end": 174,
+      "camera": "unveiling",
+      "source_in": 327.16,
+      "source_out": 328.326667,
+      "scene": "The arrival walk across the real press conference stage",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        134,
+        0,
+        1080,
+        525
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        600
+      ]
+    },
+    {
+      "first": 174,
+      "end": 203,
+      "camera": "unveiling",
+      "source_in": 2731.86,
+      "source_out": 2733.068333,
+      "scene": "Son lifts the jersey on the club stage",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        255,
+        0,
+        1080,
+        567
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        744
+      ]
+    },
+    {
+      "first": 203,
+      "end": 232,
+      "camera": "unveiling",
+      "source_in": 1002.77,
+      "source_out": 1003.978333,
+      "scene": "The city’s mayor greets Son as he stands",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        185,
+        0,
+        1080,
+        524
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        632
+      ]
+    },
+    {
+      "first": 232,
+      "end": 261,
+      "camera": "unveiling",
+      "source_in": 1756.4,
+      "source_out": 1757.608333,
+      "scene": "Son answers a reporter from the centre of the panel",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        180,
+        0,
+        1080,
+        531
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        636
+      ]
+    },
+    {
+      "first": 261,
+      "end": 287,
+      "camera": "unveiling",
+      "source_in": 2588.26,
+      "source_out": 2589.343333,
+      "scene": "LAFC officials stand beside its new number seven",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        230,
+        0,
+        1080,
+        529
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        672
+      ]
+    },
+    {
+      "first": 287,
+      "end": 317,
+      "camera": "unveiling",
+      "source_in": 2394.8,
+      "source_out": 2396.05,
+      "scene": "Son answers an English question in close-up",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        251,
+        0,
+        1080,
+        514
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        668
+      ]
+    },
+    {
+      "first": 317,
+      "end": 346,
+      "camera": "unveiling",
+      "source_in": 2600.77,
+      "source_out": 2601.978333,
+      "scene": "Different angle of Son smiling with the shirt and officials",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        264,
+        0,
+        1080,
+        531
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        704
+      ]
+    },
+    {
+      "first": 346,
+      "end": 373,
+      "camera": "unveiling",
+      "source_in": 1725.41,
+      "source_out": 1726.535,
+      "scene": "Son smiles and looks up from the microphone",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        299,
+        0,
+        1080,
+        490
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        676
+      ]
+    },
+    {
+      "first": 373,
+      "end": 402,
+      "camera": "unveiling",
+      "source_in": 2645.31,
+      "source_out": 2646.518333,
+      "scene": "The photographers gather while Son displays the shirt",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 402,
+      "end": 430,
+      "camera": "unveiling",
+      "source_in": 1680.03,
+      "source_out": 1681.196667,
+      "scene": "Son speaks over the timestamped unveiling backdrop",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        280,
+        0,
+        1080,
+        515
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        696
+      ]
+    },
+    {
+      "first": 430,
+      "end": 456,
+      "camera": "unveiling",
+      "source_in": 2703.15,
+      "source_out": 2704.233333,
+      "scene": "Son turns the shirt to the cameras underneath the football animation",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        260,
+        0,
+        1080,
+        589
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        776
+      ]
+    },
+    {
+      "first": 456,
+      "end": 485,
+      "camera": "unveiling",
+      "source_in": 1850.47,
+      "source_out": 1851.678333,
+      "scene": "Close camera of Son listening to press questions",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        311,
+        0,
+        1080,
+        524
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        736
+      ]
+    },
+    {
+      "first": 485,
+      "end": 514,
+      "camera": "unveiling",
+      "source_in": 2667.02,
+      "source_out": 2668.228333,
+      "scene": "The panel and club staff regroup",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 514,
+      "end": 543,
+      "camera": "unveiling",
+      "source_in": 2471.48,
+      "source_out": 2472.688333,
+      "scene": "Son raises the microphone during the question period",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        280,
+        0,
+        1080,
+        513
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        692
+      ]
+    },
+    {
+      "first": 543,
+      "end": 574,
+      "camera": "unveiling",
+      "source_in": 2564.87,
+      "source_out": 2566.161667,
+      "scene": "Son and the executives align for the jersey photos",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        227,
+        0,
+        1080,
+        520
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        660
+      ]
+    },
+    {
+      "first": 574,
+      "end": 603,
+      "camera": "unveiling",
+      "source_in": 1730.35,
+      "source_out": 1731.558333,
+      "scene": "A tighter lens on Son’s lively answer",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        318,
+        0,
+        1080,
+        507
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        720
+      ]
+    },
+    {
+      "first": 603,
+      "end": 631,
+      "camera": "unveiling",
+      "source_in": 2736.02,
+      "source_out": 2737.186667,
+      "scene": "Son adjusts both hands on the actual jersey",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        246,
+        0,
+        1080,
+        596
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        772
+      ]
+    },
+    {
+      "first": 631,
+      "end": 659,
+      "camera": "unveiling",
+      "source_in": 2767.53,
+      "source_out": 2768.696667,
+      "scene": "The new player bows towards the photographers as he departs",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        167,
+        0,
+        1080,
+        586
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        692
+      ]
+    },
+    {
+      "first": 659,
+      "end": 702,
+      "camera": "unveiling",
+      "source_in": 2756.45,
+      "source_out": 2758.241667,
+      "scene": "Son finishes on his number seven shirt and smile",
+      "stamp": "LAFC UNVEILING / 6 AUG 2025",
+      "native_crop": [
+        266,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        808
+      ]
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "hook",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 418,
+      "end": 450
+    }
+  ]
+}

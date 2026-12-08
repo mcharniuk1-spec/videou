@@ -1,0 +1,651 @@
+{
+ "id": "F05",
+ "source_id": "034",
+ "player": "Nico Paz",
+ "thesis": "Paz is Como's player, for now.",
+ "header_text": "PAZ FILE",
+ "title": "NICO PAZ: €60M TO KEEP, €80M TO RETURN? 💰",
+ "poster": {
+  "headline": "€80M TO GET HIM BACK",
+  "badge": "BUY-BACK OPTION",
+  "scene_prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Comic poster. Centre: giant caricature of Nico Paz (dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue kit, name label PAZ) smirking sideways, head and shoulders filling the middle. One prop carries the claim: an oversized cardboard price tag on a string round his wrist reading €80M in thick marker. Layered panels for depth: behind-left the white-apron Madrid shopkeeper pulling on a rope tied to the tag, behind-right the blue-beanie hero fan clutching Paz's arm in alarm. Sitcom-yellow field, halftone shadows, radial speed lines from the tag. No frame, no generic burst, no arrow clipart, no logos."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Madrid let Paz go; now buying him back costs eighty million.",
+   "pause_after": 0.55,
+   "scene": "S02",
+   "banner": {
+    "type": "SLAM",
+    "text": "€80M",
+    "sub": "REPORTED BUY-BACK OPTION",
+    "anchor_word": "eighty",
+    "lead_s": 0.3,
+    "hold_s": 1.6
+   },
+   "claim_ids": [
+    "c1",
+    "c3"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Paz is Como's player, for now.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": null,
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "He left Madrid in twenty twenty-four.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": null,
+   "claim_ids": [
+    "c3"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "FACT",
+   "vo": "Six goals, eight assists in sixteen games.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": {
+    "type": "NUM",
+    "text": "6 GOALS, 8 ASSISTS",
+    "sub": "16 COMO GAMES THIS SEASON",
+    "anchor_word": "Six",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c5"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "Como reportedly paid sixty million; Madrid kept an eighty million option.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": {
+    "type": "VS",
+    "text": "€60M VS €80M",
+    "sub": "REPORTED FEES",
+    "anchor_word": "sixty",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c6",
+    "c1"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "TWIST",
+   "vo": "Reports say Madrid have not decided.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "BREAKING",
+    "text": "NO FINAL DECISION",
+    "sub": "REPORTS: MADRID HAVE NOT DECIDED",
+    "anchor_word": "decided",
+    "lead_s": 0.2,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "PSYCHOLOGY",
+   "vo": "He reportedly wants guarantees of a central role.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": null,
+   "claim_ids": [
+    "c11"
+   ]
+  },
+  {
+   "i": 8,
+   "block": "THESIS",
+   "vo": "Paz is Como's player, for now.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": null,
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "QUOTE",
+   "vo": "Asked about Paz, Mourinho answered like this.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": {
+    "type": "QUOTE",
+    "text": "MOURINHO, 24 NOV",
+    "sub": "GSFN VIA YAHOO SPORTS (TRANSLATED)",
+    "anchor_word": "Mourinho",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "QUOTE",
+   "vo": "Fabregas, Como's coach, gave his answer too.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "QUOTE",
+    "text": "FABREGAS, 24 NOV",
+    "sub": "FOOTBALL ITALIA VIA YAHOO (TRANSLATED)",
+    "anchor_word": "Fabregas",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "i": 11,
+   "block": "THESIS",
+   "vo": "Paz is Como's player, for now.",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": null,
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "i": 12,
+   "block": "PROVOCATION",
+   "vo": "Should Paz stay at Como or fight Bellingham?",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": null,
+   "claim_ids": [
+    "c11"
+   ]
+  },
+  {
+   "i": 13,
+   "block": "CTA",
+   "vo": "Football news, analysis, forecasts: aboutfootball dot UK.",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#1F4FD8",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "start keyframe: the poster (first frame, same as poster.scene_prompt)",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Comic poster. Centre: giant caricature of Nico Paz (dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue kit, name label PAZ) smirking sideways, head and shoulders filling the middle. One prop carries the claim: an oversized cardboard price tag on a string round his wrist reading €80M in thick marker. Layered panels for depth: behind-left the white-apron Madrid shopkeeper pulling on a rope tied to the tag, behind-right the blue-beanie hero fan clutching Paz's arm in alarm. Sitcom-yellow field, halftone shadows, radial speed lines from the tag. No frame, no generic burst, no arrow clipart, no logos.",
+     "art_text": null,
+     "art_text_orig": "€80M"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "wide",
+   "lines": [
+    1
+   ],
+   "seconds": 3.58,
+   "motion": "whip",
+   "palette_a": "#FFD90F",
+   "palette_b": "#D6461C",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Wide shot of a small shop front with a white awning. Nico Paz walks out of the door pulling a small suitcase, smiling; the white-apron Madrid shopkeeper waves a hankie from the doorway. Price tag on Paz's wrist is turned away. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; MADRID SHOPKEEPER (original character): round glasses, tidy moustache, plain white apron, no crest. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S02b",
+     "role": "end keyframe: same shot, tag flipped to show the price, shopkeeper's jaw dropped, suitcase tilted",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same wide shop-front composition as S02a. The price tag on Paz's wrist now faces the camera reading €80M; the shopkeeper's eyes pop and jaw drops; Paz glances back smugly. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; MADRID SHOPKEEPER (original character): round glasses, tidy moustache, plain white apron, no crest. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "€80M"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "BACKGROUND",
+   "distance": "medium",
+   "lines": [
+    2,
+    3
+   ],
+   "seconds": 5.72,
+   "motion": "colour-morph",
+   "palette_a": "#2B6BE0",
+   "palette_b": "#C9A66B",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "start keyframe (present, full colour)",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Medium shot at an old academy gate. Adult Paz in royal blue holds a suitcase with a sticker FOR NOW; Fabregas stands at right with a firm hand on Paz's shoulder, grinning. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; FABREGAS (name label FABREGAS): Como coach, short dark hair, five-o'clock stubble, plain navy zip tracksuit top, big laugh, clipboard under arm. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "FOR NOW"
+    },
+    {
+     "slot": "S03b",
+     "role": "mid keyframe: same gate, colour-morph to sepia flashback",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same gate, same medium framing as S03a, sepia flashback tone. Young Paz in a plain white academy kit holds a football, grinning; small caption EARLIER at top of the gate sign area. Fabregas is absent. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "EARLIER"
+    },
+    {
+     "slot": "S03c",
+     "role": "end keyframe: same gate, sepia fading back to yellow",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same gate, same medium framing. Young-adult Paz waves goodbye with his suitcase, the gate sign now reads 2024; colours returning from sepia to sitcom yellow. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "2024"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "STAT_SCENE",
+   "distance": "close",
+   "lines": [
+    4
+   ],
+   "seconds": 3.24,
+   "motion": "parallax",
+   "palette_a": "#5CC8FF",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Close two-shot in the foreground: the reporter points a plain microphone while the hero fan holds a newspaper showing a plain royal-blue shirt on a hanger; both gasp. A pitch with a tiny Paz in blue is blurred behind them. Cast: REPORTER (original character): beige trench coat, plain grey microphone, notepad; HERO FAN (original character): blue beanie, long blue-and-white scarf, round glasses, huge eyes. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S04b",
+     "role": "mid keyframe: same two-shot, behind them Paz scores",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same close two-shot. The fan now cheers; behind them on the pitch Paz in royal blue has just scored, six balls piled in the net; a small scoreboard shows 6. Cast: REPORTER (original character): beige trench coat, plain grey microphone, notepad; HERO FAN (original character): blue beanie, long blue-and-white scarf, round glasses, huge eyes; NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "6"
+    },
+    {
+     "slot": "S04c",
+     "role": "end keyframe: same two-shot, assists",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same close two-shot. The reporter scribbles; behind them Paz passes, with eight small balls flying in a neat line towards a team-mate; the scoreboard now shows 8. Cast: REPORTER (original character): beige trench coat, plain grey microphone, notepad; HERO FAN (original character): blue beanie, long blue-and-white scarf, round glasses, huge eyes; NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "8"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "REVEAL",
+   "distance": "insert",
+   "lines": [
+    5
+   ],
+   "seconds": 4.78,
+   "motion": "push-in",
+   "palette_a": "#2B6BE0",
+   "palette_b": "#FFFFFF",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Insert shot across a shop counter. The blue-apron Como shopkeeper slides a heavy sack marked €60M across the counter; Paz sits on the counter swinging his legs; the white-apron Madrid shopkeeper grumbles at the right edge. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; COMO SHOPKEEPER (original character): bald, bushy eyebrows, plain blue apron, no crest; MADRID SHOPKEEPER (original character): round glasses, tidy moustache, plain white apron, no crest. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "€60M"
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same counter, Madrid shopkeeper tucks the ticket",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same counter composition. The Como shopkeeper hugs Paz possessively; the Madrid shopkeeper smirks and tucks a glowing ticket reading €80M behind his ear. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; COMO SHOPKEEPER (original character): bald, bushy eyebrows, plain blue apron, no crest; MADRID SHOPKEEPER (original character): round glasses, tidy moustache, plain white apron, no crest. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "€80M"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S06",
+   "kind": "GAG",
+   "distance": "extreme-close",
+   "lines": [
+    6
+   ],
+   "seconds": 2.86,
+   "motion": "shake",
+   "palette_a": "#FFD90F",
+   "palette_b": "#E43F5A",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Extreme close-up of the white-apron Madrid shopkeeper's face and hands plucking petals from a daisy; a tiny price tag €80M is tied to the stem; hopeful look. Visual pun for being undecided. Cast: MADRID SHOPKEEPER (original character): round glasses, tidy moustache, plain white apron, no crest. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "YES... NO..."
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: one petal left, sweating",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same extreme close-up. Only one petal is left, eyes huge, a sweat drop on the forehead, the stem tag still €80M. Cast: MADRID SHOPKEEPER (original character): round glasses, tidy moustache, plain white apron, no crest. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "QUESTION",
+   "distance": "insert",
+   "lines": [
+    7,
+    8
+   ],
+   "seconds": 6.08,
+   "motion": "push-in",
+   "palette_a": "#1F4FD8",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "single full-screen question card",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Full-screen flat bold blue card with a torn yellow paper strip behind giant block lettering reading WHOSE PLAYER IS HE? in cream with a thick black outline and an offset shadow. Nothing else. Lettering inside x=60..900 and from 12% to 80% of the height.",
+     "art_text": null,
+     "art_text_orig": "WHOSE PLAYER IS HE?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "BLACK_BEAT",
+   "distance": "extreme-close",
+   "lines": [
+    8
+   ],
+   "seconds": 0.4,
+   "motion": "shake",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "single black beat (held 0.4 s)",
+     "prompt": "Pure black 1080x1920 screen with one word, SOON?, in white heavy block lettering centred, thick outline. Nothing else.",
+     "art_text": null,
+     "art_text_orig": "SOON?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "QUOTE_SCENE",
+   "distance": "medium",
+   "lines": [
+    9
+   ],
+   "seconds": 3.24,
+   "motion": "push-in",
+   "palette_a": "#2A3A66",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Medium shot at a press-conference table with plain microphones and a plain dark backdrop. Mourinho leans back, lips pressed, one eyebrow raised. Leave an empty clear area at the lower middle for the quote card that the editor adds. No lettering in the art. Cast: MOURINHO (name label MOURINHO): Madrid coach, short silver-white hair, grey stubble, dark navy overcoat, white shirt, slim dark tie, one eyebrow raised. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: same shot, arms crossed, tiny smirk",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same press-conference composition. Mourinho now has his arms crossed with a tiny smirk. Same empty area for the quote card. No lettering. Cast: MOURINHO (name label MOURINHO): Madrid coach, short silver-white hair, grey stubble, dark navy overcoat, white shirt, slim dark tie, one eyebrow raised. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "Nico Paz? He doesn't play for my team."
+  },
+  {
+   "id": "S10",
+   "kind": "QUOTE_SCENE",
+   "distance": "close",
+   "lines": [
+    10
+   ],
+   "seconds": 3.24,
+   "motion": "pull-out",
+   "palette_a": "#2B6BE0",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Close shot of Fabregas laughing, one palm raised in a calm 'relax' gesture, plain blue club wall behind him. Leave an empty clear area at the lower middle for the quote card that the editor adds. No lettering. Cast: FABREGAS (name label FABREGAS): Como coach, short dark hair, five-o'clock stubble, plain navy zip tracksuit top, big laugh, clipboard under arm. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: same shot, big grin, thumb over shoulder",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same close composition. Fabregas grins widely and points a thumb over his shoulder. Same empty area for the quote card. No lettering. Cast: FABREGAS (name label FABREGAS): Como coach, short dark hair, five-o'clock stubble, plain navy zip tracksuit top, big laugh, clipboard under arm. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "So don't worry, he's our player, and we'll see what happens."
+  },
+  {
+   "id": "S11",
+   "kind": "REACTION",
+   "distance": "wide",
+   "lines": [
+    11,
+    12
+   ],
+   "seconds": 6.48,
+   "motion": "pan",
+   "palette_a": "#FFD90F",
+   "palette_b": "#2B6BE0",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Wide shot at a stadium tunnel mouth. Paz stands in the middle looking sheepish with a FOR NOW sticker on his shirt; Fabregas tugs his left sleeve, Bellingham stands at the right with folded arms. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; FABREGAS (name label FABREGAS): Como coach, short dark hair, five-o'clock stubble, plain navy zip tracksuit top, big laugh, clipboard under arm; BELLINGHAM (name label BELLINGHAM): short dark hair, plain white football kit, no crest, no sponsor, arms folded, confident smirk. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "FOR NOW"
+    },
+    {
+     "slot": "S11b",
+     "role": "mid keyframe: same tunnel, both stare",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same wide tunnel composition. Fabregas and Bellingham both stare at Paz; Paz sweats and looks from one to the other. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; FABREGAS (name label FABREGAS): Como coach, short dark hair, five-o'clock stubble, plain navy zip tracksuit top, big laugh, clipboard under arm; BELLINGHAM (name label BELLINGHAM): short dark hair, plain white football kit, no crest, no sponsor, arms folded, confident smirk. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S11c",
+     "role": "end keyframe: same tunnel, fan and reporter react",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same wide tunnel composition. Paz shrugs with open palms; in the foreground corner the hero fan gasps and the reporter scribbles furiously. Cast: NICO PAZ (name label PAZ): 22, dark brown tousled wavy hair swept to one side, light stubble, plain royal-blue football kit with no badge, no sponsor, no number; oversized cardboard price tag on a string round his wrist; FABREGAS (name label FABREGAS): Como coach, short dark hair, five-o'clock stubble, plain navy zip tracksuit top, big laugh, clipboard under arm; BELLINGHAM (name label BELLINGHAM): short dark hair, plain white football kit, no crest, no sponsor, arms folded, confident smirk; HERO FAN (original character): blue beanie, long blue-and-white scarf, round glasses, huge eyes; REPORTER (original character): beige trench coat, plain grey microphone, notepad. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "CTA",
+   "distance": "medium",
+   "lines": [
+    13
+   ],
+   "seconds": 3.24,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#1F4FD8",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "start keyframe",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Medium shot. The hero fan and the reporter wave at the camera in front of a plain yellow wall, holding up a big blank cardboard sign. Cast: HERO FAN (original character): blue beanie, long blue-and-white scarf, round glasses, huge eyes; REPORTER (original character): beige trench coat, plain grey microphone, notepad. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S12b",
+     "role": "end keyframe: same shot, sign flipped to show the site",
+     "prompt": "Sitcom-yellow caricature art, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 full-bleed, no frame, no logos. Same composition. The sign now reads ABOUTFOOTBALL.UK in thick marker, both of them grinning and pointing at it. Cast: HERO FAN (original character): blue beanie, long blue-and-white scarf, round glasses, huge eyes; REPORTER (original character): beige trench coat, plain grey microphone, notepad. Keep top 12% and bottom 20% free of lettering and key action; any text only inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 1,
+   "type": "hit",
+   "why": "lands on the EUR 80m slam in the hook"
+  },
+  {
+   "line": 12,
+   "type": "riser",
+   "why": "builds into the final question; none under the quotes"
+  }
+ ],
+ "music_mood": "calm steady low pulse, slow build, no melody under quotes",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Madrid kept a one-summer EUR 80m buy-back option on Paz, usable until 15 July 2027 (tufutbolero, 26 Nov)",
+   "type": "fact",
+   "source_url": "https://www.tufutbolero.com/en/news/nico-paz-stays-at-como-in-january-real-madrid-track-his-fdaaac",
+   "source_date": "2026-11-26",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Thesis 'Paz is Como's player, for now' is framing built on c1, c7 and the Fabregas quote c10 (not a separate fact)",
+   "type": "fact",
+   "source_url": "https://sports.yahoo.com/articles/fabregas-issues-hands-off-warning-163700013.html",
+   "source_date": "2026-11-24",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "Paz joined Como from Real Madrid in 2024 after only a handful of first-team appearances (Football Italia via Yahoo, 12 Oct)",
+   "type": "fact",
+   "source_url": "https://sports.yahoo.com/articles/nico-paz-hails-como-coach-173500766.html",
+   "source_date": "2026-10-12",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "Paz has 6 goals and 8 assists in 16 appearances for Como this season",
+   "type": "stat",
+   "source_url": "https://onefootball.com/en/news/nico-paz-casts-doubt-on-real-madrid-return-despite-buy-back-clause-43840492",
+   "source_date": "2026-11-25",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "Como paid about EUR 60m to make the move permanent; Madrid kept a new EUR 80m buy-back valid for one summer (Football Italia via Yahoo 24 Nov; football-ecology 22 Oct)",
+   "type": "stat",
+   "source_url": "https://www.football-ecology.org/en/football-news/nico-paz-stays-at-como-real-madrid-80m-buy-back-option",
+   "source_date": "2026-10-22",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "OneFootball (25 Nov): no final decision has been made on whether Madrid activate the clause. COPE/AS reports could not be verified on a fetchable page, so they are not named.",
+   "type": "fact",
+   "source_url": "https://onefootball.com/en/news/nico-paz-casts-doubt-on-real-madrid-return-despite-buy-back-clause-43840492",
+   "source_date": "2026-11-25",
+   "verbatim": false
+  },
+  {
+   "id": "c9",
+   "text": "Mourinho at the pre-match press conference before Real Madrid v PSV (translated)",
+   "type": "quote",
+   "source_url": "https://sports.yahoo.com/articles/jos-mourinho-responds-nico-paz-182600290.html",
+   "source_date": "2026-11-24",
+   "verbatim": true
+  },
+  {
+   "id": "c10",
+   "text": "Fabregas to TNT Sports Mexico on Paz's future (translated)",
+   "type": "quote",
+   "source_url": "https://sports.yahoo.com/articles/fabregas-issues-hands-off-warning-163700013.html",
+   "source_date": "2026-11-24",
+   "verbatim": true
+  },
+  {
+   "id": "c11",
+   "text": "Paz reportedly would not return without firm guarantees of a central role (Spanish reports via tufutbolero, 26 Nov)",
+   "type": "fact",
+   "source_url": "https://www.tufutbolero.com/en/news/nico-paz-stays-at-como-in-january-real-madrid-track-his-fdaaac",
+   "source_date": "2026-11-26",
+   "verbatim": false
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Jose Mourinho",
+   "exact_words": "Nico Paz? He doesn't play for my team.",
+   "translated": true,
+   "outlet": "GSFN via Yahoo Sports",
+   "date": "2026-11-24",
+   "url": "https://sports.yahoo.com/articles/jos-mourinho-responds-nico-paz-182600290.html",
+   "line": 9
+  },
+  {
+   "speaker": "Cesc Fabregas",
+   "exact_words": "So don't worry, he's our player, and we'll see what happens.",
+   "translated": true,
+   "outlet": "Football Italia via Yahoo Sports",
+   "date": "2026-11-24",
+   "url": "https://sports.yahoo.com/articles/fabregas-issues-hands-off-warning-163700013.html",
+   "line": 10
+  }
+ ]
+}

@@ -1,0 +1,538 @@
+{
+ "no": 74,
+ "title": "Parker's first game: 3-3 at Cardiff",
+ "logline": "In Scott Parker's first game as boss, West Ham go from three goals down at half-time to a draw.",
+ "recurring_prop": "the hand-turned scoreboard and its number cards (paired with Parker's tactics board and claret magnet)",
+ "cast": [
+  {
+   "id": "parker",
+   "name": "Scott Parker",
+   "real_person": true,
+   "role": "West Ham boss in his first game",
+   "look": "neat light brown hair swept to one side, long narrow face, light stubble, slim upright build, yellow skin with soft ochre cheek shading",
+   "outfit": "smart grey knitted cardigan over a white shirt and dark tie, no badge",
+   "signature_prop": "brand new white tactics board with magnets"
+  },
+  {
+   "id": "moylan",
+   "name": "Jack Moylan",
+   "real_person": true,
+   "role": "Cardiff forward with the hat-trick",
+   "look": "yellow skin; short brown hair pushed forward, narrow face, pointed chin, clean-shaven, lean athletic build",
+   "outfit": "plain royal blue shirt, white shorts, no number",
+   "signature_prop": "match ball he keeps tucking under his arm"
+  },
+  {
+   "id": "kilman",
+   "name": "Max Kilman",
+   "real_person": true,
+   "role": "defender who heads the equaliser",
+   "look": "very tall and broad, short dark hair, short dark beard, long jaw, yellow skin",
+   "outfit": "plain claret shirt with sky blue sleeves, white shorts, no number",
+   "signature_prop": "towering header leap"
+  },
+  {
+   "id": "bowen",
+   "name": "Jarrod Bowen",
+   "real_person": true,
+   "role": "supplier of the final cross",
+   "look": "yellow skin; short mid-brown hair, oval face, trimmed beard, compact athletic build, shorter than Kilman",
+   "outfit": "plain claret shirt with sky blue sleeves, white shorts, no number",
+   "signature_prop": "whipping right-to-left crossing pose at the corner of the box"
+  },
+  {
+   "id": "gwil",
+   "name": "Gwil the scoreboard man",
+   "real_person": false,
+   "role": "original character working the hand-turned scoreboard",
+   "look": "small round man, bushy white eyebrows, woolly bobble hat, yellow skin",
+   "outfit": "mustard anorak and fingerless gloves",
+   "signature_prop": "stack of big flip number cards"
+  }
+ ],
+ "locations": [
+  {
+   "id": "scoreboard",
+   "desc": "Old-style hand-turned scoreboard on a gantry at the corner of a floodlit Cardiff ground, with two number slots and a ladder"
+  },
+  {
+   "id": "touchline",
+   "desc": "Away technical area directly below that scoreboard: dugout, rail, kit bags"
+  },
+  {
+   "id": "pitch_cardiff",
+   "desc": "Pitch and penalty area in front of the Cardiff goal end, scoreboard visible behind"
+  },
+  {
+   "id": "dressing_room",
+   "desc": "Away dressing room off the tunnel beside the dugout: benches, claret shirts on pegs, wall clock"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Three-nil down at half-time. Three-all at full time. Welcome to the job, Scott Parker.",
+   "card": "3-0 to 3-3",
+   "link_from_previous": "opening image",
+   "scene": {
+    "location": "scoreboard",
+    "summary": "A flash-forward on the scoreboard: three-nil flips into three-all above a stunned Parker.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "gwil"
+      ],
+      "action_start": "Gwil's gloved hands set a 3 beside a 0",
+      "action_mid": "he whips the 0 card away",
+      "action_end": "he slams a second 3 into the slot",
+      "expression": "hands only",
+      "camera": "static on the number slots",
+      "on_screen_text": "3-0"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "gwil"
+      ],
+      "action_start": "Gwil leans out past the 3 and 3",
+      "action_mid": "he double-checks the card in his other hand",
+      "action_end": "he shrugs and polishes the new 3",
+      "expression": "utter disbelief",
+      "camera": "push in",
+      "on_screen_text": "3-3"
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "parker"
+      ],
+      "action_start": "Parker stands below holding his unmarked new tactics board",
+      "action_mid": "magnets slide off it as he looks up",
+      "action_end": "he catches one without taking his eyes off the score",
+      "expression": "wide-eyed, then blinking",
+      "camera": "tilt from scoreboard down to Parker",
+      "on_screen_text": "Welcome"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_roar",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "who/context",
+   "vo": "This was Scott Parker's first game as boss. Relegated West Ham were expected to go straight back up.",
+   "card": "First game",
+   "link_from_previous": "Rewind: Gwil turns both slots back to zero and Parker walks into the technical area below.",
+   "scene": {
+    "location": "touchline",
+    "summary": "Parker arrives on his first day with a promotion plan on a spotless board.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "gwil"
+      ],
+      "action_start": "The 3 and 3 are still hanging",
+      "action_mid": "Gwil flips them both backwards in a blur",
+      "action_end": "two zeros clack into place",
+      "expression": "hands only",
+      "camera": "speed-ramp rewind",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "parker"
+      ],
+      "action_start": "Parker walks into the dugout area peeling plastic film off the tactics board",
+      "action_mid": "a paper day-calendar on the dugout shows a single unmarked page with one tally stroke",
+      "action_end": "he squares the board under his arm and straightens his tie",
+      "expression": "fresh, keen",
+      "camera": "track alongside",
+      "on_screen_text": "First game"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "parker"
+      ],
+      "action_start": "His finger places a claret magnet at the bottom of a drawn arrow",
+      "action_mid": "he slides it steadily upward",
+      "action_end": "he taps the top of the arrow twice",
+      "expression": "confident smile",
+      "camera": "over the board, push in",
+      "on_screen_text": "Straight back up"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "Then Cardiff's Jack Moylan scored. And scored. A hat-trick, complete in the thirty-ninth minute.",
+   "card": "Moylan hat-trick",
+   "link_from_previous": "The whistle has gone; Parker looks up from the arrow as a blue shirt breaks through.",
+   "scene": {
+    "location": "pitch_cardiff",
+    "summary": "Three goals in quick visual succession while Gwil climbs and flips.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "moylan"
+      ],
+      "action_start": "Moylan receives the ball at the edge of the box",
+      "action_mid": "he strikes it low",
+      "action_end": "the net bulges and a 1 flips up on the board behind",
+      "expression": "sharp, delighted",
+      "camera": "side-on follow of the ball",
+      "on_screen_text": "Moylan"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "moylan",
+       "gwil"
+      ],
+      "action_start": "Moylan finishes again, closer in",
+      "action_mid": "Gwil scrambles up his ladder with the next card",
+      "action_end": "the 2 drops in as Moylan slides on his knees",
+      "expression": "Moylan roaring; Gwil puffing",
+      "camera": "quick pan from striker to board",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "moylan",
+       "parker"
+      ],
+      "action_start": "Moylan taps in a third and scoops the ball out of the net",
+      "action_mid": "he tucks it under his arm in front of the away dugout",
+      "action_end": "behind him Parker's claret magnet slides down to the bottom of the board",
+      "expression": "Moylan beaming; Parker frozen",
+      "camera": "low angle, then rack to Parker",
+      "on_screen_text": "Hat-trick"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 1
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "Half-time arrived at three-nil. So Parker made changes, and Divine Mukasa pulled one back.",
+   "card": "Parker's changes",
+   "link_from_previous": "The board shows three-nil as Parker carries it through the door beside the dugout.",
+   "scene": {
+    "location": "dressing_room",
+    "summary": "Parker reshuffles magnets; after the break one goal comes back.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "parker"
+      ],
+      "action_start": "Parker sets the board on a bench under the clock showing the interval",
+      "action_mid": "he stands before a row of claret shirts and sweeps the magnets to one side",
+      "action_end": "he deals fresh magnets into a new shape",
+      "expression": "calm, jaw set",
+      "camera": "slow arc round him",
+      "on_screen_text": "Half-time"
+     },
+     {
+      "k": 2,
+      "framing": "close-up",
+      "chars": [
+       "parker"
+      ],
+      "action_start": "His hand hovers over one claret magnet",
+      "action_mid": "he swaps it with another",
+      "action_end": "he presses it firmly up the pitch",
+      "expression": "intent",
+      "camera": "macro push",
+      "on_screen_text": "Changes"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "gwil"
+      ],
+      "action_start": "Seen through the open dressing-room door onto the pitch, a claret-shirted player, back to camera and named by caption, runs onto a pass in the box",
+      "action_mid": "he drives it into the net",
+      "action_end": "on the scoreboard beyond, Gwil flips the claret slot from 0 to 1",
+      "expression": "Gwil raises one eyebrow",
+      "camera": "push through the doorway, follow the ball, then tilt up to the board",
+      "on_screen_text": "Mukasa"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "But suddenly it was a contest. Arne Engels scored his first West Ham goal: three-two.",
+   "card": "Engels: first goal",
+   "link_from_previous": "The ball from the first goal is carried back to halfway and play restarts at the same end.",
+   "scene": {
+    "location": "pitch_cardiff",
+    "summary": "The second goal flips the mood: Moylan's ball arm droops, Parker's magnet climbs.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "moylan"
+      ],
+      "action_start": "Moylan stands near halfway still imagining the match ball under his arm",
+      "action_mid": "a claret shirt dashes past him",
+      "action_end": "his smile fades as he turns to watch",
+      "expression": "pleased, then uneasy",
+      "camera": "static, runner crosses frame",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "over-shoulder",
+      "chars": [],
+      "action_start": "From behind a claret-shirted player named by caption, the ball runs across an open goalmouth",
+      "action_mid": "he slides in and steers it home",
+      "action_end": "the net ripples",
+      "expression": "back view only",
+      "camera": "over-shoulder, low slide forward",
+      "on_screen_text": "Engels"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "gwil",
+       "parker"
+      ],
+      "action_start": "Gwil swaps the 1 for a 2",
+      "action_mid": "Parker below nudges the magnet halfway up the arrow",
+      "action_end": "both look at each other, then at the clock",
+      "expression": "Gwil nervous; Parker daring to hope",
+      "camera": "tilt from board to dugout",
+      "on_screen_text": "3-2"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_chant",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "Then Jarrod Bowen crossed, Max Kilman turned it in, and three-nil had become three-all.",
+   "card": "Kilman equaliser",
+   "link_from_previous": "From the restart the ball is worked wide to Bowen below the scoreboard.",
+   "scene": {
+    "location": "pitch_cardiff",
+    "summary": "Cross, leap, header, and Gwil places the final 3.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "bowen"
+      ],
+      "action_start": "Bowen shapes up wide of the box",
+      "action_mid": "he whips the cross over the defenders",
+      "action_end": "the ball arcs toward the back post as he follows through",
+      "expression": "concentration",
+      "camera": "crane following the ball",
+      "on_screen_text": "Bowen"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "kilman"
+      ],
+      "action_start": "Kilman gathers himself at the back post",
+      "action_mid": "he rises above everyone",
+      "action_end": "he heads it into the net",
+      "expression": "fierce, then roaring",
+      "camera": "low slow-motion",
+      "on_screen_text": "Kilman"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "gwil",
+       "kilman"
+      ],
+      "action_start": "Gwil fumbles for a 3 card",
+      "action_mid": "he drops it into the claret slot",
+      "action_end": "Kilman wheels away beneath a board reading three-three, exactly as in scene 1",
+      "expression": "Gwil astonished; Kilman euphoric",
+      "camera": "pull back to match the opening framing",
+      "on_screen_text": "3-3"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "That night, the draw left West Ham eighth, the last play-off place. Parker was unbeaten. Sample size: one game.",
+   "card": "Unbeaten. One game.",
+   "link_from_previous": "Under the three-all board, Gwil climbs down carrying his cards to Parker's dugout.",
+   "scene": {
+    "location": "touchline",
+    "summary": "Parker moves his magnet to eighth and gets his record on one card.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "parker"
+      ],
+      "action_start": "Parker looks at a hand-drawn ladder of places on the back of the tactics board",
+      "action_mid": "he pushes the claret magnet up to the eighth line",
+      "action_end": "it sits just inside a dotted play-off line",
+      "expression": "relieved",
+      "camera": "top-down push in",
+      "on_screen_text": "Eighth"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "gwil",
+       "parker"
+      ],
+      "action_start": "Gwil holds up a card reading Unbeaten",
+      "action_mid": "Parker stands tall and adjusts his tie",
+      "action_end": "Gwil slides a second card beside it showing a single 1 game",
+      "expression": "Parker proud, then deflated; Gwil deadpan",
+      "camera": "static two-shot",
+      "on_screen_text": "Unbeaten: one game"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "parker",
+       "gwil"
+      ],
+      "action_start": "Parker tucks the board under his arm as in scene 2",
+      "action_mid": "he glances up at the 3-3 and blows out his cheeks",
+      "action_end": "he walks off under the scoreboard as Gwil takes the cards down",
+      "expression": "rueful smile",
+      "camera": "slow crane up to the score",
+      "on_screen_text": "Welcome"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_full_time",
+      "shot": 1
+     },
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "3-0 down at half-time, final 3-3",
+   "source": "news 100"
+  },
+  {
+   "claim": "Parker's first game as West Ham boss",
+   "source": "news 100 headline"
+  },
+  {
+   "claim": "Relegated last season and expected to go straight back up",
+   "source": "news 100 background"
+  },
+  {
+   "claim": "Moylan hat-trick before the 39th minute",
+   "source": "news 100"
+  },
+  {
+   "claim": "After Parker's half-time changes Mukasa pulled one back and Engels scored his first West Ham goal",
+   "source": "news 100"
+  },
+  {
+   "claim": "Kilman headed in a Bowen cross for 3-3",
+   "source": "news 100"
+  },
+  {
+   "claim": "Draw left West Ham eighth, in the final play-off place",
+   "source": "news 100"
+  }
+ ],
+ "dropped_or_changed": [
+  "Nuno sacking left out: not needed and avoids a managerial-loss joke.",
+  "Mukasa and Engels are drawn from behind with caption only (cast limit, no verified likeness).",
+  "Likenesses (Moylan's especially), scoreboard, tactics board and how goals look are illustrative, not sourced.",
+  "'Boss for one day' replaced with 'first game': news 100 says he took over a day earlier, but the ESPN page and news/lane_39 indicate he was confirmed on the morning of the match.",
+  "Mukasa-then-Engels order checked against the ESPN page (58th then 65th minute)."
+ ]
+}

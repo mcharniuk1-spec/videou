@@ -1,0 +1,50 @@
+OK   006 46.4 s 18.3 MB -14.5 LUFS seq 8/8 cap 11/12  
+OK   007 46.33 s 18.9 MB -14.6 LUFS seq 8/8 cap 13/13  
+OK   008 40.1 s 16.2 MB -14.6 LUFS seq 7/7 cap 13/13  
+OK   012 45.27 s 17.4 MB -14.3 LUFS seq 8/8 cap 13/13  
+FAIL 018 50.4 s 23.1 MB -14.4 LUFS seq 7/8 cap 11/12 ['interlude s04 not found at 19.67-21.67s'] 
+OK   020 36.6 s 15.9 MB -14.6 LUFS seq 8/8 cap 12/12  
+FAIL 021 44.53 s 20.1 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s06 not found at 24.97-26.97s'] 
+OK   029 36.43 s 15.7 MB -14.6 LUFS seq 7/7 cap 12/12  
+FAIL 033 38.13 s 17.0 MB -14.6 LUFS seq 6/7 cap 11/12 ['interlude s04 not found at 17.47-19.47s'] 
+FAIL 035 35.07 s 15.6 MB -14.5 LUFS seq 6/8 cap 11/11 ['interlude s05 not found at 13.87-15.87s', 'interlude s06 not found at 19.07-21.07s'] 
+OK   038 37.93 s 16.9 MB -14.6 LUFS seq 7/7 cap 11/12  
+FAIL 039 41.33 s 18.7 MB -14.5 LUFS seq 6/7 cap 11/12 ['interlude s02 not found at 4.07-6.07s'] 
+OK   040 39.4 s 17.2 MB -14.3 LUFS seq 7/7 cap 12/13  
+FAIL 042 46.77 s 21.4 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s06 not found at 24.57-26.57s'] 
+OK   043 45.3 s 20.6 MB -14.5 LUFS seq 8/8 cap 11/12  
+FAIL 044 29.83 s 13.0 MB -14.5 LUFS seq 7/8 cap 12/12 ['interlude s04 not found at 8.97-10.97s'] 
+OK   046 49.57 s 21.8 MB -14.3 LUFS seq 8/8 cap 12/12  
+OK   047 35.0 s 15.8 MB -14.7 LUFS seq 7/7 cap 13/13  
+FAIL 049 40.67 s 17.0 MB -14.5 LUFS seq 7/8 cap 11/12 ['interlude s06 not found at 23.87-25.87s'] 
+FAIL 052 43.97 s 19.8 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s02 not found at 4.07-6.07s'] 
+OK   053 35.0 s 15.3 MB -14.7 LUFS seq 7/7 cap 12/13  
+FAIL 054 36.93 s 16.2 MB -14.7 LUFS seq 6/7 cap 11/12 ['interlude s06 not found at 21.67-23.67s'] 
+FAIL 056 33.93 s 14.8 MB -14.7 LUFS seq 7/8 cap 13/13 ['interlude s06 not found at 17.27-19.27s'] 
+FAIL 058 46.2 s 20.9 MB -14.5 LUFS seq 7/8 cap 13/13 ['interlude s02 not found at 4.47-6.47s'] 
+OK   059 41.83 s 18.1 MB -14.3 LUFS seq 8/8 cap 11/12  
+FAIL 064 44.47 s 19.7 MB -14.3 LUFS seq 7/8 cap 11/12 ['interlude s05 not found at 17.57-19.57s'] 
+FAIL 065 38.13 s 17.1 MB -14.7 LUFS seq 6/7 cap 12/12 ['interlude s04 not found at 12.87-14.87s'] 
+FAIL 066 37.87 s 17.0 MB -14.6 LUFS seq 6/7 cap 11/12 ['interlude s03 not found at 9.07-11.07s'] 
+FAIL 069 44.13 s 19.5 MB -14.6 LUFS seq 7/8 cap 12/12 ['interlude s05 not found at 20.17-22.17s'] 
+FAIL 070 42.0 s 18.5 MB -14.5 LUFS seq 7/8 cap 12/12 ['interlude s05 not found at 17.27-19.27s'] 
+OK   071 33.77 s 15.3 MB -14.7 LUFS seq 7/7 cap 11/12  
+FAIL 075 39.33 s 16.7 MB -14.5 LUFS seq 6/8 cap 11/12 ['interlude s02 not found at 3.47-5.47s', 'interlude s06 not found at 20.27-22.27s'] 
+FAIL 076 44.73 s 20.1 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s02 not found at 4.17-6.17s'] 
+OK   077 48.9 s 21.6 MB -14.9 LUFS seq 8/8 cap 12/13  
+OK   079 42.4 s 18.2 MB -14.6 LUFS seq 8/8 cap 11/12  
+FAIL 080 35.43 s 15.6 MB -14.5 LUFS seq 5/7 cap 10/12 ['interlude s02 not found at 4.27-6.27s', 'interlude s03 not found at 9.27-11.27s'] 
+OK   081 42.33 s 19.2 MB -14.5 LUFS seq 7/7 cap 11/12  
+OK   083 37.27 s 16.2 MB -14.6 LUFS seq 7/7 cap 12/12  
+OK   087 45.97 s 19.6 MB -14.6 LUFS seq 8/8 cap 12/12  
+OK   088 47.0 s 21.1 MB -14.5 LUFS seq 8/8 cap 12/12  
+OK   089 35.2 s 16.1 MB -14.4 LUFS seq 8/8 cap 12/12  
+FAIL 090 48.7 s 21.4 MB -14.5 LUFS seq 6/8 cap 12/12 ['interlude s03 not found at 11.87-13.87s', 'interlude s05 not found at 25.37-27.37s'] 
+FAIL 091 45.33 s 20.6 MB -14.6 LUFS seq 7/8 cap 12/12 ['interlude s07 not found at 30.67-32.67s'] 
+FAIL 093 38.67 s 16.8 MB -14.5 LUFS seq 7/8 cap 12/12 ['interlude s02 not found at 4.47-6.47s'] 
+FAIL 094 38.1 s 16.9 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s06 not found at 21.17-23.17s'] 
+OK   096 42.07 s 17.9 MB -14.5 LUFS seq 8/8 cap 11/12  
+FAIL 097 33.4 s 15.0 MB -14.4 LUFS seq 7/8 cap 12/13 ['interlude s02 not found at 3.27-5.27s'] 
+OK   099 31.53 s 13.4 MB -14.3 LUFS seq 8/8 cap 11/12  
+OK   100 38.3 s 16.5 MB -14.5 LUFS seq 8/8 cap 12/12  
+24/49 verified failed: ['018', '021', '033', '035', '039', '042', '044', '049', '052', '054', '056', '058', '064', '065', '066', '069', '070', '075', '076', '080', '090', '091', '093', '094', '097']

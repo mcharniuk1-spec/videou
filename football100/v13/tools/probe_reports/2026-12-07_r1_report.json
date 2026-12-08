@@ -1,0 +1,1292 @@
+{
+ "voice": "bm_george",
+ "speed": 1.1,
+ "models": [
+  "base.en",
+  "small.en"
+ ],
+ "threshold": 0.6,
+ "cases": [
+  {
+   "id": "Puskas<-Puskas",
+   "target": "Puskas",
+   "tts_text": "Then he tied Puskas at Madrid.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Then he tied Pusker's at Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Then he tied Puskers at Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Puskas<-Pushkash",
+   "target": "Puskas",
+   "tts_text": "Then he tied Pushkash at Madrid.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Then he tied Pushgash at Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "then he tied Pushgash and Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Puskas<-Poosh-kash",
+   "target": "Puskas",
+   "tts_text": "Then he tied Poosh-kash at Madrid.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "then he tied push cash at Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "then he tied Pooshkash at Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Puskas<-Pushkas",
+   "target": "Puskas",
+   "tts_text": "Then he tied Pushkas at Madrid.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "then he tied Pushka's at Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Then he tied Pushkas at Madrid.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Vinicius<-Vinicius",
+   "target": "Vinicius",
+   "tts_text": "Vinicius scored again on Tuesday.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Vinishes scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Vinishers scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Vinicius<-Vinisius",
+   "target": "Vinicius",
+   "tts_text": "Vinisius scored again on Tuesday.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Benisius scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Benisius scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Vinicius<-Vinnie-see-us",
+   "target": "Vinicius",
+   "tts_text": "Vinnie-see-us scored again on Tuesday.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Vinny see us, scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Vinny Sias scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Vinicius<-Vineesius",
+   "target": "Vinicius",
+   "tts_text": "Vineesius scored again on Tuesday.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Benisius scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Venetius scored again on Tuesday.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Opta<-Opta",
+   "target": "Opta",
+   "tts_text": "Opta's model gave them eighteen percent.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Opta's model gave them 18 percent.",
+     "matched": "Opta's",
+     "prob": 0.677,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Optus model gave them 18 percent.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Opta<-Optah",
+   "target": "Opta",
+   "tts_text": "Optah's model gave them eighteen percent.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Opta's model gave them 18%.",
+     "matched": "Opta's",
+     "prob": 0.668,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Optus model gave them 18 percent.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Opta<-Oppta",
+   "target": "Opta",
+   "tts_text": "Oppta's model gave them eighteen percent.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Opta's model gave them 18%.",
+     "matched": "Opta's",
+     "prob": 0.653,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Optus model gave them 18 percent.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "KickOff<-KickOff",
+   "target": "KickOff",
+   "tts_text": "KickOff's algorithm gives Barcelona forty-eight percent.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Kikoff's algorithm gives Barcelona 48%.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Kikhov's algorithm gives Barcelona 48 percent.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "KickOff<-Kick-off",
+   "target": "KickOff",
+   "tts_text": "Kick-off's algorithm gives Barcelona forty-eight percent.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Kickoff's algorithm gives Barcelona 48%.",
+     "matched": "Kickoff's",
+     "prob": 0.644,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Kickoff's algorithm gives Barcelona 48%.",
+     "matched": "Kickoff's",
+     "prob": 0.708,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "KickOff<-Kick off",
+   "target": "KickOff",
+   "tts_text": "Kick off's algorithm gives Barcelona forty-eight percent.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Kick -off's algorithm gives Barcelona 48%.",
+     "matched": "Kick -off's",
+     "prob": 0.536,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Kickoff's algorithm gives Barcelona 48 per cent.",
+     "matched": "Kickoff's",
+     "prob": 0.722,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Celta<-Celta",
+   "target": "Celta",
+   "tts_text": "Barcelona beat Celta four-one.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Barcelona beat Keltar 4 -1.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Barcelona beat Celtic 4 -1.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Celta<-Selta",
+   "target": "Celta",
+   "tts_text": "Barcelona beat Selta four-one.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Barcelona, beat Seltar 4 -1.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Barcelona beat CELTA 4 -1.",
+     "matched": "CELTA",
+     "prob": 0.675,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Celta<-Thelta",
+   "target": "Celta",
+   "tts_text": "Barcelona beat Thelta four-one.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Barcelona beats Delta 4 -1.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Barcelona beat CELTA 4 -1.",
+     "matched": "CELTA",
+     "prob": 0.659,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Celta<-Sell-ta",
+   "target": "Celta",
+   "tts_text": "Barcelona beat Sell-ta four-one.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Barcelona beat Seltar 4 -1.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Barcelona beat CELTA 4 -1.",
+     "matched": "CELTA",
+     "prob": 0.682,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Yamal<-Yamal",
+   "target": "Yamal",
+   "tts_text": "Yamal is out until January.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "YAML is out until January.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "YAML is out until January.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Yamal<-Yah-mal",
+   "target": "Yamal",
+   "tts_text": "Yah-mal is out until January.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Your mouth is out until January.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Your mal is out until January.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Yamal<-Yamahl",
+   "target": "Yamal",
+   "tts_text": "Yamahl is out until January.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Yamal is out until January.",
+     "matched": "Yamal",
+     "prob": 0.722,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Yamal is out until January.",
+     "matched": "Yamal",
+     "prob": 0.717,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "Yamal<-Ya-mahl",
+   "target": "Yamal",
+   "tts_text": "Ya-mahl is out until January.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Your mile is out until January.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Yamal is out until January.",
+     "matched": "Yamal",
+     "prob": 0.72,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Ornstein<-Ornstein",
+   "target": "Ornstein",
+   "tts_text": "Ornstein says summer is more likely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Onstein says summer is more likely.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Ornstein says summer is more likely.",
+     "matched": "Ornstein",
+     "prob": 0.74,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Ornstein<-Ornstine",
+   "target": "Ornstein",
+   "tts_text": "Ornstine says summer is more likely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Ornstein says summer is more likely.",
+     "matched": "Ornstein",
+     "prob": 0.825,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Ornstein says summer is more likely.",
+     "matched": "Ornstein",
+     "prob": 0.942,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "Ornstein<-Orn-stine",
+   "target": "Ornstein",
+   "tts_text": "Orn-stine says summer is more likely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Onstein says summer is more likely.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Ornstein says summer is more likely.",
+     "matched": "Ornstein",
+     "prob": 0.732,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Ornstein<-Ornsteen",
+   "target": "Ornstein",
+   "tts_text": "Ornsteen says summer is more likely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Ornstein says summer is more likely.",
+     "matched": "Ornstein",
+     "prob": 0.84,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Ornstein says summer is more likely.",
+     "matched": "Ornstein",
+     "prob": 0.94,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "Estevao<-Estevao",
+   "target": "Estevao",
+   "tts_text": "Estevao got the third.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Estebo got the third.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Estevo got the third.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Estevao<-Esteh-vow",
+   "target": "Estevao",
+   "tts_text": "Esteh-vow got the third.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Estevao got the third.",
+     "matched": "Estevao",
+     "prob": 0.535,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Este Val got the third.",
+     "matched": "Este Val",
+     "prob": 0.348,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Estevao<-Estevow",
+   "target": "Estevao",
+   "tts_text": "Estevow got the third.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Estevale got the third.",
+     "matched": "Estevale",
+     "prob": 0.527,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Esteval got the third.",
+     "matched": "Esteval",
+     "prob": 0.481,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Estevao<-Esh-teh-vow",
+   "target": "Estevao",
+   "tts_text": "Esh-teh-vow got the third.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Esté Val got the third.",
+     "matched": "Esté Val",
+     "prob": 0.184,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Este Val got the third.",
+     "matched": "Este Val",
+     "prob": 0.158,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Calvert-Lewin<-Calvert-Lewin",
+   "target": "Calvert-Lewin",
+   "tts_text": "It was Calvert-Lewin, eight goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It was Calvert Lewin, eight goals.",
+     "matched": "Calvert Lewin,",
+     "prob": 0.508,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It was Calvert -Lewin, eight goals.",
+     "matched": "Calvert -Lewin,",
+     "prob": 0.796,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Calvert-Lewin<-Calvert Lewin",
+   "target": "Calvert-Lewin",
+   "tts_text": "It was Calvert Lewin, eight goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It was Calvert Lewin, eight goals.",
+     "matched": "Calvert Lewin,",
+     "prob": 0.519,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It was Calvert -Lewin, eight goals.",
+     "matched": "Calvert -Lewin,",
+     "prob": 0.798,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Calvert-Lewin<-Calvert-Loo-in",
+   "target": "Calvert-Lewin",
+   "tts_text": "It was Calvert-Loo-in, eight goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It was Calvert Lewin, eight goals.",
+     "matched": "Calvert Lewin,",
+     "prob": 0.501,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It was Calvert -Lewin, eight goals.",
+     "matched": "Calvert -Lewin,",
+     "prob": 0.714,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Evanilson<-Evanilson",
+   "target": "Evanilson",
+   "tts_text": "B, Evanilson.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Be Evanelson.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "B. Vannelson",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Evanilson<-Evan-ill-son",
+   "target": "Evanilson",
+   "tts_text": "B, Evan-ill-son.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Be Evernil Sun.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Be Evanil's son.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Evanilson<-Evaneelson",
+   "target": "Evanilson",
+   "tts_text": "B, Evaneelson.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Be Evan Elson.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Be Evan Nielsen.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Evanilson<-Eva-nil-son",
+   "target": "Evanilson",
+   "tts_text": "B, Eva-nil-son.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Be even ill son.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Be Evenil's son.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Le Bris<-Le Bris",
+   "target": "Le Bris",
+   "tts_text": "Sunderland's Le Bris, five-to-two.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Sunderland's Libris 5 -2.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Sunderland's Lebris 5 -2.",
+     "matched": "Lebris",
+     "prob": 0.455,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Le Bris<-Le Bree",
+   "target": "Le Bris",
+   "tts_text": "Sunderland's Le Bree, five-to-two.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Sunderland's Lebri 5 -2.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Sunderland's LaBrie 5 -2.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Le Bris<-Luh Bree",
+   "target": "Le Bris",
+   "tts_text": "Sunderland's Luh Bree, five-to-two.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Sunderland's Lubbry 5 -2.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Sunderland's LaBrie 5 -2.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Le Bris<-Leh Bree",
+   "target": "Le Bris",
+   "tts_text": "Sunderland's Leh Bree, five-to-two.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Sunderland's lay Brie 5 -2.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Sunderland's Les Brie 5 -2",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Chavarria<-Chavarria",
+   "target": "Chavarria",
+   "tts_text": "Then he fouled Pep Chavarria.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Then he fouled Pepchavaria.",
+     "matched": "Pepchavaria.",
+     "prob": 0.546,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Then he fouled Peptia varia.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Chavarria<-Chava-ree-ah",
+   "target": "Chavarria",
+   "tts_text": "Then he fouled Pep Chava-ree-ah.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Then he fouled Pep Charverie R.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Then he fouled Pepchavarilla.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Chavarria<-Chavareeya",
+   "target": "Chavarria",
+   "tts_text": "Then he fouled Pep Chavareeya.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Then he fouled Pep Chavarilla.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Then he fouled Pepchavarilla.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "Chavarria<-Chah-vah-ree-ah",
+   "target": "Chavarria",
+   "tts_text": "Then he fouled Pep Chah-vah-ree-ah.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "then he fouled Pep Chavaria.",
+     "matched": "Chavaria.",
+     "prob": 0.456,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "then he fouled pepchavaria.",
+     "matched": "pepchavaria.",
+     "prob": 0.63,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "A<-It's A. Ten league goals.",
+   "target": "A",
+   "tts_text": "It's A. Ten league goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's like 10 league goals.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's now 10 league goals.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "A<-It's, A. Ten league goals.",
+   "target": "A",
+   "tts_text": "It's, A. Ten league goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's how 10 league goes.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's a 10 league goals.",
+     "matched": "a",
+     "prob": 0.806,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "A<-The answer is A. Ten leagu",
+   "target": "A",
+   "tts_text": "The answer is A. Ten league goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is A, 10 lead goals.",
+     "matched": "A,",
+     "prob": 0.76,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is A, 10 league goals.",
+     "matched": "A,",
+     "prob": 0.763,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "A<-It's ay. Ten league goals.",
+   "target": "A",
+   "tts_text": "It's ay. Ten league goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's I, 10 league goals.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's I, Ten League goals.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "A<-It's A, ten league goals.",
+   "target": "A",
+   "tts_text": "It's A, ten league goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's our 10 league goals.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's our 10 league goals.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "B<-It's B. One win.",
+   "target": "B",
+   "tts_text": "It's B. One win.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's being one win.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's Bae, one wind.",
+     "matched": "Bae,",
+     "prob": 0.363,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "B<-It's, B. One win.",
+   "target": "B",
+   "tts_text": "It's, B. One win.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's being one win.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's B. One win.",
+     "matched": "B.",
+     "prob": 0.528,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "B<-The answer is B. One win.",
+   "target": "B",
+   "tts_text": "The answer is B. One win.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is B. One wins.",
+     "matched": "B.",
+     "prob": 0.876,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is B, one wind.",
+     "matched": "B,",
+     "prob": 0.924,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "B<-It's bee. One win.",
+   "target": "B",
+   "tts_text": "It's bee. One win.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's being one win.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's baying, one wind.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "C<-It's C. Chelsea three-nil.",
+   "target": "C",
+   "tts_text": "It's C. Chelsea three-nil.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's saying Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.688,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's saying, Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.5,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "C<-It's, C. Chelsea three-nil",
+   "target": "C",
+   "tts_text": "It's, C. Chelsea three-nil.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's seeing Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.94,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's saying, Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.665,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "C<-The answer is C. Chelsea t",
+   "target": "C",
+   "tts_text": "The answer is C. Chelsea three-nil.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is C. Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.968,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is C, Chelsea 3 -0.",
+     "matched": "C,",
+     "prob": 0.958,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "C<-It's see. Chelsea three-ni",
+   "target": "C",
+   "tts_text": "It's see. Chelsea three-nil.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's saying Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.715,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's saying, Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.478,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "C<-It's C, Chelsea three-nil.",
+   "target": "C",
+   "tts_text": "It's C, Chelsea three-nil.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's C. Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.964,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's C, Chelsea 3 -0.",
+     "matched": "Chelsea",
+     "prob": 0.972,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "C<-Did you pick C?",
+   "target": "C",
+   "tts_text": "Did you pick C?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you pick scene?",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Did you pick C?",
+     "matched": "C?",
+     "prob": 0.796,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "C<-Did you pick, C?",
+   "target": "C",
+   "tts_text": "Did you pick, C?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you pick scene?",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Did you pick C?",
+     "matched": "C?",
+     "prob": 0.64,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  }
+ ]
+}

@@ -1,0 +1,533 @@
+{
+ "no": 96,
+ "title": "He walked from Chile to Hull. No lifts.",
+ "logline": "Karl Bushby keeps a no-transport rule from Chile to Hull, swims the one gap left, and now hopes for nothing grander than a seat at the match.",
+ "recurring_prop": "A fold-out paper route map with one thick red line that grows with the journey",
+ "cast": [
+  {
+   "id": "bushby",
+   "name": "Karl Bushby",
+   "real_person": true,
+   "role": "The walker, hero",
+   "look": "Yellow-sitcom caricature of an adult man; short mid-brown hair, long lean face, light stubble, calm squint, wiry build",
+   "outfit": "Faded olive walking jacket, dark trousers, big rucksack; from the video on the phone in scene 6, shot 3, onwards an amber-and-black striped football shirt with no crest or sponsor",
+   "signature_prop": "The folded route map and a big rucksack"
+  },
+  {
+   "id": "driver",
+   "name": "The lift man (original)",
+   "real_person": false,
+   "role": "Cheerful driver who keeps offering a lift and is always refused",
+   "look": "Wide yellow face, bald top with side tufts, bushy brown moustache, round belly",
+   "outfit": "Mustard cardigan and flat cap",
+   "signature_prop": "A small mint-green car with the passenger door held open"
+  },
+  {
+   "id": "fan",
+   "name": "The Hull fan (original)",
+   "real_person": false,
+   "role": "Welcomes him and shows him to a seat",
+   "look": "Adult woman, round yellow face, big dark ponytail, freckles",
+   "outfit": "Amber-and-black scarf and a plain black coat",
+   "signature_prop": "A flask of tea and a spare scarf"
+  }
+ ],
+ "locations": [
+  {
+   "id": "chile_road",
+   "desc": "Windy coastal road at the southern end of Chile, snowy peaks behind, a wooden signpost"
+  },
+  {
+   "id": "long_road",
+   "desc": "One endless road whose scenery changes from desert to jungle to tundra in continuous bands"
+  },
+  {
+   "id": "ice_strait",
+   "desc": "Frozen sea of broken white ice plates under a pale sky, far shore visible"
+  },
+  {
+   "id": "channel",
+   "desc": "Grey-blue sea with white cliffs ahead and a ferry in the distance"
+  },
+  {
+   "id": "city_hall",
+   "desc": "A broad Hull city square with a grand domed City Hall and steps"
+  },
+  {
+   "id": "stadium_seats",
+   "desc": "A bright modern stand with plain seats overlooking a green pitch, no branding"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "One man walked from Chile to Hull under a no-lifts rule. It took twenty-eight years.",
+   "card": "28 years, no lifts",
+   "link_from_previous": "Opening image.",
+   "scene": {
+    "location": "chile_road",
+    "summary": "The lift man pulls up and is waved away; Bushby shakes open his route map and sets off.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "bushby",
+       "driver"
+      ],
+      "action_start": "Bushby strides at the lens as the mint-green car screeches up and its door swings open into frame",
+      "action_mid": "The lift man pats the seat; Bushby stops it with one flat palm",
+      "action_end": "He shuts the door with a firm push and strides on",
+      "expression": "Driver beaming then baffled; Bushby polite",
+      "camera": "Backward track, snap stop on the door",
+      "on_screen_text": "No lifts"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "Gloved hands shake a folded map open against the wind",
+      "action_mid": "A red marker stabs a dot at the bottom tip of Chile",
+      "action_end": "The paper snaps taut, a tiny Hull circled far away at the top",
+      "expression": "Hands deliberate",
+      "camera": "Fast push-in on the red dot",
+      "on_screen_text": "28 years"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "bushby",
+       "driver"
+      ],
+      "action_start": "Signpost points one way to Hull, far off",
+      "action_mid": "Bushby hoists his rucksack and sets off",
+      "action_end": "He shrinks up the road while the driver scratches his head",
+      "expression": "Bushby serene; driver stunned",
+      "camera": "Crane up to show the endless road",
+      "on_screen_text": "Chile to Hull"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "boot_steps_tunnel",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "He is Karl Bushby, a former paratrooper, and he set off in nineteen ninety-eight.",
+   "card": "Chile, 1998",
+   "link_from_previous": "The first steps up that road continue as we learn who is walking.",
+   "scene": {
+    "location": "chile_road",
+    "summary": "A closer portrait on the same road: a paratrooper's maroon beret goes into the rucksack, and he marches on.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "Wind pushes at his face as he walks",
+      "action_mid": "He glances at a plain maroon beret in his hand",
+      "action_end": "He tucks it in the rucksack and faces forward",
+      "expression": "Calm squint, tiny nod",
+      "camera": "Backward tracking, face centred",
+      "on_screen_text": "Karl Bushby"
+     },
+     {
+      "k": 2,
+      "framing": "over-shoulder",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "Over his shoulder, the route map flaps",
+      "action_mid": "His finger finds the red dot in Chile",
+      "action_end": "The finger traces north and runs off the edge of the paper",
+      "expression": "Concentration",
+      "camera": "Push over shoulder to the map",
+      "on_screen_text": "nineteen ninety-eight"
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "bushby",
+       "driver"
+      ],
+      "action_start": "His boots stride towards the lens",
+      "action_mid": "The mint car creeps alongside, door open",
+      "action_end": "Bushby strides past it without looking",
+      "expression": "Driver hopeful, then drooping",
+      "camera": "Ground-level track",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "His rules were simple: no transport, and no going back to Britain until he finished.",
+   "card": "Strict rules",
+   "link_from_previous": "Further up the road, the lift man tests those rules again.",
+   "scene": {
+    "location": "long_road",
+    "summary": "The rules appear as a roadside choice: the car door and a signpost back home are both refused as the scenery changes.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "bushby",
+       "driver"
+      ],
+      "action_start": "The driver unrolls a red carpet from the car door to Bushby's boots",
+      "action_mid": "Bushby steps carefully around the carpet",
+      "action_end": "The driver rolls it back up, sighing",
+      "expression": "Hopeful, then deflated",
+      "camera": "Side track",
+      "on_screen_text": "no lifts"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "At a fork he checks the route map beside a shortcut arrow pointing back",
+      "action_mid": "His marker hovers over the turn",
+      "action_end": "He draws the red line onward the long way and folds the map",
+      "expression": "Hand hesitates then commits",
+      "camera": "Top-down, quick tilt",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "He walks through yellow desert",
+      "action_mid": "Behind him the bands turn to green jungle and then brown tundra",
+      "action_end": "His boots gain patch after patch as he keeps the same pace",
+      "expression": "Steady, unbothered",
+      "camera": "Continuous lateral glide",
+      "on_screen_text": "Strict rules"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "The route ran about thirty-one thousand miles over four continents, even across the frozen Bering Strait.",
+   "card": "31,000 miles",
+   "link_from_previous": "The tundra at the end of the road runs out into sea ice.",
+   "scene": {
+    "location": "ice_strait",
+    "summary": "He crosses the frozen strait plate by plate; the car, absurdly, waits at the edge.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "Bushby stands where tundra meets jumbled ice",
+      "action_mid": "He tests a plate with one boot",
+      "action_end": "He steps out as the plate rocks",
+      "expression": "Wary, then resolute",
+      "camera": "Slow aerial pull-back",
+      "on_screen_text": "Bering Strait"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "A worn boot bites into snow",
+      "action_mid": "He hauls himself over a ridge of ice",
+      "action_end": "He stands on top and marks the red line on his map, breath clouding",
+      "expression": "Strained, then pleased",
+      "camera": "Low tilt up",
+      "on_screen_text": "four continents"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "bushby",
+       "driver"
+      ],
+      "action_start": "On the far shore the frosted mint car idles",
+      "action_mid": "The driver, wrapped in a vast scarf, opens the door",
+      "action_end": "Bushby walks straight by, raising one mitten",
+      "expression": "Driver hopeful; Bushby friendly",
+      "camera": "Pan following Bushby",
+      "on_screen_text": "31,000 miles"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "But then came the Channel. No ferry allowed, so on the fifth of October he swam, starting the final leg.",
+   "card": "The Channel swim",
+   "link_from_previous": "Many miles later, the road ends at one last stretch of water between him and home.",
+   "scene": {
+    "location": "channel",
+    "summary": "A ferry is the easy answer and the rule forbids it; he seals the map and boots in a dry bag and swims.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "bushby",
+       "driver"
+      ],
+      "action_start": "Bushby reaches the water's edge; white cliffs shine across it",
+      "action_mid": "The driver waves two ferry-shaped paper tickets towards a distant ferry",
+      "action_end": "Bushby looks at ferry, tickets, then water",
+      "expression": "Driver certain this time; Bushby thoughtful",
+      "camera": "Slow push towards the cliffs",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "The route map lies on the shingle, red line ending at the water",
+      "action_mid": "Hands slide it into a clear dry bag with the boots",
+      "action_end": "The bag is sealed and clipped to a tow line",
+      "expression": "Hands brisk",
+      "camera": "Close, slight orbit",
+      "on_screen_text": "no lifts"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "bushby",
+       "driver"
+      ],
+      "action_start": "In a plain black wetsuit he wades in",
+      "action_mid": "He dives and strokes away, the dry bag bobbing behind",
+      "action_end": "The driver lets his tickets droop",
+      "expression": "Bushby set; driver open-mouthed",
+      "camera": "Water-level track",
+      "on_screen_text": "The Channel swim"
+     },
+     {
+      "k": 4,
+      "framing": "wide",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "A tiny head and bag cross the swell",
+      "action_mid": "The ferry passes behind in the other direction",
+      "action_end": "He staggers upright onto the beach below the cliffs",
+      "expression": "Exhausted grin",
+      "camera": "Crane in to the shore",
+      "on_screen_text": "fifth of October"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "At last, Hull. The club urged fans to welcome him and posted his video in its shirt.",
+   "card": "Hull shirt",
+   "link_from_previous": "He opens the dry bag on the beach, checks the map, walks on, and arrives at the end of the road.",
+   "scene": {
+    "location": "city_hall",
+    "summary": "Boots back on, he reaches the City Hall square, where one fan has answered the club's call; her phone then shows him in the club shirt.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "bushby",
+       "fan"
+      ],
+      "action_start": "The fan checks the club's call on her phone as worn boots step onto the square",
+      "action_mid": "She looks up, spots the rucksack and hurries over with a few scarf-wearing passers-by",
+      "action_end": "She drapes her spare scarf round his neck",
+      "expression": "Bushby overwhelmed; fan beaming",
+      "camera": "Track in through the crowd",
+      "on_screen_text": "Hull"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "bushby",
+       "fan"
+      ],
+      "action_start": "He stands on the City Hall steps",
+      "action_mid": "The fan pours tea from her flask and the small group claps",
+      "action_end": "He lifts the cup politely towards them",
+      "expression": "Shy smile",
+      "camera": "Gentle arc",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "A phone in the fan's hand starts a video",
+      "action_mid": "On screen Bushby pulls on a plain striped shirt",
+      "action_end": "He smooths it and gives a thumbs up",
+      "expression": "Proud on the little screen",
+      "camera": "Push into the phone",
+      "on_screen_text": "Hull shirt"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "After twenty-eight years on his feet, he hopes to watch an MKM Stadium match sitting down.",
+   "card": "A seat, finally",
+   "link_from_previous": "The video ends on his thumbs up; his gaze lifts to the stadium floodlights beyond the square.",
+   "scene": {
+    "location": "stadium_seats",
+    "summary": "Drawn as his hope, inside a soft daydream border: a seat, boots off, and one last offer of a lift.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "bushby",
+       "fan"
+      ],
+      "action_start": "A dreamy cloud border opens on an empty stand; the fan points to a seat",
+      "action_mid": "Bushby climbs the last steps",
+      "action_end": "He stands before the seat as if it were a summit",
+      "expression": "Reverent",
+      "camera": "Slow rising reveal",
+      "on_screen_text": "MKM Stadium"
+     },
+     {
+      "k": 2,
+      "framing": "close-up",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "He hovers above the seat",
+      "action_mid": "He lowers himself very slowly",
+      "action_end": "He lands and closes his eyes",
+      "expression": "Pure bliss",
+      "camera": "Camera sinks with him",
+      "on_screen_text": "A seat, finally"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "bushby"
+      ],
+      "action_start": "The soft, patched route map already lies open on the next seat",
+      "action_mid": "The red marker joins the line to the circle at Hull",
+      "action_end": "Bushby's stockinged toes wiggle beside the finished map, boots already off",
+      "expression": "Toes wiggle happily",
+      "camera": "Low side push along the red line",
+      "on_screen_text": ""
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "bushby",
+       "driver",
+       "fan"
+      ],
+      "action_start": "The match plays below",
+      "action_mid": "The lift man leans in from the row behind jingling car keys",
+      "action_end": "Bushby, eyes on the pitch, shakes his head one more time",
+      "expression": "Driver hopeful; fan laughing; Bushby content",
+      "camera": "Pull back from the seat",
+      "on_screen_text": "no lifts"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 4
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Walked from Chile, set out 1998, to Hull over twenty-eight years",
+   "source": "news 397 headline and background"
+  },
+  {
+   "claim": "Former paratrooper",
+   "source": "news 397 facts"
+  },
+  {
+   "claim": "Rules: no transport and no return to Britain until the journey was done",
+   "source": "news 397 background"
+  },
+  {
+   "claim": "About 31,000 miles across four continents, including the frozen Bering Strait",
+   "source": "news 397 background"
+  },
+  {
+   "claim": "Swam the Channel on 5 October to start the final leg",
+   "source": "news 397 facts"
+  },
+  {
+   "claim": "Hull City urged fans to welcome him at City Hall; posted his video in a Hull shirt after the 2-2 draw with Ipswich",
+   "source": "news 397 facts"
+  },
+  {
+   "claim": "Hopes to see a match at the MKM Stadium in person",
+   "source": "news 397 facts"
+  }
+ ],
+ "dropped_or_changed": [
+  "The 2-2 draw with Ipswich is not spoken, to keep one thread; no timing between arrival, welcome and video is claimed in the voice.",
+  "Frozen Bering Strait, left out before, is restored from the cited background.",
+  "Age is left out. 'A ferry would have been cheating' became 'No ferry allowed', which follows from the no-transport rule.",
+  "'Refused every lift' was replaced by 'under a no-lifts rule': the source states the rule, not any offers.",
+  "Scene 7 is framed as a daydream: the source says only that he hopes to attend.",
+  "The lift man, beret, route scenery, dry bag, wetsuit and small welcome group are illustration; the source does not report how many fans came.",
+  "Series pass: recurring prop changed from laced boots (072 owns that) to a route map; hook now opens on the refused lift. The map is invented illustration.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

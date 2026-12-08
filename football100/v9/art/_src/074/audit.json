@@ -1,0 +1,239 @@
+{
+  "passed_shots": 21,
+  "expected_shots": 21,
+  "passed_shot_frames": 933,
+  "expected_frames": 933,
+  "shots": [
+    {
+      "video": "074",
+      "shot": "s1k1",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s1k2",
+      "expected": 35,
+      "present": 35,
+      "distinct_valid": 35,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s1k3",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s2k1",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s2k2",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s2k3",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s3k1",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s3k2",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s3k3",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s4k1",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s4k2",
+      "expected": 35,
+      "present": 35,
+      "distinct_valid": 35,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s4k3",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s5k1",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s5k2",
+      "expected": 34,
+      "present": 34,
+      "distinct_valid": 34,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s5k3",
+      "expected": 47,
+      "present": 47,
+      "distinct_valid": 47,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s6k1",
+      "expected": 34,
+      "present": 34,
+      "distinct_valid": 34,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s6k2",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s6k3",
+      "expected": 35,
+      "present": 35,
+      "distinct_valid": 35,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s7k1",
+      "expected": 57,
+      "present": 57,
+      "distinct_valid": 57,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s7k2",
+      "expected": 46,
+      "present": 46,
+      "distinct_valid": 46,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    },
+    {
+      "video": "074",
+      "shot": "s7k3",
+      "expected": 58,
+      "present": 58,
+      "distinct_valid": 58,
+      "missing": [],
+      "extra": [],
+      "invalid_or_duplicate": [],
+      "pass": true
+    }
+  ]
+}

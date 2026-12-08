@@ -1,0 +1,218 @@
+{
+  "total_frames": 743,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 5.37771,
+      "spoken": "Harry Gregg kept goal for Manchester United. At Munich, he went back into the plane."
+    },
+    {
+      "start": 5.708333333333333,
+      "end": 11.907721,
+      "spoken": "On the 6th of February 1958, the team were flying home from Belgrade when their plane crashed."
+    },
+    {
+      "start": 12.208333333333334,
+      "end": 16.474229,
+      "spoken": "Among the people, Greg helped rescue her mother and her young daughter."
+    },
+    {
+      "start": 16.958333333333332,
+      "end": 21.568764,
+      "spoken": "Thirteen days later, Greg and Bill folks lined up again at Old Trafford."
+    },
+    {
+      "start": 21.875,
+      "end": 28.997517,
+      "spoken": "United beat Sheffield Wednesday 3 -0. Greg kept a clean sheet. Playing again, he later wrote, helped him cope."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.58,
+      "text": "HARRY GREGG",
+      "beat": 0
+    },
+    {
+      "start": 0.58,
+      "end": 1.18,
+      "text": "KEPT GOAL",
+      "beat": 0
+    },
+    {
+      "start": 1.18,
+      "end": 3.06,
+      "text": "FOR MANCHESTER UNITED.",
+      "beat": 0
+    },
+    {
+      "start": 3.06,
+      "end": 3.94,
+      "text": "AT MUNICH,",
+      "beat": 0
+    },
+    {
+      "start": 3.94,
+      "end": 4.48,
+      "text": "HE WENT BACK",
+      "beat": 0
+    },
+    {
+      "start": 4.48,
+      "end": 5.3777,
+      "text": "INTO THE PLANE.",
+      "beat": 0
+    },
+    {
+      "start": 5.7083,
+      "end": 6.6683,
+      "text": "ON 6 FEBRUARY",
+      "beat": 1
+    },
+    {
+      "start": 6.6683,
+      "end": 7.9683,
+      "text": "1958,",
+      "beat": 1
+    },
+    {
+      "start": 7.9683,
+      "end": 8.7483,
+      "text": "THE TEAM WERE",
+      "beat": 1
+    },
+    {
+      "start": 8.7483,
+      "end": 9.3883,
+      "text": "FLYING HOME",
+      "beat": 1
+    },
+    {
+      "start": 9.3883,
+      "end": 10.2083,
+      "text": "FROM BELGRADE",
+      "beat": 1
+    },
+    {
+      "start": 10.2083,
+      "end": 10.8483,
+      "text": "WHEN THEIR",
+      "beat": 1
+    },
+    {
+      "start": 10.8483,
+      "end": 11.9077,
+      "text": "PLANE CRASHED.",
+      "beat": 1
+    },
+    {
+      "start": 12.2083,
+      "end": 13.2483,
+      "text": "AMONG THE PEOPLE",
+      "beat": 2
+    },
+    {
+      "start": 13.2483,
+      "end": 14.2683,
+      "text": "GREGG HELPED RESCUE",
+      "beat": 2
+    },
+    {
+      "start": 14.2683,
+      "end": 14.7683,
+      "text": "WERE A MOTHER",
+      "beat": 2
+    },
+    {
+      "start": 14.7683,
+      "end": 15.5083,
+      "text": "AND HER",
+      "beat": 2
+    },
+    {
+      "start": 15.5083,
+      "end": 16.4742,
+      "text": "YOUNG DAUGHTER.",
+      "beat": 2
+    },
+    {
+      "start": 16.9583,
+      "end": 18.4583,
+      "text": "13 DAYS LATER,",
+      "beat": 3
+    },
+    {
+      "start": 18.4583,
+      "end": 18.8783,
+      "text": "GREGG AND",
+      "beat": 3
+    },
+    {
+      "start": 18.8783,
+      "end": 19.5583,
+      "text": "BILL FOULKES",
+      "beat": 3
+    },
+    {
+      "start": 19.5583,
+      "end": 20.3983,
+      "text": "LINED UP AGAIN",
+      "beat": 3
+    },
+    {
+      "start": 20.3983,
+      "end": 21.5688,
+      "text": "AT OLD TRAFFORD.",
+      "beat": 3
+    },
+    {
+      "start": 21.875,
+      "end": 22.575,
+      "text": "UNITED BEAT",
+      "beat": 4
+    },
+    {
+      "start": 22.575,
+      "end": 23.455,
+      "text": "SHEFFIELD WEDNESDAY",
+      "beat": 4
+    },
+    {
+      "start": 23.455,
+      "end": 24.4683,
+      "text": "3–0.",
+      "beat": 4
+    },
+    {
+      "start": 24.4683,
+      "end": 25.255,
+      "text": "GREGG KEPT",
+      "beat": 4
+    },
+    {
+      "start": 25.255,
+      "end": 26.415,
+      "text": "A CLEAN SHEET.",
+      "beat": 4
+    },
+    {
+      "start": 26.415,
+      "end": 27.335,
+      "text": "PLAYING AGAIN,",
+      "beat": 4
+    },
+    {
+      "start": 27.335,
+      "end": 28.095,
+      "text": "HE LATER WROTE,",
+      "beat": 4
+    },
+    {
+      "start": 28.095,
+      "end": 28.9975,
+      "text": "HELPED HIM COPE.",
+      "beat": 4
+    }
+  ]
+}

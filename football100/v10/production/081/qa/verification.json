@@ -1,0 +1,74 @@
+{
+  "unused_separate_from_167": true,
+  "duration_s": 46.541667,
+  "frames": 1117,
+  "cuts": 18,
+  "frame_counts": {
+    "real_photo": 455,
+    "real_motion": 382,
+    "ai_illustration": 219,
+    "vote_graphic": 61
+  },
+  "art_frames": {
+    "defending": 68,
+    "ballotcount": 81,
+    "defenders": 70
+  },
+  "motion_windows": [
+    {
+      "source_in": 534.15,
+      "source_out": 537.3167,
+      "frames": 76,
+      "ssim": 0.985268,
+      "displaced_ssim": 0.90994
+    },
+    {
+      "source_in": 914.75,
+      "source_out": 917.0417,
+      "frames": 55,
+      "ssim": 0.960101,
+      "displaced_ssim": 0.873325
+    },
+    {
+      "source_in": 160.5,
+      "source_out": 163.3333,
+      "frames": 68,
+      "ssim": 0.962635,
+      "displaced_ssim": 0.893326
+    },
+    {
+      "source_in": 518.1,
+      "source_out": 521.4333,
+      "frames": 80,
+      "ssim": 0.983924,
+      "displaced_ssim": 0.887215
+    },
+    {
+      "source_in": 531.95,
+      "source_out": 534.075,
+      "frames": 51,
+      "ssim": 0.972746,
+      "displaced_ssim": 0.84213
+    },
+    {
+      "source_in": 917.15,
+      "source_out": 919.3167,
+      "frames": 52,
+      "ssim": 0.982171,
+      "displaced_ssim": 0.872969
+    }
+  ],
+  "captions": 40,
+  "all_caps_words": 109,
+  "relevant_july_motion_s": 15.916667,
+  "real_picture_share": 74.93,
+  "opening": {
+    "cover_frames": 14,
+    "photo_motion_frames": 55,
+    "first_ceremony_frame": 69,
+    "cover_max_rgb_difference": 2.657,
+    "portrait_rgb_difference": 29.916
+  },
+  "master_sha256": "e9e4aab2afce63da721681a7be6828e8b2a017fdfb4e400562470a2797cc9db6",
+  "release": "pd_usgov_confirmed"
+}

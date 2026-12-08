@@ -1,0 +1,26 @@
+{
+  "master": "175-marta-sixth-world-cup.mp4",
+  "sha256": "6c59eba87878ffa23f52da031a5afa7c2e9d6dcd6cc4501a51602078b730e93a",
+  "fps": 24,
+  "frames": 708,
+  "real_motion_ranges": [
+    [
+      14,
+      43
+    ],
+    [
+      74,
+      708
+    ]
+  ],
+  "generated_ranges": [
+    [
+      43,
+      74
+    ]
+  ],
+  "real_motion_frames": 663,
+  "generated_frames": 31,
+  "real_motion_pct": 93.6441,
+  "generated_pct": 4.3785
+}

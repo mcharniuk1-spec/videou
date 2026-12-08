@@ -1,0 +1,318 @@
+[
+ {
+  "id": "m01",
+  "desc": "Bayern 1-0 Paderborn (Bundesliga MD12, 4 Dec 2026): live wide shot of the 11th-minute goal (ball rolls over the line at t=2.0), then Olise (#17) points/celebrates in close-up with the GOAL graphic arriving.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=rW5-5y7SI6w",
+  "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
+  "channel": "Bundesliga (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 5.8,
+  "t_event": 2.0,
+  "in": 0.0,
+  "out": 5.8,
+  "subject_hint": {
+   "t": 5.0,
+   "bbox": [
+    0.4437,
+    0.0944,
+    0.5036,
+    0.8954
+   ],
+   "how_identified": "peek.py person box 1; #17 shirt, dreadlocks; goal banner appears while he points"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Clean official feed, no third-party watermark. Score bug top-left (0-0 -> GOAL). Goal itself is in a wide shot (players ~60 px tall) - fine for a 9:16 punch-in only as context; hero is large only from t=4.4. Match clock 10:38-10:46 in source."
+ },
+ {
+  "id": "m02",
+  "desc": "Same goal, wide high-angle replay with live-table graphic (Bundesliga feed, replay of the build-up).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=rW5-5y7SI6w",
+  "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
+  "channel": "Bundesliga (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 7.9,
+  "t_event": null,
+  "in": 0.0,
+  "out": 7.9,
+  "subject_hint": null,
+  "quality": 2,
+  "has_burned_in_graphics": true,
+  "notes": "Wide, players tiny, live-table overlay top-left; replay not frame-verified as Olise's strike. Use only as filler/context; prefer m03 for the goal."
+ },
+ {
+  "id": "m03",
+  "desc": "Olise (#17) first-time finish inside the box after Lennart Karl (#36) takes the ball off Paderborn's #6 Baack - low-angle replay; keeper beaten and sits, ball rolls in. Matches the researcher description.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=iu2Tb9b9U_8",
+  "title": "BAYERN DE MUNIQUE 1 X 0 PADERBORN 07 | GOL | 12ª RODADA | CAMPEONATO ALEMÃO 2026 | ge tv",
+  "channel": "ge tv (Globo/sportv rights-holder feed, Brazil)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 29.99,
+  "duration_s": 4.4,
+  "t_event": 1.6,
+  "in": 0.3,
+  "out": 4.2,
+  "subject_hint": {
+   "t": 1.6,
+   "bbox": [
+    0.384,
+    0.072,
+    0.332,
+    0.791
+   ],
+   "how_identified": "peek.py box 2; #17 shirt visible, Karl #36 and Paderborn #6 BAACK in frame, ball at his foot at strike"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "VERIFIED frame by frame (contact sheet + peek). Third-party logos: 'ge' bottom-left, 'sportv ao vivo' top-right, score bug top-left. A centred 9:16 crop (x 0.3-0.7) removes the logos but also cuts Karl; strike lands at t=1.6 (source 52.8 s). Native ~30 fps, 1080p. Only source found with a close angle of the goal."
+ },
+ {
+  "id": "m04",
+  "desc": "Olise (#17, 'OLISE' on shirt back) carries the ball at pace and goes 1v1 with the Paderborn keeper who slides in; Olise goes down, ball ends near the post (replay).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=iu2Tb9b9U_8",
+  "title": "BAYERN DE MUNIQUE 1 X 0 PADERBORN 07 | GOL | 12ª RODADA | CAMPEONATO ALEMÃO 2026 | ge tv",
+  "channel": "ge tv (Globo/sportv rights-holder feed, Brazil)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 29.99,
+  "duration_s": 6.4,
+  "t_event": 3.9,
+  "in": 0.0,
+  "out": 6.4,
+  "subject_hint": {
+   "t": 2.0,
+   "bbox": [
+    0.3625,
+    0.2167,
+    0.1474,
+    0.6176
+   ],
+   "how_identified": "peek.py box 1; #17 + name OLISE readable on back"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Back view, large in frame, ideal for tracking + background blur. Score bug shows 1-0 and 11:23 (replay shown after the goal). WARNING: this chance is NOT the goal (keeper slides, no goal); Bundesliga commentary in rW5 mentions an Olise slalom and a shot turned away. Same ge/sportv logos as m03. Subject moves, so a per-frame track is needed."
+ },
+ {
+  "id": "m05",
+  "desc": "Olise (#17) pointing and celebrating, hugging Karl (#36) and #11 after the goal; GOAL graphic in corner at start.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=iu2Tb9b9U_8",
+  "title": "BAYERN DE MUNIQUE 1 X 0 PADERBORN 07 | GOL | 12ª RODADA | CAMPEONATO ALEMÃO 2026 | ge tv",
+  "channel": "ge tv (Globo/sportv rights-holder feed, Brazil)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 29.99,
+  "duration_s": 5.8,
+  "t_event": null,
+  "in": 0.0,
+  "out": 5.8,
+  "subject_hint": {
+   "t": 0.5,
+   "bbox": [
+    0.4656,
+    0.1722,
+    0.4818,
+    0.8176
+   ],
+   "how_identified": "peek.py box 1; #17 pointing, same shot as Bundesliga m01 tail"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Medium close-ups of the celebration. ge/sportv logos. Fine for 'reaction' beats; Bundesliga m01 tail is the clean-feed version of the first 1.5 s."
+ },
+ {
+  "id": "m06",
+  "desc": "Hertha 1-6 Bayern (DFB-Pokal, 1 Dec 2026, match 2nd minute): live wide shot of the Olise goal (ball in the net ~t=3.5), Olise runs along the touchline arms out, then finger-to-lips / phone-call celebration in close-up.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=7g3gpqTYLVg",
+  "title": "Early Olise goal and Pavlović hat-trick | FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights",
+  "channel": "FC Bayern Munich (official)",
+  "published": "2026-12-01",
+  "res": "3840x2160",
+  "fps": 50,
+  "duration_s": 9.4,
+  "t_event": 3.5,
+  "in": 0.0,
+  "out": 9.4,
+  "subject_hint": {
+   "t": 6.5,
+   "bbox": [
+    0.425,
+    0.332,
+    0.216,
+    0.49
+   ],
+   "how_identified": "peek.py box 1; #17 shirt, arms-out celebration, official title says 'Early Olise goal'"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Best-quality asset: 2160p50 official FC Bayern video. Only burned-in items: DFB-Pokal score bug top-left (FCB 1-0 BSC, 01:15) and a small club logo top-right; 9:16 crop around Olise avoids both. Goal moment itself is wide (tiny players) - celebration is the strong part (t 4.0-9.4)."
+ },
+ {
+  "id": "m07",
+  "desc": "Hertha cup goal replay close-up: Karl (#36) pass, Olise (#17) strikes first-time at the near post, keeper dives and is beaten, Hertha #27 slides; ball over the line.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=7g3gpqTYLVg",
+  "title": "Early Olise goal and Pavlović hat-trick | FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights",
+  "channel": "FC Bayern Munich (official)",
+  "published": "2026-12-01",
+  "res": "3840x2160",
+  "fps": 50,
+  "duration_s": 6.0,
+  "t_event": 3.4,
+  "in": 0.0,
+  "out": 6.0,
+  "subject_hint": {
+   "t": 3.4,
+   "bbox": [
+    0.269,
+    0.287,
+    0.151,
+    0.703
+   ],
+   "how_identified": "peek.py box 1 at t=3.4 (#17 shirt, name OLISE on back in earlier frames)"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "2160p50, clean except small club logo top-right (x>0.9, y<0.15). Strike at about t=3.3-3.5. Superb slow-mo candidate (50 fps source)."
+ },
+ {
+  "id": "m08",
+  "desc": "Champions League (FC Bayern v Bodø/Glimt 5-0, upload date 2026-09-10): Olise close-up celebration, finger to lips ('shush').",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=DR_L1jx80tY",
+  "title": "Olise brace and Davies screamer! | FC Bayern vs. FK Bodø/Glimt 5-0 | Champions League Highlights",
+  "channel": "FC Bayern Munich (official)",
+  "published": "2026-09-10",
+  "res": "3840x2160",
+  "fps": 50,
+  "duration_s": 3.7,
+  "t_event": null,
+  "in": 0.0,
+  "out": 3.7,
+  "subject_hint": {
+   "t": 1.5,
+   "bbox": [
+    0.2766,
+    0.1944,
+    0.3643,
+    0.7949
+   ],
+   "how_identified": "peek.py box 1; unmistakable face/dreadlocks, #17 context in the same video"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "Clean 4K50 portrait-friendly close-up, no overlays except club logo top-right. Celebration for the preceding goal; goal not in this file. Match date is from YouTube upload date (2026-09-10), not independently confirmed."
+ },
+ {
+  "id": "m09",
+  "desc": "Champions League v Bodø/Glimt: Olise (#17, red) shoots in the box with Bodø #17 Brynhildsen in front of him, keeper dives, ball ends in net behind (replay).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=DR_L1jx80tY",
+  "title": "Olise brace and Davies screamer! | FC Bayern vs. FK Bodø/Glimt 5-0 | Champions League Highlights",
+  "channel": "FC Bayern Munich (official)",
+  "published": "2026-09-10",
+  "res": "3840x2160",
+  "fps": 50,
+  "duration_s": 6.4,
+  "t_event": 2.8,
+  "in": 0.0,
+  "out": 6.4,
+  "subject_hint": {
+   "t": 5.2,
+   "bbox": [
+    0.1,
+    0.4,
+    0.16,
+    0.5
+   ],
+   "how_identified": "APPROXIMATE: red #17 seen at lower-left at t=5.2/6.0; at t=1.6 the shooter is largely hidden behind Bodø #17"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "notes": "Identity of the shooter partly occluded in the first frames; #17 red visible afterwards. Treat as 'probable Olise goal', confirm in the cut. t_event is where the ball is struck (from contact sheet), approximate."
+ },
+ {
+  "id": "m10",
+  "desc": "World Cup 2026 third-place match, France 4-6 England: France's first goal (1-4, Mbappe #10) - wide build-up where Olise's pass is the assist, Mbappe celebration and goal-line replay.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=4SDvow2ioDw",
+  "title": "Highlights | France 4-6 England | FIFA World Cup 2026 Bronze Final",
+  "channel": "FIFA (official)",
+  "published": "2026-07-19",
+  "res": "1920x1080",
+  "fps": 29.97,
+  "duration_s": 18.5,
+  "t_event": 10.4,
+  "in": 0.0,
+  "out": 18.5,
+  "subject_hint": null,
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Olise's assist NOT individually verified: only wide shots; Olise is not identifiable. Commentary (ASR) says the move goes 'into Olise' then Mbappe. Score bug top-left, FIFA/sponsor boards. Mbappe finishing replay at t~15.5. Use only as match context for the 'record 7 assists' line."
+ },
+ {
+  "id": "m11",
+  "desc": "World Cup third-place match: Mbappe's 'historic goal' (3-4) with wide build-up, celebration close-ups and finishing replay.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=4SDvow2ioDw",
+  "title": "Highlights | France 4-6 England | FIFA World Cup 2026 Bronze Final",
+  "channel": "FIFA (official)",
+  "published": "2026-07-19",
+  "res": "1920x1080",
+  "fps": 29.97,
+  "duration_s": 11.6,
+  "t_event": 3.4,
+  "in": 0.0,
+  "out": 11.6,
+  "subject_hint": null,
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Olise's second assist NOT individually verified (wide shots). Goal ball at t~3.4; Mbappe celebration close-up t 3.6-5.5. Score bug top-left."
+ },
+ {
+  "id": "m12",
+  "desc": "Raphinha close-up (captain's armband, shirt RAPHINHA 11) applauding after the 50' goal at Deportivo.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t04/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=Oc5YPaVODYU",
+  "title": "DEPORTIVO 1 vs 5 FC BARCELONA | LALIGA 2026/27 MD14",
+  "channel": "FC Barcelona (official)",
+  "published": "2026-11-29",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 2.16,
+  "t_event": null,
+  "t_event_kind": "celebration",
+  "in": 0.0,
+  "out": 1.7,
+  "src_in": 86.44,
+  "src_out": 88.6,
+  "subject_hint": {
+   "t": 0.4,
+   "bbox": [
+    0.3656,
+    0.0722,
+    0.4005,
+    0.9176
+   ],
+   "how": "Apple Vision person box via peek.py; shirt reads RAPHINHA 11"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "verified_by_frames": true,
+  "notes": "Clean tight close-up, backlit. Last 0.4 s of the file is already a wide shot: use out=1.7. Copied into t04 on 2026-12-07 (story fix round 2) from v13/work/p03/raw/m12.mp4 for the 'Raphinha is fourth' line; no new download.",
+  "rights": "uncleared",
+  "source_file": "<VIDEO_OPS>/research/football100/v13/work/p03/dl/dep_fcb.mp4",
+  "copied_from": "v13/work/p03/raw/m12.mp4"
+ }
+]

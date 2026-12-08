@@ -1,0 +1,13 @@
+story 't05' valid (12 lines)
+timeline: 1731 frames = 57.70s, 19 shots, speech 55.9s, beats used=True snapped=4
+gfx.json: 35 captions, 19 items, 19 subject tracks; contract check: OK
+gfx_dot validate: validate: 35 captions (1 inside hidden-subtitle ranges), 19 items (5 transitions, 4 hero_word, 1 interludes, 1 quiz), 19 tracks, duration 57.7s -> 0 errors, 4 warnings
+WARN items[2](quiz_card): t_opt[2] 6.443s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[2](quiz_card): rows A+B+C complete only 1.48 s before the pill (< 2.2 s hold)
+WARN "114" appears in interlude@31.951 and captions[19] at the same time (one text card per 2.5 s: fold it into one layer)
+WARN "115" appears in interlude@31.951 and captions[20] at the same time (one text card per 2.5 s: fold it into one layer)
+.srt: <VIDEO_OPS>/research/football100/v13/out/t05/t05.srt (29 cues)
+publish.json: <VIDEO_OPS>/research/football100/v13/out/t05/publish.json errors=[]
+master encoded in 216s: 142.7 MB
+QC: {"duration_s": 57.7, "resolution": "1080x1920", "fps": "30/1", "size_mb": 142.72, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra": 0.9}, "cuts_planned_hard": 17, "cuts_scene_detected_gt0.30": 5, "black_intervals": [["14.066667", "14.266667"], ["40.033333", "40.133333"], ["51.133333", "51.466667"]], "music_vs_voice_db_in_speech": -10.01, "music_vs_voice_db_in_pauses": -4.79, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_black_frames": false, "sfx_<=2": true, "upload_<=9.4MB": true, "music_audible_speech_-9..-11": true}, "pass": false}
+upload: {'path': '<VIDEO_OPS>/research/football100/v13/out/t05/t05-v13-upload.mp4', 'size_bytes': 9000546, 'size_mb': 9.001, 'le_9_4MB': True, 'video_kbps_target': 1111}

@@ -1,0 +1,98 @@
+{
+ "no": 60,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/060_milan_lose_0_2_at_home_to_ferencvaro.mp4",
+ "total": 47.53333333333333,
+ "outro_start": 41.29,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/060/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.0,
+   "end": 6.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/060/s02.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 11.133333333333333,
+   "end": 12.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/060/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 18.533333333333335,
+   "end": 21.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/060/s04.mp4",
+   "clip_dur": 2.766,
+   "frames": 66
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 25.8,
+   "end": 27.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/060/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 31.866666666666667,
+   "end": 33.63333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/060/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 39.1,
+   "end": 40.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/060/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Lenny Joseph scores both",
+   "a": 12.8,
+   "b": 14.4
+  },
+  {
+   "text": "Amorim blames himself",
+   "a": 24.433333333333334,
+   "b": 25.666666666666668
+  }
+ ],
+ "caption_sprites": 120,
+ "whoosh": [
+  0.0,
+  3.85,
+  10.983333333333333,
+  18.383333333333336,
+  25.650000000000002,
+  31.71666666666667,
+  38.95,
+  41.19
+ ],
+ "shots": 15
+}

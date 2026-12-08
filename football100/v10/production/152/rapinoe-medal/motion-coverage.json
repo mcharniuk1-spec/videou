@@ -1,0 +1,62 @@
+{
+  "master": "152-rapinoe-medal-of-freedom.mp4",
+  "sha256": "a7f5b50d433667d21655de287032c1fbb538bf93f4751b9ae638aefb8ae4a48c",
+  "fps": 24,
+  "frames": 744,
+  "real_motion_ranges": [
+    [
+      0,
+      57
+    ],
+    [
+      57,
+      111
+    ],
+    [
+      111,
+      180
+    ],
+    [
+      180,
+      247
+    ],
+    [
+      247,
+      335
+    ],
+    [
+      335,
+      384
+    ],
+    [
+      384,
+      468
+    ],
+    [
+      468,
+      537
+    ],
+    [
+      537,
+      624
+    ],
+    [
+      624,
+      690
+    ],
+    [
+      690,
+      744
+    ]
+  ],
+  "generated_ranges": [
+    [
+      355,
+      378
+    ]
+  ],
+  "real_motion_frames": 744,
+  "generated_frames": 23,
+  "real_motion_pct": 100.0,
+  "generated_pct": 3.0914
+}

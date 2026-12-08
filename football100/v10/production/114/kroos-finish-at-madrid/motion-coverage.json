@@ -1,0 +1,38 @@
+{
+  "master": "114-kroos-finish-at-madrid.mp4",
+  "sha256": "2c16bba2a1df8dae42efc17a9afcc2e1e6cb52d32a77f281dfed89b7d9032508",
+  "fps": 24,
+  "frames": 696,
+  "real_motion_ranges": [
+    [
+      14,
+      375
+    ],
+    [
+      405,
+      478
+    ],
+    [
+      494,
+      610
+    ],
+    [
+      611,
+      669
+    ],
+    [
+      670,
+      696
+    ]
+  ],
+  "generated_ranges": [
+    [
+      375,
+      405
+    ]
+  ],
+  "real_motion_frames": 634,
+  "generated_frames": 30,
+  "real_motion_pct": 91.092,
+  "generated_pct": 4.3103
+}

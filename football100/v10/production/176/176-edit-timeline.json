@@ -1,0 +1,137 @@
+{
+  "fps": 24,
+  "shots": [
+    {
+      "scene": "poster",
+      "start_frame": 0,
+      "end_frame": 28,
+      "beat": 1
+    },
+    {
+      "scene": "bar",
+      "start_frame": 28,
+      "end_frame": 70,
+      "beat": 1
+    },
+    {
+      "scene": "100",
+      "start_frame": 70,
+      "end_frame": 107,
+      "beat": 1
+    },
+    {
+      "scene": "ronaldo",
+      "start_frame": 107,
+      "end_frame": 191,
+      "beat": 2
+    },
+    {
+      "scene": "99",
+      "start_frame": 191,
+      "end_frame": 269,
+      "beat": 2
+    },
+    {
+      "scene": "felix",
+      "start_frame": 269,
+      "end_frame": 308,
+      "beat": 3
+    },
+    {
+      "scene": "strike",
+      "start_frame": 308,
+      "end_frame": 382,
+      "beat": 3
+    },
+    {
+      "scene": "felix",
+      "start_frame": 382,
+      "end_frame": 439,
+      "beat": 4
+    },
+    {
+      "scene": "cross",
+      "start_frame": 439,
+      "end_frame": 520,
+      "beat": 4
+    },
+    {
+      "scene": "glove",
+      "start_frame": 520,
+      "end_frame": 576,
+      "beat": 5
+    },
+    {
+      "scene": "spill",
+      "start_frame": 576,
+      "end_frame": 616,
+      "beat": 5
+    },
+    {
+      "scene": "samu",
+      "start_frame": 616,
+      "end_frame": 688,
+      "beat": 6
+    },
+    {
+      "scene": "volley",
+      "start_frame": 688,
+      "end_frame": 721,
+      "beat": 6
+    },
+    {
+      "scene": "score",
+      "start_frame": 721,
+      "end_frame": 755,
+      "beat": 6
+    },
+    {
+      "scene": "samu",
+      "start_frame": 755,
+      "end_frame": 833,
+      "beat": 7
+    },
+    {
+      "scene": "100",
+      "start_frame": 833,
+      "end_frame": 905,
+      "beat": 7
+    },
+    {
+      "scene": "streak",
+      "start_frame": 905,
+      "end_frame": 975,
+      "beat": 8
+    },
+    {
+      "scene": "defeat",
+      "start_frame": 975,
+      "end_frame": 1108,
+      "beat": 8
+    },
+    {
+      "scene": "ronaldo",
+      "start_frame": 1108,
+      "end_frame": 1165,
+      "beat": 9
+    },
+    {
+      "scene": "samu",
+      "start_frame": 1165,
+      "end_frame": 1218,
+      "beat": 9
+    },
+    {
+      "scene": "duel",
+      "start_frame": 1218,
+      "end_frame": 1263,
+      "beat": 10
+    },
+    {
+      "scene": "outro",
+      "start_frame": 1263,
+      "end_frame": 1365,
+      "beat": 10
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+ "no": 16,
+ "file": "<VIDEO_OPS>/research/football100/v3/stage/016_luka_modric.mp4",
+ "total": 46.6,
+ "outro_start": 40.33,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s51",
+   "kind": "THOUGHT",
+   "start": 2.033333333333333,
+   "end": 3.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s51.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.6,
+   "end": 5.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s52",
+   "kind": "CROWD",
+   "start": 6.066666666666666,
+   "end": 7.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s52.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s53",
+   "kind": "ZOOMFACE",
+   "start": 7.5,
+   "end": 8.266666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s53.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s54",
+   "kind": "TICKER",
+   "start": 8.7,
+   "end": 9.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s54.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 11.6,
+   "end": 13.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s55",
+   "kind": "REACTION",
+   "start": 13.533333333333333,
+   "end": 14.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s55.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 15.333333333333334,
+   "end": 17.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s56",
+   "kind": "STICKER",
+   "start": 17.533333333333335,
+   "end": 18.3,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s56.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 19.233333333333334,
+   "end": 21.233333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 23.6,
+   "end": 25.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 27.533333333333335,
+   "end": 29.533333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 35.6,
+   "end": 37.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/016/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Merino scores twice",
+   "a": 9.6,
+   "b": 11.133333333333333
+  },
+  {
+   "text": "Suker's suit idea",
+   "a": 34.06666666666667,
+   "b": 35.46666666666667
+  }
+ ],
+ "caption_sprites": 124,
+ "whoosh": [
+  0.08,
+  2.013333333333333,
+  3.58,
+  6.046666666666667,
+  7.48,
+  8.68,
+  11.58,
+  13.513333333333334,
+  15.313333333333334,
+  17.513333333333335,
+  19.213333333333335,
+  23.580000000000002,
+  27.513333333333335,
+  35.58,
+  40.28
+ ],
+ "shots": 15
+}

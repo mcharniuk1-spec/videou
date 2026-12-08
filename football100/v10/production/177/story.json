@@ -1,0 +1,164 @@
+{
+  "id": "177",
+  "event_key": "2022-11-23-wc-germany-japan-substitutes",
+  "title": "TWO JAPAN SUBS. EIGHT MINUTES FROM LEVEL TO AHEAD.",
+  "date": "2022-11-23",
+  "style": "comic realism",
+  "voice": "bm_george",
+  "beats": [
+    {
+      "role": "hook",
+      "overlay": "TWO SUBS.",
+      "detail": "EIGHT MINUTES FROM LEVEL TO AHEAD",
+      "voice": [
+        "Two Japan substitutes changed this game.",
+        "Eight minutes separated their equaliser and winner."
+      ],
+      "shots": [
+        {
+          "kind": "poster",
+          "frames": 15
+        },
+        {
+          "kind": "japan",
+          "in": 1.0,
+          "frames": 112
+        },
+        {
+          "kind": "both"
+        }
+      ]
+    },
+    {
+      "role": "stakes",
+      "overlay": "GERMANY LED.",
+      "detail": "25 ATTEMPTS TO JAPAN’S 10",
+      "voice": [
+        "Germany had led since Gündoğan's penalty.",
+        "They ended with twenty-five attempts to Japan's ten."
+      ],
+      "shots": [
+        {
+          "kind": "germany",
+          "in": 0.3,
+          "frames": 103
+        },
+        {
+          "kind": "germany",
+          "in": 8.0
+        }
+      ]
+    },
+    {
+      "role": "switch",
+      "overlay": "CHANGE THE FRONT LINE",
+      "detail": "ASANO ON 57′  /  DŌAN ON 71′",
+      "voice": [
+        "Takuma Asano came on at fifty-seven.",
+        "Ritsu Dōan came on at seventy-one."
+      ],
+      "shots": [
+        {
+          "kind": "both",
+          "frames": 41
+        },
+        {
+          "kind": "germany",
+          "in": 20.5
+        }
+      ]
+    },
+    {
+      "role": "equaliser",
+      "overlay": "75′. LEVEL.",
+      "detail": "DŌAN SCORES FOUR MINUTES AFTER COMING ON",
+      "voice": [
+        "At seventy-five, Manuel Neuer parried a low cross from Minamino.",
+        "Dōan hit the rebound."
+      ],
+      "shots": [
+        {
+          "kind": "japan",
+          "in": 10.5,
+          "frames": 65
+        },
+        {
+          "kind": "equaliser",
+          "frames": 49
+        },
+        {
+          "kind": "japan",
+          "in": 19.0
+        }
+      ]
+    },
+    {
+      "role": "winner",
+      "overlay": "83′. JAPAN AHEAD.",
+      "detail": "ASANO FINISHES AT THE NEAR POST",
+      "voice": [
+        "At eighty-three, Kō Itakura hit a long free kick.",
+        "Asano controlled it, held off his marker,",
+        "and beat Neuer at the near post."
+      ],
+      "shots": [
+        {
+          "kind": "japan",
+          "in": 37.0,
+          "frames": 63
+        },
+        {
+          "kind": "winner",
+          "frames": 66
+        },
+        {
+          "kind": "asano",
+          "frames": 32
+        },
+        {
+          "kind": "japan",
+          "in": 47.0
+        }
+      ]
+    },
+    {
+      "role": "payoff",
+      "overlay": "FROM 1–1 TO 1–2",
+      "detail": "75′ DŌAN  /  83′ ASANO",
+      "voice": [
+        "One all at seventy-five.",
+        "Two one Japan at eighty-three.",
+        "Eight minutes. Two substitutes."
+      ],
+      "shots": [
+        {
+          "kind": "route",
+          "frames": 35
+        },
+        {
+          "kind": "japan",
+          "in": 58.8
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "overlay": "TOUCH OR FINISH?",
+      "detail": "AND WHAT ABOUT ITAKURA’S PASS?",
+      "voice": [
+        "Which mattered more?",
+        "Asano's first touch, or the finish?"
+      ],
+      "shots": [
+        {
+          "kind": "japan",
+          "in": 69.0,
+          "frames": 54
+        },
+        {
+          "kind": "asano"
+        }
+      ]
+    }
+  ]
+}

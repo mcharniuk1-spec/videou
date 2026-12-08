@@ -1,0 +1,118 @@
+{
+ "no": 43,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/043_raphinha_is_sent_off_late_as_brazil.mp4",
+ "total": 50.233333333333334,
+ "outro_start": 44.15,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 6.4,
+   "end": 7.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 13.5,
+   "end": 15.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 18.0,
+   "end": 19.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s04.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 23.2,
+   "end": 25.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 27.9,
+   "end": 29.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 32.46666666666667,
+   "end": 34.46666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 41.266666666666666,
+   "end": 43.03333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/043/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "91st-minute winner",
+   "a": 4.666666666666667,
+   "b": 6.266666666666667
+  },
+  {
+   "text": "Give his best",
+   "a": 9.133333333333333,
+   "b": 11.366666666666667
+  },
+  {
+   "text": "Ancelotti also off",
+   "a": 19.9,
+   "b": 21.6
+  },
+  {
+   "text": "Make of that what you will",
+   "a": 38.63333333333333,
+   "b": 40.833333333333336
+  }
+ ],
+ "caption_sprites": 123,
+ "whoosh": [
+  0.0,
+  6.25,
+  13.35,
+  17.85,
+  23.05,
+  27.75,
+  32.31666666666667,
+  41.11666666666667,
+  44.050000000000004
+ ],
+ "shots": 17
+}

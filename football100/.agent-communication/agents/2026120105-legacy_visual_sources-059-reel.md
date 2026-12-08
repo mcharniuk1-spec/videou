@@ -1,0 +1,3 @@
+# 059 reel handoff · run 2026120105
+
+**Reference-led local reel passed.** 29.125 seconds, 699 frames, 24 fps, 1080 × 1920 H.264 and 44.1 kHz AAC stereo. Verified original footage is visible throughout. 634 frames (90.701%) have only real imagery and 65 (9.299%) have short labelled illustration accents below the preserved original camera picture. Exact event, licence, source marks and prior master SHA were preserved. Current SHA-256 b8b6bff4e5f836a8c56f6a506662cc94b5a961a9d9dd7fe7dab3ee110bf419c2. The archive is Chelsea–PSG on 13 July 2025, and the 22′/30′ goals and 43′ assist are confirmed. Remaining release action belongs to root. [QA](../../v10/production/replacement/059/reel/QA.md)

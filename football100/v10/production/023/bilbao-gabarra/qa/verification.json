@@ -1,0 +1,334 @@
+{
+  "sha256": "73891eac17da56f7628a2ee9a9d15722f7a8a72fce2418a22e70ffdd49670764",
+  "event_key": "2024-04-11-athletic-club-gabarra-40-year-copa-return",
+  "event_key_sha256": "ccf0888657971f05fe13b68345c0ed96276e9c1602e1e9785fbe0ceb5b8536b5",
+  "frames": 705,
+  "seconds": 29.375,
+  "source_readback": [
+    {
+      "frames": [
+        0,
+        30
+      ],
+      "source_seconds": [
+        63.18,
+        64.43
+      ],
+      "reference_maximum_mean_error": 2.81228,
+      "crest_maximum_mean_error": 4.96212,
+      "varying_source_steps": 29,
+      "varying_master_steps": 29,
+      "adjacent_steps": 29
+    },
+    {
+      "frames": [
+        30,
+        62
+      ],
+      "source_seconds": [
+        70.34,
+        71.6733333
+      ],
+      "reference_maximum_mean_error": 3.53881,
+      "crest_maximum_mean_error": 5.13384,
+      "varying_source_steps": 31,
+      "varying_master_steps": 31,
+      "adjacent_steps": 31
+    },
+    {
+      "frames": [
+        62,
+        96
+      ],
+      "source_seconds": [
+        59.42,
+        60.8366667
+      ],
+      "reference_maximum_mean_error": 3.27009,
+      "crest_maximum_mean_error": 5.09596,
+      "varying_source_steps": 33,
+      "varying_master_steps": 33,
+      "adjacent_steps": 33
+    },
+    {
+      "frames": [
+        96,
+        133
+      ],
+      "source_seconds": [
+        67.22,
+        68.7616667
+      ],
+      "reference_maximum_mean_error": 3.55166,
+      "crest_maximum_mean_error": 5.16667,
+      "varying_source_steps": 36,
+      "varying_master_steps": 36,
+      "adjacent_steps": 36
+    },
+    {
+      "frames": [
+        133,
+        159
+      ],
+      "source_seconds": [
+        45.06,
+        46.1433333
+      ],
+      "reference_maximum_mean_error": 2.63945,
+      "crest_maximum_mean_error": 4.48232,
+      "varying_source_steps": 25,
+      "varying_master_steps": 25,
+      "adjacent_steps": 25
+    },
+    {
+      "frames": [
+        159,
+        202
+      ],
+      "source_seconds": [
+        74.06,
+        75.8516667
+      ],
+      "reference_maximum_mean_error": 3.65812,
+      "crest_maximum_mean_error": 4.82576,
+      "varying_source_steps": 42,
+      "varying_master_steps": 38,
+      "adjacent_steps": 42
+    },
+    {
+      "frames": [
+        202,
+        240
+      ],
+      "source_seconds": [
+        40.37,
+        41.9533333
+      ],
+      "reference_maximum_mean_error": 2.82984,
+      "crest_maximum_mean_error": 6.82828,
+      "varying_source_steps": 37,
+      "varying_master_steps": 37,
+      "adjacent_steps": 37
+    },
+    {
+      "frames": [
+        240,
+        266
+      ],
+      "source_seconds": [
+        50.71,
+        51.7933333
+      ],
+      "reference_maximum_mean_error": 2.76012,
+      "crest_maximum_mean_error": 4.91667,
+      "varying_source_steps": 25,
+      "varying_master_steps": 25,
+      "adjacent_steps": 25
+    },
+    {
+      "frames": [
+        266,
+        283
+      ],
+      "source_seconds": [
+        69.08,
+        69.7883333
+      ],
+      "reference_maximum_mean_error": 3.51503,
+      "crest_maximum_mean_error": 5.21717,
+      "varying_source_steps": 16,
+      "varying_master_steps": 16,
+      "adjacent_steps": 16
+    },
+    {
+      "frames": [
+        283,
+        324
+      ],
+      "source_seconds": [
+        76.73,
+        78.4383333
+      ],
+      "reference_maximum_mean_error": 3.22248,
+      "crest_maximum_mean_error": 5.21717,
+      "varying_source_steps": 40,
+      "varying_master_steps": 40,
+      "adjacent_steps": 40
+    },
+    {
+      "frames": [
+        324,
+        373
+      ],
+      "source_seconds": [
+        55.33,
+        57.3716667
+      ],
+      "reference_maximum_mean_error": 2.60443,
+      "crest_maximum_mean_error": 4.77778,
+      "varying_source_steps": 48,
+      "varying_master_steps": 48,
+      "adjacent_steps": 48
+    },
+    {
+      "frames": [
+        373,
+        418
+      ],
+      "source_seconds": [
+        81.35,
+        83.225
+      ],
+      "reference_maximum_mean_error": 3.08197,
+      "crest_maximum_mean_error": 5.78283,
+      "varying_source_steps": 44,
+      "varying_master_steps": 44,
+      "adjacent_steps": 44
+    },
+    {
+      "frames": [
+        418,
+        457
+      ],
+      "source_seconds": [
+        61.16,
+        62.785
+      ],
+      "reference_maximum_mean_error": 3.288,
+      "crest_maximum_mean_error": 5.2399,
+      "varying_source_steps": 38,
+      "varying_master_steps": 38,
+      "adjacent_steps": 38
+    },
+    {
+      "frames": [
+        457,
+        504
+      ],
+      "source_seconds": [
+        71.9,
+        73.8583333
+      ],
+      "reference_maximum_mean_error": 3.71261,
+      "crest_maximum_mean_error": 4.35859,
+      "varying_source_steps": 46,
+      "varying_master_steps": 46,
+      "adjacent_steps": 46
+    },
+    {
+      "frames": [
+        504,
+        545
+      ],
+      "source_seconds": [
+        42.64,
+        44.3483333
+      ],
+      "reference_maximum_mean_error": 2.80601,
+      "crest_maximum_mean_error": 4.84343,
+      "varying_source_steps": 40,
+      "varying_master_steps": 40,
+      "adjacent_steps": 40
+    },
+    {
+      "frames": [
+        545,
+        582
+      ],
+      "source_seconds": [
+        79.12,
+        80.6616667
+      ],
+      "reference_maximum_mean_error": 2.99221,
+      "crest_maximum_mean_error": 5.16919,
+      "varying_source_steps": 36,
+      "varying_master_steps": 36,
+      "adjacent_steps": 36
+    },
+    {
+      "frames": [
+        582,
+        633
+      ],
+      "source_seconds": [
+        65.07,
+        67.195
+      ],
+      "reference_maximum_mean_error": 2.69915,
+      "crest_maximum_mean_error": 4.66162,
+      "varying_source_steps": 50,
+      "varying_master_steps": 50,
+      "adjacent_steps": 50
+    },
+    {
+      "frames": [
+        633,
+        668
+      ],
+      "source_seconds": [
+        57.46,
+        58.9183333
+      ],
+      "reference_maximum_mean_error": 2.43974,
+      "crest_maximum_mean_error": 4.51263,
+      "varying_source_steps": 34,
+      "varying_master_steps": 34,
+      "adjacent_steps": 34
+    },
+    {
+      "frames": [
+        668,
+        705
+      ],
+      "source_seconds": [
+        83.29,
+        84.8316667
+      ],
+      "reference_maximum_mean_error": 2.85286,
+      "crest_maximum_mean_error": 4.38636,
+      "varying_source_steps": 36,
+      "varying_master_steps": 36,
+      "adjacent_steps": 36
+    }
+  ],
+  "normalized_moving_steps": 682,
+  "normalized_adjacent_steps": 686,
+  "normalized_camera_motion_pct": 99.41691,
+  "original_frames": 705,
+  "original_without_generated": 679,
+  "original_without_generated_percent": 96.31206,
+  "generated_overlay_frames": 26,
+  "still_only_frames": 0,
+  "static_photo_concurrent_frames": 30,
+  "concurrent_art_and_photo_pct": 7.94326,
+  "clean_thumbnail_time": 28.875,
+  "captions": {
+    "count": 28,
+    "min_milliseconds": 200,
+    "last_cue_seconds": 27.638
+  },
+  "duplicates": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "integrated_lufs": "-14.6",
+  "peak_dbfs": "-1.5"
+}

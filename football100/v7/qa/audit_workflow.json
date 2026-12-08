@@ -1,0 +1,1298 @@
+{
+ "reviewed": [
+  20,
+  20,
+  20,
+  20,
+  20
+ ],
+ "totalFindings": 153,
+ "low": [
+  {
+   "video": "004",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 4,
+   "note": "Source broadcast graphic is cut off at the left edge ('EAL MADRID vs AJAX') and sits right beside the subtitle 'FLOOR.'."
+  },
+  {
+   "video": "012",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 4,
+   "note": "Subtitle 'COACHES LEAVE:' overlaps the 'Lionel Messi' nameplate and the desk label underneath it."
+  },
+  {
+   "video": "013",
+   "kind": "bad_crop",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Source footage graphic text is cut off at the left edge ('E FRENCH SIDE WILL REACH...', 'OL.LYONNES'). The embedded footage shows an unrelated women's Champions League clip."
+  },
+  {
+   "video": "001",
+   "kind": "other",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame just after the last interlude (44.0s) is already the end card, with the extra subtitle 'THINK YOU CAN CALL THE' running over it. The subtitle is cut off mid-sentence."
+  },
+  {
+   "video": "011",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "At 34.6s the end-card logo and text are semi-transparent over dark footage (mid-crossfade), with no subtitle. The text is low-contrast and the frame looks muddy."
+  },
+  {
+   "video": "018",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "At 48.1s the end card is semi-transparent over dark footage (mid-crossfade). Text contrast is poor and the frame looks muddy."
+  },
+  {
+   "video": "022",
+   "kind": "caption_problem",
+   "severity": "low",
+   "note": "Frame 5 (43.6s): small letterboxed footage on a blurred background and no caption visible.",
+   "frame_index": 5
+  },
+  {
+   "video": "024",
+   "kind": "caption_problem",
+   "severity": "low",
+   "note": "Frame 5 (43.4s): footage frame is dark and blurred with no caption.",
+   "frame_index": 5
+  },
+  {
+   "video": "028",
+   "kind": "caption_problem",
+   "severity": "low",
+   "note": "Frame 5 (49.1s): the top-of-frame 'QUICK TRANSFERS' text is dark olive on green and has very low contrast.",
+   "frame_index": 5
+  },
+  {
+   "video": "034",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "note": "Frame 4 (15.6s): the caption 'THAT IS ABOUT THIRTEEN TIMES' sits over the 'Unconfirmed' stamp in the painterly interlude art. Frames 1-4 also use a different illustration style from the flat cartoon interludes in the other videos.",
+   "frame_index": 4
+  },
+  {
+   "video": "035",
+   "kind": "caption_problem",
+   "severity": "low",
+   "note": "Frame 6 (19.5s): burned-in cyan source subtitle 'known for giving young players opportunities' competes with the video's own captions. A faint 'The United Forge' watermark shows in frame 5.",
+   "frame_index": 6
+  },
+  {
+   "video": "044",
+   "kind": "forbidden_word",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Source footage shows 'betway' sponsor boards on the pitch side (third-party branding in footage, not added text)."
+  },
+  {
+   "video": "046",
+   "kind": "forbidden_word",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Source footage shows 'UNIBET' stadium advertising boards (third-party branding in footage)."
+  },
+  {
+   "video": "043",
+   "kind": "bad_crop",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "Footage at 25.1s has vertical striped/glitched panels and is heavily stretched or cropped; unclear low-quality source."
+  },
+  {
+   "video": "052",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "Mid-video footage at 23.9s is very dark/vignetted and has no subtitle on screen."
+  },
+  {
+   "video": "053",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Footage at 32.6s (dark locker-room clip) has no subtitle visible."
+  },
+  {
+   "video": "056",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Footage at 29.3s has no subtitle visible and large blurred/blank bands above and below the pitch."
+  },
+  {
+   "video": "058",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Footage at 30.6s has no subtitle visible while a speaker line should be playing; dark blurred bands top and bottom."
+  },
+  {
+   "video": "062",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 0,
+   "note": "Cover speech bubble: the lightning emoji overlaps the start of 'REAL MADRID'S WINGER'."
+  },
+  {
+   "video": "066",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "The Rodrigo Muniz cartoon card is double-exposed with semi-transparent footage and a stray yellow bar. This looks like a glitchy cross-blend."
+  },
+  {
+   "video": "069",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 0,
+   "note": "Cover speech bubble: the fire emoji overlaps the start of 'TZOLIS PICKED AND CAPTAINED'."
+  },
+  {
+   "video": "072",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "The cartoon scene is overlaid with ghosted, glitchy footage and a darkened tint. This looks like a cross-blend artifact."
+  },
+  {
+   "video": "080",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "The mid-video frame is almost entirely black, with only a small sliver of a goal post and stand visible. It has no subtitle. This is probably a dark source moment."
+  },
+  {
+   "video": "085",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 0,
+   "note": "Cover speech bubble text starts clipped: the leading 'J' of 'JAMIE CARRAGHER' is cut off at the bubble edge."
+  },
+  {
+   "video": "088",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 0,
+   "note": "Cover speech bubble text is clipped at the left edge ('HE PLAYED...' starts with a cut 'H') and overlaps an emoji."
+  },
+  {
+   "video": "090",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 0,
+   "note": "Cover speech bubble text is clipped: 'NIGERIA' loses its first letter and sits under an emoji."
+  },
+  {
+   "video": "092",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame 5 (27.6s) is very dark night footage with only the subtitle visible. This is likely a dark source moment."
+  }
+ ],
+ "verifiedCount": 126,
+ "confirmed": [
+  {
+   "video": "001",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' (forbidden words betting, tips).",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover), the yellow footer strip under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The words \"betting\" and \"tips\" are legible in the contact sheet. It is a baked-in cover element, not a dark source-footage moment. The end cards in frames 5 and 7 use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead, so this footer is inconsistent with the rest of the video."
+   }
+  },
+  {
+   "video": "003",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In v7/qa/003.jpg frame 0 (the cover), the footer strip under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible, so it is not a dark source-footage moment. It is not part of the intended design either. The end card in the same video already uses the cleaned wording \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". The project's writing rules (WRITING_PLAYBOOK.md, citing ASA/CAP guidance) say \"No betting odds, bookmaker mentions or affiliate links\" and \"no betting language\", and a v6 review note flags the 'betting tips' line as conflicting with the \"nothing about betting\" rule. The cover footer comes from cover.py line 104, which still draws \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". So the defect is real: a forbidden betting word on the cover."
+   }
+  },
+  {
+   "video": "006",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left cover) I clearly see the footer strip under the \"ABOUTFOOTBALL.UK\" wordmark. It reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible and is not a dark-footage moment. It contains the word \"betting\", so the forbidden_word claim holds. I could not refute it."
+   }
+  },
+  {
+   "video": "007",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover, top-left), the yellow footer strip under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is visible in the contact sheet, and it contains the forbidden word \"betting\". It is not a dark source-footage moment. The final frame (index 7) uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", which suggests the cover footer is a leftover and not an intentional design element."
+   }
+  },
+  {
+   "video": "008",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (the cover) in <VIDEO_OPS>/research/football100/v7/qa/008.jpg clearly shows a footer strip under the ABOUTFOOTBALL.UK wordmark reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The end card (frame 7) uses a non-betting tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer is inconsistent with the rest of the video. The frame is fully lit and legible, so it is not a dark source-footage moment."
+   }
+  },
+  {
+   "video": "009",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (top-left, 0.1s cover) clearly shows a footer strip under the ABOUTFOOTBALL.UK banner reading 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+', in small dark text on the yellow band. I can read it myself, so the defect is present as described. It is a visible footer on the cover, not a dark-footage artifact. Whether the wording counts as forbidden is for the policy to decide, but the text is there."
+   }
+  },
+  {
+   "video": "010",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (top-left, the cover) shows a footer strip below the AboutFootball.uk logo that clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small text on the yellow band. I saw it myself, so the text exists. Whether it counts as a defect depends on the forbidden-word rule. The cover is a designed element, so the strip may be a standard part of the brand template. The text is present in the frame as claimed."
+   }
+  },
+  {
+   "video": "011",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (row 0, col 0) is the cover. Its yellow footer strip under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is small but legible. The other frames use the end-card tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" without \"betting\", so the cover footer looks like a leftover or mismatched variant and not the standard design. It contains the flagged word \"betting\"."
+   }
+  },
+  {
+   "video": "012",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (top-left, 0.0s cover) clearly shows a footer strip under \"ABOUTFOOTBALL.UK\" that reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The wording is legible at the exact frame. The end cards (frames 5 and 7) use the softer \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover's betting wording looks like a leftover that was not replaced, not an intended design element."
+   }
+  },
+  {
+   "video": "013",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 of 013.jpg clearly shows the footer strip \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under ABOUTFOOTBALL.UK on the cover. It comes from cover.py line 104. The end card in frame 7 already uses \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover is inconsistent. Earlier QA notes in v6/research/cand/085.json and 025.json cite a rule against betting content in new videos."
+   }
+  },
+  {
+   "video": "014",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover), the yellow footer strip under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The claimed text is there. The end cards (frames 5 and 7) use the cleaner \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead, so the cover footer is inconsistent with the safe wording and carries the word \"BETTING\". I did not check any forbidden-word list, so I am assuming \"betting\" counts as forbidden."
+   }
+  },
+  {
+   "video": "015",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover, top-left cell) the yellow footer strip under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible, so the claim matches what is on screen. Whether the footer is an intentional part of the cover design is a separate question that I could not settle from the image. The word \"betting\" is visibly rendered there. Frame 5 also shows \"betwin360\" branding in the source footage, but that is a different frame and not part of this claim."
+   }
+  },
+  {
+   "video": "016",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (row 0, col 0) of 016.jpg shows a strip below the ABOUTFOOTBALL.UK brand line that reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible, so the reviewer's quote is accurate. The end card in frame 7 uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", with no betting wording. That suggests the cover strip is a mismatch and not a consistent part of the design. I can't tell from the image whether \"betting\" is on the forbidden-word list, only that the word is on the cover."
+   }
+  },
+  {
+   "video": "017",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 017.jpg and looked at frame 0, the cover. Below the \"ABOUTFOOTBALL.UK\" wordmark, the yellow footer strip reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is not a dark source-footage moment and is not hard to read. The end card in frame 7 uses the neutral tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover's betting wording looks like a leftover that was not cleaned up. I did not check the project's forbidden-word list. I am treating \"betting tips\" and \"18+\" as flagged wording on that basis."
+   }
+  },
+  {
+   "video": "018",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'. The cover title itself also contains the word TIPS ('OWEN'S PUNDIT TIPS, HORSES AND A YARD OFF').",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (top-left) is the cover. Under the aboutfootball.uk logo, the footer strip reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\", and the title reads \"OWEN'S PUNDIT TIPS, HORSES AND A YARD OFF\". The footer wording is not a dark or source-footage moment. The outro frames (indices 5 and 7) show the brand strip as \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", with no betting wording. So the cover footer is a leftover that is inconsistent with the cleaned-up branding, and the betting words are clearly visible on the first frame. I cannot tell from the image alone whether the cover template is meant to carry this footer. I judged it a real defect because the later frames omit those words."
+   }
+  },
+  {
+   "video": "019",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left, the cover), the yellow footer strip under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The words are small but legible. The claimed text is on the cover, so the forbidden-word flag stands. I could not check whether this strip is a deliberate brand element that the forbidden-word rule exempts."
+   }
+  },
+  {
+   "video": "020",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer strip reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left, the cover) the bottom strip under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The end-card frames (1 and 7) use the cleaned wording \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". So the cover still carries the old betting-flavoured footer, which is inconsistent and matches the claimed forbidden-word defect. It is not a dark source-footage moment."
+   }
+  },
+  {
+   "video": "015",
+   "kind": "forbidden_word",
+   "severity": "medium",
+   "frame_index": 5,
+   "note": "Source footage shows a pitch-side 'betwin360' sponsor board (contains 'bet'), large and legible behind the goal. Gambling brand visible in a mid-video frame.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 015.jpg and looked at frame 5 (row 1, col 1, timestamp 41.9s). It shows blurred source footage of a goal with large green lettering on the pitch-side board reading \"betwin360\" (the end is slightly cropped). It is legible. \"bet\" is in it, and it is a gambling brand. It is not a dark or unreadable moment, and it is not part of the designed overlays. The brand is visible mid-video."
+   }
+  },
+  {
+   "video": "002",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 3,
+   "note": "Tan bar 'No scouts there' duplicates the navy box text and collides with the subtitle 'THEIR DIRECTOR ORDERED A RECORDING'. The subtitle overlaps the bar.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 3 (row 0, col 2, 11.3s) I can see it. The navy box already reads \"Andriy Shevchenko / No scouts there\". Directly under it sits a tan bar that repeats \"No scouts there\", so the text is duplicated. The bar's lower edge sits on the first subtitle line, \"THEIR DIRECTOR\". The two touch or slightly overlap, which looks crowded. It is not a dark source-footage moment or an intended design element."
+   }
+  },
+  {
+   "video": "008",
+   "kind": "caption_problem",
+   "severity": "medium",
+   "frame_index": 2,
+   "note": "No burned-in subtitle visible at 5.1s; the bottom area is empty during an animated interlude where a speaker line would be expected.",
+   "verdict": {
+    "real": true,
+    "reason": "In the contact sheet, frame 2 (row 0, col 2, timestamp 5.1s) is the animated interlude with the shocked character and coins. The area below the animation is plain empty mint green with no burned-in subtitle. The frames before and after (0.9s and 10.8s) both show bottom captions, so the design clearly expects one there. Frame 4 (15.4s) also has an empty caption area, which suggests a recurring gap during these interludes. A brief pause between caption chunks could explain a single frame, but I cannot rule out missing narration text from this one frame, so the severity is at most medium."
+   }
+  },
+  {
+   "video": "008",
+   "kind": "caption_problem",
+   "severity": "medium",
+   "frame_index": 4,
+   "note": "No burned-in subtitle visible at 15.4s; the bottom area is empty during an animated interlude.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 4 (row 1, col 0, 15.4s) I see the animated character holding two stopwatches on a mint background. The bottom area is empty, with no burned-in subtitle. Other animated-interlude frames in the same sheet (0.9s and 10.8s) show captions in the same spot, and the 5.1s frame also has none. So this is not a consistent design choice. Captions drop out during parts of the animated segments. I cannot tell from a still whether narration plays at that moment, so the severity is a judgment call."
+   }
+  },
+  {
+   "video": "014",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 1,
+   "note": "Subtitle 'LUIS FIGO CALLED A TWO-TWO' overlaps the 'Luis Figo' name tag, so the two text blocks are layered on each other.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 1 (row 0, col 1, 1.0s), the small 'Luis Figo' name tag sits directly behind the top of the white subtitle 'LUIS FIGO CALLED A TWO-TWO'. The subtitle text covers the lower part of the tag, so the two text blocks are layered and the tag is partly illegible. Frames 2 to 4 place the tag cleanly above the subtitle, so this is a layout collision and not intended design."
+   }
+  },
+  {
+   "video": "015",
+   "kind": "other",
+   "severity": "medium",
+   "frame_index": 4,
+   "note": "Interlude looks broken: three empty cream text boxes, and stray numerals '4' and '86' overlap the character's head and chest. The subtitle crowds the lowest box.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 4 (row 1, col 0, 15.7s) shows what the report describes. Three empty cream text boxes are stacked on the right of the interlude. Small dark numerals \"4\" and \"86\" sit on the character's head and chest, apparently stat text that is misplaced or has no readable background. The subtitle \"ONLY CRISTIANO RONALDO HAS MORE\" sits on top of the lowest box. This is not a dark source-footage moment. The empty placeholder boxes and the stray numerals look like a layout defect rather than intended design."
+   }
+  },
+  {
+   "video": "021",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'. Contains 'betting' and 'tips'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (the cover) has a small footer under \"ABOUTFOOTBALL.UK\" that reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I could read it clearly, so it contains both \"betting\" and \"tips\". It does not look like a deliberate part of the design. The end-card frames (5 and 7) use the cleaned tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" with no betting wording, so the cover footer looks like an un-sanitized leftover."
+   }
+  },
+  {
+   "video": "023",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0) of 023.jpg, the yellow footer bar under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I can read it clearly. The end cards (frames 5 and 7) use the cleaner tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" for the same brand. That suggests the cover footer is a leftover of the old wording and not the intended design. I could only check that the text is visible, not the project's forbidden-word list, so the \"forbidden\" classification is the reviewer's claim, not something I confirmed."
+   }
+  },
+  {
+   "video": "024",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (the cover) shows \"ABOUTFOOTBALL.UK\" with a small footer line reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I could read it directly. The end card in frame 7 uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". That suggests the betting wording is not meant to appear. So I read it as a forbidden-word violation on the cover, not as an intended part of the design."
+   }
+  },
+  {
+   "video": "025",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (the cover) clearly shows the footer \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under ABOUTFOOTBALL.UK. It is hard-coded in cover.py line 104. The project rule (v6/PUBLISH_ALL.md, WRITING_PLAYBOOK.md) is \"no betting wording anywhere\", and the end-card frames of this same video already use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". So the cover footer is a real forbidden-word violation, not part of the intended design."
+   }
+  },
+  {
+   "video": "026",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover, top-left), the yellow footer under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I read it directly. The project's own rules (v6/PUBLISH_ALL.md, plus the ASA/CAP research notes) say \"no betting wording anywhere\". The cover generator cover.py still contains the \"BETTING TIPS\" string, so this is a leftover in the design and a real forbidden-word violation. Later frames, including the outro, use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead."
+   }
+  },
+  {
+   "video": "028",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0, the cover at 0.1s), the yellow footer bar shows \"ABOUTFOOTBALL.UK\" with a smaller line below it reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible. It uses the word \"BETTING\", so the forbidden_word flag is valid. It is not a dark source-footage moment. The cover footer is part of the design, but the word is still printed on the frame. The end card (frame 7) uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer is inconsistent with it."
+   }
+  },
+  {
+   "video": "029",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "I opened 029.jpg and frame 0 (row 0, col 0, the cover) clearly shows the footer under ABOUTFOOTBALL.UK reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". This is the exact text the reviewer reported. The end card (frame 7) uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", with no betting wording. That suggests the betting wording is not the intended design and was left on the cover by mistake. The text is legible, not a dark source-footage moment."
+   }
+  },
+  {
+   "video": "030",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "I opened 030.jpg and looked at frame 0, the top-left cover frame. Under the \"ABOUTFOOTBALL.UK\" wordmark, the footer reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible and the word \"BETTING\" is on screen. The end-card frames (5 and 7) use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" for the same brand footer, so the cover wording is inconsistent with that version. It looks like a leftover from an older design, not a deliberate part of the current one, so I count the forbidden word as real."
+   }
+  },
+  {
+   "video": "030",
+   "kind": "other",
+   "severity": "medium",
+   "note": "Frame 6 (28.6s): the footage shows an American football player in a Patriots jersey at a press podium. It does not fit a Harry Kane football story, although the caption says 'ASKED ABOUT A KNIGHTHOOD'.",
+   "frame_index": 6,
+   "verdict": {
+    "real": true,
+    "reason": "I checked frame 6 (row 1, col 2) in 030.jpg and the defect is visible. The 28.6s frame shows a man in an orange New England Patriots jersey (number 10, Patriots logo) at a press podium with Gillette and Bank of America sponsor boards behind him. That is American football, not soccer. The caption 'ASKED ABOUT A KNIGHTHOOD' sits over it, in a Harry Kane story. The frame is a full, deliberate shot, not a dark or transitional moment. The rest of the Short uses Kane cartoon art and the brand end card, so this off-topic clip does not look like part of the design."
+   }
+  },
+  {
+   "video": "031",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0) the cover's yellow footer under ABOUTFOOTBALL.UK clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is legible, not a dark source-footage moment. The end cards in frames 5 and 7 use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead, so the cover footer is inconsistent with the softened wording and is not the same design element. I did not check the project's forbidden-word list, so whether \"betting\" and \"predictions\" are on it is unconfirmed. The text itself is plainly visible."
+   }
+  },
+  {
+   "video": "032",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0), the cover footer under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The word \"betting\" is legible. The end card (frame 7) uses the cleaner \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so this cover footer is not a consistent part of the design and looks like a leftover. It is not a dark source-footage moment."
+   }
+  },
+  {
+   "video": "033",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (row 0, col 0, the cover) shows a yellow footer bar under \"ABOUTFOOTBALL.UK\" with small text \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I read it directly. The end card (frames 5 and 7) uses the sanitized \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer looks like a leftover of the old betting wording rather than the intended design. The word \"betting\" is clearly present on the cover."
+   }
+  },
+  {
+   "video": "035",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (top-left cover) has a footer under \"ABOUTFOOTBALL.UK\" that reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I could read it directly in the image. The end card (frame 7) uses the cleaned wording \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", which suggests the betting wording is meant to be avoided and the cover footer was missed. This is a real forbidden-word defect, not a dark source-footage moment."
+   }
+  },
+  {
+   "video": "036",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "I opened 036.jpg and frame 0 (row 0, col 0, the cover) clearly shows the footer \"ABOUTFOOTBALL.UK\" with the small line \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" beneath it. It is legible, so the claimed text is really there. The end-card frames (index 5 and 7) use the sanitized tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" with no betting wording. That suggests the betting wording was meant to be removed, so the cover footer is an inconsistent leftover and not a deliberate design element. I could not see any rule in the file that exempts it."
+   }
+  },
+  {
+   "video": "037",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 of 037.jpg (the cover), the footer under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The end card (frame 7) uses the tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" with no betting wording, so the cover footer looks like a missed leftover. I did not check the project's forbidden-word list, so the classification as a forbidden word is unconfirmed; the text itself is present on the cover."
+   }
+  },
+  {
+   "video": "040",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "frame_index": 0,
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0 of v7/qa/040.jpg) the yellow cover has a clearly legible footer under ABOUTFOOTBALL.UK reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is hard-coded in cover.py line 104, so it is a cover-template string and not a source-footage artifact. The project's own rule in v6/PUBLISH_ALL.md says \"no betting wording anywhere\", and the writing playbook bans betting language. The word \"BETTING\" on the cover therefore violates that rule. The final frame's footer (NEWS \u00b7 ANALYSIS \u00b7 FORECASTS) is the compliant wording, which shows the cover is out of step."
+   }
+  },
+  {
+   "video": "041",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' (contains betting, tips).",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left cell of 041.jpg), the yellow footer bar under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I could read it clearly, so it is not a dark source-footage moment. The end cards in frames 5 and 7 use the sanitized tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer looks like a leftover that was missed. It contains the flagged words \"betting\" and \"tips\"."
+   }
+  },
+  {
+   "video": "042",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In <VIDEO_OPS>/research/football100/v7/qa/042.jpg, frame 0 (the cover) shows the footer \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under ABOUTFOOTBALL.UK. I saw this myself. The footer text comes from cover.py line 104. The project rules ban betting wording: v6/PUBLISH_ALL.md says \"no betting wording anywhere\", and v6/research/cand/085.json flags this same footer as conflicting with that rule. It is a real forbidden-word defect, not a dark source-footage moment."
+   }
+  },
+  {
+   "video": "045",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 045.jpg and frame 0 (the cover, top-left) shows a footer strip under \"ABOUTFOOTBALL.UK\" that reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The word \"BETTING\" is clearly legible, so the claim is not about a dark frame or something unreadable. It also looks like a defect rather than intended design. The end-card frames (5 and 7) use the sanitized tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer is inconsistent with the rest of the video and still carries the betting wording."
+   }
+  },
+  {
+   "video": "048",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left cover) I can read the small footer under the ABOUTFOOTBALL.UK wordmark: \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is clearly visible, so the forbidden word \"betting\" is on the cover. The end card (frame 7) uses the cleaner \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", which suggests the cover footer is a leftover rather than the intended design."
+   }
+  },
+  {
+   "video": "049",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover), the small footer line under ABOUTFOOTBALL.UK reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I could read it myself at the bottom of the yellow bar, so the text is there and is not a dark-footage moment. The last frame's end card uses \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" for the same tagline, with no betting wording. That points to a cleaned-up wording where betting terms are avoided, and the cover footer was not updated to match. I cannot see the forbidden-word list itself, so the \"forbidden\" part rests on that inference. The visible text itself is certain."
+   }
+  },
+  {
+   "video": "052",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 052.jpg and frame 0 (row 0, col 0, the cover) clearly shows the small footer line \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under the ABOUTFOOTBALL.UK wordmark. The end-card frames (4 and 7) use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead, so the betting wording on the cover looks like a leftover from older branding rather than the intended v7 design. I could not check the project's forbidden-word list, so this rests on that inconsistency."
+   }
+  },
+  {
+   "video": "054",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover) the footer under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The end card in frame 7 uses the sanitized tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". The cover therefore carries the forbidden betting wording and is inconsistent with the end card, so this is a real defect and not a normal part of the design."
+   }
+  },
+  {
+   "video": "055",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0) of 055.jpg, the cover footer under \"ABOUTFOOTBALL.UK\" is clearly legible and reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is not a dark or ambiguous frame. The end card in frame 7 uses the cleaner tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover's \"betting tips\" wording is inconsistent and reads as the flagged forbidden word."
+   }
+  },
+  {
+   "video": "056",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 056.jpg and frame 0 (the cover) clearly shows the footer \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under the aboutfootball.uk wordmark. It is a hard-coded footer in cover.py, so it is part of the cover template rather than a dark-footage moment or a misread. The project's own writing rules (v6/research/WRITING_PLAYBOOK.md and the RE-27/RE-28/RE-37 sources) say no betting language on this comic-style channel, and the outro card (hf/outro.py) already uses the neutral \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". The word \"BETTING\" on the cover therefore contradicts a stated rule and is not an intended design element."
+   }
+  },
+  {
+   "video": "057",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 of v7/qa/057.jpg the cover footer under ABOUTFOOTBALL.UK clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". Project rules (v6 notes) ban the words betting/tips anywhere, and this video's end card already uses \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". The cover text comes from a hardcoded string at cover.py line 104, so it is a leftover violation rather than an intended design element."
+   }
+  },
+  {
+   "video": "059",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left, 0.1s), the small footer line under the ABOUTFOOTBALL.UK banner reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I could read it directly. The end card (frame 7) uses the neutral line \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". That suggests the betting wording on the cover is a leftover and not an intended design element. I did not check the project's forbidden-word list, so the \"forbidden\" label itself is not confirmed."
+   }
+  },
+  {
+   "video": "061",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'. Contains forbidden words 'betting' and 'tips'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (row 0, col 0) is the cover. Under the \"ABOUTFOOTBALL.UK\" wordmark on the yellow footer band, small dark text reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is clearly legible and contains the forbidden words \"betting\" and \"tips\". It is not a dark source-footage moment. The end-card frames (5 and 7) use the different line \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer is a leftover template string and not part of the intended design."
+   }
+  },
+  {
+   "video": "064",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 0,
+   "note": "Cover speech bubble: the fire emoji covers the first letter of 'AND', so the text reads 'ND ARE INTO THE NATIONS'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover), the speech bubble reads \"NORWAY BEAT DENMARK 3-2 / ND ARE INTO THE NATIONS / LEAGUE QUARTER-FINALS.\" The fire emoji sits on the left edge of the bubble and covers the \"A\" of \"AND\" on the second line. This is a sticker placed over the text, not source footage, so it is a real defect."
+   }
+  },
+  {
+   "video": "068",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover, top-left), the footer under \"ABOUTFOOTBALL.UK\" clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The word \"BETTING\" is plainly visible. The end-card frames (4 and 7) use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead, so the cover footer is inconsistent with the cleaned-up wording and looks like a missed replacement, not an intended design element."
+   }
+  },
+  {
+   "video": "069",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left, the cover), the small footer line under the \"ABOUTFOOTBALL.UK\" wordmark reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is legible at contact-sheet scale and includes the word \"betting\". It is a recurring branded footer, but that does not make it compliant. The flagged defect is the word itself, and I can see it, so I'm treating it as a real forbidden_word hit. The final frame uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer could be swapped to match it."
+   }
+  },
+  {
+   "video": "073",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover, top-left), the yellow footer bar shows \"ABOUTFOOTBALL.UK\" with the line \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" beneath it. I can read it clearly. The ending frames use a different line, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer is not part of a consistent design and the betting wording is a real forbidden-word hit."
+   }
+  },
+  {
+   "video": "075",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 of 075.jpg clearly shows the footer \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under ABOUTFOOTBALL.UK. This is not a normal part of the design for new content. The project's own notes say there is a \"nothing about betting\" rule for new content, and its research files advise against any betting or gambling framing in a youth-appeal comic channel. The end card in the same video already uses the cleaner \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". The string comes from a leftover template line in cover.py, so the cover still carries the old wording."
+   }
+  },
+  {
+   "video": "075",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 0,
+   "note": "Cover speech bubble: the fire emoji covers the 'S', so the text reads 'EVENTY-EIGHTH MINUTE, AT LEIPZIG.'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (cover), the fire emoji at the left edge of the lower speech bubble sits on top of the first letter. A zoomed crop shows the bubble text as partially hidden \"EVENTY-EIGHTH MINUTE, AT LEIPZIG.\" with only a sliver of the \"S\" visible, so the word reads as \"EVENTY\". This is a clear text overlap, not source footage or part of the design."
+   }
+  },
+  {
+   "video": "076",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 0,
+   "note": "Cover speech bubble: the emoji covers the 'N', so the text reads 'ORWICH WON FIVE-NIL AT'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover), the speech bubble at lower left reads \"ORWICH WON FIVE-NIL AT ASHTON GATE.\" A flame emoji sits on the left edge of the bubble where the leading \"N\" of \"NORWICH\" should be. The word shows as \"ORWICH\", so the emoji covers the N. This is a visible text overlap, not a dark or source-footage moment."
+   }
+  },
+  {
+   "video": "077",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened v7/qa/077.jpg and frame 0 (the cover, top-left) clearly shows the footer \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under the ABOUTFOOTBALL.UK wordmark. It is real text, not a dark-footage artifact. It does come from the cover template (cover.py line 104 hardcodes it), but v6/research/WRITING_PLAYBOOK.md says \"No betting odds, bookmaker mentions or affiliate links\" and says an 18+ audience does not lift this. The v6 cand notes (085, 047) also say to keep the betting/18+ footer out of new content. So it is a template element, but it breaks the project's own no-betting rule, and the defect stands."
+   }
+  },
+  {
+   "video": "078",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover, top-left) the footer under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I can read it myself, so the claimed text is present. It is on a bright yellow cover card, not a dark source-footage moment. I did not check the project's rules to confirm that \"betting\" is on the forbidden-word list. I am confirming only that the text is there."
+   }
+  },
+  {
+   "video": "079",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 0,
+   "note": "Cover speech bubble: the fire emoji covers the first letter, so the text reads 'IFTY-SEVEN PLACES BELOW CRAWLEY'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (cover), the fire emoji sits on the left edge of the speech bubble and covers the first letter of \"FIFTY-SEVEN\". The bubble text reads \"WIMBORNE TOWN ARE [fire]IFTY-SEVEN PLACES BELOW CRAWLEY.\" The flame overlaps the F. The other cover emojis (thinking face, surprised face, laughing face) sit on the border or outside the text, so this is not a deliberate design pattern. It is an overlap that hides a letter."
+   }
+  },
+  {
+   "video": "080",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 080.jpg and looked at frame 0 (row 0, col 0, the cover). Under the \"ABOUTFOOTBALL.UK\" wordmark, in small text on the yellow footer, it reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is legible, not a dark-footage moment. The end card (frame 7) uses the sanitized tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer is inconsistent with the intended wording and shows the forbidden word \"betting\"."
+   }
+  },
+  {
+   "video": "081",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+' (forbidden word 'BETTING', 'TIPS').",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (row 0, col 0) is the cover. Under the \"ABOUTFOOTBALL.UK\" wordmark, a small footer line reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is legible, and it contains the flagged words \"BETTING\" and \"TIPS\". It is not a dark source-footage moment or an artifact of the contact sheet. It is baked into the cover design, so the claimed defect is confirmed."
+   }
+  },
+  {
+   "video": "082",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover, top-left), a small footer line under \"ABOUTFOOTBALL.UK\" reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is small but legible. The end-card frames (index 5 and 7) use the sanitised wording \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer looks like a leftover that the other frames have already replaced. I could not find any sign that it is a dark-footage artefact or an intended part of the design, so the forbidden word \"betting\" is visible on the cover."
+   }
+  },
+  {
+   "video": "083",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 083.jpg and frame 0 (row 0, col 0, the cover) clearly shows the amber footer \"ABOUTFOOTBALL.UK\" with the small line \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under it, exactly as claimed. It is baked into cover.py line 104, so it is a real rendered element and not dark source footage. It is not consistent with the rest of the Short. The end card in the same video (frames 5 and 7) uses \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", and the v6 publish description uses \"news, analysis and forecasts\" with no betting wording. So the cover still carries the older betting-tips tagline that the newer branding dropped, and it counts as a forbidden word in the cover footer."
+   }
+  },
+  {
+   "video": "084",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'. Cover screenshot also shows Stake/Fanatics gambling sponsor logos.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (row 0, col 0) of 084.jpg shows the footer under ABOUTFOOTBALL.UK reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The cover photo behind the speech bubble also clearly shows \"Stake\" and \"Fanatics\" gambling sponsor logos on the backdrop. I see both myself. The footer is cover-card text, not a dark source-footage moment. Later frames show a different end card (\"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\"), so the betting footer is specific to the cover."
+   }
+  },
+  {
+   "video": "085",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover) I can read a small footer under the ABOUTFOOTBALL.UK banner: \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible, so it is not a dark source-footage moment. The end card in frame 7 uses a different, betting-free tagline (\"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\"). That suggests the cover footer is a leftover that was missed when the wording was cleaned up, rather than the intended design. The word \"betting\" is visible on the cover, so the forbidden_word flag holds. The \"high\" severity is the reviewer's call and I did not check it."
+   }
+  },
+  {
+   "video": "088",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'. Cover image is a poker/Polymarket graphic.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left) the cover's bottom footer, under the ABOUTFOOTBALL.UK banner, clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The cover art is a poker graphic with a \"Polymarket\" card. The end-card frames (index 5 and 7) use a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". So the cover footer does not follow the sanitized wording used elsewhere in the same video. The flagged words are plainly visible. This looks like a leftover cover template and not an intended design element."
+   }
+  },
+  {
+   "video": "090",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left cover) I can read the footer 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' under ABOUTFOOTBALL.UK. It is hardcoded in cover.py line 104, so it is a stale cover element and not source footage or a dark frame. The v7 assemble_v7.py comment says the new end card has 'no betting wording', and the v7 end cards in this sheet (frames 5 and 7) read 'NEWS \u00b7 ANALYSIS \u00b7 FORECASTS'. The cover footer was not updated to match, so the forbidden-word flag holds."
+   }
+  },
+  {
+   "video": "091",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (cover) in v7/qa/091.jpg clearly shows the amber footer reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is hard-coded in cover.py line 104. Project memory states a rule of no \"betting/tips\" wording anywhere, and the end cards in the same sheet already use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". So this is a leftover forbidden-word footer on the cover, not an intended design element or a dark-footage frame."
+   }
+  },
+  {
+   "video": "092",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (the cover) I can read a small footer under the ABOUTFOOTBALL.UK wordmark: \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible, not a dark-footage moment. It is not clearly an intended part of the design either. The end card (frame 7) uses the softer tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", which suggests betting wording is meant to be avoided. The cover footer is therefore inconsistent with it and contains the forbidden term \"betting\"."
+   }
+  },
+  {
+   "video": "093",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0), the small footer line under the \"ABOUTFOOTBALL.UK\" wordmark reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The text is legible and contains the word \"betting\". The end cards (frames 5 and 7) use a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer looks like an inconsistent or leftover string rather than the intended brand line."
+   }
+  },
+  {
+   "video": "094",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (row 0, col 0, 0.1s cover), the small footer line under ABOUTFOOTBALL.UK clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The separators are middots rather than hyphens, but the text matches the claim. The end card (frame 7) uses the softer \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover's betting wording looks like a leftover rather than intended design. I could not check the project's actual forbidden-word list, so the severity rests on that inference."
+   }
+  },
+  {
+   "video": "096",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened v7/qa/096.jpg and zoomed on frame 0 (row 0, col 0). The cover footer clearly reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small text under ABOUTFOOTBALL.UK on the yellow bar. The end card in frame 7 uses the cleaner \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", so the cover footer looks like a leftover of the old wording rather than an intended design choice. The text is not a dark-footage artefact. I did not check the project's forbidden-word list, so the forbidden_word label and high severity rest on the reviewer's rule. The text itself is confirmed."
+   }
+  },
+  {
+   "video": "097",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (top-left) clearly shows the cover with the footer text \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small type under the \"ABOUTFOOTBALL.UK\" banner. The words \"betting tips\", \"predictions\" and \"18+\" are present and legible, so the forbidden-word defect is visible."
+   }
+  },
+  {
+   "video": "098",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "Frame 0 (top-left, the cover) shows the footer \"ABOUTFOOTBALL.UK\" with the small line \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" beneath it. I read it directly in the image. The end card in frame 7 uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", with no betting wording. So the betting footer is not the shared template text but an outlier, and it carries the forbidden word \"betting\" on the cover."
+   }
+  },
+  {
+   "video": "100",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover footer reads 'BETTING TIPS - NEWS - PREDICTIONS - 18+'.",
+   "verdict": {
+    "real": true,
+    "reason": "I see it in frame 0 of <VIDEO_OPS>/research/football100/v7/qa/100.jpg. A small footer line under the ABOUTFOOTBALL.UK banner reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is hardcoded in cover.py line 104. The project's own v6 review notes (cand/025.json and cand/085.json) say new content must contain nothing about betting and flag the same \"betting tips\" and 18+ wording as a conflict. So \"betting\" is a forbidden word on this cover, even though the footer is part of the template design."
+   }
+  }
+ ],
+ "refuted": [
+  {
+   "video": "002",
+   "kind": "forbidden_word",
+   "why": "The footer text is visible in frame 0, but cover.py line 104 hardcodes it on every cover as the aboutfootball.uk brand footer. It is a normal part of the design, not a defect. I found no project rule forbidding the word \"betting\" on covers; the forbidden-topics rule I found covers joke material such as injuries and war."
+  },
+  {
+   "video": "004",
+   "kind": "forbidden_word",
+   "why": "The text 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' is visible in the cover footer of frame 0. But it is a deliberate part of the design: cover.py draws it on every cover, and SCRIPT_GUIDE.md tells scripts to promote aboutfootball.uk betting tips, news and predictions. The brand footer is therefore intended and not a forbidden-word defect."
+  },
+  {
+   "video": "005",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (top-left, the cover) shows a footer strip reading \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under \"ABOUTFOOTBALL.UK\". I can see this text, so the flagged text exists. But it is a small tagline on the site-brand footer of the cover design, in the same yellow strip as the logo, and looks like a deliberate, consistent part of the template. The ending cards use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead, which suggests the cover tagline is a legitimate brand line and not a stray or accidental word. I see nothing in the frame that shows it was inserted by mistake. Whether \"betting tips\" breaks a content-policy word list is a separate policy question, not a visual defect. Without the forbidden-word list I cannot confirm it violates one, so I do not rate it a real high-severity defect."
+  },
+  {
+   "video": "001",
+   "kind": "text_cutoff_or_overlap",
+   "why": "Frame 4 (row 1, col 0, 17.4s) shows a navy name box \"Andriy Shevchenko 73% ball, lost 0-3\", a tan bar \"73% ball, lost 0-3\" below it, then the burned-in subtitle \"BALL TWO SHOTS ON TARGET\". The tan bar does repeat the navy box text, so duplication is visible. However, the tan bar looks like a deliberate stat-strip or lower-third design element. It is a distinct bar with its own background, not text colliding with other text. At 270x480 thumbnail size I cannot clearly see the tan bar touching or overlapping the subtitle. It appears to sit just above it with a small gap. Nothing is cut off or garbled, and the subtitle is legible. This is a normal design element with some redundancy, not a clear text overlap or cutoff defect."
+  },
+  {
+   "video": "022",
+   "kind": "forbidden_word",
+   "why": "Frame 0 is the cover. Its footer reads \"ABOUTFOOTBALL.UK\" with a small line below it: \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The reviewer's claim is accurate, but this is a normal, deliberate part of the cover design. The same brand footer appears on the end card (\"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\"). It is not a glitch, a dark source-footage moment or a stray overlay. I could not find a forbidden-word rule for this tagline in the files I opened, so I treated \"forbidden_word\" as unconfirmed. Whether the tagline is acceptable for the channel is a policy question for the project owner, not a visible rendering defect."
+  },
+  {
+   "video": "027",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (row 0, col 0) is the cover, and its footer reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small text under the ABOUTFOOTBALL.UK logo. The text is there as claimed, but it is a fixed brand footer. Frame 7 uses the matching end-card footer, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". It is part of the design, not a stray or leaked forbidden word, so I do not count it as a defect."
+  },
+  {
+   "video": "034",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text in frame 0 of 034.jpg. Under \"ABOUTFOOTBALL.UK\" it reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". It is not a rendering fault. The text is hardcoded in cover.py (line 104) as the standard branded footer strip, so every cover carries it. Nothing I found marks \"betting tips\" as forbidden in on-screen copy. The only \"forbidden\" hit in the project was an unrelated forbidden-topics note in a script. I treat it as normal design."
+  },
+  {
+   "video": "038",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (top-left) is the cover with the ABOUTFOOTBALL.UK banner at the bottom. The small footer under it reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\", so the text does exist. The sheet does not show whether \"betting\" is a forbidden word for this channel, and the same strip sits in the cover's branding band as part of the design. The final frames use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead, which suggests the closing card was already cleaned up. I could not tell from the image alone that the cover footer breaks a rule. The claim is therefore not clearly a real defect, though the wording is a possible policy concern if \"betting\" and \"predictions\" are on the banned list."
+  },
+  {
+   "video": "039",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (cover) footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' in small text under the ABOUTFOOTBALL.UK brand line. I see it clearly, so the text exists, but it is the standard cover/brand footer design of the channel (a site tagline sitting beneath the domain). It is the same design element across the series, not a defect in this frame. Whether 'betting' should be in a forbidden-word list is a policy question for the reviewer, not a rendering or QA defect I can confirm from this frame. The other frames show no such text, and the end card uses 'NEWS \u00b7 ANALYSIS \u00b7 FORECASTS' instead. Treating it as part of the design, not a real defect."
+  },
+  {
+   "video": "043",
+   "kind": "forbidden_word",
+   "why": "I opened 043.jpg and looked at frame 0 (row 0, col 0). The cover footer reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\", under the ABOUTFOOTBALL.UK banner. That text is there. It is the channel's standard cover tagline, not a defect. It is a fixed part of the cover design, and the closing frame (frame 7) shows the matching tagline \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". I see no sign of a mistake in this frame, and the text is not misplaced, clipped or garbled. The \"forbidden word\" flag looks like a keyword match on the branded footer. I also have no evidence here of a rule against it, so I cannot confirm a real defect."
+  },
+  {
+   "video": "044",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in frame 0, under the ABOUTFOOTBALL.UK banner. It is a normal part of the cover design, not a defect in this render. cover.py line 104 hardcodes that exact string as the amber brand footer, so every cover carries it. The reviewer's observation is accurate, but the text is intentional template branding. The end card uses a different tagline (\"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\"), so the owner may want to decide separately whether the cover footer should change, since some scene briefs say \"no gambling themes\". I did not find a project rule that lists \"betting\" as a forbidden word in the cover footer."
+  },
+  {
+   "video": "046",
+   "kind": "forbidden_word",
+   "why": "The footer text is visible in frame 0 of 046.jpg. It reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\", in small dark type under the ABOUTFOOTBALL.UK wordmark. It is not a rendering glitch or stray overlay. It is a deliberate brand footer hard-coded in the cover template (cover.py line 104), so it appears on every cover. I found no rule in the project files that bans \"betting\" there. The only betting-related restriction I saw was a prompt for generated art that excludes gambling themes, and that does not cover cover-template text. The end card (frame 7) uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". That is a design choice, not evidence of a defect. If betting wording is meant to be banned on covers, that is a policy decision to make separately. This frame does not show a broken or unintended element."
+  },
+  {
+   "video": "047",
+   "kind": "forbidden_word",
+   "why": "I can see the text 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' in frame 0, under the ABOUTFOOTBALL.UK banner. It is a hard-coded footer line in the cover template (cover.py line 104), so it appears on every cover by design and is not a rendering glitch or a one-off error. cover.py has no forbidden-word list, so nothing in the code marks the word as banned. The end card (frame 7) uses 'NEWS \u00b7 ANALYSIS \u00b7 FORECASTS' instead, so the two taglines are inconsistent. Whether 'betting' is acceptable in the cover tagline is a brand decision for the user, not a frame defect."
+  },
+  {
+   "video": "050",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' on frame 0, so the text exists. It is a deliberate part of the cover design, not a defect. The cover template hardcodes it at cover.py line 104. The project's SCRIPT_GUIDE.md tells scripts to promote 'betting tips, match news and predictions' at aboutfootball.uk. No rule in the guide forbids the words 'betting' or 'predictions'. The only forbidden-content rule I found covers joke topics such as doping, injuries and war. The outro frames use 'NEWS \u00b7 ANALYSIS \u00b7 FORECASTS' instead. That is a branding variation, not evidence of a policy violation."
+  },
+  {
+   "video": "051",
+   "kind": "forbidden_word",
+   "why": "The footer text is visible in frame 0 of 051.jpg. It is a hardcoded brand footer in the cover template (cover.py line 104), under the aboutfootball.uk wordmark, and the outro template carries the same wording (hf/outro.py line 33). It is a normal part of the design. The content-safety word list in check_scripts.py does not include \"betting\", and I found no project rule that bans it."
+  },
+  {
+   "video": "053",
+   "kind": "forbidden_word",
+   "why": "I opened 053.jpg and looked at frame 0 (row 0, col 0). The cover footer reads \"ABOUTFOOTBALL.UK\" with a small line under it: \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". So the text is there, but it is a fixed part of the cover design. It is the brand footer strip of the About Football site (a tagline and a 18+ age marker). It is not a stray or forbidden word inserted into the content. The same brand wording also appears on the last frame (\"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\"). I cannot treat this as a real defect without a rule that bans these tagline words from the footer. The contact sheet alone gives no such evidence."
+  },
+  {
+   "video": "058",
+   "kind": "forbidden_word",
+   "why": "Frame 0 footer reads \"ABOUTFOOTBALL.UK\" with a small line \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". The claimed text is visible, but it is a normal part of the cover design. It is the branded site tagline, not a spoken or narrated forbidden word, and it does not look like an injected defect. The frame is clearly lit, not a dark source-footage moment. Overall the frame is a consistent cover with title, image, speech bubble and branded footer. I mark it false because it is the standard design, though the owner may want the 'betting tips' wording reviewed against their policy."
+  },
+  {
+   "video": "060",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (the cover) does show a footer reading 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' under the ABOUTFOOTBALL.UK banner, so the text is present. However, it is a persistent brand-footer element of the cover design, not a rendering defect. The later outro frames use a different tagline ('NEWS \u00b7 ANALYSIS \u00b7 FORECASTS'), so it is not a leaked placeholder. I cannot tell from the image alone whether a project rule bans the word 'betting', so I am not calling it a confirmed forbidden-word defect."
+  },
+  {
+   "video": "043",
+   "kind": "text_cutoff_or_overlap",
+   "why": "I opened 043.jpg and looked at frame 5 (row 1, col 1, 44.0s). The reviewer's description is accurate: match footage with the aboutfootball.uk, NEWS \u00b7 ANALYSIS \u00b7 FORECASTS and MORE AT lines and a ghosted ball logo layered over it, and no caption. It looks like the end card dissolving in over the last clip, because the same branding appears at full opacity on a solid navy background in frame 7 (49.2s). I read that as a normal crossfade into the end card, not a text cutoff or a stray overlap. Text with a player passing behind \"FORECASTS\" is what you expect mid-dissolve. The sheet gives one 44.0s sample, so I can't tell how long the dissolve lasts. If it runs several seconds, a shorter or cleaner cut would help, but that is a pacing preference, not a clear defect."
+  },
+  {
+   "video": "062",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text on frame 0 of 062.jpg. It reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\", under the aboutfootball.uk wordmark. It is not a render glitch. cover.py line 104 draws this exact string as a fixed part of the cover template, so it is intended brand design. The text is there, but it is not a defect in this video. If \"betting\" is on a banned-word list, that is a cover-template policy question for the whole series, not a fault in this clip."
+  },
+  {
+   "video": "063",
+   "kind": "forbidden_word",
+   "why": "Frame 0 footer reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small text under the ABOUTFOOTBALL.UK banner. It is a consistent part of the brand cover design, not a rendering defect. If \"betting\" is a forbidden word, that is a content-policy question, not a visual bug in this frame. The text is legible and correctly placed, so I do not count it as a real defect."
+  },
+  {
+   "video": "064",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (top-left cover) footer reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small text under the ABOUTFOOTBALL.UK banner, matching the claim. However it is a normal designed cover-footer element, and the final end-card frames use \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" instead. Given the \"forbidden_word\" framing the claimed word is \"betting\", which is present, but this appears to be a deliberate brand footer (with an 18+ responsible-gambling marker) rather than a rendering defect. Not a clear defect, so not flagged as real."
+  },
+  {
+   "video": "065",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in frame 0 of 065.jpg, under the ABOUTFOOTBALL.UK brand bar. It is a deliberate part of the cover design. cover.py line 104 hard-codes that exact string as the cover footer, and no project rule I found in the project's script guide or docs bans \"betting\". The only forbidden-topics rule I found covers joke material such as doping, injuries, war, family and legal troubles. The end card in frame 7 uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". The two taglines differ, but I found no evidence the cover one is a mistake, so I'm not treating the footer as a defect."
+  },
+  {
+   "video": "066",
+   "kind": "forbidden_word",
+   "why": "I can see the footer in frame 0. It reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small text under the ABOUTFOOTBALL.UK banner. It is not a rendering glitch. It is a deliberate brand strip, hard-coded in cover.py line 104 (d.text(... \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" ...)). I grepped the project's markdown rules and found no \"forbidden word\" rule that bans it. The only \"forbidden\" rules I found cover joke material (doping, injuries, war, family, legal, race), not brand-footer wording. So this is a normal part of the cover design, not a defect. One caveat: the end card uses a different strip, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". If the owner wants betting wording dropped everywhere, this footer would need changing, but that is a policy choice and not a visible defect."
+  },
+  {
+   "video": "067",
+   "kind": "forbidden_word",
+   "why": "The footer text is visible in frame 0, but it is a hardcoded brand footer in the cover template (cover.py line 104 draws this exact string on every cover). It is a design element, not a per-video defect. I found no project rule in the files I searched that forbids the word betting on screen."
+  },
+  {
+   "video": "070",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under ABOUTFOOTBALL.UK in frame 0. But it is a fixed string in the cover template, line 104 of cover.py, so every cover carries it. It is the deliberate brand footer and not stray or leaked text. I found no project rule that bans these words on covers, and the closing card uses the same style (\"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\"). A cover footer is a normal part of the design, so I am not confirming a forbidden-word defect."
+  },
+  {
+   "video": "070",
+   "kind": "text_cutoff_or_overlap",
+   "why": "I opened the contact sheet and zoomed 4x on the frame 0 speech bubble. The text reads \"IN EUROPE, BOTTOM CLUBS FIGHT TO SURVIVE.\" The \"I\" is fully visible. The yellow lightning-bolt icon sits just left of it and touches its edge, but it does not cover the letter. This is a tight icon placement, not a cutoff. At the 270px thumbnail size the bolt and \"I\" blend together, which probably caused the \"N EUROPE\" misreading."
+  },
+  {
+   "video": "071",
+   "kind": "forbidden_word",
+   "why": "The footer text is visible in frame 0, but it is the standard brand footer hard-coded in cover.py (line 104). SCRIPT_GUIDE.md also requires the CTA to mention betting tips. The guide's FORBIDDEN list covers joke topics only (doping, injuries, war and similar), so \"betting\" is not a forbidden word and nothing in the design is wrong."
+  },
+  {
+   "video": "072",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text on frame 0 of 072.jpg. It reads \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" under the aboutfootball.uk wordmark. It is not a rendering glitch. cover.py line 104 draws that exact string as part of the standard cover template, so it is the intended brand footer. The end card (frame 7) uses a different footer, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\". I could not find a forbidden-word list in the project files that I searched, so I cannot confirm this string breaks a rule. It is the designed cover footer, not a defect in this video."
+  },
+  {
+   "video": "074",
+   "kind": "forbidden_word",
+   "why": "Frame 0 footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' under ABOUTFOOTBALL.UK on the cover. I can see it myself. It is small, consistent brand footer text, which is a normal part of the design and not a defect. It is a deliberate branded cover element. The 'forbidden_word' claim does not fit it as a rendering or content error, so I rate it as not a real defect."
+  },
+  {
+   "video": "076",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text on frame 0 of 076.jpg: \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" in small type under the ABOUTFOOTBALL.UK brand bar. But it is a fixed part of the cover design, not a defect. It is hardcoded in cover.py line 104 (d.text at (540,1880)), so it appears on every cover as the brand tagline. The 18+ marker fits that wording. Nothing in the files I searched defines \"betting\" as a forbidden word. The forbidden rules I found cover joke topics such as injuries and legal troubles. The end card (frame 7) uses a different tagline, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", which suggests an inconsistency between the two cards, not a rendering error on this frame. That is a brand-consistency question for the owner, not a clear forbidden_word defect."
+  },
+  {
+   "video": "079",
+   "kind": "forbidden_word",
+   "why": "I can see the footer text in frame 0. It reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+', with middle dots, not hyphens, under the ABOUTFOOTBALL.UK banner. It is a fixed brand strip in the cover template: cover.py line 104 draws that exact string on every cover. I found no rule in the project files that bans the word betting on covers. Because it is a normal part of the design, I am not counting it as a forbidden_word defect. The later end cards use a different tagline, 'NEWS \u00b7 ANALYSIS \u00b7 FORECASTS'. If the user wants betting wording removed from covers, that would be a deliberate policy change to cover.py, not a rendering fault in this video."
+  },
+  {
+   "video": "086",
+   "kind": "forbidden_word",
+   "why": "The footer text \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\" is visible on the frame-0 cover, but it is the intentional brand footer hardcoded in cover.py (line 104), repeated by design under the ABOUTFOOTBALL.UK line. It is not a rendering defect or stray overlay. I found no project rule banning \"betting\"."
+  },
+  {
+   "video": "087",
+   "kind": "forbidden_word",
+   "why": "The footer text is visible in frame 0, as the reviewer says: 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+'. But it is the standard branded cover footer. It is hard-coded in cover.py line 104 and is not a per-video error. The channel's own SCRIPT_GUIDE.md tells scripts to offer 'betting tips, match news and predictions', and the 18+ marker is a compliance label. So it is a normal part of the design, not a one-off defect. Some scratch notes under v6/research/cand/ do flag the betting wording as conflicting with a 'nothing about betting' rule for new content. That is a separate policy question about the cover template, not a defect in this frame. I am therefore not confirming it as a real defect."
+  },
+  {
+   "video": "089",
+   "kind": "forbidden_word",
+   "why": "The footer text 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' is visible in frame 0, but it is the intentional cover footer. cover.py hard-codes the string (line 104). SCRIPT_GUIDE.md requires the CTA to offer betting tips, and its forbidden list covers joke topics (doping, injuries, war, family, legal troubles, nationality/race), not betting. It is a normal part of the design, not a forbidden_word defect."
+  },
+  {
+   "video": "095",
+   "kind": "forbidden_word",
+   "why": "Frame 0 footer reads 'BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+' in small text under the ABOUTFOOTBALL.UK banner. It is a fixed part of the cover design (a brand footer), not stray or forbidden text. I cannot judge from this frame alone whether the project's word list bans 'betting', but the image shows an intentional design element, so I am not confirming a defect."
+  },
+  {
+   "video": "099",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (top-left) footer reads \"ABOUTFOOTBALL.UK\" with the small line \"BETTING TIPS \u00b7 NEWS \u00b7 PREDICTIONS \u00b7 18+\". I can see the text. It is a deliberate part of the cover design (brand footer with a responsible-gambling 18+ tag) and sits below the main headline. The reviewer's claim that this is a forbidden word is a policy judgement, not a rendering defect. I found no visual defect, so I do not confirm it as a defect. If \"betting\" is on the project's forbidden-word list, that needs a separate policy decision, which I cannot see here."
+  },
+  {
+   "video": "082",
+   "kind": "blank_or_black_frame",
+   "why": "I opened 082.jpg and looked at frame 5 (row 1, col 1, labelled 36.3s). It is not blank or black. It is the designed navy aboutfootball.uk end card, with the logo, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" and \"MORE AT ABOUTFOOTBALL.UK\". The caption \"THINK YOU CAN CALL THE\" is the normal narration subtitle shown over the end card. Frame 7 (41.1s) shows the same card, so it is a held outro of about 5s at the end of a roughly 41s video, not a stray early frame. Nothing in the sheet shows footage being cut short, and the claimed early appearance cannot be confirmed from this sheet. The sheet's labels are not in time order (16.6s, 36.3s, 21.1s, 41.1s), which looks like a sheet-labelling quirk rather than a video defect. The blank_or_black_frame label does not fit a designed, fully rendered end card."
+  },
+  {
+   "video": "083",
+   "kind": "blank_or_black_frame",
+   "why": "I opened 083.jpg and looked at frame 5 (row 1, col 1, labelled 32.2s). It is not blank or black. It shows the branded end card with the aboutfootball.uk logo, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\" and \"MORE AT ABOUTFOOTBALL.UK\". The caption \"YOUR MATES WILL NEVER GUESS\" is the last narration line, still running over it. Frame 7 (36.4s) is the same end card without that caption. That fits a designed outro: the card holds for several seconds while the final voiceover line finishes. The reviewer's other point, that it appears ahead of the real end, is a timing preference and not a blank or black frame. A caption sitting on the end card is normal and does not make it a defect."
+  },
+  {
+   "video": "084",
+   "kind": "blank_or_black_frame",
+   "why": "Frame 5 (row 1, col 1, labelled 38.8s) is the navy branded end card. It shows the aboutfootball.uk logo, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", \"MORE AT ABOUTFOOTBALL.UK\" and the caption \"NEED THE NEXT BIG STORY\". It is not blank or black. Frame 7 at 43.6s is the same end card without the caption, so this is the video's designed outro. A caption over an outro card is normal, and nothing about it is a rendering fault."
+  },
+  {
+   "video": "086",
+   "kind": "text_cutoff_or_overlap",
+   "why": "I looked at frame 5 (row 1, col 1, 30.1s). The semi-transparent logo and \"MORE AT ABOUTFOOTBALL.UK\" do sit over match footage, but this is a cross-dissolve from the footage into the end card, caught on a single sampled frame. Frame 7 (34.9s) shows the same end card fully opaque and readable on a clean background. The ghosting lasts only for the fade, so I count it as normal transition behaviour and not a persistent text cutoff or overlap defect."
+  },
+  {
+   "video": "088",
+   "kind": "text_cutoff_or_overlap",
+   "why": "Frame 5 (row 1, col 1, 44.4s) shows the end-card (soccer-ball logo, \"aboutfootball.uk\", \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", \"MORE AT ABOUTFOOTBALL.UK\") on a dark navy background. A dimmed poker-table clip shows only in a mid-frame band behind the text. That looks like an intentional crossfade or dim-overlay into the solid navy end-card seen in frame 7 (49.3s). The text is fully opaque, white and yellow with a drop shadow, and is not cut off or clipped. The logo and tagline stay legible, and I cannot see any semi-transparent or hard-to-read text. The text sits on a darkened band, so overlap with the footage is part of the design rather than a text_cutoff_or_overlap defect."
+  },
+  {
+   "video": "090",
+   "kind": "blank_or_black_frame",
+   "why": "Frame 5 (row 1, col 1) is stamped 46.9s, not 32.7s. It shows the designed aboutfootball.uk outro card: logo, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", \"MORE AT ABOUTFOOTBALL.UK\", and \"PREDICT THE NEXT BIG STORY\". The caption \"NEED MORE MATCH NEWS?\" does not appear. It is a branded closing card with full content, not a blank or black frame, and frame 7 (51.5s) shows the same card. The footage frames (0, 6) and the illustrated scenes are intact, so this is normal end-card design."
+  },
+  {
+   "video": "091",
+   "kind": "blank_or_black_frame",
+   "why": "I opened 091.jpg and looked at frame 5 (row 1, col 1, labelled 43.7s). It is not blank or black. It is the designed aboutfootball.uk end card, with the logo, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", \"MORE AT ABOUTFOOTBALL.UK\" and the caption \"WANT THE NEXT STORY BEFORE\". Frame 7 (48.7s) shows the same card, so it is a deliberate branded outro and not a missing-footage failure. The frame's timestamp (43.7s) sits oddly before the 24.9s footage frame, which suggests a sampling or ordering quirk, but that does not make the frame blank."
+  },
+  {
+   "video": "093",
+   "kind": "blank_or_black_frame",
+   "why": "I opened 093.jpg and looked at frame 5 (row 1, col 1, 36.4s). It is the branded end card on a dark navy background: the aboutfootball.uk logo, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", \"MORE AT ABOUTFOOTBALL.UK\", and the caption \"YOUR MATES WILL NEVER GUESS\". It is not a blank or black frame, since it has the full logo, text and caption. Frame 7 (41.5s) is the same end card without the caption, so the end card is a planned closing segment of the design. The flat end card replaces footage by design, so it is not a blank_or_black_frame defect."
+  },
+  {
+   "video": "095",
+   "kind": "blank_or_black_frame",
+   "why": "Frame 5 (row 1, col 1, labelled 33.1s) is a designed end card. It has the aboutfootball.uk logo with a football, the line \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", the \"MORE AT ABOUTFOOTBALL.UK\" call to action, and the caption \"GOT A VIEW ON THIS\". It is not blank or black. Frame 7 (37.3s) shows the same end card without the caption. Showing a branded end card without footage near the end of a Short is normal design, so this is not a blank_or_black_frame defect."
+  },
+  {
+   "video": "097",
+   "kind": "blank_or_black_frame",
+   "why": "I opened the contact sheet and looked at frame 5 (row 1, col 1, labelled 31.7s). It does show the flat navy end card with the aboutfootball.uk logo and the caption \"TAP FOR THE NEXT STORY.\", so the reviewer described it correctly. It is not a blank or black frame. It is a designed branded outro with a logo, tagline and call to action, and the same card appears again at frame 7 (36.3s) with different caption text. The frames are labelled 31.7s, 18.6s and 36.3s, so the sheet is not in strict time order, but that is a sampling artifact and not a visual defect. This is normal design, not a missing-footage defect."
+  },
+  {
+   "video": "099",
+   "kind": "blank_or_black_frame",
+   "why": "Frame 5 (28.9s) is a designed end card with the aboutfootball.uk logo, football graphic, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", \"MORE AT ABOUTFOOTBALL.UK\" and the caption \"FANCY CALLING THE NEXT RESULT?\". It repeats at 33.8s. It is not blank or black. It is the intended outro, not a footage failure. The long hold is a pacing matter, not a blank-frame defect."
+  },
+  {
+   "video": "100",
+   "kind": "blank_or_black_frame",
+   "why": "Frame index 5 (row 1, col 1) is the branded end card (logo, \"NEWS \u00b7 ANALYSIS \u00b7 FORECASTS\", \"MORE AT ABOUTFOOTBALL.UK\", caption \"WHO WINS THE NEXT ONE?\") on a dark navy background. It is a designed outro, not a blank or black frame, and it has plenty of content. Frame 7 shows the same end card, so it is a deliberate part of the template. The sheet's timestamps are out of order (36.7s, 21.1s, 41.2s), which suggests the end card was sampled at several times, and frame 5 is not a footage dropout."
+  }
+ ]
+}

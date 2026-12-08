@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "<VIDEO_OPS>/research/football100/v7/qa.py", line 5, in <module>
+    from PIL import Image, ImageDraw
+ModuleNotFoundError: No module named 'PIL'

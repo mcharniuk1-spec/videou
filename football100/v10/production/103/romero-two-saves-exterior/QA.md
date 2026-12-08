@@ -1,0 +1,10 @@
+# 103 · Final Buenos Aires camera edit
+
+**TWO SAVES ENDED ARGENTINA’S 24-YEAR WAIT.** [Master](export/103-romero-two-saves-exterior.mp4) · [Preview](preview.html) · [Publication copy](metadata.txt) · [CAPS SRT](export/103-romero-two-saves-exterior.srt) · [1080p poster](export/poster-1080x1920.jpg) · [4K poster](export/poster-2160x3840.jpg) · [Frame 9 at 0.375 seconds](qa/thumbnail-frame.jpg)
+
+- 31.7917 seconds, 763 frames, 1080 × 1920 H.264 CFR at 24 fps and 44.1 kHz stereo AAC. Full picture and sound decode passed. Integrated loudness was −14.4 LUFS and true peak −2.6 dBTP.
+- 28 distinct edit windows, 27 cuts and 22 closer reframings. All 751 documentary frames were compared to Télam’s first-hand Buenos Aires visuals. There are 723 above-threshold moving source steps. Every selected interval falls inside the exact dated reportage and no ranges overlap. The original source mark or native microphone attribution is visible. The match, stadium, stadium-concourse pictures and all prior camera audio were excluded. [Frames and per-source proof](qa/verification.json) · [Visual readback 1](qa/encoded-1.jpg) · [2](qa/encoded-2.jpg) · [3](qa/encoded-3.jpg)
+- The first 12 frames show the cover. Forty-seven frames add original comic accents over real moving video. The conservative native moving count is 704/763 (92.2674%). The generated count is 47/763 (6.1599%). The episode keeps the separate alpha cels and original 47-frame animated sequence. [Machine coverage record](export/motion-coverage.json)
+- In 24 uppercase cues, the 120 minutes, two saves and 4–2 are confirmed by the spoken account. “Watch the city” leads from genuine pub reaction to the Obelisk. In the source picture, Buenos Aires is identified at the start and again before the final score. Both poster sizes use real and visibly dated 13 July 2014 photographs of Romero and Mascherano, distinct from the 9 July semi-final. [Sources and rights](SOURCE-REVIEW.md)
+
+Final master SHA-256 `ec8fd9538b61f7cc166ac28566eb335456866c2e8c1297d05aa2721d1d7f8cb1`. Historical master SHA-256 `87b9d53387e19d1a4374b911aadc33f19bffade1c96845e7b52da4db42729bcb` remained unchanged.

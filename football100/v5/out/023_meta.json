@@ -1,0 +1,113 @@
+{
+ "no": 23,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/023_rodri.mp4",
+ "total": 57.233333333333334,
+ "outro_start": 50.55,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 5.1,
+   "end": 7.366666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 11.966666666666667,
+   "end": 14.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s03.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s04",
+   "kind": "INTERVIEW",
+   "start": 19.6,
+   "end": 21.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 26.633333333333333,
+   "end": 28.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s05.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 34.0,
+   "end": 36.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s06.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 43.2,
+   "end": 44.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 47.2,
+   "end": 48.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Summer soap opera",
+   "a": 7.533333333333333,
+   "b": 8.533333333333333
+  },
+  {
+   "text": "Debut quote",
+   "a": 21.733333333333334,
+   "b": 22.766666666666666
+  },
+  {
+   "text": "Not in top ten",
+   "a": 41.266666666666666,
+   "b": 43.06666666666667
+  }
+ ],
+ "caption_sprites": 99,
+ "whoosh": [
+  0.0,
+  4.949999999999999,
+  11.816666666666666,
+  19.450000000000003,
+  26.483333333333334,
+  33.85,
+  43.050000000000004,
+  47.050000000000004,
+  50.45
+ ],
+ "shots": 17
+}

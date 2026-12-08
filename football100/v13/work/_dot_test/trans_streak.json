@@ -1,0 +1,20 @@
+{
+ "fps": 30,
+ "duration": 4,
+ "style": "dot",
+ "captions": [],
+ "subject_tracks": [],
+ "items": [
+  {
+   "type": "transition",
+   "t": 1.7,
+   "len": 0.6,
+   "props": {
+    "kind": "streak",
+    "theme": "ink",
+    "label": "61 %",
+    "seed": 5
+   }
+  }
+ ]
+}

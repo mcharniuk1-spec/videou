@@ -1,0 +1,114 @@
+{
+  "file": "export/173-master.mp4",
+  "sha256": "c8e7033b9d2fb170544ff205780553a82834ca963f90c694806792c0c525baac",
+  "duration_s": 33.5,
+  "frames": {
+    "crowd": 593,
+    "messi": 128,
+    "diagram": 40,
+    "ryan": 43
+  },
+  "fully_decoded": true,
+  "visual_source_geometry": [
+    {
+      "output_frames": [
+        0,
+        43
+      ],
+      "source_start_seconds": 17.4,
+      "mean_uncaptioned_region_delta": 1.44,
+      "mean_source_mark_region_delta": 2.034
+    },
+    {
+      "output_frames": [
+        110,
+        179
+      ],
+      "source_start_seconds": 12.87,
+      "mean_uncaptioned_region_delta": 1.506,
+      "mean_source_mark_region_delta": 2.129
+    },
+    {
+      "output_frames": [
+        180,
+        250
+      ],
+      "source_start_seconds": 21.3,
+      "mean_uncaptioned_region_delta": 1.542,
+      "mean_source_mark_region_delta": 2.091
+    },
+    {
+      "output_frames": [
+        251,
+        308
+      ],
+      "source_start_seconds": 14.6,
+      "mean_uncaptioned_region_delta": 1.488,
+      "mean_source_mark_region_delta": 2.181
+    },
+    {
+      "output_frames": [
+        309,
+        364
+      ],
+      "source_start_seconds": 41.9,
+      "mean_uncaptioned_region_delta": 1.478,
+      "mean_source_mark_region_delta": 2.026
+    },
+    {
+      "output_frames": [
+        510,
+        588
+      ],
+      "source_start_seconds": 24.32,
+      "mean_uncaptioned_region_delta": 1.472,
+      "mean_source_mark_region_delta": 1.975
+    },
+    {
+      "output_frames": [
+        589,
+        670
+      ],
+      "source_start_seconds": 44.5,
+      "mean_uncaptioned_region_delta": 1.497,
+      "mean_source_mark_region_delta": 2.002
+    },
+    {
+      "output_frames": [
+        671,
+        743
+      ],
+      "source_start_seconds": 18.15,
+      "mean_uncaptioned_region_delta": 1.415,
+      "mean_source_mark_region_delta": 1.908
+    },
+    {
+      "output_frames": [
+        744,
+        803
+      ],
+      "source_start_seconds": 28.1,
+      "mean_uncaptioned_region_delta": 1.502,
+      "mean_source_mark_region_delta": 2.077
+    }
+  ],
+  "srt_cues": 26,
+  "dedupe": {
+    "queue": {
+      "examined": 104,
+      "matches_excluding_current_slot": []
+    },
+    "legacy": {
+      "examined": 100,
+      "matches_excluding_current_slot": []
+    },
+    "public": {
+      "examined": 50,
+      "matches_excluding_current_slot": []
+    }
+  },
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -2.2,
+  "diagram_png_count": 40,
+  "diagram_unique_cells": 26
+}

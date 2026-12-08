@@ -1,0 +1,108 @@
+{
+ "no": 3,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/003_cristiano_ronaldo.mp4",
+ "total": 45.166666666666664,
+ "outro_start": 38.91,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 4.1,
+   "end": 5.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.133333333333333,
+   "end": 9.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC1",
+   "start": 12.566666666666666,
+   "end": 14.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 20.8,
+   "end": 22.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 28.1,
+   "end": 30.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 32.3,
+   "end": 33.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 36.333333333333336,
+   "end": 38.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/003/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Rested for six-two",
+   "a": 5.733333333333333,
+   "b": 7.2
+  },
+  {
+   "text": "Rested and ready",
+   "a": 33.93333333333333,
+   "b": 36.13333333333333
+  }
+ ],
+ "caption_sprites": 118,
+ "whoosh": [
+  0.0,
+  3.9499999999999997,
+  7.9833333333333325,
+  12.416666666666666,
+  20.650000000000002,
+  27.950000000000003,
+  32.15,
+  36.18333333333334,
+  38.809999999999995
+ ],
+ "shots": 15
+}

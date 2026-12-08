@@ -1,0 +1,158 @@
+{
+  "fps": 24,
+  "frames": 780,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 59,
+      "camera": "presentation",
+      "source_in": 3.98,
+      "source_out": 6.438333,
+      "scene": "The actual player in Benfica red, with the original Lusa name strip"
+    },
+    {
+      "first": 59,
+      "end": 115,
+      "camera": "presentation",
+      "source_in": 19.4,
+      "source_out": 21.733333,
+      "scene": "Di María looks up to the crowd as he speaks"
+    },
+    {
+      "first": 115,
+      "end": 154,
+      "camera": "presentation",
+      "source_in": 10.12,
+      "source_out": 11.745,
+      "scene": "Speaking in front of the bilingual Benfica welcome backdrop"
+    },
+    {
+      "first": 154,
+      "end": 203,
+      "camera": "presentation",
+      "source_in": 21.88,
+      "source_out": 23.921667,
+      "scene": "His identity and the welcome banner fill the same real shot"
+    },
+    {
+      "first": 203,
+      "end": 254,
+      "camera": "presentation",
+      "source_in": 13.5,
+      "source_out": 15.625,
+      "scene": "Di María moves forward with the microphone"
+    },
+    {
+      "first": 254,
+      "end": 310,
+      "camera": "presentation",
+      "source_in": 25.5,
+      "source_out": 27.833333,
+      "scene": "Movement and natural expressions in the original speech"
+    },
+    {
+      "first": 310,
+      "end": 353,
+      "camera": "presentation",
+      "source_in": 32.2,
+      "source_out": 33.991667,
+      "scene": "The player looks towards spectators to his right"
+    },
+    {
+      "first": 353,
+      "end": 399,
+      "camera": "presentation",
+      "source_in": 35.42,
+      "source_out": 37.336667,
+      "scene": "Di María turns and continues addressing fans"
+    },
+    {
+      "first": 399,
+      "end": 443,
+      "camera": "presentation",
+      "source_in": 38.5,
+      "source_out": 40.333333,
+      "scene": "He nods as he talks about the return"
+    },
+    {
+      "first": 443,
+      "end": 492,
+      "camera": "presentation",
+      "source_in": 41.6,
+      "source_out": 43.641667,
+      "scene": "The actual speech continues behind the illustrated motif"
+    },
+    {
+      "first": 492,
+      "end": 540,
+      "camera": "presentation",
+      "source_in": 45.1,
+      "source_out": 47.1,
+      "scene": "Tighter natural camera framing of Di María speaking"
+    },
+    {
+      "first": 540,
+      "end": 585,
+      "camera": "presentation",
+      "source_in": 48.2,
+      "source_out": 50.075,
+      "scene": "Di María, still at the original red backdrop, smiles and speaks"
+    },
+    {
+      "first": 585,
+      "end": 633,
+      "camera": "presentation",
+      "source_in": 50.3,
+      "source_out": 52.3,
+      "scene": "He faces the public and raises his free hand"
+    },
+    {
+      "first": 633,
+      "end": 679,
+      "camera": "presentation",
+      "source_in": 52.7,
+      "source_out": 54.616667,
+      "scene": "The camera registers his genuine expression"
+    },
+    {
+      "first": 679,
+      "end": 728,
+      "camera": "presentation",
+      "source_in": 54.95,
+      "source_out": 56.991667,
+      "scene": "Di María gestures in his original return announcement"
+    },
+    {
+      "first": 728,
+      "end": 780,
+      "camera": "presentation",
+      "source_in": 28.1,
+      "source_out": 30.266667,
+      "scene": "Final genuine close framing of the player in his red scarf"
+    }
+  ],
+  "archive": "6 July 2023 Benfica public presentation, recorded by Agência Lusa",
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "presentation context",
+      "first": 14,
+      "end": 29
+    },
+    {
+      "layer": "comic accent",
+      "first": 443,
+      "end": 474
+    }
+  ]
+}

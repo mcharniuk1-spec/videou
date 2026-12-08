@@ -1,0 +1,183 @@
+{
+  "id": "106",
+  "event_key": "ucl-2026-11-24-real-madrid-psv",
+  "fps": 24,
+  "frames": 1250,
+  "duration": 52.083333333333336,
+  "exact_event_footage_frames": 0,
+  "moving_archive_frames": 0,
+  "archive_photo_frames": 1118,
+  "original_animation_frames": 132,
+  "shots": [
+    {
+      "beat": 1,
+      "editorial_role": "hook",
+      "shot": "poster",
+      "mode": "real_archive_photo",
+      "first_frame": 0,
+      "end_frame_exclusive": 13,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-00.mp4"
+    },
+    {
+      "beat": 1,
+      "editorial_role": "hook",
+      "shot": "both",
+      "mode": "real_archive_photo",
+      "first_frame": 13,
+      "end_frame_exclusive": 94,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-01.mp4"
+    },
+    {
+      "beat": 1,
+      "editorial_role": "hook",
+      "shot": "mbappe",
+      "mode": "real_archive_photo",
+      "first_frame": 94,
+      "end_frame_exclusive": 175,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-02.mp4"
+    },
+    {
+      "beat": 2,
+      "editorial_role": "stakes",
+      "shot": "mbappe",
+      "mode": "real_archive_photo",
+      "first_frame": 175,
+      "end_frame_exclusive": 261,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-03.mp4"
+    },
+    {
+      "beat": 2,
+      "editorial_role": "stakes",
+      "shot": "bellingham",
+      "mode": "real_archive_photo",
+      "first_frame": 261,
+      "end_frame_exclusive": 347,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-04.mp4"
+    },
+    {
+      "beat": 3,
+      "editorial_role": "turn",
+      "shot": "bellingham",
+      "mode": "real_archive_photo",
+      "first_frame": 347,
+      "end_frame_exclusive": 420,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-05.mp4"
+    },
+    {
+      "beat": 3,
+      "editorial_role": "turn",
+      "shot": "diagram",
+      "mode": "original_animation",
+      "first_frame": 420,
+      "end_frame_exclusive": 458,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-06.mp4"
+    },
+    {
+      "beat": 4,
+      "editorial_role": "go-ahead",
+      "shot": "bellingham",
+      "mode": "real_archive_photo",
+      "first_frame": 458,
+      "end_frame_exclusive": 518,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-07.mp4"
+    },
+    {
+      "beat": 4,
+      "editorial_role": "go-ahead",
+      "shot": "cel",
+      "mode": "original_animation",
+      "first_frame": 518,
+      "end_frame_exclusive": 558,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-08.mp4"
+    },
+    {
+      "beat": 5,
+      "editorial_role": "first payoff",
+      "shot": "mbappe",
+      "mode": "real_archive_photo",
+      "first_frame": 558,
+      "end_frame_exclusive": 674,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-09.mp4"
+    },
+    {
+      "beat": 5,
+      "editorial_role": "first payoff",
+      "shot": "keys",
+      "mode": "original_animation",
+      "first_frame": 674,
+      "end_frame_exclusive": 728,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-10.mp4"
+    },
+    {
+      "beat": 6,
+      "editorial_role": "second payoff",
+      "shot": "both",
+      "mode": "real_archive_photo",
+      "first_frame": 728,
+      "end_frame_exclusive": 804,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-11.mp4"
+    },
+    {
+      "beat": 6,
+      "editorial_role": "second payoff",
+      "shot": "mbappe",
+      "mode": "real_archive_photo",
+      "first_frame": 804,
+      "end_frame_exclusive": 881,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-12.mp4"
+    },
+    {
+      "beat": 7,
+      "editorial_role": "closing evidence",
+      "shot": "bellingham",
+      "mode": "real_archive_photo",
+      "first_frame": 881,
+      "end_frame_exclusive": 978,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-13.mp4"
+    },
+    {
+      "beat": 7,
+      "editorial_role": "closing evidence",
+      "shot": "both",
+      "mode": "real_archive_photo",
+      "first_frame": 978,
+      "end_frame_exclusive": 1075,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-14.mp4"
+    },
+    {
+      "beat": 8,
+      "editorial_role": "audience question",
+      "shot": "both",
+      "mode": "real_archive_photo",
+      "first_frame": 1075,
+      "end_frame_exclusive": 1163,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-15.mp4"
+    },
+    {
+      "beat": 8,
+      "editorial_role": "audience question",
+      "shot": "mbappe",
+      "mode": "real_archive_photo",
+      "first_frame": 1163,
+      "end_frame_exclusive": 1250,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-16.mp4"
+    }
+  ]
+}

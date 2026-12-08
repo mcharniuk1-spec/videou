@@ -1,0 +1,175 @@
+{
+  "fps": 24,
+  "frames": 753,
+  "camera_area": [
+    0,
+    430,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 9,
+      "camera": null,
+      "sequence": "Photo hook"
+    },
+    {
+      "first": 9,
+      "end": 50,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 28.27,
+      "source_out": 29.978333,
+      "sequence": "Sergio Ramos with the microphone on the balcony"
+    },
+    {
+      "first": 50,
+      "end": 91,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 35.95,
+      "source_out": 37.658333,
+      "sequence": "Puerta del Sol cheering crowd"
+    },
+    {
+      "first": 91,
+      "end": 130,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 15.18,
+      "source_out": 16.805,
+      "sequence": "Community presidency balcony and club banner"
+    },
+    {
+      "first": 130,
+      "end": 171,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 44.57,
+      "source_out": 46.278333,
+      "sequence": "Players arrive in the civic reception hall"
+    },
+    {
+      "first": 171,
+      "end": 212,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 4.7,
+      "source_out": 6.408333,
+      "sequence": "The outside welcome by the Madrid regional government"
+    },
+    {
+      "first": 212,
+      "end": 253,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 31.79,
+      "source_out": 33.498333,
+      "sequence": "Balcony crowd and Spain flag"
+    },
+    {
+      "first": 253,
+      "end": 291,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 25.11,
+      "source_out": 26.693333,
+      "sequence": "Supporters with scarves at Puerta del Sol"
+    },
+    {
+      "first": 291,
+      "end": 333,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 46.39,
+      "source_out": 48.14,
+      "sequence": "Luka Modri\u0107 and teammates sit together"
+    },
+    {
+      "first": 333,
+      "end": 373,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 17.96,
+      "source_out": 19.626667,
+      "sequence": "First-person view from the balcony over the supporters"
+    },
+    {
+      "first": 373,
+      "end": 410,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 30.15,
+      "source_out": 31.691667,
+      "sequence": "Ramos\u2019s return appearance, face and reaction"
+    },
+    {
+      "first": 410,
+      "end": 446,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 26.72,
+      "source_out": 28.22,
+      "sequence": "Supporters celebrating in the street"
+    },
+    {
+      "first": 446,
+      "end": 492,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 57.96,
+      "source_out": 59.876667,
+      "sequence": "Original trophy on the reception table"
+    },
+    {
+      "first": 492,
+      "end": 533,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 51.27,
+      "source_out": 52.978333,
+      "sequence": "Wide civic audience before the trophy speech"
+    },
+    {
+      "first": 533,
+      "end": 574,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 59.93,
+      "source_out": 61.638333,
+      "sequence": "Authentic European Cup trophy, panning past cameras"
+    },
+    {
+      "first": 574,
+      "end": 615,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 7.01,
+      "source_out": 8.718333,
+      "sequence": "Attendees greet the club at the entrance"
+    },
+    {
+      "first": 615,
+      "end": 655,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 33.62,
+      "source_out": 35.286667,
+      "sequence": "The players on the balcony together"
+    },
+    {
+      "first": 655,
+      "end": 698,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 49.22,
+      "source_out": 51.011667,
+      "sequence": "Young Madrid fans in the reception"
+    },
+    {
+      "first": 698,
+      "end": 726,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 63.87,
+      "source_out": 65.036667,
+      "sequence": "Team in the reception hall with the tenth cup"
+    },
+    {
+      "first": 726,
+      "end": 753,
+      "camera": "madrid-presidency-decima.mp4",
+      "source_in": 19.72,
+      "source_out": 20.845,
+      "sequence": "Over the shoulder toward the fans from the balcony"
+    }
+  ],
+  "generated_overlay": {
+    "first": 372,
+    "end": 395,
+    "asset": "media/ramos-header-art.png"
+  }
+}

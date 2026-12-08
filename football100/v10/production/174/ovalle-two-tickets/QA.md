@@ -1,0 +1,11 @@
+# 174 · Release QA
+
+**Status: rendered and verified locally, ready for Studio integration.**
+
+Master `export/174-ovalle-two-tickets.mp4`. SHA-256 `3509ae3d8c73cb0675a4b052936b243e36033490fb33c302825a7cd061e98191`. Both real-photo cover sizes, `174-ovalle-two-tickets.srt`, `motion-coverage.json` and the checksum manifest are beside the master. Use the embedded cover at 0.35 seconds. `metadata.txt` holds the uppercase release headline, user description, source attribution, tags and AboutFootball.uk.
+
+- 31.708 seconds, 761 total frames, 24/1 fps CFR. FFprobe verifies 1080 × 1920 H.264 and 44.1 kHz AAC stereo. Full FFmpeg error-sensitive audio and video decode and all four checksum checks passed.
+- 751/761 frames (98.69%) are original moving footage. Ten frames (1.31%) are the still cover. The animated tickets sit above continuing source footage on 21 frames (2.76%). `export/motion-coverage.json` ties the moving and generated frame ranges to the master hash.
+- Seventeen separate moving inserts. Inspected picture selections at each range’s first, middle and last frame in `qa/final-source-boundaries.jpg`. The only cameras used are the federation’s genuine close Ovalle corridor interview, their pre-travel federation training sessions and their original private qualifier reaction. Real Ovalle is the first moving shot, and the neutral team drill accompanies the mention of Ordóñez. Landscape sections retain full-width pictures above the subtitles. Portrait sections retain their original framing and embedded captions/marks. Checked the completed edit in `qa/final-story-contact.jpg` and the ticket accent fit in `qa/two-ticket-overlay.jpg`.
+- No on-pitch match footage, event/official press capture, broadcast angle or licensed source audio. The live match story is narrated. Intercut training is identified by its setting and native “Inside Training” mark. The picture clearly separates the 2024 archive Ordóñez photo from the genuine Ovalle interview and qualification reaction on the poster.
+- 29 uppercase English (UK) timed subtitle cues. Exact score, opponent, goals, assist, first goal distance and both berths were read back from the federation and Concacaf. All original voice, percussion, ball impact and two-ticket sound accents. Integrated −14.60 LUFS and −2.80 dBTP.

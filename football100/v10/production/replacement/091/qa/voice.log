@@ -1,0 +1,11 @@
+W1201 16:43:05.810000 80433 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Narration: 45.411s
+[2026-12-01 16:43:12.221] [ctranslate2] [thread 13697261] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+109 timed words 38 captions 89% exact ASR token alignment
+Neymar's Brazil faced 10 men for half an hour. They still couldn't score. This was the opening game of their home Olympics. Brasília expected a show. Neymar cut inside in the first half, but one man kept getting in the way. Ituamelling Kune. Then South Africa lost Moutobi Mavala to a second yellow on 59 minutes. Now there was a man advantage. On 69 minutes, Gabriel Géazus had the opening. He hit the post. most. Even with Neymar on set pieces, it finished nil -nil. Sixteen days later, Neymar hit the winning penalty against Germany for Brazil's first men's Olympic football gold. What changed most? More at aboutfootball .uk

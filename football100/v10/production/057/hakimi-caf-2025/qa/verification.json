@@ -1,0 +1,520 @@
+{
+  "master": "057-hakimi-caf-2025.mp4",
+  "sha256": "21974009bba175f6799fce2463a93bc6e82d492d5738d164381e67ddb7266f4f",
+  "event_key": "2025-11-19-hakimi-african-player-of-year-rabat-knee-walker",
+  "event_key_sha256": "4a33b4a6e6ab8692875d5e87f57e9f3bcf8c9855b3db61829343bd414825e353",
+  "decoded_frames": 751,
+  "duration_seconds": 31.291666666666668,
+  "edit_cuts": 19,
+  "subtitles": {
+    "cues": 32,
+    "shortest_ms": 300,
+    "last_cue_seconds": 29.321
+  },
+  "catalogue": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "camera": {
+    "verified_authentic_frames": 751,
+    "frames_with_still_or_illustration": {
+      "art_overlay": 26
+    },
+    "union_frames_with_static_or_original_illustration": 26,
+    "camera_only_frame_count": 725,
+    "portrait_crop_count": 14,
+    "verified_portrait_and_full_companion_frames": 532,
+    "verified_wide_frames": 219,
+    "decoded_source_change_matches": 728,
+    "reference_source_change_steps": 728,
+    "source_cadence_repeats_or_low_motion_steps": 3
+  },
+  "per_cut": [
+    {
+      "frames": [
+        0,
+        34
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        13.37,
+        14.7866667
+      ],
+      "per_frame_max_mean_error": 2.8265,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 34,
+      "portrait_max_mean_error": 2.351
+    },
+    {
+      "frames": [
+        34,
+        71
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        1.06,
+        2.6016667
+      ],
+      "per_frame_max_mean_error": 2.95,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.4917
+    },
+    {
+      "frames": [
+        71,
+        105
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        3.35,
+        4.7666667
+      ],
+      "per_frame_max_mean_error": 3.1959,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 34,
+      "portrait_max_mean_error": 2.4441
+    },
+    {
+      "frames": [
+        105,
+        142
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        8.25,
+        9.7916667
+      ],
+      "per_frame_max_mean_error": 3.378,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.424
+    },
+    {
+      "frames": [
+        142,
+        176
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        11.3,
+        12.7166667
+      ],
+      "per_frame_max_mean_error": 2.7001,
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        176,
+        207
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        34.68,
+        35.9716667
+      ],
+      "per_frame_max_mean_error": 2.8299,
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "source_change_steps": 30,
+      "recovered_changes": 30,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        207,
+        241
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        36.42,
+        37.8366667
+      ],
+      "per_frame_max_mean_error": 2.8699,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 34,
+      "portrait_max_mean_error": 2.4671
+    },
+    {
+      "frames": [
+        241,
+        278
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        39.6,
+        41.1416667
+      ],
+      "per_frame_max_mean_error": 3.1924,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.5639
+    },
+    {
+      "frames": [
+        278,
+        312
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        20.2,
+        21.6166667
+      ],
+      "per_frame_max_mean_error": 2.8103,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 34,
+      "portrait_max_mean_error": 2.4289
+    },
+    {
+      "frames": [
+        312,
+        350
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        24.5,
+        26.0833333
+      ],
+      "per_frame_max_mean_error": 3.2331,
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        350,
+        389
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        27.15,
+        28.775
+      ],
+      "per_frame_max_mean_error": 3.1839,
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "source_change_steps": 38,
+      "recovered_changes": 38,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        389,
+        429
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        29.92,
+        31.5866667
+      ],
+      "per_frame_max_mean_error": 2.7999,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 39,
+      "recovered_changes": 39,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 40,
+      "portrait_max_mean_error": 2.514
+    },
+    {
+      "frames": [
+        429,
+        469
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        32.0,
+        33.6666667
+      ],
+      "per_frame_max_mean_error": 2.7115,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 39,
+      "recovered_changes": 39,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 40,
+      "portrait_max_mean_error": 2.4139
+    },
+    {
+      "frames": [
+        469,
+        506
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        48.33,
+        49.8716667
+      ],
+      "per_frame_max_mean_error": 2.9139,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.442
+    },
+    {
+      "frames": [
+        506,
+        543
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        52.33,
+        53.8716667
+      ],
+      "per_frame_max_mean_error": 3.1551,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.5086
+    },
+    {
+      "frames": [
+        543,
+        577
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        57.2,
+        58.6166667
+      ],
+      "per_frame_max_mean_error": 2.9522,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 34,
+      "portrait_max_mean_error": 2.3711
+    },
+    {
+      "frames": [
+        577,
+        615
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        63.3,
+        64.8833333
+      ],
+      "per_frame_max_mean_error": 3.0043,
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        615,
+        654
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        67.23,
+        68.855
+      ],
+      "per_frame_max_mean_error": 3.5864,
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 2
+    },
+    {
+      "frames": [
+        654,
+        696
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        15.17,
+        16.92
+      ],
+      "per_frame_max_mean_error": 2.8508,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 40,
+      "recovered_changes": 40,
+      "repeated_or_low_motion_steps": 1,
+      "portrait_frames": 42,
+      "portrait_max_mean_error": 2.3741
+    },
+    {
+      "frames": [
+        696,
+        751
+      ],
+      "source": "arrival",
+      "source_fps": 30,
+      "source_seconds": [
+        17.59,
+        19.8816667
+      ],
+      "per_frame_max_mean_error": 2.6575,
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ],
+      "source_change_steps": 54,
+      "recovered_changes": 54,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 55,
+      "portrait_max_mean_error": 2.2829
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "fps": 24,
+  "frames": 768,
+  "shots": [
+    {
+      "first": 0,
+      "end": 53,
+      "camera": "reception",
+      "source_in": 1162.44,
+      "source_out": 1164.648333,
+      "scene": "Captain Marquinhos steadies the trophy; Doué and Hakimi alongside"
+    },
+    {
+      "first": 53,
+      "end": 102,
+      "camera": "reception",
+      "source_in": 1170.28,
+      "source_out": 1172.321667,
+      "scene": "Marquinhos lifting the cup for the group picture"
+    },
+    {
+      "first": 102,
+      "end": 151,
+      "camera": "reception",
+      "source_in": 1154.02,
+      "source_out": 1156.061667,
+      "scene": "Doué smiling lower right as the team crouches together"
+    },
+    {
+      "first": 151,
+      "end": 195,
+      "camera": "reception",
+      "source_in": 1158.15,
+      "source_out": 1159.983333,
+      "scene": "Doué and Hakimi close together in the team group"
+    },
+    {
+      "first": 195,
+      "end": 248,
+      "camera": "reception",
+      "source_in": 1166.52,
+      "source_out": 1168.728333,
+      "scene": "Doué and Hakimi in the champions group; Marquinhos with the cup"
+    },
+    {
+      "first": 248,
+      "end": 303,
+      "camera": "reception",
+      "source_in": 1173.22,
+      "source_out": 1175.511667,
+      "scene": "Hakimi and the team clap around Marquinhos"
+    },
+    {
+      "first": 303,
+      "end": 348,
+      "camera": "reception",
+      "source_in": 1128.42,
+      "source_out": 1130.295,
+      "scene": "The presidential address finishes and players applaud"
+    },
+    {
+      "first": 348,
+      "end": 389,
+      "camera": "reception",
+      "source_in": 1188.42,
+      "source_out": 1190.128333,
+      "scene": "The PSG squad and guests assemble in front of the trophy"
+    },
+    {
+      "first": 389,
+      "end": 426,
+      "camera": "reception",
+      "source_in": 1150.09,
+      "source_out": 1151.631667,
+      "scene": "The newly crowned champions and their medals gather beside the trophy"
+    },
+    {
+      "first": 426,
+      "end": 477,
+      "camera": "reception",
+      "source_in": 1178.15,
+      "source_out": 1180.275,
+      "scene": "At this later point in the reception, PSG are joined by guests"
+    },
+    {
+      "first": 477,
+      "end": 530,
+      "camera": "reception",
+      "source_in": 1195.92,
+      "source_out": 1198.128333,
+      "scene": "The audience photographs the assembled champions"
+    },
+    {
+      "first": 530,
+      "end": 583,
+      "camera": "reception",
+      "source_in": 1183.25,
+      "source_out": 1185.458333,
+      "scene": "Champions League medals and the captain with the trophy in the foreground"
+    },
+    {
+      "first": 583,
+      "end": 632,
+      "camera": "reception",
+      "source_in": 1146.23,
+      "source_out": 1148.271667,
+      "scene": "Players move to huddle for a photo"
+    },
+    {
+      "first": 632,
+      "end": 682,
+      "camera": "reception",
+      "source_in": 1216.52,
+      "source_out": 1218.603333,
+      "scene": "Real cup in motion; Marquinhos moves with it through his teammates"
+    },
+    {
+      "first": 682,
+      "end": 725,
+      "camera": "reception",
+      "source_in": 1175.65,
+      "source_out": 1177.441667,
+      "scene": "Marquinhos holds the genuine European Cup front and centre"
+    },
+    {
+      "first": 725,
+      "end": 768,
+      "camera": "reception",
+      "source_in": 1134.1,
+      "source_out": 1135.891667,
+      "scene": "Marquinhos takes hold of the trophy in front of his teammates"
+    }
+  ],
+  "archive": "Original 1 June 2025 Élysée reception, not match footage",
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "reception context",
+      "first": 14,
+      "end": 30
+    },
+    {
+      "layer": "comic accent",
+      "first": 399,
+      "end": 432
+    }
+  ]
+}

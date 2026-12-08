@@ -1,0 +1,32 @@
+{
+  "duration_seconds": 32.208333333333336,
+  "frames": 773,
+  "fps": 24,
+  "actual_moving_frames": 763,
+  "actual_moving_ratio": 0.9870633893919794,
+  "generated_frames": 22,
+  "generated_ratio": 0.028460543337645538,
+  "graphic_frames": 43,
+  "any_art_frame_ratio": 0.028460543337645538,
+  "all_cover_photo_art_frame_ratio": 0.09702457956015524,
+  "cover_seconds": 0.35,
+  "caption_cues": 34,
+  "loudness": {
+    "input_i": "-14.67",
+    "input_tp": "-3.13",
+    "input_lra": "1.60",
+    "input_thresh": "-24.96",
+    "output_i": "-14.51",
+    "output_tp": "-2.98",
+    "output_lra": "1.20",
+    "output_thresh": "-24.79",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  },
+  "sha256": {
+    "112-son-kazan.mp4": "0856ffce34dde4c343920e7e74b5b41e806ad4ca4cf22cd13841db5fb02c09ef",
+    "112-son-kazan.srt": "451a400d2129a809c6572091b2758e9ebe2f8a1d9f06592158416f290fe72ad6",
+    "poster-1080x1920.jpg": "200b97ab1fb4637ddfdb4ff1415e7822e257f51a9b04e572acc6c09fc6747f98",
+    "poster-2160x3840.jpg": "df341021c9104d0998c392d18c627cfbd9b440794f9c9227911b78b7f27fe040"
+  }
+}

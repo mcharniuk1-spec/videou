@@ -1,0 +1,73 @@
+{
+  "duration_s": 46.291667,
+  "frames": 1111,
+  "cuts": 17,
+  "frame_counts": {
+    "real_photo": 382,
+    "real_motion": 452,
+    "ai_illustration": 216,
+    "score_graphic": 61
+  },
+  "art_frames": {
+    "save": 72,
+    "sendingoff": 70,
+    "woodwork": 74
+  },
+  "motion_windows": [
+    {
+      "clip": "anthem",
+      "source_in": 1.3,
+      "source_out": 4.05,
+      "frames": 66,
+      "ssim": 0.984112
+    },
+    {
+      "clip": "free-kick",
+      "source_in": 0.8,
+      "source_out": 3.5917,
+      "frames": 67,
+      "ssim": 0.983888
+    },
+    {
+      "clip": "free-kick",
+      "source_in": 7.15,
+      "source_out": 10.5667,
+      "frames": 82,
+      "ssim": 0.984292
+    },
+    {
+      "clip": "free-kick",
+      "source_in": 12.2,
+      "source_out": 14.95,
+      "frames": 66,
+      "ssim": 0.976865
+    },
+    {
+      "clip": "anthem",
+      "source_in": 17.9,
+      "source_out": 20.275,
+      "frames": 57,
+      "ssim": 0.98285
+    },
+    {
+      "clip": "free-kick",
+      "source_in": 20.95,
+      "source_out": 24.45,
+      "frames": 84,
+      "ssim": 0.982103
+    },
+    {
+      "clip": "free-kick",
+      "source_in": 24.6,
+      "source_out": 25.85,
+      "frames": 30,
+      "ssim": 0.972129
+    }
+  ],
+  "captions": 38,
+  "all_caps_words": 109,
+  "exact_match_motion_s": 18.833333,
+  "real_picture_share": 75.07,
+  "master_sha256": "a1abc511e4458b19dbc82e4c57561be49a147c4e38af0fc7f55840c28d9f4cb6",
+  "release": "editorial_venue_rights_unverified"
+}

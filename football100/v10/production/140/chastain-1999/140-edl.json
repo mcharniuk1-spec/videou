@@ -1,0 +1,163 @@
+{
+  "fps": 24,
+  "frames": 768,
+  "full_archive_window": [
+    0,
+    300,
+    1080,
+    810
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 54,
+      "camera": "meeting",
+      "source_in": 223.28,
+      "source_out": 225.53,
+      "scene": "Brandi Chastain in lavender waits, then shakes hands"
+    },
+    {
+      "first": 54,
+      "end": 105,
+      "camera": "meeting",
+      "source_in": 235.22,
+      "source_out": 237.345,
+      "scene": "Chastain seen clearly again across the State Dining Room"
+    },
+    {
+      "first": 105,
+      "end": 154,
+      "camera": "locker",
+      "source_in": 153.33,
+      "source_out": 155.371667,
+      "scene": "U.S. locker room after the Rose Bowl final"
+    },
+    {
+      "first": 154,
+      "end": 205,
+      "camera": "locker",
+      "source_in": 182.18,
+      "source_out": 184.305,
+      "scene": "U.S. team members in yellow with champions’ medals"
+    },
+    {
+      "first": 205,
+      "end": 253,
+      "camera": "locker",
+      "source_in": 16.12,
+      "source_out": 18.12,
+      "scene": "China players in their Rose Bowl locker room after the final"
+    },
+    {
+      "first": 253,
+      "end": 305,
+      "camera": "locker",
+      "source_in": 121.0,
+      "source_out": 123.166667,
+      "scene": "China players in red emerge from a group after the match"
+    },
+    {
+      "first": 305,
+      "end": 348,
+      "camera": "locker",
+      "source_in": 198.95,
+      "source_out": 200.741667,
+      "scene": "Back to the champions in the U.S. dressing room"
+    },
+    {
+      "first": 348,
+      "end": 396,
+      "camera": "locker",
+      "source_in": 204.4,
+      "source_out": 206.4,
+      "scene": "Yellow-shirted U.S. players after the match, shot among the media"
+    },
+    {
+      "first": 396,
+      "end": 433,
+      "camera": "locker",
+      "source_in": 218.17,
+      "source_out": 219.711667,
+      "scene": "U.S. players and spectators in the locker room"
+    },
+    {
+      "first": 433,
+      "end": 485,
+      "camera": "meeting",
+      "source_in": 409.72,
+      "source_out": 411.886667,
+      "scene": "Clear moving medium shot of Briana Scurry in white"
+    },
+    {
+      "first": 485,
+      "end": 541,
+      "camera": "meeting",
+      "source_in": 240.82,
+      "source_out": 243.153333,
+      "scene": "Scurry’s greeting in the State Dining Room"
+    },
+    {
+      "first": 541,
+      "end": 592,
+      "camera": "locker",
+      "source_in": 266.68,
+      "source_out": 268.805,
+      "scene": "The actual match-day locker room begins to cheer under the illustration"
+    },
+    {
+      "first": 592,
+      "end": 625,
+      "camera": "locker",
+      "source_in": 269.21,
+      "source_out": 270.585,
+      "scene": "Hands shoot into the air in the U.S. locker room"
+    },
+    {
+      "first": 625,
+      "end": 674,
+      "camera": "meeting",
+      "source_in": 412.75,
+      "source_out": 414.791667,
+      "scene": "Scurry with a team-mate during the 19 July visit"
+    },
+    {
+      "first": 674,
+      "end": 726,
+      "camera": "lawn",
+      "source_in": 1806.52,
+      "source_out": 1808.686667,
+      "scene": "Carla Overbeck and the champions approach for the jersey presentation"
+    },
+    {
+      "first": 726,
+      "end": 768,
+      "camera": "lawn",
+      "source_in": 1815.32,
+      "source_out": 1817.07,
+      "scene": "The champions and their presentation on the South Lawn"
+    }
+  ],
+  "archive": "10 July Rose Bowl locker rooms and 19 July White House reception",
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "white house context",
+      "first": 14,
+      "end": 21
+    },
+    {
+      "layer": "locker context",
+      "first": 105,
+      "end": 122
+    },
+    {
+      "layer": "comic accent",
+      "first": 541,
+      "end": 569
+    }
+  ]
+}

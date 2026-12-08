@@ -1,0 +1,93 @@
+{
+ "no": 66,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/066_fulham_1_1_newcastle_murphy_s_80th_m.mp4",
+ "total": 41.13333333333333,
+ "outro_start": 35.54,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/066/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.766666666666667,
+   "end": 6.766666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/066/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.166666666666666,
+   "end": 12.166666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/066/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "PROVOC",
+   "start": 16.266666666666666,
+   "end": 17.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/066/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 19.0,
+   "end": 20.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/066/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 22.533333333333335,
+   "end": 24.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/066/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 30.866666666666667,
+   "end": 32.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/066/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Six points clear, then",
+   "a": 28.4,
+   "b": 30.6
+  }
+ ],
+ "caption_sprites": 108,
+ "whoosh": [
+  0.0,
+  4.616666666666666,
+  10.016666666666666,
+  16.116666666666667,
+  18.85,
+  22.383333333333336,
+  30.71666666666667,
+  35.44
+ ],
+ "shots": 13
+}

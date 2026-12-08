@@ -1,0 +1,559 @@
+{
+ "no": 59,
+ "title": "Fleetwood: no practice, no problem",
+ "logline": "A fourth-tier side hold the champions, win on penalties, and the decisive kick comes from a man who had not practised penalties.",
+ "recurring_prop": "Stan's clipboard penalty practice list with one unticked box",
+ "cast": [
+  {
+   "id": "haughey",
+   "name": "Conor Haughey",
+   "real_person": true,
+   "role": "Fleetwood's 19-year-old penalty taker",
+   "look": "Yellow-sitcom skin with light shading; short brown hair with a textured fringe; smooth oval face; lean young adult build",
+   "outfit": "plain red shirt with white sleeves, white shorts",
+   "signature_prop": "a pair of bright boots he keeps looking down at"
+  },
+  {
+   "id": "lynch",
+   "name": "Jay Lynch",
+   "real_person": true,
+   "role": "Fleetwood goalkeeper",
+   "look": "Yellow-sitcom skin with light shading; short dark-blond hair; square jaw, light stubble; tall broad build",
+   "outfit": "plain green keeper kit",
+   "signature_prop": "big white gloves he claps together"
+  },
+  {
+   "id": "arteta",
+   "name": "Mikel Arteta",
+   "real_person": true,
+   "role": "Arsenal manager",
+   "look": "Yellow-sitcom skin with warm olive shading; short neat dark hair with a side parting; slim face, dark brows, clean shaven or faint stubble; trim build",
+   "outfit": "long black coat over a black jumper, no badge",
+   "signature_prop": "a pointing index finger aimed at the sky"
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno Guimaraes",
+   "real_person": true,
+   "role": "Arsenal penalty taker",
+   "look": "Yellow-sitcom skin with tan shading; dark hair short at the sides and fuller on top; trimmed dark beard; medium athletic build",
+   "outfit": "plain dark navy shirt and shorts (art choice to separate the teams)",
+   "signature_prop": "the ball he places very carefully"
+  },
+  {
+   "id": "stan",
+   "name": "Stan the kit man",
+   "real_person": false,
+   "role": "Original Fleetwood kit man with the practice list",
+   "look": "Short, round, huge white eyebrows, bobble hat, red nose from the cold",
+   "outfit": "padded red coat, fingerless gloves",
+   "signature_prop": "a clipboard penalty practice list with a pencil on a string"
+  }
+ ],
+ "locations": [
+  {
+   "id": "floodlit_ground",
+   "desc": "Fleetwood's home ground at night, drawn as a small, tight floodlit English ground: low stands close to the pitch, plain red and white scarves, breath clouds, a low front rail with an upturned wooden crate. No signage or crests."
+  },
+  {
+   "id": "tunnel",
+   "desc": "Narrow brick players' tunnel with a kit-room table, a long row of numbered coat pegs on the wall and a view of the floodlights."
+  },
+  {
+   "id": "dugout",
+   "desc": "Touchline dugouts under the floodlights, fourth official's area."
+  },
+  {
+   "id": "penalty_box",
+   "desc": "The penalty area and goal at the end where the shootout is taken, huddles of both teams on halfway."
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "A League Two club knocked out the Premier League champions, with a winner who hadn't practised penalties.",
+   "card": "No penalty practice",
+   "link_from_previous": "Opening image.",
+   "scene": {
+    "location": "penalty_box",
+    "summary": "A young player stands over the decisive penalty while a kit man finds his name unticked on the practice list.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "haughey"
+      ],
+      "action_start": "A ball sits on the spot; two bright boots step in beside it",
+      "action_mid": "Haughey crouches and turns the ball as if unsure which way up it goes",
+      "action_end": "He stands and puffs out his cheeks",
+      "expression": "Wide eyes, nervous half smile",
+      "camera": "Rise from boots to face",
+      "on_screen_text": "No penalty practice"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "stan"
+      ],
+      "action_start": "Stan's gloved finger runs down a clipboard list full of ticks",
+      "action_mid": "It stops at one row with an empty box",
+      "action_end": "The pencil on its string drops and swings",
+      "expression": "Only eyebrows and finger",
+      "camera": "Tight push-in on the empty box",
+      "on_screen_text": "penalties"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "haughey",
+       "stan"
+      ],
+      "action_start": "Haughey at the spot, a whole small ground holding its breath, Stan on the touchline",
+      "action_mid": "He starts his run-up",
+      "action_end": "The frame freezes mid-stride and rewinds backwards",
+      "expression": "Stan hiding behind the clipboard",
+      "camera": "Wide, then fast rewind zoom-out",
+      "on_screen_text": "League Two"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "Fleetwood sat eighteenth in the fourth tier; Arsenal were champions and last season's beaten League Cup finalists.",
+   "card": "18th versus champions",
+   "link_from_previous": "The rewind lands before kick-off in the tunnel, where Stan carries the same clipboard.",
+   "scene": {
+    "location": "tunnel",
+    "summary": "Two very different teams line up side by side before the cup tie.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "stan",
+       "haughey"
+      ],
+      "action_start": "Stan hands out red shirts from the kit table",
+      "action_mid": "He offers Haughey the clipboard and mimes a kick",
+      "action_end": "Haughey shrugs, pulls on his shirt and walks past",
+      "expression": "Stan's eyebrows up; Haughey relaxed",
+      "camera": "Handheld follow",
+      "on_screen_text": "Fleetwood"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "stan"
+      ],
+      "action_start": "A long row of numbered kit pegs runs down the tunnel wall",
+      "action_mid": "Stan shuffles along it, counting pegs with his pencil",
+      "action_end": "He stops far down at peg eighteen and proudly hangs his bobble hat on it",
+      "expression": "Stan proud anyway",
+      "camera": "Long lateral track along the pegs",
+      "on_screen_text": "18th, League Two"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "arteta",
+       "bruno",
+       "haughey",
+       "lynch"
+      ],
+      "action_start": "Two lines of players wait in the tunnel, navy on one side, red on the other",
+      "action_mid": "Arteta strides past the navy line past a gleaming plain trophy",
+      "action_end": "Both lines walk out toward the lights",
+      "expression": "Arteta brisk; Haughey peeking across; Lynch clapping gloves",
+      "camera": "Low track behind the boots",
+      "on_screen_text": "champions"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "boot_steps_tunnel",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "In the League Cup fourth round, the champions could not get past them: one-one.",
+   "card": "One-one",
+   "link_from_previous": "The two lines walk out of the tunnel straight onto the pitch and kick off.",
+   "scene": {
+    "location": "floodlit_ground",
+    "summary": "Fleetwood trade blows with the champions until the scoreboard reads level.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "haughey",
+       "lynch"
+      ],
+      "action_start": "Navy shirts swarm forward toward Lynch's goal",
+      "action_mid": "Red shirts throw themselves into a line; Lynch tips a shot over",
+      "action_end": "The line springs up and clears it long",
+      "expression": "Lynch roaring; defenders gritted",
+      "camera": "Sweeping lateral track",
+      "on_screen_text": "League Cup"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "arteta"
+      ],
+      "action_start": "Arteta waves his side forward",
+      "action_mid": "He sees the ball cleared again",
+      "action_end": "He folds his arms tight",
+      "expression": "Impatient, then frowning",
+      "camera": "Slow push-in",
+      "on_screen_text": "fourth round"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "stan"
+      ],
+      "action_start": "Stan climbs onto a crate behind the front rail, clipboard in his teeth",
+      "action_mid": "He thrusts one gloved finger into the air, then one on the other hand",
+      "action_end": "He shakes both fingers at the crowd and nearly topples off the crate",
+      "expression": "Disbelief turning to joy",
+      "camera": "Push-in, then tilt as he wobbles",
+      "on_screen_text": "1-1"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_chant",
+      "shot": 1
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "Arsenal's Max Dowman saw red in the eighty-fifth minute, and manager Arteta says a drone stopped play.",
+   "card": "Arteta: drone, eight minutes",
+   "link_from_previous": "With the score level, the night turns strange on the same pitch.",
+   "scene": {
+    "location": "dugout",
+    "summary": "A red card for Arsenal and, as Arteta tells it, a drone that stops the match (the source does not say which came first).",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "arteta"
+      ],
+      "action_start": "A referee's arm rises on the pitch, pointing the card away from the dugout; no booked player is shown",
+      "action_mid": "The red card goes up into the floodlight while Arteta stands well back in his technical area, clearly not the one being booked",
+      "action_end": "Arteta, small behind it, throws his head back",
+      "expression": "Exasperated",
+      "camera": "Snap tilt to the card",
+      "on_screen_text": "85th minute"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [],
+      "action_start": "Floodlights and night sky",
+      "action_mid": "A small plain drone buzzes down into the beam",
+      "action_end": "It hovers over the centre circle as players below point",
+      "expression": "No faces",
+      "camera": "Look straight up, drone grows in frame",
+      "on_screen_text": "a drone"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "arteta",
+       "stan"
+      ],
+      "action_start": "The referee stands with arms out, players idle",
+      "action_mid": "Arteta jabs his finger at the sky while Stan fills the pause by offering Haughey the practice list again",
+      "action_end": "Haughey waves it off and ties a lace",
+      "expression": "Arteta animated; Stan hopeful; Haughey unbothered",
+      "camera": "Wide with a slow drift",
+      "on_screen_text": "Arteta: eight minutes"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 1
+     },
+     {
+      "name": "crowd_groan",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "Level, it went to penalties, where Jay Lynch saved from Bruno Guimaraes, and the upset looked real.",
+   "card": "Lynch saves",
+   "link_from_previous": "The drone gone and time up, both teams move to the penalty area for the shootout.",
+   "scene": {
+    "location": "penalty_box",
+    "summary": "The match swings: Lynch guesses right and keeps out Guimaraes.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "bruno",
+       "lynch"
+      ],
+      "action_start": "Bruno places the ball with great care and steps back",
+      "action_mid": "Lynch spreads his white gloves wide on the line",
+      "action_end": "They lock eyes",
+      "expression": "Bruno composed; Lynch grinning",
+      "camera": "Alternating push-in across the line of sight",
+      "on_screen_text": "Bruno Guimaraes"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "lynch"
+      ],
+      "action_start": "Lynch bounces on his toes",
+      "action_mid": "He launches full stretch to his side",
+      "action_end": "His gloves slam the ball away",
+      "expression": "Total effort, mouth open",
+      "camera": "Low behind the net, follow the dive",
+      "on_screen_text": "Lynch saves"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "lynch",
+       "bruno",
+       "arteta",
+       "stan"
+      ],
+      "action_start": "Lynch springs up pumping both fists",
+      "action_mid": "The red halfway huddle erupts; Bruno puts hands on head",
+      "action_end": "Arteta stands frozen; Stan flings his bobble hat in the air",
+      "expression": "Ecstasy against dismay",
+      "camera": "Fast pull-back to the whole pitch",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "ball_kick",
+      "shot": 2
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "Up stepped nineteen-year-old Conor Haughey, who hadn't practised them. He scored. Five-three.",
+   "card": "Shootout: 5-3",
+   "link_from_previous": "The save leaves the winning kick, and we catch up with the frozen run-up from the opening.",
+   "scene": {
+    "location": "penalty_box",
+    "summary": "The opening moment resumes and the unpractised kick goes in.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "haughey",
+       "stan"
+      ],
+      "action_start": "The frozen stride from beat 1 unfreezes",
+      "action_mid": "Haughey glances once at Stan, who shows the empty tick box",
+      "action_end": "Haughey smiles and keeps running",
+      "expression": "Calm; Stan peeking through fingers",
+      "camera": "Match framing of beat 1 shot 1",
+      "on_screen_text": "19 years old"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "haughey"
+      ],
+      "action_start": "His boot swings back beside the ball",
+      "action_mid": "He strikes it cleanly",
+      "action_end": "The ball rockets past the keeper into the net",
+      "expression": "Eyes fixed, then bursting",
+      "camera": "Behind-the-ball follow",
+      "on_screen_text": "He scored"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "haughey",
+       "lynch",
+       "stan"
+      ],
+      "action_start": "Haughey turns away with arms out",
+      "action_mid": "Lynch sprints the length of the box and scoops him up",
+      "action_end": "Stan holds up two hand-painted number cards, a 5 and a 3, as red shirts pile around",
+      "expression": "Wild joy, everyone upright and safe",
+      "camera": "Crane up over the celebration",
+      "on_screen_text": "5-3"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "ESPN says no Premier League champion had lost a League Cup tie to fourth-tier opposition before. Practice: overrated?",
+   "card": "First time ever",
+   "link_from_previous": "As the celebration carries into the tunnel, Stan still has the unticked list.",
+   "scene": {
+    "location": "tunnel",
+    "summary": "History made; the kit man gives up on his practice list.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "arteta"
+      ],
+      "action_start": "Arteta walks down the tunnel past the row of numbered pegs",
+      "action_mid": "He stops at peg eighteen and its bobble hat, then looks up at the sky for drones",
+      "action_end": "He walks on, hands deep in coat pockets",
+      "expression": "Numb disbelief",
+      "camera": "Dolly back ahead of him",
+      "on_screen_text": "champions"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "haughey",
+       "lynch",
+       "stan"
+      ],
+      "action_start": "Red players march in singing, Haughey carried between them",
+      "action_mid": "Stan blocks the way holding out the clipboard and pencil",
+      "action_end": "Lynch gently takes the pencil off its string",
+      "expression": "Stan earnest; Lynch amused",
+      "camera": "Locked wide",
+      "on_screen_text": "fourth-tier"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "stan",
+       "haughey"
+      ],
+      "action_start": "The empty box beside the unticked row",
+      "action_mid": "Haughey's finger hovers, then he folds the sheet into a paper hat",
+      "action_end": "He sets it on Stan's bobble hat and Stan finally laughs",
+      "expression": "Stan surrendering happily",
+      "camera": "Tight, then tilt up to the hat",
+      "on_screen_text": "First time ever"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_chant",
+      "shot": 2
+     },
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "League Two Fleetwood drew 1-1 with Arsenal and won the fourth-round shootout 5-3",
+   "source": "news ev0083"
+  },
+  {
+   "claim": "Fleetwood sat 18th in League Two; Arsenal reigning champions and last season's beaten League Cup finalists",
+   "source": "news ev0083 background"
+  },
+  {
+   "claim": "Conor Haughey, 19, scored the winner without having practised penalties; Jay Lynch saved Bruno Guimaraes' penalty",
+   "source": "news ev0083"
+  },
+  {
+   "claim": "Max Dowman sent off in the 85th minute",
+   "source": "news ev0083"
+  },
+  {
+   "claim": "Arteta said later a drone stopped the match for eight minutes",
+   "source": "news ev0083; attributed to him"
+  },
+  {
+   "claim": "ESPN: first time a Premier League champion lost a League Cup tie to a fourth-tier side",
+   "source": "news ev0083"
+  }
+ ],
+ "dropped_or_changed": [
+  "Goalscorers not named: the editor note says ESPN data conflict.",
+  "'Eight minutes' appears on the card and screen with Arteta's claim, not in narration. 'Never practised' softened to 'hadn't practised', matching ev0083. The drone's timing relative to the red card is not given by the source.",
+  "'Carabao Cup' is called the League Cup in narration for clarity.",
+  "Kit colours, shootout order apart from the save preceding the winner, and the likeness of Haughey and Lynch are art choices not verified.",
+  "Dowman is not caricatured; the red card is shown on an anonymous player.",
+  "The kit man and his practice list are invented comic staging.",
+  "'Refused to fold' and the leading 'So' removed to avoid implied order or causation.",
+  "ESPN article re-opened: match at Highbury (Fleetwood's ground); Haughey had not practised spot kicks; the first-time claim is the article's own wording; drone timing not mentioned there.",
+  "No player is drawn for the red card.",
+  "Series pass: hand-turned scoreboard and wall league table replaced by Stan's finger count and numbered kit pegs, so 059 does not repeat the staging of 074/061.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

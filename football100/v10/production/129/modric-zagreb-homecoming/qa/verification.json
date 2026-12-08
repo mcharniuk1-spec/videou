@@ -1,0 +1,153 @@
+{
+  "cuts": 25,
+  "source_frames": {
+    "pHqS_oem-EE": 651
+  },
+  "possible_change_steps": 626,
+  "change_steps": 625,
+  "maximum_picture_error": 2.7115,
+  "caps_cues": 25,
+  "loudness": "Integrated loudness:\n    I:         -14.7 LUFS\n    Threshold: -26.0 LUFS\n\n  Loudness range:\n    LRA:         3.1 LU\n    Threshold: -35.9 LUFS\n    LRA low:   -17.5 LUFS\n    LRA high:  -14.4 LUFS\n\n  True peak:\n    Peak:       -2.4 dBFS\n[out#0/null @ 0xc5ac40300] video:0KiB audio:4736KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:27.55 bitrate=N/A speed= 275x elapsed=0:00:00.10",
+  "digests": {
+    "129-modric-zagreb-homecoming.mp4": "71b1700210f987fbb755c44786758bf4621b2e396f06a5c34d06f3b61f6409e0",
+    "129-modric-zagreb-homecoming.srt": "3381d3e84ce63f00cd6d771a182178289784174bc469411b8327b178ef9e16a8",
+    "poster-1080x1920.jpg": "59d6125340a87438feb73b7258f0489021a48f6f37ead6d635d0fa4a291e7f54",
+    "poster-2160x3840.jpg": "2f3050116ead45dcfd39e692fa202fab458c27830a755eade4ed972b40bf9b86"
+  },
+  "master": "129-modric-zagreb-homecoming.mp4",
+  "sha256": "71b1700210f987fbb755c44786758bf4621b2e396f06a5c34d06f3b61f6409e0",
+  "fps": 24,
+  "frames": 661,
+  "real_motion_ranges": [
+    [
+      10,
+      36
+    ],
+    [
+      36,
+      62
+    ],
+    [
+      62,
+      88
+    ],
+    [
+      88,
+      96
+    ],
+    [
+      107,
+      114
+    ],
+    [
+      114,
+      139
+    ],
+    [
+      139,
+      164
+    ],
+    [
+      164,
+      190
+    ],
+    [
+      190,
+      207
+    ],
+    [
+      218,
+      241
+    ],
+    [
+      241,
+      267
+    ],
+    [
+      278,
+      293
+    ],
+    [
+      293,
+      320
+    ],
+    [
+      320,
+      347
+    ],
+    [
+      347,
+      373
+    ],
+    [
+      373,
+      399
+    ],
+    [
+      399,
+      402
+    ],
+    [
+      413,
+      425
+    ],
+    [
+      425,
+      451
+    ],
+    [
+      451,
+      477
+    ],
+    [
+      477,
+      482
+    ],
+    [
+      492,
+      503
+    ],
+    [
+      503,
+      529
+    ],
+    [
+      529,
+      555
+    ],
+    [
+      555,
+      581
+    ],
+    [
+      581,
+      606
+    ],
+    [
+      606,
+      632
+    ],
+    [
+      632,
+      661
+    ]
+  ],
+  "generated_ranges": [
+    [
+      96,
+      107
+    ],
+    [
+      402,
+      413
+    ],
+    [
+      482,
+      492
+    ]
+  ],
+  "real_motion_frames": 597,
+  "generated_frames": 32,
+  "real_motion_pct": 90.3177,
+  "generated_pct": 4.8411
+}

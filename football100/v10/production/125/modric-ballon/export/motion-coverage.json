@@ -1,0 +1,66 @@
+{
+  "master": "125-modric-ballon.mp4",
+  "sha256": "2843560d7d62fbd7deb9320df2b8bc6420a1482f2730f851aeb0ff71b7a762f9",
+  "fps": 24,
+  "frames": 720,
+  "real_motion_ranges": [
+    [
+      0,
+      55
+    ],
+    [
+      55,
+      119
+    ],
+    [
+      119,
+      174
+    ],
+    [
+      174,
+      235
+    ],
+    [
+      235,
+      296
+    ],
+    [
+      296,
+      358
+    ],
+    [
+      358,
+      424
+    ],
+    [
+      424,
+      495
+    ],
+    [
+      495,
+      556
+    ],
+    [
+      556,
+      607
+    ],
+    [
+      607,
+      667
+    ],
+    [
+      667,
+      720
+    ]
+  ],
+  "generated_ranges": [
+    [
+      12,
+      49
+    ]
+  ],
+  "real_motion_frames": 720,
+  "generated_frames": 37,
+  "real_motion_pct": 100.0,
+  "generated_pct": 5.1389
+}

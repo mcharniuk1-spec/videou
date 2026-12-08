@@ -1,0 +1,366 @@
+{
+  "id": "029",
+  "style": "neo-synthwave",
+  "title": "KANE PASSED SHILTON, THEN SCORED ENGLAND'S WINNER",
+  "event_key": "unl-2026-11-12-england-croatia-kane-126",
+  "poster": "export/poster-1080x1920.jpg",
+  "fps": 24,
+  "frames": 1162,
+  "seconds": 48.416666666666664,
+  "real_photo_frames": 1006,
+  "exact_match_footage_frames": 0,
+  "animation_frames": 144,
+  "source_mode": "Explicitly dated archive edit",
+  "beats": [
+    {
+      "id": 1,
+      "role": "hook",
+      "narration": "Kane passed Shilton. Then he won it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/kane-ghana.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-23 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-207.jpg",
+          "weight": 55,
+          "at_frame": [
+            12,
+            67
+          ],
+          "overlay": "KANE PASSES SHILTON",
+          "secondary_overlay": "125 → 126",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "role": "provocation",
+      "narration": "His record night nearly ended level at Wembley.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/wembley.jpg",
+          "source": "McPhail · CC0 1.0 · 2024-08-25 · https://commons.wikimedia.org/wiki/File:All_In_2024_at_Wembley_Stadium.jpg",
+          "weight": 84,
+          "at_frame": [
+            67,
+            151
+          ],
+          "overlay": "WEMBLEY STADIUM",
+          "secondary_overlay": "12 NOVEMBER 2026",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "role": "context",
+      "narration": "Starting against Croatia gave him cap one hundred and twenty six for England.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/kane-panama-a.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-27 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-184.jpg",
+          "weight": 67,
+          "at_frame": [
+            151,
+            218
+          ],
+          "overlay": "126 CAPS",
+          "secondary_overlay": "ENGLAND MEN’S SENIOR TEAM",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "photo",
+          "asset": "archive/kane-ghana.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-23 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-207.jpg",
+          "weight": 66,
+          "at_frame": [
+            218,
+            284
+          ],
+          "overlay": "126 CAPS",
+          "secondary_overlay": "ENGLAND MEN’S SENIOR TEAM",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "role": "previous record",
+      "narration": "Peter Shilton, the previous men’s record holder, had played one hundred and twenty five.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/shilton-derby.png",
+          "source": "Nicholas Graham Hodder / Joebloggsy · CC BY-SA 3.0 · 2008-12-20 · https://commons.wikimedia.org/wiki/File:Peter_Shilton.png",
+          "weight": 50,
+          "at_frame": [
+            284,
+            334
+          ],
+          "overlay": "125 CAPS",
+          "secondary_overlay": "PETER SHILTON",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "photo",
+          "asset": "archive/shilton-derby.png",
+          "source": "Nicholas Graham Hodder / Joebloggsy · CC BY-SA 3.0 · 2008-12-20 · https://commons.wikimedia.org/wiki/File:Peter_Shilton.png",
+          "weight": 50,
+          "at_frame": [
+            334,
+            384
+          ],
+          "overlay": "125 CAPS",
+          "secondary_overlay": "PETER SHILTON",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "animation",
+          "asset": "scenes/caps-24fps.mp4",
+          "source": "Original ImageGen key drawings; visual assembly by About Football",
+          "weight": 48,
+          "at_frame": [
+            384,
+            432
+          ],
+          "overlay": "125 CAPS",
+          "secondary_overlay": "PETER SHILTON",
+          "transition": "held-anticipation and animated light handoff",
+          "sfx": "original synthesized beat accent"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "role": "first reversal",
+      "narration": "Morgan Rogers scored first. Petar Sučić made it one all in the fifty ninth minute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/rogers-ghana.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-23 · https://commons.wikimedia.org/wiki/File:Morgan_Rogers_England_v_Ghana_23_June_2026-034_(cropped).jpg",
+          "weight": 73,
+          "at_frame": [
+            432,
+            505
+          ],
+          "overlay": "ROGERS 24′",
+          "secondary_overlay": "SUČIĆ 59′  •  1–1",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "photo",
+          "asset": "archive/sucic-portugal.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-07-02 · https://commons.wikimedia.org/wiki/File:Petar_Sucic_Croatia_v_Portugal_2_July_2026-089.jpg",
+          "weight": 73,
+          "at_frame": [
+            505,
+            578
+          ],
+          "overlay": "ROGERS 24′",
+          "secondary_overlay": "SUČIĆ 59′  •  1–1",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "role": "re-hook",
+      "narration": "Five minutes later, England had a penalty. Kane took it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/kane-panama-b.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-27 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-141.jpg",
+          "weight": 53,
+          "at_frame": [
+            578,
+            631
+          ],
+          "overlay": "59′ → 64′",
+          "secondary_overlay": "FIVE MINUTES APART",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "animation",
+          "asset": "scenes/penalty-24fps.mp4",
+          "source": "Original ImageGen key drawings; visual assembly by About Football",
+          "weight": 48,
+          "at_frame": [
+            631,
+            679
+          ],
+          "overlay": "59′ → 64′",
+          "secondary_overlay": "FIVE MINUTES APART",
+          "transition": "held-anticipation and animated light handoff",
+          "sfx": "original synthesized beat accent"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "role": "winner",
+      "narration": "He scored his ninety second England goal, and the winner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/kane-panama-b.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-27 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-141.jpg",
+          "weight": 48,
+          "at_frame": [
+            679,
+            727
+          ],
+          "overlay": "92ND ENGLAND GOAL",
+          "secondary_overlay": "64′ PENALTY  •  2–1",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "photo",
+          "asset": "archive/kane-panama-b.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-27 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-141.jpg",
+          "weight": 48,
+          "at_frame": [
+            727,
+            775
+          ],
+          "overlay": "92ND ENGLAND GOAL",
+          "secondary_overlay": "64′ PENALTY  •  2–1",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "role": "consequence",
+      "narration": "England won two one, and reached the Nations League quarter finals with a game to spare.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/wembley.jpg",
+          "source": "McPhail · CC0 1.0 · 2024-08-25 · https://commons.wikimedia.org/wiki/File:All_In_2024_at_Wembley_Stadium.jpg",
+          "weight": 49,
+          "at_frame": [
+            775,
+            824
+          ],
+          "overlay": "ENGLAND 2–1 CROATIA",
+          "secondary_overlay": "QUARTER-FINALS SEALED",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "photo",
+          "asset": "archive/wembley.jpg",
+          "source": "McPhail · CC0 1.0 · 2024-08-25 · https://commons.wikimedia.org/wiki/File:All_In_2024_at_Wembley_Stadium.jpg",
+          "weight": 48,
+          "at_frame": [
+            824,
+            872
+          ],
+          "overlay": "ENGLAND 2–1 CROATIA",
+          "secondary_overlay": "QUARTER-FINALS SEALED",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "animation",
+          "asset": "scenes/clock-24fps.mp4",
+          "source": "Original ImageGen key drawings; visual assembly by About Football",
+          "weight": 48,
+          "at_frame": [
+            872,
+            920
+          ],
+          "overlay": "ENGLAND 2–1 CROATIA",
+          "secondary_overlay": "QUARTER-FINALS SEALED",
+          "transition": "held-anticipation and animated light handoff",
+          "sfx": "original synthesized beat accent"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "role": "payoff",
+      "narration": "The cap was his at kick off. The goal settled the match.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/kane-ghana.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-23 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-207.jpg",
+          "weight": 48,
+          "at_frame": [
+            920,
+            968
+          ],
+          "overlay": "CAP AT KICK-OFF",
+          "secondary_overlay": "WINNER AT 64′",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "photo",
+          "asset": "archive/kane-panama-a.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-27 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-184.jpg",
+          "weight": 47,
+          "at_frame": [
+            968,
+            1015
+          ],
+          "overlay": "CAP AT KICK-OFF",
+          "secondary_overlay": "WINNER AT 64′",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "role": "question and CTA",
+      "narration": "Which record lasts longer? See the full numbers at About Football dot U K.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "archive/shilton-derby.png",
+          "source": "Nicholas Graham Hodder / Joebloggsy · CC BY-SA 3.0 · 2008-12-20 · https://commons.wikimedia.org/wiki/File:Peter_Shilton.png",
+          "weight": 73,
+          "at_frame": [
+            1015,
+            1088
+          ],
+          "overlay": "WHICH RECORD LASTS?",
+          "secondary_overlay": "ABOUTFOOTBALL.UK",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        },
+        {
+          "kind": "photo",
+          "asset": "archive/kane-panama-b.jpg",
+          "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · 2026-06-27 · https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Panama_27_June_26-141.jpg",
+          "weight": 74,
+          "at_frame": [
+            1088,
+            1162
+          ],
+          "overlay": "WHICH RECORD LASTS?",
+          "secondary_overlay": "ABOUTFOOTBALL.UK",
+          "transition": "short punch cut",
+          "sfx": "voice and score"
+        }
+      ]
+    }
+  ]
+}

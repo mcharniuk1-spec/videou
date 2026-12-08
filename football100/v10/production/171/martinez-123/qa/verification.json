@@ -1,0 +1,227 @@
+{
+  "master": "171-martinez-123.mp4",
+  "sha256": "2c1a222811748c01afb8b6358372fc20e3edd584bf05ba820adbbab43d26f1d5",
+  "fps": 24,
+  "frames": 750,
+  "real_motion_ranges": [
+    [
+      10,
+      57
+    ],
+    [
+      57,
+      94
+    ],
+    [
+      94,
+      138
+    ],
+    [
+      138,
+      185
+    ],
+    [
+      185,
+      227
+    ],
+    [
+      227,
+      271
+    ],
+    [
+      271,
+      311
+    ],
+    [
+      311,
+      353
+    ],
+    [
+      353,
+      393
+    ],
+    [
+      393,
+      432
+    ],
+    [
+      432,
+      471
+    ],
+    [
+      471,
+      511
+    ],
+    [
+      511,
+      553
+    ],
+    [
+      553,
+      599
+    ],
+    [
+      599,
+      640
+    ],
+    [
+      640,
+      685
+    ],
+    [
+      685,
+      725
+    ],
+    [
+      725,
+      750
+    ]
+  ],
+  "generated_ranges": [
+    [
+      114,
+      136
+    ],
+    [
+      407,
+      441
+    ]
+  ],
+  "real_motion_frames": 740,
+  "generated_frames": 56,
+  "real_motion_pct": 98.6667,
+  "generated_pct": 7.4667,
+  "source_comparison": [
+    {
+      "first": 10,
+      "end": 57,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.488,
+      "visibly_changing_frames": 47
+    },
+    {
+      "first": 57,
+      "end": 94,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.81,
+      "visibly_changing_frames": 37
+    },
+    {
+      "first": 94,
+      "end": 138,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 3.073,
+      "visibly_changing_frames": 44
+    },
+    {
+      "first": 138,
+      "end": 185,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 3.233,
+      "visibly_changing_frames": 47
+    },
+    {
+      "first": 185,
+      "end": 227,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.677,
+      "visibly_changing_frames": 42
+    },
+    {
+      "first": 227,
+      "end": 271,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.607,
+      "visibly_changing_frames": 44
+    },
+    {
+      "first": 271,
+      "end": 311,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.698,
+      "visibly_changing_frames": 40
+    },
+    {
+      "first": 311,
+      "end": 353,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.645,
+      "visibly_changing_frames": 42
+    },
+    {
+      "first": 353,
+      "end": 393,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 3.425,
+      "visibly_changing_frames": 40
+    },
+    {
+      "first": 393,
+      "end": 432,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 3.51,
+      "visibly_changing_frames": 39
+    },
+    {
+      "first": 432,
+      "end": 471,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.551,
+      "visibly_changing_frames": 39
+    },
+    {
+      "first": 471,
+      "end": 511,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.376,
+      "visibly_changing_frames": 40
+    },
+    {
+      "first": 511,
+      "end": 553,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.592,
+      "visibly_changing_frames": 42
+    },
+    {
+      "first": 553,
+      "end": 599,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.713,
+      "visibly_changing_frames": 46
+    },
+    {
+      "first": 599,
+      "end": 640,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.573,
+      "visibly_changing_frames": 41
+    },
+    {
+      "first": 640,
+      "end": 685,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.443,
+      "visibly_changing_frames": 45
+    },
+    {
+      "first": 685,
+      "end": 725,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 2.731,
+      "visibly_changing_frames": 40
+    },
+    {
+      "first": 725,
+      "end": 750,
+      "camera": "S6NQhYgxR6g.mp4",
+      "maximum_mean_pixel_delta": 3.358,
+      "visibly_changing_frames": 25
+    }
+  ],
+  "visibly_changing_frames": 740,
+  "conservative_clean_percent": 91.2,
+  "caps_caption_count": 27,
+  "integrated_lufs": -14.5,
+  "true_peak_dbtp": -2.7
+}

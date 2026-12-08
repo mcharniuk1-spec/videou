@@ -1,0 +1,108 @@
+{
+ "no": 73,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/073_sporting_agree_about_5_million_euro.mp4",
+ "total": 47.13333333333333,
+ "outro_start": 40.57,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.466666666666667,
+   "end": 6.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 11.133333333333333,
+   "end": 12.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 17.766666666666666,
+   "end": 19.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 21.5,
+   "end": 23.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s05.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 25.4,
+   "end": 27.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 34.1,
+   "end": 35.86666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 38.333333333333336,
+   "end": 39.833333333333336,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/073/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Third, nine behind Porto",
+   "a": 12.8,
+   "b": 14.1
+  },
+  {
+   "text": "Third place twice",
+   "a": 31.733333333333334,
+   "b": 33.93333333333333
+  }
+ ],
+ "caption_sprites": 115,
+ "whoosh": [
+  0.0,
+  4.316666666666666,
+  10.983333333333333,
+  17.616666666666667,
+  21.35,
+  25.25,
+  33.95,
+  38.18333333333334,
+  40.47
+ ],
+ "shots": 14
+}

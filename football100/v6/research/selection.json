@@ -1,0 +1,199 @@
+{
+ "picks": [
+  {
+   "id": "030",
+   "player": "Harry Kane",
+   "story": "Ballon d'Or winner who still says 'just Harry': 25-year English wait ends, Bayern to 2029, record caps and 3-2 win in Spain",
+   "interview": true,
+   "reason": "Top star, freshest verified items (15 Nov Spain goal, 5-6 Nov extension), strongest arc: the humble 'trophyless' man now asked to be called Sir; 8 clean quotes",
+   "quotes": [
+    "Kane 6 Nov (Yahoo): 'It would sound good, but I'd feel weird when everyone calls me Sir. So we'll just keep it as Harry for now.' VERIFIED",
+    "Kane 15 Nov (Sports Mole): 'I think that's as big as it gets outside of a major tournament, for sure.' VERIFIED"
+   ],
+   "newest_fact_date": "2026-11-15",
+   "risks": "20 Nov ankle ligament injury (about 3 months out) is real news and viewers know it; script must not read stale; handle as closing beat or by framing"
+  },
+  {
+   "id": "X_yamal",
+   "player": "Lamine Yamal",
+   "story": "World's best per ESPN, third in the Ballon d'Or, and he said Cubarsi deserved the Kopa more",
+   "interview": true,
+   "reason": "Yamal is the top search name; the generous-teenager vs hungry-star tension gives psychological depth; official club-page quotes are safest",
+   "quotes": [
+    "Yamal 26 Oct (FC Barcelona): 'I would have liked Cubarsí to have won, he deserves it, he has been great for a long time.' VERIFIED",
+    "Yamal 26 Oct (FC Barcelona): 'It's an honour to receive this award.' VERIFIED"
+   ],
+   "newest_fact_date": "2026-11-22",
+   "risks": "Verified quotes are 31 days old and from one source; Flick 30 Oct and Yamal 27 Oct quotes not rechecked; Villarreal 22 Nov match facts not rechecked here"
+  },
+  {
+   "id": "X_messi",
+   "player": "Lionel Messi",
+   "story": "Messi's quick throw-in, a yellow not a red, a 3-0 playoff loss, and Scaloni saying he will play beyond 2030",
+   "interview": true,
+   "reason": "Freshest (25 Nov), 6 verified exact quotes from 5 speakers, built-in controversy, Guardiola praise as the closing twist; good comic scene potential (throw-in)",
+   "quotes": [
+    "Courtois 21 Nov (ESPN): 'Everyone knows that was more than a yellow card.' VERIFIED",
+    "Tapia 21 Nov (ESPN): 'It's a play in the match. I don't know if it's a red card, but I am not the referee to say.' VERIFIED",
+    "Suarez 25 Nov (ESPN): 'There are no excuses left, not the pitch, not fatigue, nothing.' VERIFIED",
+    "Guardiola 25 Nov (ESPN): 'Messi! When you have such good players, you become good yourself.' VERIFIED",
+    "Scaloni 17 Nov (SoccerNews): 'Now that Walter [Samuel] is no longer here, let him come.' VERIFIED (note: 'He's going to keep playing beyond 2030' sits inside a longer sentence; use it unclipped)"
+   ],
+   "newest_fact_date": "2026-11-25",
+   "risks": "Refereeing controversy: present as disputed, do not claim a red card was deserved; Messi's own words are none in the last 60 days"
+  },
+  {
+   "id": "062",
+   "player": "Vinicius Junior",
+   "story": "Vinicius admitted he trained less, Mourinho refused to criticise 'honesty', then he scored against PSV",
+   "interview": true,
+   "reason": "Strongest psychological arc (public confession, coach reaction, goal answer), freshest quotes (19-25 Nov), 9 verified quotes, high star pull",
+   "quotes": [
+    "Vinicius 19 Nov (ESPN): 'I don't think I prepared myself well enough for the new season' VERIFIED",
+    "Vinicius (ESPN): 'I trained less than in previous summers' VERIFIED (printed as 'The final result was that I trained less than in previous summers')",
+    "Mourinho 20 Nov (ESPN): 'Maybe he shouldn't have said it, but I don't like to criticise honesty.' VERIFIED",
+    "Bellingham 25 Nov (ESPN): 'Everyone wants an excuse to just hammer him.' VERIFIED"
+   ],
+   "newest_fact_date": "2026-11-24",
+   "risks": "Vinicius quotes are translated from Portuguese/Spanish; label as translated; 87th-minute PSV goal detail from one source in the candidate file; avoid anything implying he is lazy"
+  },
+  {
+   "id": "034",
+   "player": "Nico Paz",
+   "story": "Real Madrid's EUR 80m buy-back on Nico Paz: Mourinho 'he doesn't play for my team', Fabregas 'they've already come here to take him'",
+   "interview": true,
+   "reason": "Freshest of all (24-26 Nov), clash of two coaches in direct quotes, clear money number, young player caught between two clubs; links to Madrid audience",
+   "quotes": [
+    "Fabregas 24 Nov (Yahoo): 'They've already come here to take him.' VERIFIED",
+    "Fabregas 24 Nov (Yahoo): 'So don't worry, he's our player, and we'll see what happens.' VERIFIED",
+    "Mourinho 24 Nov (Yahoo): 'Nico Paz? He doesn't play for my team.' VERIFIED"
+   ],
+   "newest_fact_date": "2026-11-26",
+   "risks": "Lowest star power of the ten; COPE says Madrid will use the clause, AS says undecided: report as conflicting reports, never as fact; fee 'about EUR 60m' and clause date are reported"
+  },
+  {
+   "id": "X_ronaldo",
+   "player": "Cristiano Ronaldo",
+   "story": "Ronaldo quit Portugal after the walkout row with Jorge Jesus: 234 caps, record 146 goals",
+   "interview": false,
+   "reason": "Max star power, biggest story arc (pride, broken promise, exit) and strong comic scene potential; his own statement quotes are available as text cards if upgraded",
+   "quotes": [
+    "Ronaldo statement 10 Oct (Sky Sports): 'The coach had broken his word to me.' (not re-opened in this run)"
+   ],
+   "newest_fact_date": "2026-11-05",
+   "risks": "Retirement is 21 days old; Wikipedia-level sourcing on some items; FPF suspension wording is legal; stick to ruling text; no mind-reading"
+  },
+  {
+   "id": "058",
+   "player": "Kylian Mbappe",
+   "story": "Mbappe's Clasico double at Camp Nou and the seven offsides: a six-year high",
+   "interview": false,
+   "reason": "Top-7 star, memorable stat (7 offsides) that works as a banner, rich comic potential (the line he keeps stepping over)",
+   "quotes": [],
+   "newest_fact_date": "2026-11-01",
+   "risks": "Oldest core fact (25 Oct); Mourinho VAR comments are one-sided; keep neutral on the refereeing"
+  },
+  {
+   "id": "064",
+   "player": "Erling Haaland",
+   "story": "Haaland's 95:45 VAR penalty made him the Nations League's all-time top scorer with 25",
+   "interview": false,
+   "reason": "Star-first name, tight stat story (95:45, 25 goals), 'craziest year' quote is available",
+   "quotes": [
+    "Haaland 17 Nov (ESPN): 'It's great to be Norwegian!' (not re-opened in this run)"
+   ],
+   "newest_fact_date": "2026-11-17",
+   "risks": "17 Nov is the oldest of the ten; thin psychological story; quotes mostly generic"
+  },
+  {
+   "id": "024",
+   "player": "Rodri",
+   "story": "Rodri won the World Cup Golden Ball with zero goals, then moved to Barcelona and came fourth in the Ballon d'Or",
+   "interview": false,
+   "reason": "Unusual stat hook (Golden Ball, 0 goals), calm-captain psychology, quotes from 17 Nov are available if upgraded; links Kane/Mbappe/Yamal ranking",
+   "quotes": [
+    "Rodri 17 Nov (Yahoo): 'Labels like favorite don't really mean much.' (not re-opened in this run)"
+   ],
+   "newest_fact_date": "2026-11-17",
+   "risks": "Conflicts with 023 on first-goal and injury details: do not mention the 3 Nov hamstring tear; keep to Golden Ball and Ballon d'Or"
+  },
+  {
+   "id": "025",
+   "player": "Ronaldinho",
+   "story": "Ronaldinho at 46 played one half for Ravenna in Serie C: his first competitive match since 2015",
+   "interview": false,
+   "reason": "Pure comic gold and a nostalgia hook with huge reach; interview-ready (Nov 16-19 quotes from ESPN and Il Resto del Carlino) if a swap is needed",
+   "quotes": [
+    "Ronaldinho 19 Nov (ESPN): 'Is this my last one? I don't know. If the president keeps calling me, I will come back.' (not re-opened)"
+   ],
+   "newest_fact_date": "2026-11-22",
+   "risks": "Cassano's 'pagliacciata' quote is an opinion about a living person: do not use; marketing-stunt framing must stay neutral; he did not play on 22 Nov"
+  }
+ ],
+ "reserve": [
+  "043",
+  "032"
+ ],
+ "reserve_notes": {
+  "043": "Raphinha and Ancelotti: both sent off in Japan 3-2 Brazil, then Brazil win 7-0 without them; interview-eligible (Raphinha apology 14 Nov, Ancelotti 15 Nov); older, lower fit with the channel's star list",
+  "032": "England 3-2 Spain: Kane, Tuchel and Yamal; strong match story and quotes but it would add a third Kane/Yamal video; Tuchel quotes could join the Kane video"
+ },
+ "rejected_notable": [
+  {
+   "id": "023",
+   "reason": "Rodri (Mourinho doubts): overlaps 024; newest fact is an injury the channel excludes; quotes older than 24 days"
+  },
+  {
+   "id": "027",
+   "reason": "Ronaldo Nazario / Limeira: Portuguese-only quotes, weak star pull, unclear brand fit"
+  },
+  {
+   "id": "028",
+   "reason": "Ronaldo Nazario career recap: no fresh news (freshness 1), soft source"
+  },
+  {
+   "id": "029",
+   "reason": "Kane: same player as 030; injury story is excluded; used as supporting facts for 030"
+  },
+  {
+   "id": "040",
+   "reason": "Yamal Villa record: older (3 Nov); folded into X_yamal"
+  },
+  {
+   "id": "047",
+   "reason": "Vinicius hat-trick: merged into 062 (same player, same arc)"
+  },
+  {
+   "id": "050",
+   "reason": "Lennart Karl: no quotes, low star power"
+  },
+  {
+   "id": "057",
+   "reason": "Hakimi hat-trick: 30 Oct, unscored candidate with a limited check only"
+  },
+  {
+   "id": "067",
+   "reason": "ESPN ranking: ranking is opinion by a writer, no player quotes, and Kane was hurt after"
+  },
+  {
+   "id": "075",
+   "reason": "Haaland Leipzig: one weak quote, 4 Nov; 064 is the better Haaland story"
+  },
+  {
+   "id": "081",
+   "reason": "Cubarsi Golden Boy: no quotes, mid star power"
+  },
+  {
+   "id": "085",
+   "reason": "Trent: no verified change in status, no quotes"
+  },
+  {
+   "id": "X_kane",
+   "reason": "Kane Wikipedia-only pack: no verified quotes"
+  },
+  {
+   "id": "X_musiala",
+   "reason": "Musiala: wanted by the brief but 1 only source (Kompany/Dreesen, exact dates missing) and the story is about absence; keep as a later pick if a verified Musiala quote appears"
+  }
+ ]
+}

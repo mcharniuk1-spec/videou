@@ -1,0 +1,219 @@
+{
+  "duration_s": 30.666667,
+  "total_frames": 736,
+  "cuts": 17,
+  "source_matched_frames": 736,
+  "still_only_frames": 0,
+  "all_overlay_frames": 46,
+  "clean_moving_frames": 685,
+  "clean_moving_percent": 93.07065217391305,
+  "generated_overlay_frames": 32,
+  "generated_overlay_percent": 4.3478260869565215,
+  "near_identical_clean_frames": [
+    150,
+    151,
+    152,
+    456,
+    703
+  ],
+  "srt_cues": 37,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.2,
+  "true_peak_dbfs": -1.5,
+  "media_sha256": {
+    "lusa-april.mp4": "e0edcaf671322c2e0fabe12362affcf281372691d7a28907be20e85d57f4f359",
+    "lusa-december.mp4": "3831aee1021226e6a6b05246ddb468b2f8baa12280268743d2c3937f3ac8208c",
+    "lusa-champions.mp4": "6983fed4ea7801522d0e3aadec768bd2ca0ce06340b677e80cee0b1ad493b9d7"
+  },
+  "master_sha256": "b52a968d83210856f6b281abfd4629ac25bb4fbb2667fbe8b750d819f5e9f76b",
+  "camera_checks": [
+    {
+      "first": 0,
+      "end": 41,
+      "camera": "lusa-april",
+      "source_in": 3.8,
+      "source_out": 5.508333,
+      "scene": "Original failure admission, with synced Portuguese sound",
+      "compared_frames": 41,
+      "max_mae_rgb": 1.99548,
+      "mean_mae_rgb": 1.72059
+    },
+    {
+      "first": 41,
+      "end": 94,
+      "camera": "lusa-april",
+      "source_in": 13.0,
+      "source_out": 15.208333,
+      "scene": "Same press conference, Amorim lifts his face and addresses the room",
+      "compared_frames": 53,
+      "max_mae_rgb": 1.86026,
+      "mean_mae_rgb": 1.69641
+    },
+    {
+      "first": 94,
+      "end": 149,
+      "camera": "lusa-april",
+      "source_in": 7.3,
+      "source_out": 9.591667,
+      "scene": "Amorim discusses the responsibility after the Juventus elimination",
+      "compared_frames": 55,
+      "max_mae_rgb": 1.94714,
+      "mean_mae_rgb": 1.73254
+    },
+    {
+      "first": 149,
+      "end": 196,
+      "camera": "lusa-april",
+      "source_in": 24.0,
+      "source_out": 25.958333,
+      "scene": "Amorim looks into the room during his April candid assessment",
+      "compared_frames": 47,
+      "max_mae_rgb": 2.0,
+      "mean_mae_rgb": 1.74662
+    },
+    {
+      "first": 196,
+      "end": 245,
+      "camera": "lusa-april",
+      "source_in": 32.7,
+      "source_out": 34.741667,
+      "scene": "April archive, Amorim looks down and back to the press",
+      "compared_frames": 49,
+      "max_mae_rgb": 1.96465,
+      "mean_mae_rgb": 1.66164
+    },
+    {
+      "first": 245,
+      "end": 280,
+      "camera": "lusa-december",
+      "source_in": 8.9,
+      "source_out": 10.358333,
+      "scene": "December press appearance, dark club top and broader desk",
+      "compared_frames": 35,
+      "max_mae_rgb": 1.79342,
+      "mean_mae_rgb": 1.67704
+    },
+    {
+      "first": 280,
+      "end": 326,
+      "camera": "lusa-december",
+      "source_in": 13.85,
+      "source_out": 15.766667,
+      "scene": "Amorim gestures while discussing preparation for the big games",
+      "compared_frames": 46,
+      "max_mae_rgb": 1.93917,
+      "mean_mae_rgb": 1.79735
+    },
+    {
+      "first": 326,
+      "end": 363,
+      "camera": "lusa-december",
+      "source_in": 56.75,
+      "source_out": 58.291667,
+      "scene": "Actual more-steel answer at the December press conference",
+      "compared_frames": 37,
+      "max_mae_rgb": 1.90773,
+      "mean_mae_rgb": 1.79878
+    },
+    {
+      "first": 363,
+      "end": 406,
+      "camera": "lusa-champions",
+      "source_in": 31.7,
+      "source_out": 33.491667,
+      "scene": "City hall and the supporters during the May 2024 title reception",
+      "compared_frames": 43,
+      "max_mae_rgb": 1.74764,
+      "mean_mae_rgb": 1.63155
+    },
+    {
+      "first": 406,
+      "end": 455,
+      "camera": "lusa-december",
+      "source_in": 20.6,
+      "source_out": 22.641667,
+      "scene": "Amorim turns as the original comic tactics cels briefly animate below",
+      "compared_frames": 49,
+      "max_mae_rgb": 1.85959,
+      "mean_mae_rgb": 1.74208
+    },
+    {
+      "first": 455,
+      "end": 493,
+      "camera": "lusa-champions",
+      "source_in": 49.65,
+      "source_out": 51.233333,
+      "scene": "Sporting supporters raise green-and-white scarves in Lisbon",
+      "compared_frames": 38,
+      "max_mae_rgb": 1.94946,
+      "mean_mae_rgb": 1.62693
+    },
+    {
+      "first": 493,
+      "end": 533,
+      "camera": "lusa-champions",
+      "source_in": 22.0,
+      "source_out": 23.666667,
+      "scene": "The club delegation applauds at the genuine city hall reception",
+      "compared_frames": 40,
+      "max_mae_rgb": 1.7038,
+      "mean_mae_rgb": 1.59834
+    },
+    {
+      "first": 533,
+      "end": 583,
+      "camera": "lusa-champions",
+      "source_in": 35.8,
+      "source_out": 37.883333,
+      "scene": "Original balcony angle with real Sporting players looking out",
+      "compared_frames": 50,
+      "max_mae_rgb": 1.66711,
+      "mean_mae_rgb": 1.54895
+    },
+    {
+      "first": 583,
+      "end": 627,
+      "camera": "lusa-champions",
+      "source_in": 44.12,
+      "source_out": 45.953333,
+      "scene": "Club delegation and the captain move along the balcony",
+      "compared_frames": 44,
+      "max_mae_rgb": 1.72607,
+      "mean_mae_rgb": 1.59504
+    },
+    {
+      "first": 627,
+      "end": 670,
+      "camera": "lusa-champions",
+      "source_in": 52.3,
+      "source_out": 54.091667,
+      "scene": "Green flags and phones rise among spectators at the title reception",
+      "compared_frames": 43,
+      "max_mae_rgb": 1.75688,
+      "mean_mae_rgb": 1.58762
+    },
+    {
+      "first": 670,
+      "end": 702,
+      "camera": "lusa-champions",
+      "source_in": 46.1,
+      "source_out": 47.433333,
+      "scene": "The actual league trophy appears beside the club delegation on the balcony",
+      "compared_frames": 32,
+      "max_mae_rgb": 1.71187,
+      "mean_mae_rgb": 1.65965
+    },
+    {
+      "first": 702,
+      "end": 736,
+      "camera": "lusa-champions",
+      "source_in": 55.65,
+      "source_out": 57.066667,
+      "scene": "A genuine crowd response closes the documentary cut",
+      "compared_frames": 34,
+      "max_mae_rgb": 1.90469,
+      "mean_mae_rgb": 1.6786
+    }
+  ]
+}

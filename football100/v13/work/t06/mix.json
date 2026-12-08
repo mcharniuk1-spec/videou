@@ -1,0 +1,42 @@
+{
+ "mix": "<VIDEO_OPS>/research/football100/v13/work/t06/mix.wav",
+ "duration_s": 57.96666666666667,
+ "voice_rms_dbfs": -14.68,
+ "music_vs_voice_db_in_speech": -9.97,
+ "music_vs_voice_db_in_pauses": -4.63,
+ "music_target_db": {
+  "speech": -10.0,
+  "pauses": -4.0
+ },
+ "music_level_correction_db": 0.0,
+ "duck": {
+  "attack_tau_s": 0.09,
+  "release_tau_s": 0.4,
+  "lookahead_s": 0.06
+ },
+ "music_fade_in_s": 0.4,
+ "music_fade_out_s": 1.8,
+ "music_file": "<VIDEO_OPS>/research/football100/v13/music/dot-swish-swed.mp3",
+ "music_highpass_hz": 60,
+ "sfx": [
+  {
+   "name": "ding",
+   "t": 48.203,
+   "gain_db_rel_voice": -16.0,
+   "voice_onset_s": 48.42,
+   "attack_s": 0.097,
+   "requested_t": 48.349,
+   "moved_earlier": true,
+   "attack_end_before_onset_s": 0.12
+  }
+ ],
+ "loudnorm_pass1_in": {
+  "input_i": "-13.07",
+  "input_tp": "-0.51",
+  "input_lra": "1.20"
+ },
+ "final_I_lufs": -14.0,
+ "final_TP_dbtp": -1.5,
+ "final_LRA": 1.2,
+ "final_sample_peak": 0.8385
+}

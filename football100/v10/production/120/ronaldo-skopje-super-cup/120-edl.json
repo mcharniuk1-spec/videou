@@ -1,0 +1,184 @@
+{
+  "fps": 24,
+  "frames": 774,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 51,
+      "camera": "training",
+      "source_in": 36.15,
+      "source_out": 38.275,
+      "scene": "Ronaldo moves forward with the ball in the 5 August training drill"
+    },
+    {
+      "first": 51,
+      "end": 87,
+      "camera": "training",
+      "source_in": 1.1,
+      "source_out": 2.6,
+      "scene": "Ronaldo walks onto the actual training pitch and looks over his shoulder"
+    },
+    {
+      "first": 87,
+      "end": 126,
+      "camera": "training",
+      "source_in": 41.48,
+      "source_out": 43.105,
+      "scene": "Ronaldo runs onto a pass; short graphic accent for the reported cheer below"
+    },
+    {
+      "first": 126,
+      "end": 158,
+      "camera": "training",
+      "source_in": 32.6,
+      "source_out": 33.933333,
+      "scene": "Ronaldo turns to meet the ball with teammates"
+    },
+    {
+      "first": 158,
+      "end": 197,
+      "camera": "training",
+      "source_in": 5.14,
+      "source_out": 6.765,
+      "scene": "Squad conditioning in the first session back"
+    },
+    {
+      "first": 197,
+      "end": 240,
+      "camera": "training",
+      "source_in": 9.1,
+      "source_out": 10.891667,
+      "scene": "Wider group session on the training ground"
+    },
+    {
+      "first": 240,
+      "end": 278,
+      "camera": "training",
+      "source_in": 24.0,
+      "source_out": 25.583333,
+      "scene": "Focused ball work in the same full-squad session"
+    },
+    {
+      "first": 278,
+      "end": 321,
+      "camera": "training",
+      "source_in": 27.2,
+      "source_out": 28.991667,
+      "scene": "Ronaldo works through the ball drills with his teammates"
+    },
+    {
+      "first": 321,
+      "end": 369,
+      "camera": "training",
+      "source_in": 38.75,
+      "source_out": 40.75,
+      "scene": "The returning forward breaks into a sprint"
+    },
+    {
+      "first": 369,
+      "end": 403,
+      "camera": "training",
+      "source_in": 49.6,
+      "source_out": 51.016667,
+      "scene": "Football and boots in a tight original-camera view"
+    },
+    {
+      "first": 403,
+      "end": 444,
+      "camera": "dressing-room",
+      "source_in": 14.35,
+      "source_out": 16.058333,
+      "scene": "Modrić poses with the trophy in Skopje"
+    },
+    {
+      "first": 444,
+      "end": 478,
+      "camera": "dressing-room",
+      "source_in": 18.18,
+      "source_out": 19.596667,
+      "scene": "The medal-wearing Madrid group arranges themselves for a picture with the cup"
+    },
+    {
+      "first": 478,
+      "end": 508,
+      "camera": "dressing-room",
+      "source_in": 20.3,
+      "source_out": 21.55,
+      "scene": "Same-date movement around the trophy with medals visible"
+    },
+    {
+      "first": 508,
+      "end": 544,
+      "camera": "dressing-room",
+      "source_in": 26.1,
+      "source_out": 27.6,
+      "scene": "Marcelo and teammates gather behind the trophy"
+    },
+    {
+      "first": 544,
+      "end": 585,
+      "camera": "dressing-room",
+      "source_in": 2.45,
+      "source_out": 4.158333,
+      "scene": "Marcelo grins and lifts the trophy"
+    },
+    {
+      "first": 585,
+      "end": 623,
+      "camera": "dressing-room",
+      "source_in": 11.3,
+      "source_out": 12.883333,
+      "scene": "Keylor Navas holds the trophy and his medal"
+    },
+    {
+      "first": 623,
+      "end": 666,
+      "camera": "dressing-room",
+      "source_in": 54.45,
+      "source_out": 56.241667,
+      "scene": "Players set up the celebratory tunnel, no source voices or music"
+    },
+    {
+      "first": 666,
+      "end": 707,
+      "camera": "dressing-room",
+      "source_in": 60.5,
+      "source_out": 62.208333,
+      "scene": "Marcelo leads a real dressing-room celebration"
+    },
+    {
+      "first": 707,
+      "end": 743,
+      "camera": "dressing-room",
+      "source_in": 23.0,
+      "source_out": 24.5,
+      "scene": "The Madrid team holds up the actual Super Cup for a group shot"
+    },
+    {
+      "first": 743,
+      "end": 774,
+      "camera": "dressing-room",
+      "source_in": 46.15,
+      "source_out": 47.441667,
+      "scene": "The players celebrate together after the match"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 87,
+      "end": 119
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+ "no": 99,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/099_hearts_lose_1_3_at_thun_slipping_tow.mp4",
+ "total": 34.833333333333336,
+ "outro_start": 28.66,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 4.666666666666667,
+   "end": 6.166666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 9.233333333333333,
+   "end": 11.233333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 14.2,
+   "end": 16.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 17.266666666666666,
+   "end": 18.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 20.5,
+   "end": 22.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "NEWS",
+   "start": 23.066666666666666,
+   "end": 24.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s07.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 26.1,
+   "end": 27.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/099/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 89,
+ "whoosh": [
+  0.0,
+  4.516666666666667,
+  9.083333333333332,
+  14.049999999999999,
+  17.116666666666667,
+  20.35,
+  22.916666666666668,
+  25.950000000000003,
+  28.560000000000002
+ ],
+ "shots": 11
+}

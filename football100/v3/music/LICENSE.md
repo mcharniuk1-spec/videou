@@ -1,0 +1,2 @@
+Music: Mixkit Stock Music Free License (https://mixkit.co/license/#musicFree) — free for commercial use, no attribution required. Source: https://mixkit.co/free-stock-music/
+Tracks (Mixkit id: name, artist): 369 Need for speed, 370 Sparta, 357 Head Bang, 293 Lord Knows (Arulo); 706 Games Music (Grigoriy Nuzhny); 777 A Game, 836 Let's Move (Michael Ramir C.); 126 Trap Electro Vibes, 124 Techno Fest Vibes (Alejandro Magaña); 301 Never Going Broke (Arulo).

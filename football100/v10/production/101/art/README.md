@@ -1,0 +1,5 @@
+# Original art for episode 101
+
+Four ImageGen requests were issued in one parallel batch by the episode's art owner. The generated originals are `stadium.png` (clean vertical original coastal ground in yellow-skin comic realism), `raphinha-poses.png` (consistent Raphinha crouch, header, landing, two foot contacts, run), `yamal-poses.png` (Yamal crossing and celebrating), and `ball.png` (transparent movable stitched football). No outside animation stylesheets or characters were used.
+
+The sprites are cropped from their alpha regions and separated into nine assets. The left-foot pose is mirrored for distinct screen direction. The compositor uses separate layer movement, curved ball passes, independent boot and ball action, turf framing, typography, contact words, and progress indicators. The hero thumbnail illustration is separate from the real Yamal photograph on the opening archive scene. Each football insert has its own output frame directory under `frames/` at 24 fps. The images are illustration and the typography design embeds the canonical project logo. All media and editorial sources are recorded in [SOURCES.md](../SOURCES.md).

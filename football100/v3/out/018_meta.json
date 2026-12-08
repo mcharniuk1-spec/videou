@@ -1,0 +1,168 @@
+{
+ "no": 18,
+ "file": "<VIDEO_OPS>/research/football100/v3/stage/018_michael_owen.mp4",
+ "total": 50.4,
+ "outro_start": 44.35,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s51",
+   "kind": "REACTION",
+   "start": 2.3,
+   "end": 3.3,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s51.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.533333333333333,
+   "end": 7.8,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s52",
+   "kind": "STICKER",
+   "start": 8.233333333333333,
+   "end": 9.0,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s52.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s53",
+   "kind": "THOUGHT",
+   "start": 9.433333333333334,
+   "end": 10.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s53.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s54",
+   "kind": "CROWD",
+   "start": 10.866666666666667,
+   "end": 11.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s54.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s03",
+   "kind": "PROVOC",
+   "start": 12.866666666666667,
+   "end": 14.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s55",
+   "kind": "ZOOMFACE",
+   "start": 14.8,
+   "end": 15.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s55.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s56",
+   "kind": "TICKER",
+   "start": 16.0,
+   "end": 16.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s56.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 19.666666666666668,
+   "end": 21.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "STATS",
+   "start": 26.333333333333332,
+   "end": 27.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "NEWS",
+   "start": 29.866666666666667,
+   "end": 31.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 33.766666666666666,
+   "end": 35.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 41.86666666666667,
+   "end": 43.86666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s08.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Eighth and tenth",
+   "a": 27.966666666666665,
+   "b": 29.0
+  },
+  {
+   "text": "More now",
+   "a": 39.733333333333334,
+   "b": 41.733333333333334
+  }
+ ],
+ "caption_sprites": 142,
+ "whoosh": [
+  0.08,
+  2.28,
+  5.513333333333334,
+  8.213333333333333,
+  9.413333333333334,
+  10.846666666666668,
+  12.846666666666668,
+  14.780000000000001,
+  15.98,
+  19.64666666666667,
+  26.313333333333333,
+  29.846666666666668,
+  33.74666666666666,
+  41.846666666666664,
+  44.300000000000004
+ ],
+ "shots": 16
+}

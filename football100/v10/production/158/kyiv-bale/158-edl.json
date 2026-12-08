@@ -1,0 +1,288 @@
+{
+  "fps": 24,
+  "frames": 790,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Cover with Bale and Zidane from Kyiv"
+    },
+    {
+      "first": 10,
+      "end": 83,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 632.65,
+      "source_out": 635.691667,
+      "context": "Post-match: Casemiro greets Bale in the No. 11 shirt"
+    },
+    {
+      "first": 83,
+      "end": 147,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 179.1,
+      "source_out": 181.766667,
+      "context": "Before kick-off: Real Madrid dressing-room preparations"
+    },
+    {
+      "first": 147,
+      "end": 212,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 306.15,
+      "source_out": 308.858333,
+      "context": "Before kick-off: Zidane addresses the team"
+    },
+    {
+      "first": 212,
+      "end": 275,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 399.55,
+      "source_out": 402.175,
+      "context": "Before kick-off: the team huddles"
+    },
+    {
+      "first": 275,
+      "end": 340,
+      "camera": "real-madrid-WHhiath5fC8.mp4",
+      "source_in": 17.38,
+      "source_out": 20.088333,
+      "context": "After the final: Marcelo congratulates Ramos in the dressing room"
+    },
+    {
+      "first": 340,
+      "end": 407,
+      "camera": "real-madrid-WHhiath5fC8.mp4",
+      "source_in": 4.25,
+      "source_out": 7.041667,
+      "context": "After the final: Isco congratulates Ramos beside the trophy"
+    },
+    {
+      "first": 407,
+      "end": 476,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 716.0,
+      "source_out": 718.875,
+      "context": "After the final: a smiling Bale holds his phone"
+    },
+    {
+      "first": 476,
+      "end": 539,
+      "camera": "real-madrid-WHhiath5fC8.mp4",
+      "source_in": 0.88,
+      "source_out": 3.505,
+      "context": "After the final: Ramos brings the trophy round the dressing room"
+    },
+    {
+      "first": 539,
+      "end": 604,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 743.3,
+      "source_out": 746.008333,
+      "context": "After the final: Isco smiles as he accepts congratulations"
+    },
+    {
+      "first": 604,
+      "end": 671,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 719.88,
+      "source_out": 722.671667,
+      "context": "After the final: Varane calls Gareth Bale an alien"
+    },
+    {
+      "first": 671,
+      "end": 738,
+      "camera": "real-madrid-WHhiath5fC8.mp4",
+      "source_in": 48.8,
+      "source_out": 51.591667,
+      "context": "After the final: players sing in the dressing room"
+    },
+    {
+      "first": 738,
+      "end": 790,
+      "camera": "real-madrid-Se_I2WYUEvw.mp4",
+      "source_in": 839.85,
+      "source_out": 842.016667,
+      "context": "After the final: the trophy is carried out"
+    }
+  ],
+  "caption_pulses": [
+    [
+      4,
+      23,
+      "GARETH BALE"
+    ],
+    [
+      20,
+      35,
+      "STARTED"
+    ],
+    [
+      32,
+      49,
+      "THE FINAL"
+    ],
+    [
+      46,
+      71,
+      "ON THE BENCH"
+    ],
+    [
+      82,
+      93,
+      "BENZEMA"
+    ],
+    [
+      90,
+      119,
+      "PUT MADRID AHEAD"
+    ],
+    [
+      129,
+      138,
+      "MAN\u00c9"
+    ],
+    [
+      135,
+      168,
+      "PULLED LIVERPOOL LEVEL"
+    ],
+    [
+      178,
+      186,
+      "IN THE"
+    ],
+    [
+      183,
+      210,
+      "61ST MINUTE"
+    ],
+    [
+      219,
+      237,
+      "ZIDANE SENT"
+    ],
+    [
+      234,
+      252,
+      "BALE ON"
+    ],
+    [
+      249,
+      266,
+      "FOR ISCO"
+    ],
+    [
+      277,
+      299,
+      "THREE MINUTES LATER"
+    ],
+    [
+      309,
+      321,
+      "BALE MET"
+    ],
+    [
+      318,
+      343,
+      "MARCELO\u2019S CROSS"
+    ],
+    [
+      340,
+      355,
+      "WITH AN"
+    ],
+    [
+      352,
+      373,
+      "OVERHEAD KICK"
+    ],
+    [
+      386,
+      408,
+      "2\u20131 MADRID"
+    ],
+    [
+      419,
+      441,
+      "HE SCORED AGAIN"
+    ],
+    [
+      438,
+      454,
+      "IN THE"
+    ],
+    [
+      451,
+      474,
+      "83RD"
+    ],
+    [
+      481,
+      494,
+      "THE FIRST"
+    ],
+    [
+      491,
+      526,
+      "EUROPEAN CUP FINAL"
+    ],
+    [
+      523,
+      540,
+      "SUBSTITUTE"
+    ],
+    [
+      537,
+      564,
+      "TO SCORE TWICE"
+    ],
+    [
+      574,
+      582,
+      "IN THE"
+    ],
+    [
+      579,
+      600,
+      "DRESSING ROOM"
+    ],
+    [
+      608,
+      636,
+      "VARANE CALLED BALE"
+    ],
+    [
+      633,
+      649,
+      "AN ALIEN"
+    ],
+    [
+      662,
+      692,
+      "MADRID BEAT LIVERPOOL"
+    ],
+    [
+      689,
+      711,
+      "3\u20131"
+    ],
+    [
+      708,
+      759,
+      "THREE CHAMPIONS LEAGUES"
+    ],
+    [
+      756,
+      772,
+      "IN A ROW"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 277,
+    "end": 298,
+    "asset": "stopwatch.png",
+    "region": "lower right margin, below complete original picture"
+  }
+}

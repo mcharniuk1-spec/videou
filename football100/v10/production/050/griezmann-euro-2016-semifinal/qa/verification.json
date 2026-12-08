@@ -1,0 +1,61 @@
+{
+  "event_key": "2016-07-07-griezmann-euro-semifinal-germany-brace",
+  "event_sha256": "19ea31eeda2e6837cadf342fe0f22a5ae048e7564984eff0ca876a3fed4c1881",
+  "duration_seconds": 30.041667,
+  "audio_duration_seconds": 30.040998,
+  "video_frame_count": 721,
+  "camera_windows": 21,
+  "picture_readback": {
+    "native_frames_matched": 721,
+    "max_patch_mean_absolute_rgb_error": 3.8326,
+    "median_patch_mean_absolute_rgb_error": 2.1407,
+    "observed_frame_motion_adjacent_within_shot": [
+      700,
+      700
+    ],
+    "worst_rgb_error_each_camera_window": [
+      2.4306,
+      2.4406,
+      3.8326,
+      2.1734,
+      2.5666,
+      2.3637,
+      2.3415,
+      2.2426,
+      2.289,
+      2.2042,
+      2.0951,
+      2.3312,
+      2.0003,
+      2.2093,
+      2.1451,
+      2.2058,
+      2.3151,
+      2.1169,
+      2.4682,
+      2.0974,
+      2.3496
+    ]
+  },
+  "captions": {
+    "cues": 31,
+    "shortest_seconds": 0.3,
+    "last_cue_ends_seconds": 28.097
+  },
+  "image_assets": {
+    "unique_animation_frames": 26,
+    "cels": 6,
+    "portrait_sources": 2
+  },
+  "photo_inset_ranges": [
+    [
+      0,
+      24
+    ]
+  ],
+  "source_sha256": "3a14b5d4addb55cd169b0d2869ecd03fef04b398919f02be14af771631b61282",
+  "loudness_lufs_i": -14.5,
+  "true_peak_dbtp": -1.5,
+  "thumbnail_seconds": 29.541666666666668,
+  "master_sha256": "8df2f1fbfb5891c10a69a7afd872dbd7c123975277b9638ad3b24378f2f8cd2f"
+}

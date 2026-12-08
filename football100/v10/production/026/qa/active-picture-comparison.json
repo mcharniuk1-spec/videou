@@ -1,0 +1,38 @@
+[
+  {
+    "source_range": [
+      7.03,
+      9.4467
+    ],
+    "master_start_s": 0.583333,
+    "frames": 58,
+    "active_picture_ssim": 0.989186
+  },
+  {
+    "source_range": [
+      10.13,
+      12.4633
+    ],
+    "master_start_s": 10.875,
+    "frames": 56,
+    "active_picture_ssim": 0.984955
+  },
+  {
+    "source_range": [
+      0.3,
+      2.7167
+    ],
+    "master_start_s": 15.208333,
+    "frames": 58,
+    "active_picture_ssim": 0.990544
+  },
+  {
+    "source_range": [
+      3.48,
+      6.23
+    ],
+    "master_start_s": 20.833333,
+    "frames": 66,
+    "active_picture_ssim": 0.989059
+  }
+]

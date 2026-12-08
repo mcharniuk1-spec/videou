@@ -1,0 +1,147 @@
+{
+  "id": "102",
+  "event_key": "laliga-2026-11-28-madrid-alaves",
+  "title": "BELLINGHAM WON A PENALTY. THEN HE SAW RED.",
+  "date": "2026-11-28",
+  "style": "comic realism",
+  "voice": "bm_george",
+  "beats": [
+    {
+      "role": "hook",
+      "overlay": "PENALTY TO RED",
+      "detail": "REAL MADRID 1–2 ALAVÉS  /  88′",
+      "voice": [
+        "Madrid were losing two-one when they got a penalty.",
+        "Moments later, Jude Bellingham was sent off."
+      ],
+      "shots": [
+        {
+          "kind": "poster",
+          "frames": 18
+        },
+        {
+          "kind": "fan",
+          "in": 0.1,
+          "frames": 99
+        },
+        {
+          "kind": "bellingham"
+        }
+      ]
+    },
+    {
+      "role": "first call",
+      "overlay": "A CHANCE TO LEVEL",
+      "detail": "SOTO GRADO HAD POINTED TO THE SPOT",
+      "voice": [
+        "César Soto Grado had pointed to the spot.",
+        "Madrid had a chance to equalise."
+      ],
+      "shots": [
+        {
+          "kind": "point",
+          "frames": 41
+        },
+        {
+          "kind": "fan",
+          "in": 4.6
+        }
+      ]
+    },
+    {
+      "role": "review",
+      "overlay": "THEN CAME THE REVIEW",
+      "detail": "SOTO GRADO AT THE PITCHSIDE MONITOR",
+      "voice": [
+        "The video assistant called the referee over.",
+        "The referee went to the pitchside monitor."
+      ],
+      "shots": [
+        {
+          "kind": "fan",
+          "in": 10.25
+        }
+      ]
+    },
+    {
+      "role": "the reversal",
+      "overlay": "87′. NO PENALTY.",
+      "detail": "BELLINGHAM’S FIRST YELLOW WAS AT 74′",
+      "voice": [
+        "The penalty was overturned.",
+        "Bellingham was already on a yellow from minute seventy-four."
+      ],
+      "shots": [
+        {
+          "kind": "monitor",
+          "frames": 35
+        },
+        {
+          "kind": "fan",
+          "in": 45.7
+        }
+      ]
+    },
+    {
+      "role": "the dismissal",
+      "overlay": "88′. SECOND YELLOW.",
+      "detail": "THE REFEREE JUDGED THE FALL TO BE SIMULATION",
+      "voice": [
+        "At eighty-eight minutes, the referee judged the fall to be simulation.",
+        "Second yellow. Then red."
+      ],
+      "shots": [
+        {
+          "kind": "fan",
+          "in": 54.1,
+          "frames": 121
+        },
+        {
+          "kind": "cards",
+          "frames": 29
+        },
+        {
+          "kind": "referee"
+        }
+      ]
+    },
+    {
+      "role": "the dispute",
+      "overlay": "BELLINGHAM CLAIMED CONTACT",
+      "detail": "MADRID CHALLENGED THE BOOKING",
+      "voice": [
+        "Bellingham said he was sure there had been contact.",
+        "Madrid challenged the booking."
+      ],
+      "shots": [
+        {
+          "kind": "fan",
+          "in": 60,
+          "frames": 88
+        },
+        {
+          "kind": "bellingham"
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "overlay": "ONE REVIEW. TWO CALLS.",
+      "detail": "WOULD YOU CANCEL THE PENALTY AND BOOK HIM?",
+      "voice": [
+        "One review left Madrid without a penalty and without Bellingham.",
+        "Would you cancel the penalty and book the player?"
+      ],
+      "shots": [
+        {
+          "kind": "fan",
+          "in": 22.0,
+          "frames": 105
+        },
+        {
+          "kind": "poster"
+        }
+      ]
+    }
+  ]
+}

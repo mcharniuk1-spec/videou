@@ -1,0 +1,290 @@
+{
+ "fps": 30,
+ "duration": 12,
+ "captions": [
+  {
+   "t0": 0.35,
+   "t1": 1.2,
+   "text": "WHAT A STRIKE"
+  },
+  {
+   "t0": 1.5,
+   "t1": 2.4,
+   "text": "Saka makes it 2-1",
+   "hi": [
+    2
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.4,
+   "text": "67th minute"
+  },
+  {
+   "t0": 3.4,
+   "t1": 4.6,
+   "text": "Arsenal lead again"
+  },
+  {
+   "t0": 4.6,
+   "t1": 5.7,
+   "text": "100 goals at the Etihad",
+   "hi": [
+    0
+   ]
+  },
+  {
+   "t0": 5.7,
+   "t1": 6.8,
+   "text": "The market now gives them 75%"
+  },
+  {
+   "t0": 6.9,
+   "t1": 8.4,
+   "text": "Real Madrid reportedly watching"
+  },
+  {
+   "t0": 8.5,
+   "t1": 10.3,
+   "text": "Follow for more football stories"
+  }
+ ],
+ "items": [
+  {
+   "type": "hook_title",
+   "t": 0.0,
+   "len": 1.4,
+   "props": {
+    "kicker": "BREAKING \u00b7 5 DEC",
+    "lines": [
+     "SAKA JUST BROKE",
+     "A CLUB RECORD"
+    ],
+    "hi": []
+   }
+  },
+  {
+   "type": "scorebug",
+   "t": 1.5,
+   "len": 8.8,
+   "props": {
+    "home": {
+     "code": "ARS",
+     "color": "#EF0107"
+    },
+    "away": {
+     "code": "RMA",
+     "color": "#FEBE10"
+    },
+    "score": [
+     2,
+     1
+    ],
+    "scoreFrom": [
+     1,
+     1
+    ],
+    "clock": "67'",
+    "clockFrom": 55,
+    "comp": "UCL"
+   }
+  },
+  {
+   "type": "goal_banner",
+   "t": 2.0,
+   "len": 2.4,
+   "props": {
+    "scorer": "Bukayo Saka",
+    "minute": "67'",
+    "assist": "Martin Odegaard",
+    "home": {
+     "code": "ARS",
+     "color": "#EF0107"
+    },
+    "away": {
+     "code": "RMA",
+     "color": "#FEBE10"
+    },
+    "score": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "type": "player_tag",
+   "t": 3.0,
+   "len": 3.3,
+   "props": {
+    "track": "p1",
+    "name": "Saka",
+    "number": 7,
+    "pos": "RW",
+    "rating": {
+     "value": "8.4",
+     "source": "WhoScored"
+    }
+   }
+  },
+  {
+   "type": "stat_row",
+   "t": 4.6,
+   "len": 2.2,
+   "props": {
+    "title": "SAKA \u00b7 2026/27 PREMIER LEAGUE",
+    "items": [
+     {
+      "value": 9,
+      "label": "GOALS"
+     },
+     {
+      "value": 7,
+      "label": "ASSISTS"
+     },
+     {
+      "value": 7.8,
+      "label": "AVG RATING",
+      "decimals": 1
+     }
+    ],
+    "source": "Source: Opta, 4 Dec 2026"
+   }
+  },
+  {
+   "type": "prob_bars",
+   "t": 6.9,
+   "len": 1.6,
+   "props": {
+    "title": "TITLE ODDS",
+    "rows": [
+     {
+      "label": "ARSENAL",
+      "value": 75,
+      "display": "75%",
+      "sub": "4/9"
+     },
+     {
+      "label": "MAN CITY",
+      "value": 18,
+      "display": "18%",
+      "sub": "9/2"
+     },
+     {
+      "label": "LIVERPOOL",
+      "value": 7,
+      "display": "7%",
+      "sub": "12/1"
+     }
+    ],
+    "source": "bet365",
+    "date": "5 Dec 2026"
+   }
+  },
+  {
+   "type": "rumour_card",
+   "t": 8.6,
+   "len": 1.8,
+   "props": {
+    "status": "RUMOUR",
+    "player": "Florian Wirtz",
+    "from": {
+     "code": "LIV",
+     "color": "#C8102E"
+    },
+    "to": {
+     "code": "RMA",
+     "color": "#FEBE10"
+    },
+    "fee": "\u20ac130M",
+    "headline": "Madrid sounding out a summer move",
+    "source": "Marca",
+    "date": "5 Dec 2026"
+   }
+  },
+  {
+   "type": "end_card",
+   "t": 10.4,
+   "len": 1.6,
+   "props": {}
+  }
+ ],
+ "subject_tracks": [
+  {
+   "id": "p1",
+   "t0": 2.8,
+   "t1": 6.3,
+   "track": [
+    {
+     "t": 2.8,
+     "cx": 0.62,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 3.2,
+     "cx": 0.606,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 3.6,
+     "cx": 0.593,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 4.0,
+     "cx": 0.579,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 4.4,
+     "cx": 0.565,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 4.8,
+     "cx": 0.551,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 5.2,
+     "cx": 0.538,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 5.6,
+     "cx": 0.524,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 6.0,
+     "cx": 0.51,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    },
+    {
+     "t": 6.3,
+     "cx": 0.5,
+     "cy": 0.66,
+     "w": 0.3,
+     "h": 0.46
+    }
+   ]
+  }
+ ]
+}

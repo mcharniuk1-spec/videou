@@ -1,0 +1,191 @@
+{
+  "fps": 24,
+  "frames": 682,
+  "camera_area": [
+    0,
+    450,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 9,
+      "camera": null,
+      "sequence": "Photo hook"
+    },
+    {
+      "first": 9,
+      "end": 47,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 44.65,
+      "source_out": 46.233333,
+      "sequence": "Howard at the 2014 tournament in Natal"
+    },
+    {
+      "first": 47,
+      "end": 80,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 48.57,
+      "source_out": 49.945,
+      "sequence": "Howard smiles as Biden greets him"
+    },
+    {
+      "first": 80,
+      "end": 111,
+      "camera": "white-house-weekly.mp4",
+      "source_in": 341.02,
+      "source_out": 342.311667,
+      "sequence": "Obama arrives at the Belgium watch party"
+    },
+    {
+      "first": 111,
+      "end": 145,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 59.51,
+      "source_out": 60.926667,
+      "sequence": "Howard and teammates in the dressing room"
+    },
+    {
+      "first": 145,
+      "end": 179,
+      "camera": "white-house-weekly.mp4",
+      "source_in": 342.48,
+      "source_out": 343.896667,
+      "sequence": "Belgium match crowd rises to welcome Obama"
+    },
+    {
+      "first": 179,
+      "end": 215,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 17.57,
+      "source_out": 19.07,
+      "sequence": "Across the U.S. dressing room"
+    },
+    {
+      "first": 215,
+      "end": 243,
+      "camera": "white-house-weekly.mp4",
+      "source_in": 344.38,
+      "source_out": 345.546667,
+      "sequence": "Obama sits with staff for USA\u2013Belgium"
+    },
+    {
+      "first": 243,
+      "end": 277,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 15.55,
+      "source_out": 16.966667,
+      "sequence": "Team in the Natal dressing room"
+    },
+    {
+      "first": 277,
+      "end": 308,
+      "camera": "white-house-weekly.mp4",
+      "source_in": 347.54,
+      "source_out": 348.831667,
+      "sequence": "Arriving at the screen-free audience shot"
+    },
+    {
+      "first": 308,
+      "end": 343,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 42.39,
+      "source_out": 43.848333,
+      "sequence": "Howard walks into his post-match conversation"
+    },
+    {
+      "first": 343,
+      "end": 366,
+      "camera": "white-house-weekly.mp4",
+      "source_in": 348.92,
+      "source_out": 349.878333,
+      "sequence": "Obama reacts in the crowd"
+    },
+    {
+      "first": 366,
+      "end": 401,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 50.07,
+      "source_out": 51.528333,
+      "sequence": "Howard takes part in the team\u2019s post-match chat"
+    },
+    {
+      "first": 401,
+      "end": 435,
+      "camera": "white-house-weekly.mp4",
+      "source_in": 350.11,
+      "source_out": 351.526667,
+      "sequence": "Obama stands in front of the audience"
+    },
+    {
+      "first": 435,
+      "end": 467,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 68.1,
+      "source_out": 69.433333,
+      "sequence": "Wide reverse view of the team room"
+    },
+    {
+      "first": 467,
+      "end": 497,
+      "camera": "white-house-call.mp4",
+      "source_in": 71.53,
+      "source_out": 72.78,
+      "sequence": "Wide native Oval Office call shot"
+    },
+    {
+      "first": 497,
+      "end": 529,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 36.2,
+      "source_out": 37.533333,
+      "sequence": "The same squad at the 2014 tournament"
+    },
+    {
+      "first": 529,
+      "end": 553,
+      "camera": "white-house-call.mp4",
+      "source_in": 42.87,
+      "source_out": 43.87,
+      "sequence": "Obama putting the call through"
+    },
+    {
+      "first": 553,
+      "end": 584,
+      "camera": "white-house-ghana-locker.mp4",
+      "source_in": 46.66,
+      "source_out": 47.951667,
+      "sequence": "A final original close view of Howard"
+    },
+    {
+      "first": 584,
+      "end": 612,
+      "camera": "white-house-call.mp4",
+      "source_in": 74.4,
+      "source_out": 75.566667,
+      "sequence": "Wide view as the phone conversation continues"
+    },
+    {
+      "first": 612,
+      "end": 671,
+      "camera": "white-house-call.mp4",
+      "source_in": 58.43,
+      "source_out": 60.888333,
+      "sequence": "Uninterrupted original sound and picture of the beard advice"
+    },
+    {
+      "first": 671,
+      "end": 682,
+      "camera": "white-house-call.mp4",
+      "source_in": 63.18,
+      "source_out": 63.638333,
+      "sequence": "Obama listens and smiles"
+    }
+  ],
+  "generated_overlay": {
+    "first": 23,
+    "end": 48,
+    "asset": "media/howard-save-art.png"
+  }
+}

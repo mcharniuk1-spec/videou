@@ -1,0 +1,634 @@
+{
+ "id": "F03",
+ "source_id": "X_messi",
+ "player": "Lionel Messi",
+ "thesis": "Messi makes even a throw-in huge.",
+ "header_text": "MESSI FILE",
+ "title": "MESSI: 26 GOALS, 1 THROW-IN, 3-0 LOSS 🟨",
+ "poster": {
+  "headline": "26 GOALS. 1 THROW-IN.",
+  "badge": null,
+  "scene_prompt": "Full-bleed 1080x1920 comic poster, sitcom-yellow style. Centre: MESSI (yellow skin, round eyes, overbite, dark swept hair, short dark beard, pink Inter Miami-style kit number 10, black shorts, plain unbranded kit, name label MESSI) with a startled grin, holding up one huge golden boot trophy with a flat yellow card tucked in its laces (the single prop carrying the claim). Right, lower mid: the hero fan (round glasses, pink scarf) with hands on cheeks, mouth open. Depth from layered comic panels at slight angles, halftone shadows, radial speed lines behind the head; a stadium and palm trees at back. Headline lettering inside x=60..900, from 14% to 40% of height, nothing in the top 12% or bottom 20%. Keep the area x=60..360, y=1300..1500 free for the About Football badge. No frame, no generic burst, no arrow clipart, no logos."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Messi scored twenty-six goals, then saw yellow.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": {
+    "type": "SLAM",
+    "text": "26 GOALS",
+    "sub": "THEN, YELLOW",
+    "anchor_word": "twenty-six",
+    "lead_s": 0.2,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c1",
+    "c6"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Messi makes even a throw-in huge.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "At thirty-nine, he retired from Argentina by letter.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": null,
+   "claim_ids": [
+    "c3"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "FACT",
+   "vo": "Twenty-six goals made him the first back-to-back Golden Boot winner.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "NUM",
+    "text": "2 IN A ROW",
+    "sub": "GOLDEN BOOT, 2025 AND 2026",
+    "anchor_word": "back-to-back",
+    "lead_s": 0.3,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c1",
+    "c2",
+    "c4"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "His quick throw-in hit Tapia in a three-nil playoff loss.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": {
+    "type": "VS",
+    "text": "COLUMBUS 3-0 MIAMI",
+    "sub": "PLAYOFF GAME 1, 21 NOV",
+    "anchor_word": "three-nil",
+    "lead_s": 0.4,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "QUOTE",
+   "vo": "Columbus coach Courtois said: \"Everyone knows that was more than a yellow card.\"",
+   "pause_after": 0.55,
+   "scene": "S08",
+   "banner": {
+    "type": "QUOTE",
+    "text": "COLUMBUS COACH",
+    "sub": "LAURENT COURTOIS, ESPN, 21 NOV",
+    "anchor_word": "Courtois",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "THESIS",
+   "vo": "Messi makes even a throw-in huge.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 8,
+   "block": "QUOTE",
+   "vo": "Suarez said: \"There are no excuses left, not the pitch, not fatigue, nothing.\"",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "QUOTE",
+    "text": "LUIS SUAREZ",
+    "sub": "INTER MIAMI, ESPN, 25 NOV",
+    "anchor_word": "Suarez",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "FACT",
+   "vo": "Miami must win Friday or go out.",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": {
+    "type": "BREAKING",
+    "text": "MUST WIN FRIDAY",
+    "sub": "GAME 2, 27 NOV",
+    "anchor_word": "Friday",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "PROVOCATION",
+   "vo": "Yellow or red for that throw-in?",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 11,
+   "block": "THESIS",
+   "vo": "Messi makes even a throw-in huge.",
+   "pause_after": 0.55,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 12,
+   "block": "CTA",
+   "vo": "More news, analysis and forecasts at aboutfootball.uk.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.081,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#E8368F",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "poster = first frame (same art as poster.scene_prompt)",
+     "prompt": "Full-bleed 1080x1920 comic poster, sitcom-yellow style. Centre: MESSI (yellow skin, round eyes, overbite, dark swept hair, short dark beard, pink Inter Miami-style kit number 10, black shorts, plain unbranded kit, name label MESSI) with a startled grin, holding up one huge golden boot trophy with a flat yellow card tucked in its laces (the single prop carrying the claim). Right, lower mid: the hero fan (round glasses, pink scarf) with hands on cheeks, mouth open. Depth from layered comic panels at slight angles, halftone shadows, radial speed lines behind the head; a stadium and palm trees at back. Headline lettering inside x=60..900, from 14% to 40% of height, nothing in the top 12% or bottom 20%. Keep the area x=60..360, y=1300..1500 free for the About Football badge. No frame, no generic burst, no arrow clipart, no logos.",
+     "art_text": null,
+     "art_text_orig": "26 GOALS. 1 THROW-IN."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "extreme-close",
+   "lines": [
+    1
+   ],
+   "seconds": 2.162,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#F5A300",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Extreme close-up of a shiny golden boot trophy filling the frame, number 26 engraved on its side, Messi's wide round eyes and overbite reflected in the gold, thin speed lines. Top 12% and bottom 20% hold only gold and background colour. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S02b",
+     "role": "end keyframe: same shot, a yellow card slides in from the right edge, eyes now sideways and worried, warmer orange colour grade",
+     "prompt": "Same composition as S02a: golden boot trophy with 26 engraved filling the frame, Messi's reflected eyes now glancing sideways in worry, a flat yellow card entering from the right edge, warmer orange grade. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    2
+   ],
+   "seconds": 2.458,
+   "motion": "pull-out",
+   "palette_a": "#7FD1F0",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "single keyframe",
+     "prompt": "Medium shot on a sunny pitch: MESSI (yellow skin, round eyes, overbite, dark swept hair, short dark beard, pink Inter Miami-style kit number 10, black shorts, plain unbranded kit, name label MESSI) takes a quick throw-in, ball held high behind his head in both hands, drawn comically large in the foreground, small stadium crowd behind. Only art, no lettering. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "BLACK_BEAT",
+   "distance": "insert",
+   "lines": [
+    2
+   ],
+   "seconds": 0.4,
+   "motion": "push-in",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "single keyframe: pure black screen, one word, held 0.4 s",
+     "prompt": "Pure black full-bleed background, nothing else, one word in huge white outlined comic lettering centred at 45% height, nothing within the top 12% or bottom 20%.",
+     "art_text": null,
+     "art_text_orig": "HUGE."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "BACKGROUND",
+   "distance": "wide",
+   "lines": [
+    3
+   ],
+   "seconds": 3.627,
+   "motion": "pan",
+   "palette_a": "#7FB2E5",
+   "palette_b": "#3B4F7A",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe (flashback look)",
+     "prompt": "Flashback, wide shot of a quiet dressing room: a light-blue and white striped plain shirt with number 10 hangs on a peg, MESSI (yellow skin, round eyes, overbite, dark swept hair, short dark beard, pink training top, plain unbranded kit, name label MESSI) sits small on a bench holding a phone, glowing screen with a blank letter. Faded flashback colours.",
+     "art_text": null,
+     "art_text_orig": "AUG 2026"
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same room, he stands and walks toward the door with the phone, dusk colour grade",
+     "prompt": "Same composition as S05a: dressing room, striped shirt on the peg, the caricature now standing and walking toward the door holding the phone, deeper blue dusk grade.",
+     "art_text": null,
+     "art_text_orig": "AUG 2026"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S06",
+   "kind": "STAT_SCENE",
+   "distance": "close",
+   "lines": [
+    4
+   ],
+   "seconds": 4.396,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#F5A300",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Close-up of MESSI (yellow skin, round eyes, overbite, dark swept hair, short dark beard, pink Inter Miami-style kit number 10, black shorts, plain unbranded kit, name label MESSI) proudly kissing a golden boot trophy, a second identical golden boot on a shelf beside him, gold confetti. No lettering. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, he lifts both golden boots overhead, big grin, hero fan cheering in the corner, brighter colour grade",
+     "prompt": "Same composition as S06a: the caricature now lifts both golden boot trophies overhead with a big grin, a hero fan (round glasses, pink scarf) cheering at the edge, brighter grade. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "REVEAL",
+   "distance": "medium",
+   "lines": [
+    5
+   ],
+   "seconds": 4.396,
+   "motion": "shake",
+   "palette_a": "#7FD1F0",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "start keyframe",
+     "prompt": "Medium shot on the pitch: MESSI (yellow skin, round eyes, overbite, dark swept hair, short dark beard, pink Inter Miami-style kit number 10, black shorts, plain unbranded kit, name label MESSI) releases a quick throw-in, ball mid-air flying toward TAPIA (Columbus-style forward: black kit with yellow stripe, dark short hair, name label TAPIA, no number), a referee in plain black kit (label REF) turning in the background. Playful, light-hearted. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S07b",
+     "role": "end keyframe: same shot, ball bouncing away, TAPIA blinking in surprise, REF raising a yellow card toward both players",
+     "prompt": "Same composition as S07a: the ball now bouncing away, TAPIA blinking in surprise, the referee raising one yellow card and a second yellow card floating beside it, Messi with hands on hips. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "QUOTE_SCENE",
+   "distance": "close",
+   "lines": [
+    6
+   ],
+   "seconds": 5.55,
+   "motion": "push-in",
+   "palette_a": "#2E2E2E",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "start keyframe",
+     "prompt": "Close shot of COURTOIS (Columbus coach, short dark hair, black jacket with yellow stripe, name label COURTOIS) on the touchline pointing at a yellow card in the referee's hand, speech bubble in the upper-middle area holding exactly the quote text. Bubble inside x=60..900. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S08b",
+     "role": "end keyframe: same shot, COURTOIS arms spread wide, yellow card larger, same speech bubble",
+     "prompt": "Same composition as S08a: COURTOIS now with arms spread wide in a shrug, the yellow card larger in the foreground, same speech bubble in the same place. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "Everyone knows that was more than a yellow card."
+  },
+  {
+   "id": "S09",
+   "kind": "GAG",
+   "distance": "insert",
+   "lines": [
+    7
+   ],
+   "seconds": 2.858,
+   "motion": "whip",
+   "palette_a": "#FFD90F",
+   "palette_b": "#7FD1F0",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe",
+     "prompt": "Visual pun: a referee (label REF) holds a tiny yellow card next to a normal football on the grass, pitch only, no lettering. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: same shot, the ball is now enormous, bigger than the referee, who pushes against it with the tiny yellow card",
+     "prompt": "Same composition as S09a: the football now enormous, taller than the referee, who pushes against it holding the tiny yellow card, comic sweat drops, no lettering. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S10",
+   "kind": "QUOTE_SCENE",
+   "distance": "medium",
+   "lines": [
+    8
+   ],
+   "seconds": 5.55,
+   "motion": "push-in",
+   "palette_a": "#E8368F",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe",
+     "prompt": "Medium shot of SUAREZ (yellow skin, dark hair, pink Inter Miami-style kit number 9, name label SUAREZ) at a plain press table with a plain microphone, speech bubble in the upper-middle area holding exactly the quote text. Bubble inside x=60..900. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: same shot, SUAREZ arms folded and chin raised, same speech bubble",
+     "prompt": "Same composition as S10a: SUAREZ now with arms folded and chin raised, same speech bubble in the same place. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "There are no excuses left, not the pitch, not fatigue, nothing."
+  },
+  {
+   "id": "S11",
+   "kind": "REACTION",
+   "distance": "close",
+   "lines": [
+    9
+   ],
+   "seconds": 3.242,
+   "motion": "parallax",
+   "palette_a": "#7FD1F0",
+   "palette_b": "#3B4F7A",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Close-up of the hero fan (round glasses, pink scarf, big overbite) hands on both cheeks, mouth wide open, palm trees and a stadium behind, one tiny OOF in a corner.",
+     "art_text": null,
+     "art_text_orig": "OOF"
+    },
+    {
+     "slot": "S11b",
+     "role": "end keyframe: same shot, fan peeking through fingers, cooler blue colour grade",
+     "prompt": "Same composition as S11a: the hero fan now peeking through spread fingers, mouth in a worried line, cooler blue grade, same palm trees.",
+     "art_text": null,
+     "art_text_orig": "OOF"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "QUESTION",
+   "distance": "insert",
+   "lines": [
+    10
+   ],
+   "seconds": 2.858,
+   "motion": "colour-morph",
+   "palette_a": "#FFD90F",
+   "palette_b": "#E02430",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "single keyframe: full-screen bold colour, editor morphs yellow to red",
+     "prompt": "Full-bleed flat colour card, left side bold yellow and right side bold red split by a jagged diagonal, halftone dots, no characters, centred huge outlined comic lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "YELLOW OR RED?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "wide",
+   "lines": [
+    11,
+    12
+   ],
+   "seconds": 5.549,
+   "motion": "pull-out",
+   "palette_a": "#F5A300",
+   "palette_b": "#7FD1F0",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start keyframe",
+     "prompt": "Wide shot at the pitch edge: MESSI (yellow skin, round eyes, overbite, dark swept hair, short dark beard, pink Inter Miami-style kit number 10, black shorts, plain unbranded kit, name label MESSI) with a giant football under one arm, shrugging, hero fan beside him. No lettering. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S13b",
+     "role": "mid keyframe: same place, camera further back, Messi smaller, fan waving",
+     "prompt": "Same scene pulled further back: stadium, palm trees, Messi smaller with the giant football, the hero fan waving, warmer sunset grade. Sitcom-yellow caricature style, flat colours, 3px dark outline, full-bleed 1080x1920, no frame, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S13c",
+     "role": "end keyframe: sunset, clean frame for the call to action",
+     "prompt": "Same scene at sunset: stadium and palm trees, Messi and the hero fan as small silhouettes-with-colour, large clean sky area in the upper-middle for the site name.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 1,
+   "type": "hit",
+   "why": "Low thud on the 26 GOALS slam"
+  },
+  {
+   "line": 10,
+   "type": "riser",
+   "why": "Short riser into the question card; not during a quote"
+  }
+ ],
+ "music_mood": "calm low pulse, no melody, very quiet bed under the voice",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Messi won the 2026 MLS Golden Boot with 26 goals in 31 regular-season games.",
+   "type": "stat",
+   "source_url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi",
+   "source_date": "2026-11-07",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "He is the first player to win the Golden Boot in consecutive seasons.",
+   "type": "fact",
+   "source_url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi",
+   "source_date": "2026-11-07",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "At 39 he announced his retirement from Argentina on 31 Aug 2026 in an Instagram letter.",
+   "type": "fact",
+   "source_url": "https://abc13.com/story/lionel-messi-says-hes-retiring-playing-argentina/19769980/",
+   "source_date": "2026-08-31",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "Messi won the Golden Boot in 2025 and 2026.",
+   "type": "fact",
+   "source_url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi",
+   "source_date": "2026-11-07",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "Columbus Crew beat Inter Miami 3-0 in Game 1 of the first-round playoff series on Saturday 21 Nov 2026.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50558763/lionel-messi-throw-red-card-inter-miami-columbus-crew",
+   "source_date": "2026-11-21",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "In first-half stoppage time Messi's quick throw-in hit Columbus forward Gonzalo Tapia; referee Allen Chapman showed both players a yellow card.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50558763/lionel-messi-throw-red-card-inter-miami-columbus-crew",
+   "source_date": "2026-11-21",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "Courtois quote on the throw-in.",
+   "type": "quote",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50558763/lionel-messi-throw-red-card-inter-miami-columbus-crew",
+   "source_date": "2026-11-21",
+   "verbatim": true
+  },
+  {
+   "id": "c8",
+   "text": "Suarez quote before Game 2.",
+   "type": "quote",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50594966/inter-miami-mls-playoffs-columbus-crews-luis-suarez",
+   "source_date": "2026-11-25",
+   "verbatim": true
+  },
+  {
+   "id": "c9",
+   "text": "Miami must win in Columbus on Friday 27 Nov to force a Game 3, otherwise they are eliminated.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50594966/inter-miami-mls-playoffs-columbus-crews-luis-suarez",
+   "source_date": "2026-11-25",
+   "verbatim": false
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Laurent Courtois (Columbus head coach)",
+   "exact_words": "Everyone knows that was more than a yellow card.",
+   "translated": false,
+   "outlet": "ESPN (Lizzy Becherano)",
+   "date": "2026-11-21",
+   "url": "https://www.espn.com/soccer/story/_/id/50558763/lionel-messi-throw-red-card-inter-miami-columbus-crew",
+   "line": 6
+  },
+  {
+   "speaker": "Luis Suarez (Inter Miami)",
+   "exact_words": "There are no excuses left, not the pitch, not fatigue, nothing.",
+   "translated": false,
+   "outlet": "ESPN",
+   "date": "2026-11-25",
+   "url": "https://www.espn.com/soccer/story/_/id/50594966/inter-miami-mls-playoffs-columbus-crews-luis-suarez",
+   "line": 8
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+  "total_frames": 1239,
+  "fps": 24,
+  "authentic_archive_video_frames": 0,
+  "frames_by_kind": {
+    "photo": 1061,
+    "animation": 166,
+    "poster": 12
+  },
+  "timeline": [
+    {
+      "first_frame": 0,
+      "end_frame": 12,
+      "kind": "poster",
+      "asset": "poster.png"
+    },
+    {
+      "first_frame": 12,
+      "end_frame": 49,
+      "kind": "photo",
+      "asset": "media/yamal-2026-214.jpg",
+      "label": "SPAIN ARCHIVE · 19 JUL 2026",
+      "overlay": "7′ · LAMINE YAMAL",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214.jpg"
+    },
+    {
+      "first_frame": 49,
+      "end_frame": 109,
+      "kind": "photo",
+      "asset": "media/villa-park-2023.jpg",
+      "label": "VILLA PARK ARCHIVE · 2 AUG 2023",
+      "overlay": "VILLA · 3 WINS FROM 3",
+      "weight": 1,
+      "source": "Arne Müseler / www.arne-mueseler.com · CC BY-SA 3.0 DE · VILLA PARK ARCHIVE · 2 AUG 2023 · https://commons.wikimedia.org/wiki/File:Birmingham_aston_villa_park_stadium.jpg"
+    },
+    {
+      "first_frame": 109,
+      "end_frame": 168,
+      "kind": "photo",
+      "asset": "media/yamal-2026.jpg",
+      "label": "SPAIN ARCHIVE · 19 JUL 2026",
+      "overlay": "CHAMPIONS LEAGUE",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144.jpg"
+    },
+    {
+      "first_frame": 168,
+      "end_frame": 228,
+      "kind": "photo",
+      "asset": "media/yamal-2026-143.jpg",
+      "label": "SPAIN ARCHIVE · 14 JUL 2026",
+      "overlay": "FIRST TIME BEHIND",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 14 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-143.jpg"
+    },
+    {
+      "first_frame": 228,
+      "end_frame": 279,
+      "kind": "photo",
+      "asset": "media/yamal-2026.jpg",
+      "label": "SPAIN ARCHIVE · 19 JUL 2026",
+      "overlay": "WAYWARD PASS",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144.jpg"
+    },
+    {
+      "first_frame": 279,
+      "end_frame": 330,
+      "kind": "animation",
+      "asset": "art/s01.mp4",
+      "label": "AI ILLUSTRATION",
+      "overlay": "7′ · FAR CORNER",
+      "weight": 1,
+      "start": 0,
+      "end": 3,
+      "source": "About Football original ImageGen-assisted illustration. This is a stylised explanation, not documentary footage."
+    },
+    {
+      "first_frame": 330,
+      "end_frame": 381,
+      "kind": "photo",
+      "asset": "media/yamal-2026-214.jpg",
+      "label": "SPAIN ARCHIVE · 19 JUL 2026",
+      "overlay": "BARCELONA 1–0 VILLA",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214.jpg"
+    },
+    {
+      "first_frame": 381,
+      "end_frame": 461,
+      "kind": "photo",
+      "asset": "media/garcia-2026.jpg",
+      "label": "SPAIN ARCHIVE · 19 JUL 2026",
+      "overlay": "JOAN GARCÍA",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Joan_Garcia_Argentina_v_Spain_19_July_2026-009.jpg"
+    },
+    {
+      "first_frame": 461,
+      "end_frame": 541,
+      "kind": "photo",
+      "asset": "media/yamal-2026-143.jpg",
+      "label": "SPAIN ARCHIVE · 14 JUL 2026",
+      "overlay": "1–0 AT HALF-TIME",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 14 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-143.jpg"
+    },
+    {
+      "first_frame": 541,
+      "end_frame": 592,
+      "kind": "photo",
+      "asset": "media/fermin-2025.jpg",
+      "label": "SPAIN ARCHIVE · 4 SEP 2025",
+      "overlay": "52′ · FERMÍN FINDS RAPHINHA",
+      "weight": 1,
+      "source": "Biso · CC BY 4.0 · SPAIN ARCHIVE · 4 SEP 2025 · https://commons.wikimedia.org/wiki/File:Ferm%C3%ADn_L%C3%B3pez.jpg"
+    },
+    {
+      "first_frame": 592,
+      "end_frame": 642,
+      "kind": "animation",
+      "asset": "art/s02.mp4",
+      "label": "AI ILLUSTRATION",
+      "overlay": "LOW SHOT · DEFLECTION",
+      "weight": 1,
+      "start": 0,
+      "end": 3,
+      "source": "About Football original ImageGen-assisted illustration. This is a stylised explanation, not documentary footage."
+    },
+    {
+      "first_frame": 642,
+      "end_frame": 693,
+      "kind": "photo",
+      "asset": "media/raphinha-125-2026.jpg",
+      "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+      "overlay": "2–0",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg"
+    },
+    {
+      "first_frame": 693,
+      "end_frame": 768,
+      "kind": "photo",
+      "asset": "media/raphinha-151-2026.jpg",
+      "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+      "overlay": "52′ → 64′",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+    },
+    {
+      "first_frame": 768,
+      "end_frame": 833,
+      "kind": "photo",
+      "asset": "media/cancelo-2026.jpg",
+      "label": "PORTUGAL ARCHIVE · 31 MAR 2026",
+      "overlay": "64′ · JOÃO CANCELO",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · PORTUGAL ARCHIVE · 31 MAR 2026 · https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Cancelo_USMNT_v_Portugal_Mar_31_2026-102.jpg"
+    },
+    {
+      "first_frame": 833,
+      "end_frame": 898,
+      "kind": "animation",
+      "asset": "art/s03.mp4",
+      "label": "AI ILLUSTRATION",
+      "overlay": "CLOSE-RANGE FINISH",
+      "weight": 1,
+      "start": 0,
+      "end": 3,
+      "source": "About Football original ImageGen-assisted illustration. This is a stylised explanation, not documentary footage."
+    },
+    {
+      "first_frame": 898,
+      "end_frame": 958,
+      "kind": "photo",
+      "asset": "media/raphinha-125-2026.jpg",
+      "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+      "overlay": "52′ · DEFLECTION",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg"
+    },
+    {
+      "first_frame": 958,
+      "end_frame": 1018,
+      "kind": "photo",
+      "asset": "media/raphinha-151-2026.jpg",
+      "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+      "overlay": "64′ · CLOSE RANGE",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+    },
+    {
+      "first_frame": 1018,
+      "end_frame": 1070,
+      "kind": "photo",
+      "asset": "media/yamal-2026.jpg",
+      "label": "SPAIN ARCHIVE · 19 JUL 2026",
+      "overlay": "7′ · YAMAL",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-144.jpg"
+    },
+    {
+      "first_frame": 1070,
+      "end_frame": 1122,
+      "kind": "photo",
+      "asset": "media/raphinha-151-2026.jpg",
+      "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+      "overlay": "BARCELONA 3–0 VILLA",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-151.jpg"
+    },
+    {
+      "first_frame": 1122,
+      "end_frame": 1180,
+      "kind": "photo",
+      "asset": "media/raphinha-125-2026.jpg",
+      "label": "BRAZIL ARCHIVE · 13 JUN 2026",
+      "overlay": "THE FIRST ERROR OR THE DOUBLE?",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · BRAZIL ARCHIVE · 13 JUN 2026 · https://commons.wikimedia.org/wiki/File:Raphinha_Brazil_V_Morocco_13_June_2026-125.jpg"
+    },
+    {
+      "first_frame": 1180,
+      "end_frame": 1239,
+      "kind": "photo",
+      "asset": "media/yamal-2026-214.jpg",
+      "label": "SPAIN ARCHIVE · 19 JUL 2026",
+      "overlay": "ABOUTFOOTBALL.UK",
+      "weight": 1,
+      "source": "Bryan Berlin / WikiPortraits · CC BY-SA 4.0 · SPAIN ARCHIVE · 19 JUL 2026 · https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214.jpg"
+    }
+  ],
+  "release": "internal archive-based full-length timing proof, no event footage cleared"
+}

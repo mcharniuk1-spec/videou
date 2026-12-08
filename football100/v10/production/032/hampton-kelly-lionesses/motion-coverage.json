@@ -1,0 +1,22 @@
+{
+  "master": "032-hampton-kelly-lionesses.mp4",
+  "sha256": "bdcc5847b708c481b910a870378732927305d574595ea66ba4b211e46a0ac8fa",
+  "fps": 24,
+  "frames": 677,
+  "real_motion_ranges": [
+    [
+      0,
+      677
+    ]
+  ],
+  "generated_ranges": [
+    [
+      120,
+      144
+    ]
+  ],
+  "real_motion_frames": 677,
+  "generated_frames": 24,
+  "real_motion_pct": 100.0,
+  "generated_pct": 3.5451
+}

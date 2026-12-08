@@ -1,0 +1,71 @@
+{
+  "event_key": "2024-04-22-inter-milan-derby-second-star",
+  "event_sha256": "fb0a006d22269fbd2e13a2a65cbb0213917bf2eae7401175f44f6550a41ec1ba",
+  "duration_seconds": 28.833333,
+  "audio_duration_seconds": 28.832993,
+  "video_frame_count": 692,
+  "camera_windows": 21,
+  "picture_readback": {
+    "native_frames_matched": 692,
+    "max_patch_mean_absolute_rgb_error": 3.5801,
+    "median_patch_mean_absolute_rgb_error": 2.2987,
+    "observed_frame_motion_adjacent_within_shot": [
+      659,
+      671
+    ],
+    "conservative_low_motion_frame_exclusions": [
+      480,
+      482,
+      485,
+      491
+    ],
+    "worst_rgb_error_each_camera_window": [
+      2.456,
+      2.1182,
+      2.4914,
+      3.5801,
+      3.5202,
+      2.8391,
+      2.5299,
+      2.3857,
+      2.8023,
+      2.3272,
+      2.2439,
+      2.6137,
+      2.2223,
+      2.4195,
+      2.1604,
+      2.4835,
+      2.7082,
+      2.1891,
+      2.4106,
+      3.0489,
+      3.0124
+    ]
+  },
+  "captions": {
+    "cues": 30,
+    "shortest_seconds": 0.36,
+    "last_cue_ends_seconds": 26.866
+  },
+  "image_assets": {
+    "unique_animation_frames": 26,
+    "cels": 6,
+    "portrait_sources": 2
+  },
+  "photo_inset_ranges": [
+    [
+      0,
+      18
+    ],
+    [
+      113,
+      132
+    ]
+  ],
+  "source_sha256": "5bc8e838dd739005b21234423da3ee17181e5264d885c5fdac1f3bf60bbb845b",
+  "loudness_lufs_i": -14.5,
+  "true_peak_dbtp": -1.5,
+  "thumbnail_seconds": 28.333333333333332,
+  "master_sha256": "1eac5bc09cd971d04e4f5fb6d161436df3b6a728352f979ddfd90c07ac00191b"
+}

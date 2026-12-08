@@ -1,0 +1,111 @@
+{
+  "duration_s": 49.416667,
+  "frame_count": 1186,
+  "cuts": 16,
+  "picture_frame_counts": {
+    "poster": 112,
+    "archive": 743,
+    "first": 139,
+    "second": 88,
+    "assist": 104
+  },
+  "opening_fixed_frames": 14,
+  "opening_transition_frames": 8,
+  "cover_frame_s": 0.416667,
+  "real_motion_screen_s": 30.958333,
+  "caption_cues": 37,
+  "caption_words": 110,
+  "audio_hz": 44100,
+  "source_motion_pixel_checks": [
+    {
+      "shot": 2,
+      "played_frames": 79,
+      "source_start": 0.22,
+      "source_end": 3.511667,
+      "playback_rate": 1,
+      "max_rgb_error": 2.088
+    },
+    {
+      "shot": 3,
+      "played_frames": 78,
+      "source_start": 3.51,
+      "source_end": 6.76,
+      "playback_rate": 1,
+      "max_rgb_error": 2.2914
+    },
+    {
+      "shot": 4,
+      "played_frames": 91,
+      "source_start": 12.02,
+      "source_end": 15.811667,
+      "playback_rate": 1,
+      "max_rgb_error": 2.5357
+    },
+    {
+      "shot": 5,
+      "played_frames": 53,
+      "source_start": 15.58,
+      "source_end": 17.390833,
+      "playback_rate": 0.82,
+      "max_rgb_error": 1.6622
+    },
+    {
+      "shot": 9,
+      "played_frames": 54,
+      "source_start": 21.63,
+      "source_end": 23.88,
+      "playback_rate": 1,
+      "max_rgb_error": 2.0661
+    },
+    {
+      "shot": 10,
+      "played_frames": 53,
+      "source_start": 26.38,
+      "source_end": 27.44,
+      "playback_rate": 0.48,
+      "max_rgb_error": 1.9854
+    },
+    {
+      "shot": 11,
+      "played_frames": 50,
+      "source_start": 25.32,
+      "source_end": 26.340833,
+      "playback_rate": 0.49,
+      "max_rgb_error": 2.1996
+    },
+    {
+      "shot": 12,
+      "played_frames": 70,
+      "source_start": 32.46,
+      "source_end": 33.976667,
+      "playback_rate": 0.52,
+      "max_rgb_error": 2.5312
+    },
+    {
+      "shot": 13,
+      "played_frames": 77,
+      "source_start": 27.54,
+      "source_end": 29.914167,
+      "playback_rate": 0.74,
+      "max_rgb_error": 2.3016
+    },
+    {
+      "shot": 14,
+      "played_frames": 56,
+      "source_start": 32.69,
+      "source_end": 33.95,
+      "playback_rate": 0.54,
+      "max_rgb_error": 2.4612
+    },
+    {
+      "shot": 15,
+      "played_frames": 82,
+      "source_start": 30.02,
+      "source_end": 32.445833,
+      "playback_rate": 0.71,
+      "max_rgb_error": 2.4009
+    }
+  ],
+  "source_sha1": "baefb0a7775b081ad26ce2888a111f22acd4820b",
+  "master_sha256": "4ec7eff40dba31083f26bea9b8e9832d4993a333549c5edbc5ed84ff6f086854"
+}

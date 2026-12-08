@@ -1,0 +1,13 @@
+W1205 15:09:22.242000 44533 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-05 15:09:28.000] [ctranslate2] [thread 23116274] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+k029 49.6 s [2.861, 6.953, 8.654, 6.012, 8.146, 6.033, 4.676, 2.845, 3.373]
+b182 49.0 s [3.38, 3.728, 4.971, 8.015, 6.103, 3.898, 4.753, 10.803, 3.373]
+h075 50.0 s [4.711, 7.484, 5.073, 7.359, 5.203, 11.206, 5.613, 3.372]

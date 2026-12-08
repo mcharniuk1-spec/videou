@@ -1,0 +1,13 @@
+# 166 · Release QA
+
+**Status: rendered and verified locally, ready for Studio integration.**
+
+Master `export/166-ronaldo-eder.mp4`. SHA-256 `809914bdceae97d151514ac8a6312456fb272588ffa574a9403e1aec20e89e99`. Both cover sizes and `166-ronaldo-eder.srt` are in `export/`. Use 0.35 seconds as the embedded cover in Studio. Release title, description, links, creator credit, licence and hashtags are in `metadata.txt`.
+
+- Duration 28.792 seconds. FFprobe verifies 691 frames, 24/1 fps, 1080 × 1920 H.264 and 44.1 kHz AAC stereo. Full FFmpeg picture and audio decode passed.
+- 681/691 original moving frames (98.55%), 10 cover frames (1.45%), and 24 stopwatch-overlay frames (3.47%), all over genuine continuing motion. The original source rectangles remain full-width and visible. Sixteen motion windows, including 10–11 July historical cameras, with no duplicated source interval within a given input file. No broadcast or displayed match footage was selected. No source audio, copied songs or television commentary.
+- Thirty uppercase English (UK) timed caption cues. Narration stats match UEFA, including 25′, 79′, 109′, and the 1–0 outcome. Channel name and https://AboutFootball.uk are in the release metadata and the cover brand mark.
+- Scene readback: checked `qa/final-story-contact.jpg` and both edges of all 16 source selections in `qa/final-source-boundaries.jpg`. Real Ronaldo and the actual trophy are visible immediately after the poster. Head coach Fernando Santos appears at the start of the second late bus window; the original camera identifies him. Agency LUSA filmed the fans and homecoming. The poster clearly identifies the photographs of Ronaldo and Éder as photographs from earlier in the tournament. The scoring action is narrated while the agency camera shows supporters, and camera context comes from visible date/city cues and the description.
+- Final audio meter reads −14.58 LUFS integrated and −2.84 dBTP. Original percussion, clock ticks, shot thump, rising crowd and short pause on the transition to the homecoming. Offline transcription established the factual lines, and the isolated Éder pronunciation was recognised as Eder. The accent is preserved in the captions.
+- Both exported JPEG dimensions and all four SHA-256 entries were verified. The CC BY-SA 4.0 adaptation attribution and original grants are in `SOURCE-REVIEW.md` and the public description.
+- An independent encoded picture audit matched 681 displayed camera frames across all 16 source windows. The comparison excluded the area with the captions. It found 643 within-shot transitions above the motion threshold. [Verification](qa/independent-camera-check.json) · [Final motion record](export/motion-coverage.json)

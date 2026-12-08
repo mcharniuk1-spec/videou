@@ -1,0 +1,66 @@
+{
+  "master": "133-ronaldo-number-nine-clean.mp4",
+  "sha256": "f506445c1f63ab31d2f9be97a2cb17d98ab3f0c48ea5f11d20a5ddb2455d37e6",
+  "fps": 24,
+  "frames": 495,
+  "real_motion_ranges": [
+    [
+      10,
+      12
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      19,
+      21
+    ],
+    [
+      22,
+      24
+    ],
+    [
+      25,
+      28
+    ],
+    [
+      29,
+      31
+    ],
+    [
+      32,
+      34
+    ],
+    [
+      35,
+      37
+    ],
+    [
+      38,
+      40
+    ],
+    [
+      41,
+      430
+    ],
+    [
+      450,
+      495
+    ]
+  ],
+  "generated_ranges": [
+    [
+      430,
+      450
+    ]
+  ],
+  "real_motion_frames": 455,
+  "generated_frames": 20,
+  "real_motion_pct": 91.9192,
+  "generated_pct": 4.0404
+}

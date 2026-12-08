@@ -1,0 +1,30 @@
+{
+  "master": "117-courtois-madrid-gloves.mp4",
+  "sha256": "d3f7a715a3b918045b6e49edd645244737f18b95e64622114ec04de35e40b32c",
+  "fps": 24,
+  "frames": 750,
+  "real_motion_ranges": [
+    [
+      14,
+      499
+    ],
+    [
+      536,
+      551
+    ],
+    [
+      567,
+      750
+    ]
+  ],
+  "generated_ranges": [
+    [
+      499,
+      536
+    ]
+  ],
+  "real_motion_frames": 683,
+  "generated_frames": 37,
+  "real_motion_pct": 91.0667,
+  "generated_pct": 4.9333
+}

@@ -1,0 +1,410 @@
+{
+ "voice": "bm_george",
+ "speed": 1.1,
+ "models": [
+  "base.en",
+  "small.en"
+ ],
+ "threshold": 0.6,
+ "cases": [
+  {
+   "id": "p02 reveal",
+   "target": "A",
+   "tts_text": "The answer is A. Ten league goals in fourteen games.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is A, 10 leg goals in 14 games.",
+     "matched": "A,",
+     "prob": 0.818,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is A, 10 leg goals in 14 games.",
+     "matched": "A,",
+     "prob": 0.803,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "p03 reveal",
+   "target": "B",
+   "tts_text": "The answer is B. One win: three-one, November twenty sixteen.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is B, 1 win 3 -1 November 2016.",
+     "matched": "B,",
+     "prob": 0.882,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is B, one win, three won, November 2016.",
+     "matched": "B,",
+     "prob": 0.934,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "p04 reveal",
+   "target": "C",
+   "tts_text": "The answer is C. Chelsea three-nil: Caicedo, Emegha, Estevao.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is C. Chelsea Threnil, Casido Emega Esteva.",
+     "matched": "C.",
+     "prob": 0.923,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is C, Chelsea 3 -0, Quesido Omega Esteva.",
+     "matched": "C,",
+     "prob": 0.939,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "p05 reveal",
+   "target": "B",
+   "tts_text": "The answer is B. Pooskash needed thirty-nine games for thirty-five goals. Vinisyus took eighty-seven. Different era.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is B, whose cash needed 39 games for 35 goals. Vinocius took 87. Different era.",
+     "matched": "B,",
+     "prob": 0.832,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is B, Puskash needed 39 games for 35 goals. Vinicius took 87, different era.",
+     "matched": "B,",
+     "prob": 0.91,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "t01 reveal",
+   "target": "C",
+   "tts_text": "The answer is C. Ten of seventeen. Fifty-nine percent.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is C, 10 of 17, 59%.",
+     "matched": "C,",
+     "prob": 0.934,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is C, 10 of 17, 59%.",
+     "matched": "C,",
+     "prob": 0.938,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "t02 reveal",
+   "target": "A",
+   "tts_text": "The answer is A. Three-nil. Estevao got the third.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is A, 3 -0, Estevo got the third.",
+     "matched": "A,",
+     "prob": 0.775,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is A, 3 -0, Istevo got the third.",
+     "matched": "A,",
+     "prob": 0.78,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "t03 reveal",
+   "target": "B",
+   "tts_text": "The answer is B: next summer. Ornstine says summer is more likely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is B next summer. Ornstein says summer is more likely.",
+     "matched": "B",
+     "prob": 0.753,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is B, next summer. Ornstein says summer is more likely.",
+     "matched": "B,",
+     "prob": 0.736,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "t04 reveal",
+   "target": "C",
+   "tts_text": "The answer is C. Eight to one.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is C, H to 1.",
+     "matched": "C,",
+     "prob": 0.953,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is C, eight to one.",
+     "matched": "C,",
+     "prob": 0.942,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "t05 reveal",
+   "target": "A",
+   "tts_text": "The answer is A. Thirty-eight. Unlikely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is A, 38, unlikely.",
+     "matched": "A,",
+     "prob": 0.808,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is A, 38. Unlikely.",
+     "matched": "A,",
+     "prob": 0.781,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "t06 reveal",
+   "target": "C",
+   "tts_text": "The answer is C: Calvert-Lewin, eight goals. A free transfer from Everton.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "The answer is C, Calvert Lewin 8 goals, a free transfer from Everton.",
+     "matched": "C,",
+     "prob": 0.863,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "The answer is C, Calvert -Lewin, eight goals. A free transfer from Everton.",
+     "matched": "C,",
+     "prob": 0.914,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "closer Did you pick answe A",
+   "target": "A",
+   "tts_text": "Did you pick answer A?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you pick answer A?",
+     "matched": "A?",
+     "prob": 0.505,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Did you pick answer A?",
+     "matched": "A?",
+     "prob": 0.704,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "closer So, did you pick { A",
+   "target": "A",
+   "tts_text": "So, did you pick A?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "So did you pick a...",
+     "matched": "a...",
+     "prob": 0.682,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "So did you pick a...",
+     "matched": "a...",
+     "prob": 0.468,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "closer Did you go {X}? A",
+   "target": "A",
+   "tts_text": "Did you go A?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you go A?",
+     "matched": "A?",
+     "prob": 0.791,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Did you go A?",
+     "matched": "A?",
+     "prob": 0.706,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "closer Did you pick answe B",
+   "target": "B",
+   "tts_text": "Did you pick answer B?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you pick answer B?",
+     "matched": "B?",
+     "prob": 0.769,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Did you pick on some B?",
+     "matched": "B?",
+     "prob": 0.618,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "closer So, did you pick { B",
+   "target": "B",
+   "tts_text": "So, did you pick B?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "So did you pick B?",
+     "matched": "B?",
+     "prob": 0.65,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "So did you pick B.",
+     "matched": "B.",
+     "prob": 0.937,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "closer Did you go {X}? B",
+   "target": "B",
+   "tts_text": "Did you go B?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you go B?",
+     "matched": "B?",
+     "prob": 0.596,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Did you go B?",
+     "matched": "B?",
+     "prob": 0.778,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "closer Did you pick answe C",
+   "target": "C",
+   "tts_text": "Did you pick answer C?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you pick answer C?",
+     "matched": "C?",
+     "prob": 0.872,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Did you pick answer C?",
+     "matched": "C?",
+     "prob": 0.918,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "closer So, did you pick { C",
+   "target": "C",
+   "tts_text": "So, did you pick C?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "So did you pick C?",
+     "matched": "C?",
+     "prob": 0.889,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "So, did you pick C?",
+     "matched": "C?",
+     "prob": 0.91,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "closer Did you go {X}? C",
+   "target": "C",
+   "tts_text": "Did you go C?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you go see?",
+     "matched": "see?",
+     "prob": 0.826,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Did you go see?",
+     "matched": "see?",
+     "prob": 0.904,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  }
+ ]
+}

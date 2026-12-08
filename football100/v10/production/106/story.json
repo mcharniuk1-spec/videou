@@ -1,0 +1,118 @@
+{
+  "id": "106",
+  "event_key": "ucl-2026-11-24-real-madrid-psv",
+  "title": "REAL MADRID WERE DOWN. THEN MBAPPÉ HIT 76.",
+  "date": "2026-11-24",
+  "style": "neo-synthwave",
+  "voice": "bm_george",
+  "beats": [
+    {
+      "role": "hook",
+      "overlay": "DOWN AT HALF-TIME",
+      "detail": "REAL MADRID 0–1 PSV",
+      "voice": [
+        "Real Madrid were one down at half-time.",
+        "Kylian Mbappé ended the night on seventy-six."
+      ],
+      "shots": [
+        "poster",
+        "both",
+        "mbappe"
+      ]
+    },
+    {
+      "role": "stakes",
+      "overlay": "ZERO ON TARGET",
+      "detail": "MADRID IN THE FIRST HALF",
+      "voice": [
+        "Seventy-six Champions League goals.",
+        "Madrid had not put a shot on target",
+        "in the first half."
+      ],
+      "shots": [
+        "mbappe",
+        "bellingham"
+      ]
+    },
+    {
+      "role": "turn",
+      "overlay": "1–1",
+      "detail": "50′ · FEDERICO VALVERDE",
+      "voice": [
+        "Five minutes after the break,",
+        "Federico Valverde levelled."
+      ],
+      "shots": [
+        "bellingham",
+        "diagram"
+      ]
+    },
+    {
+      "role": "go-ahead",
+      "overlay": "2–1",
+      "detail": "60′ · JUDE BELLINGHAM",
+      "voice": [
+        "Ten minutes later, Jude Bellingham",
+        "put Madrid ahead."
+      ],
+      "shots": [
+        "bellingham",
+        "cel"
+      ]
+    },
+    {
+      "role": "first payoff",
+      "overlay": "GOAL 75",
+      "detail": "64′ · MBAPPÉ MAKES IT 3–1",
+      "voice": [
+        "Four minutes after that, Mbappé scored.",
+        "That was number seventy-five",
+        "in the Champions League."
+      ],
+      "shots": [
+        "mbappe",
+        "keys"
+      ]
+    },
+    {
+      "role": "second payoff",
+      "overlay": "GOAL 76",
+      "detail": "84′ · MBAPPÉ MAKES IT 4–1",
+      "voice": [
+        "Twenty minutes later, he scored again.",
+        "Seventy-six in a hundred and three appearances."
+      ],
+      "shots": [
+        "both",
+        "mbappe"
+      ]
+    },
+    {
+      "role": "closing evidence",
+      "overlay": "5–1",
+      "detail": "87′ · VINÍCIUS JÚNIOR",
+      "voice": [
+        "Vinícius Júnior made it five.",
+        "Madrid had turned zero shots on target",
+        "into five second-half goals."
+      ],
+      "shots": [
+        "bellingham",
+        "both"
+      ]
+    },
+    {
+      "role": "audience question",
+      "overlay": "THE TURNING POINT?",
+      "detail": "60′ BELLINGHAM  /  64′ MBAPPÉ",
+      "voice": [
+        "Which goal broke the game open?",
+        "Bellingham's go-ahead goal, or Kylian Mbappé's first?"
+      ],
+      "shots": [
+        "both",
+        "mbappe"
+      ]
+    }
+  ]
+}

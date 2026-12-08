@@ -1,0 +1,98 @@
+{
+ "no": 29,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/029_harry_kane.mp4",
+ "total": 39.1,
+ "outro_start": 33.32,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/029/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 3.1,
+   "end": 4.866666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/029/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 6.666666666666667,
+   "end": 8.166666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/029/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC1",
+   "start": 13.666666666666666,
+   "end": 15.666666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/029/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 20.733333333333334,
+   "end": 22.733333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/029/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 25.866666666666667,
+   "end": 27.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/029/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 29.333333333333332,
+   "end": 31.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/029/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Ballon d'Or, October",
+   "a": 5.0,
+   "b": 6.3
+  },
+  {
+   "text": "Twenty-eight points",
+   "a": 8.333333333333334,
+   "b": 10.433333333333334
+  }
+ ],
+ "caption_sprites": 102,
+ "whoosh": [
+  0.0,
+  2.95,
+  6.516666666666667,
+  13.516666666666666,
+  20.583333333333336,
+  25.71666666666667,
+  29.183333333333334,
+  33.22
+ ],
+ "shots": 12
+}

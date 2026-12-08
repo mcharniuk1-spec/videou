@@ -1,0 +1,108 @@
+{
+ "no": 72,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/072_billy_sharp_40_comes_out_of_retireme.mp4",
+ "total": 42.5,
+ "outro_start": 36.04,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 4.166666666666667,
+   "end": 5.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 7.4,
+   "end": 8.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC1",
+   "start": 14.666666666666666,
+   "end": 16.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 20.4,
+   "end": 22.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 23.733333333333334,
+   "end": 25.733333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 28.6,
+   "end": 30.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 32.9,
+   "end": 34.666666666666664,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/072/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Cover for Clifton",
+   "a": 9.533333333333333,
+   "b": 11.733333333333333
+  },
+  {
+   "text": "Rest day",
+   "a": 30.366666666666667,
+   "b": 32.56666666666667
+  }
+ ],
+ "caption_sprites": 107,
+ "whoosh": [
+  0.0,
+  4.016666666666667,
+  7.25,
+  14.516666666666666,
+  20.25,
+  23.583333333333336,
+  28.450000000000003,
+  32.75,
+  35.940000000000005
+ ],
+ "shots": 13
+}

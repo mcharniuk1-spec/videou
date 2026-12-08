@@ -1,0 +1,160 @@
+{
+  "fps": 24,
+  "total_frames": 1141,
+  "shots": [
+    {
+      "first": 0,
+      "end": 27,
+      "beat": 1,
+      "visual": "poster",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 27,
+      "end": 99,
+      "beat": 1,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/162/media/ajax-madrid-cc.webm",
+      "source_in": 11.2,
+      "source_out": 14.2,
+      "motion_label": "JOHAN CRUIJFF ARENA",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 99,
+      "end": 170,
+      "beat": 1,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/162/media/ajax-madrid-cc.webm",
+      "source_in": 78.4,
+      "source_out": 81.3583,
+      "motion_label": "MADRID FANS IN AMSTERDAM",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 170,
+      "end": 232,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/162/media/ajax-madrid-cc.webm",
+      "source_in": 104.05,
+      "source_out": 106.6333,
+      "motion_label": "TEAM TUNNEL",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 232,
+      "end": 307,
+      "beat": 2,
+      "visual": "heading",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 307,
+      "end": 387,
+      "beat": 2,
+      "visual": "scorer",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 387,
+      "end": 467,
+      "beat": 3,
+      "visual": "interference",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 467,
+      "end": 521,
+      "beat": 3,
+      "visual": "pair",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 521,
+      "end": 575,
+      "beat": 3,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/162/media/ajax-madrid-cc.webm",
+      "source_in": 119.2,
+      "source_out": 121.45,
+      "motion_label": "PRE-MATCH WARM-UP",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 575,
+      "end": 655,
+      "beat": 4,
+      "visual": "review",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 655,
+      "end": 712,
+      "beat": 4,
+      "visual": "keeper",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 712,
+      "end": 788,
+      "beat": 4,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/162/media/ajax-madrid-cc.webm",
+      "source_in": 92.2,
+      "source_out": 95.3667,
+      "motion_label": "MATCH-DAY STADIUM",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 788,
+      "end": 862,
+      "beat": 5,
+      "visual": "benzema",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 862,
+      "end": 923,
+      "beat": 5,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/162/media/ajax-madrid-cc.webm",
+      "source_in": 161.7,
+      "source_out": 164.2417,
+      "motion_label": "BENZEMA / MATCH DAY",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 923,
+      "end": 996,
+      "beat": 5,
+      "visual": "result",
+      "source_type": "score_graphic"
+    },
+    {
+      "first": 996,
+      "end": 1060,
+      "beat": 6,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/162/media/ajax-madrid-cc.webm",
+      "source_in": 143.85,
+      "source_out": 146.5167,
+      "motion_label": "BENZEMA WARMING UP",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 1060,
+      "end": 1141,
+      "beat": 6,
+      "visual": "cover",
+      "source_type": "real_photo"
+    }
+  ]
+}

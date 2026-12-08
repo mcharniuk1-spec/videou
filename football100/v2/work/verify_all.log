@@ -1,0 +1,101 @@
+OK   001 45.4 s 17.5 MB -14.5 LUFS seq 8/8 cap 13/13  
+OK   002 39.67 s 15.2 MB -14.6 LUFS seq 7/7 cap 13/13  
+OK   003 41.87 s 18.0 MB -14.5 LUFS seq 8/8 cap 13/13  
+OK   004 44.3 s 17.8 MB -14.5 LUFS seq 8/8 cap 11/12  
+OK   005 47.87 s 18.1 MB -15.0 LUFS seq 7/7 cap 11/12  
+FAIL 006 46.4 s 18.3 MB -14.5 LUFS seq 7/8 cap 11/12 ['interlude s04 not found at 15.07-17.07s'] 
+FAIL 007 46.33 s 18.9 MB -14.6 LUFS seq 7/8 cap 13/13 ['interlude s06 not found at 27.17-29.17s'] 
+FAIL 008 40.1 s 16.2 MB -14.6 LUFS seq 6/7 cap 13/13 ['interlude s04 not found at 14.27-16.27s'] 
+OK   009 42.63 s 15.6 MB -14.6 LUFS seq 8/8 cap 11/12  
+OK   010 42.37 s 16.6 MB -14.5 LUFS seq 8/8 cap 12/12  
+OK   011 37.97 s 14.2 MB -14.6 LUFS seq 7/7 cap 11/12  
+FAIL 012 45.27 s 17.4 MB -14.3 LUFS seq 7/8 cap 13/13 ['interlude s07 not found at 29.37-31.37s'] 
+OK   013 38.83 s 14.4 MB -14.3 LUFS seq 8/8 cap 12/13  
+OK   014 51.83 s 19.0 MB -15.3 LUFS seq 8/8 cap 11/12  
+OK   015 45.57 s 18.1 MB -14.6 LUFS seq 8/8 cap 12/12  
+OK   016 46.6 s 20.9 MB -14.5 LUFS seq 8/8 cap 11/12  
+OK   017 34.07 s 14.6 MB -14.6 LUFS seq 7/7 cap 11/12  
+FAIL 018 50.4 s 23.1 MB -14.4 LUFS seq 6/8 cap 11/12 ['interlude s04 not found at 19.67-21.67s', 'interlude s07 not found at 33.77-35.77s'] 
+OK   019 43.87 s 19.1 MB -14.2 LUFS seq 8/8 cap 11/12  
+FAIL 020 36.6 s 15.9 MB -14.6 LUFS seq 7/8 cap 12/12 ['interlude s04 not found at 10.57-12.57s'] 
+FAIL 021 44.53 s 20.1 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s06 not found at 24.97-26.97s'] 
+OK   022 46.8 s 21.9 MB -14.5 LUFS seq 8/8 cap 12/13  
+OK   023 53.37 s 24.1 MB -15.4 LUFS seq 8/8 cap 11/12  
+OK   024 46.57 s 21.1 MB -14.6 LUFS seq 8/8 cap 12/13  
+OK   025 49.5 s 23.9 MB -14.6 LUFS seq 8/8 cap 12/12  
+OK   026 36.07 s 16.9 MB -14.6 LUFS seq 7/7 cap 12/12  
+OK   027 53.87 s 24.5 MB -14.6 LUFS seq 8/8 cap 12/12  
+OK   028 55.77 s 26.2 MB -14.4 LUFS seq 8/8 cap 11/12  
+FAIL 029 36.43 s 15.7 MB -14.6 LUFS seq 6/7 cap 12/12 ['interlude s04 not found at 11.17-13.17s'] 
+OK   030 53.47 s 24.8 MB -14.5 LUFS seq 8/8 cap 12/12  
+OK   031 44.33 s 19.3 MB -14.5 LUFS seq 7/7 cap 11/12  
+OK   032 44.9 s 20.1 MB -14.9 LUFS seq 7/7 cap 10/11  
+FAIL 033 38.13 s 17.0 MB -14.6 LUFS seq 6/7 cap 11/12 ['interlude s04 not found at 17.47-19.47s'] 
+OK   034 43.8 s 20.3 MB -14.0 LUFS seq 7/7 cap 12/13  
+FAIL 035 35.07 s 15.6 MB -14.5 LUFS seq 6/8 cap 11/11 ['interlude s05 not found at 13.87-15.87s', 'interlude s06 not found at 19.07-21.07s'] 
+OK   036 44.43 s 20.2 MB -14.5 LUFS seq 7/7 cap 13/13  
+OK   037 41.77 s 18.3 MB -14.6 LUFS seq 7/7 cap 12/12  
+FAIL 038 37.93 s 16.9 MB -14.6 LUFS seq 6/7 cap 11/12 ['interlude s05 not found at 20.97-22.97s'] 
+FAIL 039 41.33 s 18.7 MB -14.5 LUFS seq 6/7 cap 11/12 ['interlude s02 not found at 4.07-6.07s'] 
+FAIL 040 39.4 s 17.2 MB -14.3 LUFS seq 6/7 cap 12/13 ['interlude s02 not found at 2.87-4.87s'] 
+OK   041 45.07 s 18.9 MB -14.3 LUFS seq 7/7 cap 10/11  
+FAIL 042 46.77 s 21.4 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s06 not found at 24.57-26.57s'] 
+FAIL 043 45.3 s 20.6 MB -14.5 LUFS seq 6/8 cap 11/12 ['interlude s03 not found at 11.87-13.87s', 'interlude s05 not found at 20.47-22.47s'] 
+FAIL 044 29.83 s 13.0 MB -14.5 LUFS seq 7/8 cap 12/12 ['interlude s04 not found at 8.97-10.97s'] 
+OK   045 52.97 s 23.7 MB -14.5 LUFS seq 8/8 cap 11/12  
+FAIL 046 49.57 s 21.8 MB -14.3 LUFS seq 7/8 cap 12/12 ['interlude s03 not found at 10.47-12.47s'] 
+FAIL 047 35.0 s 15.8 MB -14.7 LUFS seq 6/7 cap 13/13 ['interlude s04 not found at 12.07-14.07s'] 
+OK   048 50.13 s 22.0 MB -14.5 LUFS seq 8/8 cap 11/12  
+FAIL 049 40.67 s 17.0 MB -14.5 LUFS seq 6/8 cap 11/12 ['interlude s05 not found at 19.17-21.17s', 'interlude s06 not found at 23.87-25.87s'] 
+OK   050 42.03 s 18.7 MB -14.9 LUFS seq 7/7 cap 13/13  
+OK   051 40.77 s 18.2 MB -14.5 LUFS seq 7/7 cap 12/13  
+FAIL 052 43.97 s 19.8 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s02 not found at 4.07-6.07s'] 
+FAIL 053 35.0 s 15.3 MB -14.7 LUFS seq 6/7 cap 12/13 ['interlude s03 not found at 10.67-12.67s'] 
+FAIL 054 36.93 s 16.2 MB -14.7 LUFS seq 5/7 cap 11/12 ['interlude s02 not found at 4.77-6.77s', 'interlude s06 not found at 21.67-23.67s'] 
+OK   055 42.9 s 18.9 MB -14.5 LUFS seq 7/7 cap 12/12  
+FAIL 056 33.93 s 14.8 MB -14.7 LUFS seq 6/8 cap 13/13 ['interlude s04 not found at 12.67-14.67s', 'interlude s06 not found at 17.27-19.27s'] 
+OK   057 44.2 s 19.2 MB -14.5 LUFS seq 7/7 cap 11/12  
+FAIL 058 46.2 s 20.9 MB -14.5 LUFS seq 6/8 cap 13/13 ['interlude s02 not found at 4.47-6.47s', 'interlude s06 not found at 24.47-26.47s'] 
+FAIL 059 41.83 s 18.1 MB -14.3 LUFS seq 7/8 cap 11/12 ['interlude s05 not found at 15.97-17.97s'] 
+OK   060 44.23 s 19.2 MB -14.5 LUFS seq 7/7 cap 11/12  
+OK   061 42.53 s 18.5 MB -14.4 LUFS seq 8/8 cap 12/13  
+OK   062 32.1 s 13.6 MB -14.7 LUFS seq 7/7 cap 11/12  
+OK   063 42.47 s 18.8 MB -14.6 LUFS seq 7/7 cap 11/12  
+FAIL 064 44.47 s 19.7 MB -14.3 LUFS seq 6/8 cap 11/12 ['interlude s02 not found at 2.97-4.97s', 'interlude s05 not found at 17.57-19.57s'] 
+FAIL 065 38.13 s 17.1 MB -14.7 LUFS seq 6/7 cap 12/12 ['interlude s04 not found at 12.87-14.87s'] 
+FAIL 066 37.87 s 17.0 MB -14.6 LUFS seq 6/7 cap 11/12 ['interlude s03 not found at 9.07-11.07s'] 
+OK   067 37.77 s 16.6 MB -14.6 LUFS seq 8/8 cap 11/12  
+OK   068 45.63 s 19.0 MB -14.6 LUFS seq 7/7 cap 12/12  
+FAIL 069 44.13 s 19.5 MB -14.6 LUFS seq 7/8 cap 12/12 ['interlude s05 not found at 20.17-22.17s'] 
+FAIL 070 42.0 s 18.5 MB -14.5 LUFS seq 7/8 cap 12/12 ['interlude s05 not found at 17.27-19.27s'] 
+FAIL 071 33.77 s 15.3 MB -14.7 LUFS seq 6/7 cap 11/12 ['interlude s04 not found at 11.77-13.77s'] 
+OK   072 38.27 s 17.0 MB -14.6 LUFS seq 8/8 cap 12/13  
+OK   073 43.83 s 19.0 MB -14.5 LUFS seq 8/8 cap 12/12  
+OK   074 39.17 s 16.5 MB -14.6 LUFS seq 8/8 cap 12/12  
+FAIL 075 39.33 s 16.7 MB -14.5 LUFS seq 6/8 cap 11/12 ['interlude s02 not found at 3.47-5.47s', 'interlude s06 not found at 20.27-22.27s'] 
+FAIL 076 44.73 s 20.1 MB -14.5 LUFS seq 7/8 cap 12/13 ['interlude s02 not found at 4.17-6.17s'] 
+FAIL 077 48.9 s 21.6 MB -14.9 LUFS seq 7/8 cap 12/13 ['interlude s07 not found at 30.17-32.17s'] 
+OK   078 41.07 s 18.2 MB -14.5 LUFS seq 8/8 cap 11/12  
+FAIL 079 42.4 s 18.2 MB -14.6 LUFS seq 7/8 cap 11/12 ['interlude s03 not found at 14.17-16.17s'] 
+FAIL 080 35.43 s 15.6 MB -14.5 LUFS seq 5/7 cap 10/12 ['interlude s02 not found at 4.27-6.27s', 'interlude s03 not found at 9.27-11.27s'] 
+FAIL 081 42.33 s 19.2 MB -14.5 LUFS seq 6/7 cap 11/12 ['interlude s02 not found at 3.67-5.67s'] 
+OK   082 39.37 s 17.1 MB -14.5 LUFS seq 7/7 cap 11/12  
+FAIL 083 37.27 s 16.2 MB -14.6 LUFS seq 5/7 cap 12/12 ['interlude s02 not found at 4.57-6.57s', 'interlude s04 not found at 12.47-14.47s'] 
+OK   084 41.9 s 17.5 MB -14.6 LUFS seq 8/8 cap 12/12  
+OK   085 48.37 s 22.1 MB -14.4 LUFS seq 8/8 cap 12/12  
+OK   086 44.17 s 19.2 MB -15.0 LUFS seq 7/7 cap 12/13  
+FAIL 087 45.97 s 19.6 MB -14.6 LUFS seq 7/8 cap 12/12 ['interlude s04 not found at 19.47-21.47s'] 
+FAIL 088 47.0 s 21.1 MB -14.5 LUFS seq 7/8 cap 12/12 ['interlude s07 not found at 30.77-32.77s'] 
+FAIL 089 35.2 s 16.1 MB -14.4 LUFS seq 7/8 cap 12/12 ['interlude s04 not found at 12.07-14.07s'] 
+FAIL 090 48.7 s 21.4 MB -14.5 LUFS seq 6/8 cap 12/12 ['interlude s03 not found at 11.87-13.87s', 'interlude s05 not found at 25.37-27.37s'] 
+FAIL 091 45.33 s 20.6 MB -14.6 LUFS seq 7/8 cap 12/12 ['interlude s07 not found at 30.67-32.67s'] 
+OK   092 39.47 s 17.5 MB -14.6 LUFS seq 7/7 cap 11/13  
+FAIL 093 38.67 s 16.8 MB -14.5 LUFS seq 7/8 cap 12/12 ['interlude s02 not found at 4.47-6.47s'] 
+FAIL 094 38.1 s 16.9 MB -14.5 LUFS seq 6/8 cap 12/13 ['interlude s05 not found at 16.27-18.27s', 'interlude s06 not found at 21.17-23.17s'] 
+OK   095 50.23 s 21.5 MB -15.2 LUFS seq 7/7 cap 12/13  
+FAIL 096 42.07 s 17.9 MB -14.5 LUFS seq 7/8 cap 11/12 ['interlude s05 not found at 17.77-19.77s'] 
+FAIL 097 33.4 s 15.0 MB -14.4 LUFS seq 6/8 cap 12/13 ['interlude s02 not found at 3.27-5.27s', 'interlude s06 not found at 17.37-19.37s'] 
+OK   098 33.13 s 13.9 MB -14.7 LUFS seq 7/7 cap 11/12  
+FAIL 099 31.53 s 13.4 MB -14.3 LUFS seq 7/8 cap 11/12 ['interlude s04 not found at 12.57-14.57s'] 
+FAIL 100 38.3 s 16.5 MB -14.5 LUFS seq 5/8 cap 12/12 ['interlude s02 not found at 3.57-5.57s', 'interlude s05 not found at 17.47-19.47s', 'interlude s06 not found at 22.87-24.87s'] 
+51/100 verified failed: ['006', '007', '008', '012', '018', '020', '021', '029', '033', '035', '038', '039', '040', '042', '043', '044', '046', '047', '049', '052', '053', '054', '056', '058', '059', '064', '065', '066', '069', '070', '071', '075', '076', '077', '079', '080', '081', '083', '087', '088', '089', '090', '091', '093', '094', '096', '097', '099', '100']

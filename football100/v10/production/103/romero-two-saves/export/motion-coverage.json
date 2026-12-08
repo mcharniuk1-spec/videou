@@ -1,0 +1,42 @@
+{
+  "master": "103-romero-two-saves.mp4",
+  "sha256": "87b9d53387e19d1a4374b911aadc33f19bffade1c96845e7b52da4db42729bcb",
+  "fps": 24,
+  "frames": 763,
+  "real_motion_ranges": [
+    [
+      12,
+      272
+    ],
+    [
+      287,
+      357
+    ],
+    [
+      373,
+      425
+    ],
+    [
+      441,
+      763
+    ]
+  ],
+  "generated_ranges": [
+    [
+      272,
+      287
+    ],
+    [
+      357,
+      373
+    ],
+    [
+      425,
+      441
+    ]
+  ],
+  "real_motion_frames": 704,
+  "generated_frames": 47,
+  "real_motion_pct": 92.2674,
+  "generated_pct": 6.1599
+}

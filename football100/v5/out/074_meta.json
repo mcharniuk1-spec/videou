@@ -1,0 +1,108 @@
+{
+ "no": 74,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/074_west_ham_storm_back_from_3_0_down_at.mp4",
+ "total": 43.0,
+ "outro_start": 35.87,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 3.9,
+   "end": 5.666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 7.1,
+   "end": 9.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 12.833333333333334,
+   "end": 14.333333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 18.4,
+   "end": 20.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 24.133333333333333,
+   "end": 26.133333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 28.166666666666668,
+   "end": 29.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 32.13333333333333,
+   "end": 33.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Parker's changes",
+   "a": 14.466666666666667,
+   "b": 15.966666666666667
+  },
+  {
+   "text": "Unbeaten. One game.",
+   "a": 30.066666666666666,
+   "b": 32.0
+  }
+ ],
+ "caption_sprites": 100,
+ "whoosh": [
+  0.0,
+  3.75,
+  6.949999999999999,
+  12.683333333333334,
+  18.25,
+  23.983333333333334,
+  28.01666666666667,
+  31.983333333333334,
+  35.77
+ ],
+ "shots": 13
+}

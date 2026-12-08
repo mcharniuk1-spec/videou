@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 28.583333333333332,
+  "frames": 686,
+  "fps": 24,
+  "actual_moving_frames": 622,
+  "actual_moving_ratio": 0.9067055393586005,
+  "generated_frames": 22,
+  "generated_ratio": 0.03206997084548105,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.03206997084548105,
+  "cover_seconds": 0.35,
+  "caption_cues": 30,
+  "loudness": {
+    "input_i": "-14.66",
+    "input_tp": "-2.88",
+    "input_lra": "1.80",
+    "input_thresh": "-24.97",
+    "output_i": "-14.64",
+    "output_tp": "-2.80",
+    "output_lra": "1.50",
+    "output_thresh": "-24.89",
+    "normalization_type": "dynamic",
+    "target_offset": "0.14"
+  },
+  "sha256": {
+    "063-sanmarino-promotion.mp4": "851d73763ce102f841038045b36d792bd7ff24f365af0bfdde6f93ce3326f100",
+    "063-sanmarino-promotion.srt": "033ddfb7f5ab0537a5be04429b20b1df24e68857485e346693673320f6cfb900",
+    "poster-1080x1920.jpg": "cda62a41c76e0e9beff481848b61e570b3a30f3b32255982f5b089f76e2b2a5d",
+    "poster-2160x3840.jpg": "cb44f5f9521468d4746b2f2d8d1721b77f8393fb014b5776e8a69e5f4a16ef14"
+  }
+}

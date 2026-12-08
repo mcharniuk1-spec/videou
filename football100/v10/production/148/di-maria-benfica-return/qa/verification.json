@@ -1,0 +1,208 @@
+{
+  "duration_s": 32.5,
+  "total_frames": 780,
+  "cuts": 16,
+  "moving_source_frames": 780,
+  "still_only_frames": 0,
+  "all_overlay_frames": 60,
+  "all_overlay_pct": 7.6923076923076925,
+  "generated_overlay_frames": 31,
+  "generated_overlay_pct": 3.9743589743589745,
+  "clean_motion_frames": 720,
+  "clean_motion_pct": 92.3076923076923,
+  "near_identical_source_frames": [
+    314,
+    315,
+    316
+  ],
+  "strictly_changed_clean_pct": 91.92307692307692,
+  "srt_cues": 57,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.0,
+  "true_peak_dbfs": -2.8,
+  "media_sha256": {
+    "lusa-di-maria-benfica-2023.webm": "a9b8ccba3e08e6759a4195345afc49f8b81c7865c9fc5db932a9e905a05cea47",
+    "still-di-maria-23s.jpg": "13b9da63e916ad696b1d5efb04f0105ef24934cf5dc7e01556f8ba996d470f1a",
+    "still-di-maria-55s.jpg": "1425b16a39236b24d2e663b1a1e6294cded233b37e86a2fe0cf6e3cd685ffce0"
+  },
+  "master_sha256": "5fe4ba6f2d46c6a10b7fa7dca790132bb3ea5e37960bafdaef1cdbf7c81c48b1",
+  "camera_frame_checks": [
+    {
+      "first": 0,
+      "end": 59,
+      "camera": "presentation",
+      "source_in": 3.98,
+      "source_out": 6.438333,
+      "scene": "The actual player in Benfica red, with the original Lusa name strip",
+      "compared_frames": 59,
+      "max_mae_rgb": 1.74645,
+      "mean_mae_rgb": 1.69362
+    },
+    {
+      "first": 59,
+      "end": 115,
+      "camera": "presentation",
+      "source_in": 19.4,
+      "source_out": 21.733333,
+      "scene": "Di María looks up to the crowd as he speaks",
+      "compared_frames": 56,
+      "max_mae_rgb": 1.74371,
+      "mean_mae_rgb": 1.6823
+    },
+    {
+      "first": 115,
+      "end": 154,
+      "camera": "presentation",
+      "source_in": 10.12,
+      "source_out": 11.745,
+      "scene": "Speaking in front of the bilingual Benfica welcome backdrop",
+      "compared_frames": 39,
+      "max_mae_rgb": 1.73456,
+      "mean_mae_rgb": 1.64109
+    },
+    {
+      "first": 154,
+      "end": 203,
+      "camera": "presentation",
+      "source_in": 21.88,
+      "source_out": 23.921667,
+      "scene": "His identity and the welcome banner fill the same real shot",
+      "compared_frames": 49,
+      "max_mae_rgb": 1.74586,
+      "mean_mae_rgb": 1.6559
+    },
+    {
+      "first": 203,
+      "end": 254,
+      "camera": "presentation",
+      "source_in": 13.5,
+      "source_out": 15.625,
+      "scene": "Di María moves forward with the microphone",
+      "compared_frames": 51,
+      "max_mae_rgb": 1.76362,
+      "mean_mae_rgb": 1.68188
+    },
+    {
+      "first": 254,
+      "end": 310,
+      "camera": "presentation",
+      "source_in": 25.5,
+      "source_out": 27.833333,
+      "scene": "Movement and natural expressions in the original speech",
+      "compared_frames": 56,
+      "max_mae_rgb": 1.73685,
+      "mean_mae_rgb": 1.68421
+    },
+    {
+      "first": 310,
+      "end": 353,
+      "camera": "presentation",
+      "source_in": 32.2,
+      "source_out": 33.991667,
+      "scene": "The player looks towards spectators to his right",
+      "compared_frames": 43,
+      "max_mae_rgb": 1.99655,
+      "mean_mae_rgb": 1.68952
+    },
+    {
+      "first": 353,
+      "end": 399,
+      "camera": "presentation",
+      "source_in": 35.42,
+      "source_out": 37.336667,
+      "scene": "Di María turns and continues addressing fans",
+      "compared_frames": 46,
+      "max_mae_rgb": 1.8253,
+      "mean_mae_rgb": 1.72369
+    },
+    {
+      "first": 399,
+      "end": 443,
+      "camera": "presentation",
+      "source_in": 38.5,
+      "source_out": 40.333333,
+      "scene": "He nods as he talks about the return",
+      "compared_frames": 44,
+      "max_mae_rgb": 1.84643,
+      "mean_mae_rgb": 1.73229
+    },
+    {
+      "first": 443,
+      "end": 492,
+      "camera": "presentation",
+      "source_in": 41.6,
+      "source_out": 43.641667,
+      "scene": "The actual speech continues behind the illustrated motif",
+      "compared_frames": 49,
+      "max_mae_rgb": 1.74193,
+      "mean_mae_rgb": 1.66212
+    },
+    {
+      "first": 492,
+      "end": 540,
+      "camera": "presentation",
+      "source_in": 45.1,
+      "source_out": 47.1,
+      "scene": "Tighter natural camera framing of Di María speaking",
+      "compared_frames": 48,
+      "max_mae_rgb": 1.67225,
+      "mean_mae_rgb": 1.60156
+    },
+    {
+      "first": 540,
+      "end": 585,
+      "camera": "presentation",
+      "source_in": 48.2,
+      "source_out": 50.075,
+      "scene": "Di María, still at the original red backdrop, smiles and speaks",
+      "compared_frames": 45,
+      "max_mae_rgb": 1.76023,
+      "mean_mae_rgb": 1.68781
+    },
+    {
+      "first": 585,
+      "end": 633,
+      "camera": "presentation",
+      "source_in": 50.3,
+      "source_out": 52.3,
+      "scene": "He faces the public and raises his free hand",
+      "compared_frames": 48,
+      "max_mae_rgb": 1.76699,
+      "mean_mae_rgb": 1.70381
+    },
+    {
+      "first": 633,
+      "end": 679,
+      "camera": "presentation",
+      "source_in": 52.7,
+      "source_out": 54.616667,
+      "scene": "The camera registers his genuine expression",
+      "compared_frames": 46,
+      "max_mae_rgb": 1.78929,
+      "mean_mae_rgb": 1.7142
+    },
+    {
+      "first": 679,
+      "end": 728,
+      "camera": "presentation",
+      "source_in": 54.95,
+      "source_out": 56.991667,
+      "scene": "Di María gestures in his original return announcement",
+      "compared_frames": 49,
+      "max_mae_rgb": 1.80538,
+      "mean_mae_rgb": 1.72155
+    },
+    {
+      "first": 728,
+      "end": 780,
+      "camera": "presentation",
+      "source_in": 28.1,
+      "source_out": 30.266667,
+      "scene": "Final genuine close framing of the player in his red scarf",
+      "compared_frames": 52,
+      "max_mae_rgb": 1.73792,
+      "mean_mae_rgb": 1.67119
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+ "no": 78,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/078_brighton_beat_ten_man_brentford_to_c.mp4",
+ "total": 41.06666666666667,
+ "outro_start": 34.99,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.6,
+   "end": 5.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 7.9,
+   "end": 9.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 12.1,
+   "end": 13.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 16.1,
+   "end": 17.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 20.6,
+   "end": 22.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 25.033333333333335,
+   "end": 27.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 33.1,
+   "end": 34.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/078/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Still counting to eleven",
+   "a": 31.3,
+   "b": 32.96666666666667
+  }
+ ],
+ "caption_sprites": 112,
+ "whoosh": [
+  0.0,
+  3.5,
+  7.800000000000001,
+  12.0,
+  16.0,
+  20.5,
+  24.933333333333334,
+  33.0,
+  34.89
+ ],
+ "shots": 11
+}

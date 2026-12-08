@@ -1,0 +1,712 @@
+{
+  "fps": 24,
+  "frames": 702,
+  "normalised_source_size": [
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 32,
+      "camera": "dressing",
+      "source_in": 4.61,
+      "source_out": 5.943333,
+      "scene": "Ronaldo looks straight into the club camera after the game",
+      "native_crop": [
+        336,
+        0,
+        822,
+        570
+      ],
+      "picture_window": [
+        0,
+        230,
+        1080,
+        1268
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 32,
+      "end": 57,
+      "camera": "dressing",
+      "source_in": 0.86,
+      "source_out": 1.901667,
+      "scene": "Ronaldo walks through the tunnel doors with the match ball",
+      "native_crop": [
+        277,
+        0,
+        820,
+        608
+      ],
+      "picture_window": [
+        0,
+        232,
+        1080,
+        1208
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 57,
+      "end": 82,
+      "camera": "dressing",
+      "source_in": 7.31,
+      "source_out": 8.351667,
+      "scene": "Ronaldo turns to enter the dressing room",
+      "native_crop": [
+        453,
+        0,
+        937,
+        608
+      ],
+      "picture_window": [
+        0,
+        204,
+        1080,
+        1356
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 82,
+      "end": 115,
+      "camera": "munich",
+      "source_in": 92.1,
+      "source_out": 93.475,
+      "scene": "Players walk past the crowd outside the team hotel in Munich",
+      "native_crop": [
+        260,
+        0,
+        828,
+        608
+      ],
+      "picture_window": [
+        0,
+        248,
+        1080,
+        1156
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 115,
+      "end": 147,
+      "camera": "munich",
+      "source_in": 78.94,
+      "source_out": 80.273333,
+      "scene": "Native camera follows the squad as they arrive at the hotel",
+      "native_crop": [
+        273,
+        30,
+        851,
+        583
+      ],
+      "picture_window": [
+        0,
+        248,
+        1080,
+        1032
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 147,
+      "end": 174,
+      "camera": "munich",
+      "source_in": 63.28,
+      "source_out": 64.405,
+      "scene": "Team members come down the stairs during the first-leg trip",
+      "native_crop": [
+        310,
+        0,
+        957,
+        600
+      ],
+      "picture_window": [
+        0,
+        240,
+        1080,
+        1000
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 174,
+      "end": 202,
+      "camera": "munich",
+      "source_in": 27.16,
+      "source_out": 28.326667,
+      "scene": "Player carrying a suitcase on the club’s outbound trip",
+      "native_crop": [
+        303,
+        0,
+        839,
+        580
+      ],
+      "picture_window": [
+        0,
+        248,
+        1080,
+        1168
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 202,
+      "end": 232,
+      "camera": "munich",
+      "source_in": 0.6,
+      "source_out": 1.85,
+      "scene": "Ronaldo approaches the team bus in sunglasses",
+      "native_crop": [
+        294,
+        0,
+        832,
+        590
+      ],
+      "picture_window": [
+        0,
+        224,
+        1080,
+        1184
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 232,
+      "end": 254,
+      "camera": "munich",
+      "source_in": 47.16,
+      "source_out": 48.076667,
+      "scene": "A Madrid player walks past the club camera at the terminal",
+      "native_crop": [
+        480,
+        0,
+        946,
+        600
+      ],
+      "picture_window": [
+        0,
+        222,
+        1080,
+        1392
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 254,
+      "end": 289,
+      "camera": "munich",
+      "source_in": 73.55,
+      "source_out": 75.008333,
+      "scene": "Airport luggage and the Madrid team coaches in Munich",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 289,
+      "end": 323,
+      "camera": "munich",
+      "source_in": 98.23,
+      "source_out": 99.646667,
+      "scene": "Fans and camera crews outside the team hotel",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 323,
+      "end": 350,
+      "camera": "training",
+      "source_in": 19.03,
+      "source_out": 20.155,
+      "scene": "Ronaldo sets off at the return-leg preparation session",
+      "native_crop": [
+        575,
+        0,
+        974,
+        570
+      ],
+      "picture_window": [
+        0,
+        174,
+        1080,
+        1544
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 350,
+      "end": 378,
+      "camera": "training",
+      "source_in": 24.45,
+      "source_out": 25.616667,
+      "scene": "Low ground-level view of Ronaldo in motion at training",
+      "native_crop": [
+        292,
+        0,
+        899,
+        518
+      ],
+      "picture_window": [
+        0,
+        263,
+        1080,
+        920
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 378,
+      "end": 410,
+      "camera": "training",
+      "source_in": 27.28,
+      "source_out": 28.613333,
+      "scene": "The team practises in front of goal at Valdebebas",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 410,
+      "end": 441,
+      "camera": "dressing",
+      "source_in": 11.92,
+      "source_out": 13.211667,
+      "scene": "Ronaldo greets a colleague in the dressing room",
+      "native_crop": [
+        290,
+        0,
+        833,
+        608
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        1208
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 441,
+      "end": 471,
+      "camera": "training",
+      "source_in": 17.12,
+      "source_out": 18.37,
+      "scene": "Marcelo, in a green bib, moves in front of the camera",
+      "native_crop": [
+        215,
+        32,
+        866,
+        607
+      ],
+      "picture_window": [
+        0,
+        223,
+        1080,
+        952
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 471,
+      "end": 501,
+      "camera": "dressing",
+      "source_in": 14.97,
+      "source_out": 16.22,
+      "scene": "Ronaldo moves between teammates and kit lockers",
+      "native_crop": [
+        320,
+        0,
+        875,
+        608
+      ],
+      "picture_window": [
+        0,
+        241,
+        1080,
+        1184
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 501,
+      "end": 530,
+      "camera": "dressing",
+      "source_in": 22.96,
+      "source_out": 24.168333,
+      "scene": "Ronaldo reaches the next group with staff and players",
+      "native_crop": [
+        339,
+        0,
+        913,
+        595
+      ],
+      "picture_window": [
+        0,
+        224,
+        1080,
+        1120
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 530,
+      "end": 556,
+      "camera": "dressing",
+      "source_in": 26.35,
+      "source_out": 27.433333,
+      "scene": "Ronaldo embraces a teammate in front of the lockers",
+      "native_crop": [
+        310,
+        0,
+        941,
+        603
+      ],
+      "picture_window": [
+        0,
+        242,
+        1080,
+        1032
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 556,
+      "end": 585,
+      "camera": "dressing",
+      "source_in": 37.18,
+      "source_out": 38.388333,
+      "scene": "Ronaldo turns with a grin during the celebrations",
+      "native_crop": [
+        296,
+        0,
+        872,
+        602
+      ],
+      "picture_window": [
+        0,
+        228,
+        1080,
+        1128
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 585,
+      "end": 616,
+      "camera": "dressing",
+      "source_in": 39.02,
+      "source_out": 40.311667,
+      "scene": "Ronaldo hugs a member of staff",
+      "native_crop": [
+        240,
+        0,
+        815,
+        608
+      ],
+      "picture_window": [
+        0,
+        238,
+        1080,
+        1140
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 616,
+      "end": 648,
+      "camera": "dressing",
+      "source_in": 64.96,
+      "source_out": 66.293333,
+      "scene": "Ronaldo embraces another teammate nearby",
+      "native_crop": [
+        322,
+        0,
+        931,
+        608
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        1080
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 648,
+      "end": 675,
+      "camera": "dressing",
+      "source_in": 6.03,
+      "source_out": 7.155,
+      "scene": "Ronaldo smiles and walks past the camera",
+      "native_crop": [
+        178,
+        0,
+        820,
+        605
+      ],
+      "picture_window": [
+        0,
+        232,
+        1080,
+        1016
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    },
+    {
+      "first": 675,
+      "end": 702,
+      "camera": "dressing",
+      "source_in": 2.92,
+      "source_out": 4.045,
+      "scene": "Ronaldo looks ahead carrying the match ball after the final whistle",
+      "native_crop": [
+        257,
+        0,
+        889,
+        605
+      ],
+      "picture_window": [
+        0,
+        232,
+        1080,
+        1032
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ]
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 455,
+      "end": 492
+    }
+  ]
+}

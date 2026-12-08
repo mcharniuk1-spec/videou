@@ -1,0 +1,26 @@
+{
+  "master": "180-ronaldo-two-hundreds.mp4",
+  "sha256": "8a7c210faf8d2cf99c250871c4ca150c6c4f2136aa697f7501176c7b016820b3",
+  "fps": 24,
+  "frames": 702,
+  "real_motion_ranges": [
+    [
+      14,
+      455
+    ],
+    [
+      492,
+      702
+    ]
+  ],
+  "generated_ranges": [
+    [
+      455,
+      492
+    ]
+  ],
+  "real_motion_frames": 651,
+  "generated_frames": 37,
+  "real_motion_pct": 92.735,
+  "generated_pct": 5.2707
+}

@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 28.916666666666668,
+  "frames": 694,
+  "fps": 24,
+  "actual_moving_frames": 684,
+  "actual_moving_ratio": 0.9855907780979827,
+  "generated_frames": 22,
+  "generated_ratio": 0.03170028818443804,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.03170028818443804,
+  "cover_seconds": 0.35,
+  "caption_cues": 27,
+  "loudness": {
+    "input_i": "-14.59",
+    "input_tp": "-2.78",
+    "input_lra": "1.10",
+    "input_thresh": "-24.84",
+    "output_i": "-14.51",
+    "output_tp": "-2.70",
+    "output_lra": "1.00",
+    "output_thresh": "-24.75",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  },
+  "sha256": {
+    "132-rooney-200.mp4": "9ca7bdde6e2add7d8b57d0863cf0a3995a1ec6d5d00ef8a1649676505f6b8312",
+    "132-rooney-200.srt": "42357d51106cb9a970009b94c8a8f9e449d1853d6d2ad9549ee7f19b8006fb19",
+    "poster-1080x1920.jpg": "b266effe92f37b720fc6fa47a6a887659ad04c4beb85e40134d37e9cc335c464",
+    "poster-2160x3840.jpg": "674db31c1f62968e43ba1a77bffe29ec4e3d4da25f6f9384c9b137c840ff3537"
+  }
+}

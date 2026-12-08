@@ -1,0 +1,108 @@
+{
+ "no": 97,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/097_fenerbahce_come_back_twice_to_beat_l.mp4",
+ "total": 33.4,
+ "outro_start": 27.64,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.2666666666666666,
+   "end": 5.266666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 8.1,
+   "end": 9.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 12.533333333333333,
+   "end": 14.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 15.1,
+   "end": 16.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 17.366666666666667,
+   "end": 19.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 21.866666666666667,
+   "end": 23.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 25.6,
+   "end": 27.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Nyoni and Isak",
+   "a": 9.733333333333333,
+   "b": 11.133333333333333
+  },
+  {
+   "text": "Perfect until Istanbul",
+   "a": 24.3,
+   "b": 25.466666666666665
+  }
+ ],
+ "caption_sprites": 82,
+ "whoosh": [
+  0.0,
+  3.1666666666666665,
+  8.0,
+  12.433333333333334,
+  15.0,
+  17.266666666666666,
+  21.766666666666666,
+  25.5,
+  27.54
+ ],
+ "shots": 10
+}

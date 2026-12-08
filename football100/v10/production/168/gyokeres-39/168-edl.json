@@ -1,0 +1,166 @@
+{
+  "fps": 24,
+  "frames": 769,
+  "camera_area": [
+    0,
+    455,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "sequence": "Dated photographic portrait cover"
+    },
+    {
+      "first": 10,
+      "end": 50,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 84.2,
+      "source_out": 85.866667
+    },
+    {
+      "first": 50,
+      "end": 90,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 111.34,
+      "source_out": 113.006667
+    },
+    {
+      "first": 90,
+      "end": 130,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 43.1,
+      "source_out": 44.766667
+    },
+    {
+      "first": 130,
+      "end": 169,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 13.2,
+      "source_out": 14.825
+    },
+    {
+      "first": 169,
+      "end": 211,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 121.2,
+      "source_out": 122.95
+    },
+    {
+      "first": 211,
+      "end": 251,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 92.4,
+      "source_out": 94.066667
+    },
+    {
+      "first": 251,
+      "end": 292,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 45.15,
+      "source_out": 46.858333
+    },
+    {
+      "first": 292,
+      "end": 333,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 141.4,
+      "source_out": 143.108333
+    },
+    {
+      "first": 333,
+      "end": 375,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 75.6,
+      "source_out": 77.35
+    },
+    {
+      "first": 375,
+      "end": 415,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 95.4,
+      "source_out": 97.066667
+    },
+    {
+      "first": 415,
+      "end": 454,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 26.4,
+      "source_out": 28.025
+    },
+    {
+      "first": 454,
+      "end": 495,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 39.6,
+      "source_out": 41.308333
+    },
+    {
+      "first": 495,
+      "end": 535,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 79.65,
+      "source_out": 81.316667
+    },
+    {
+      "first": 535,
+      "end": 576,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 86.9,
+      "source_out": 88.608333
+    },
+    {
+      "first": 576,
+      "end": 616,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 98.7,
+      "source_out": 100.366667
+    },
+    {
+      "first": 616,
+      "end": 658,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 118.1,
+      "source_out": 119.85
+    },
+    {
+      "first": 658,
+      "end": 700,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 53.2,
+      "source_out": 54.95
+    },
+    {
+      "first": 700,
+      "end": 740,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 138.9,
+      "source_out": 140.566667
+    },
+    {
+      "first": 740,
+      "end": 769,
+      "camera": "lusa-sporting.mp4",
+      "source_in": 124.4,
+      "source_out": 125.608333
+    }
+  ],
+  "generated_overlay": {
+    "first": 669,
+    "end": 699,
+    "asset": "media/golden-boot.png"
+  },
+  "portrait_overlays": [
+    {
+      "first": 10,
+      "end": 24
+    },
+    {
+      "first": 312,
+      "end": 326
+    }
+  ]
+}

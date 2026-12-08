@@ -1,0 +1,12 @@
+# 128 local release verification
+
+**Title** · TWO WORLD CUPS. ONE PRIZE POT. HOW U.S. SOCCER CHANGED PAY.
+
+**Event key** · `2021-03-24-rapinoe-purce-uswnt-equal-pay`
+
+- Master `export/128-rapinoe-equal-pay.mp4` is 32.708 seconds, 785 frames, 1080×1920 H.264 and 24 frames/s CFR, with 44.1 kHz AAC stereo. Full decode and four files' SHA-256 readback passed. The final master measures about −15 LUFS integrated and below −1 dBTP. See `qa/verification.json` and `export/SHA256SUMS.txt`.
+- 25 moving windows, plus the 10-frame genuine opening photo cover. The visible original moving footage leads 775 of 785 frames (98.7261%). The share not led by genuine footage is the real cover at 1.2739%. The 21-frame original split-trophy accent (2.6752%) plays over real moving archive. The 41-frame dated photo overlay also retains the live source image above. Even counting the cover, artwork and inset still together uses 72 frames (9.1720%).
+- Verified native image match and ongoing motion independently in every authored moving window, including direct original utterances. Each native image matches its source in `qa/native-panel-motion.json`. The White House's original movie mark and source ASL inset remain visible, including during tight framing. The separate arrival shots use clean moments without burned captions. The source timeline contains no duplicate windows.
+- The 2021 statements are clearly dated and precede the separately dated 2022 Audi Field documentary photo. The World Cup prize share is dated to the 2022 men’s and 2023 women’s tournaments. Match and filming dates, the 90% share, 2–1 score and original words were read back against primary evidence. The description includes the 2022 May agreement, 6 September signing and 66′ winning goal. See `SOURCE-REVIEW.md`.
+- British narration, a genuine synchronised utterance from each athlete, original bass/groove and football/coin foley. The two quotes are cut on original source timing with the camera continuing behind the voice. The 36 timed uppercase cues use short groups and emphasise `2–1` and `90%`. Measured label/caption visibility was checked across each distinct cut.
+- Covers `export/poster-1080x1920.jpg` and `export/poster-2160x3840.jpg` show actual Megan Rapinoe and Midge Purce. A clean cover is embedded at **0.35 s**. `metadata.txt` supplies the exact upload title, caption copy, credits, factual links, hashtags and https://AboutFootball.uk. `qa/final-story-contact.jpg` is the rendered overview. This handoff is a local release package.

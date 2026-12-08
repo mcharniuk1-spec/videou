@@ -1,0 +1,341 @@
+{
+  "fps": 24,
+  "total_frames": 804,
+  "source_rectangle": [
+    0,
+    1000,
+    1080,
+    608
+  ],
+  "clean_thumbnail_time": 2.416667,
+  "source": "media/white-house-gotham-2024.mp4",
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 49,
+      "source_start_seconds": 581.15,
+      "source_end_seconds": 583.1916666666666,
+      "detail_crop": [
+        700,
+        150,
+        1403,
+        900
+      ],
+      "content": "Ali Krieger turns towards Biden beside the podium"
+    },
+    {
+      "start_frame": 49,
+      "end_frame": 96,
+      "source_start_seconds": 586.95,
+      "source_end_seconds": 588.9083333333334,
+      "detail_crop": [
+        700,
+        150,
+        1403,
+        900
+      ],
+      "content": "Krieger looks up from the podium with her former team"
+    },
+    {
+      "start_frame": 96,
+      "end_frame": 166,
+      "source_start_seconds": 417.15,
+      "source_end_seconds": 420.06666666666666,
+      "detail_crop": [
+        650,
+        155,
+        1403,
+        902
+      ],
+      "content": "Krieger at the microphone"
+    },
+    {
+      "start_frame": 166,
+      "end_frame": 230,
+      "source_start_seconds": 625.6,
+      "source_end_seconds": 628.2666666666667,
+      "detail_crop": [
+        170,
+        168,
+        1400,
+        920
+      ],
+      "content": "Champions gather as the jersey presentation begins"
+    },
+    {
+      "start_frame": 230,
+      "end_frame": 291,
+      "source_start_seconds": 706.78,
+      "source_end_seconds": 709.3216666666666,
+      "detail_crop": [
+        360,
+        160,
+        1390,
+        904
+      ],
+      "content": "Players and their families gather for a photo"
+    },
+    {
+      "start_frame": 291,
+      "end_frame": 367,
+      "source_start_seconds": 667.85,
+      "source_end_seconds": 671.0166666666667,
+      "detail_crop": [
+        360,
+        160,
+        1390,
+        904
+      ],
+      "content": "Gotham team group after the jersey presentation"
+    },
+    {
+      "start_frame": 367,
+      "end_frame": 448,
+      "source_start_seconds": 435.15,
+      "source_end_seconds": 438.525,
+      "detail_crop": [
+        650,
+        155,
+        1403,
+        902
+      ],
+      "content": "Krieger speaks with Gotham standing behind her"
+    },
+    {
+      "start_frame": 448,
+      "end_frame": 528,
+      "source_start_seconds": 589.4,
+      "source_end_seconds": 592.7333333333333,
+      "detail_crop": [
+        700,
+        150,
+        1403,
+        900
+      ],
+      "content": "Krieger and the squad smile beside the podium"
+    },
+    {
+      "start_frame": 528,
+      "end_frame": 594,
+      "source_start_seconds": 661.45,
+      "source_end_seconds": 664.2,
+      "detail_crop": [
+        360,
+        160,
+        1390,
+        904
+      ],
+      "content": "Gotham shows the jersey"
+    },
+    {
+      "start_frame": 594,
+      "end_frame": 644,
+      "source_start_seconds": 475.43,
+      "source_end_seconds": 477.5133333333333,
+      "detail_crop": [
+        650,
+        155,
+        1403,
+        902
+      ],
+      "content": "Krieger looks up from her team remarks"
+    },
+    {
+      "start_frame": 644,
+      "end_frame": 781,
+      "source_start_seconds": 468.26,
+      "source_end_seconds": 473.9683333333333,
+      "detail_crop": [
+        650,
+        155,
+        1403,
+        902
+      ],
+      "content": "Krieger says from worst to first, followed by her team remark"
+    },
+    {
+      "start_frame": 781,
+      "end_frame": 804,
+      "source_start_seconds": 714.8,
+      "source_end_seconds": 715.7583333333333,
+      "detail_crop": [
+        360,
+        160,
+        1390,
+        904
+      ],
+      "content": "Gotham players and families move at the end of the team photo"
+    }
+  ],
+  "photo_overlays": [],
+  "documentary_date_cue": {
+    "start_frame": 0,
+    "end_frame": 32,
+    "text": "2024 · WHITE HOUSE"
+  },
+  "illustration_overlay": [
+    304,
+    327
+  ],
+  "illustration_box": [
+    62,
+    1622,
+    780,
+    1910
+  ],
+  "caption_overlays": [
+    [
+      0.3,
+      1.1,
+      "RED CARD",
+      true
+    ],
+    [
+      1.19,
+      1.96,
+      "ALMOST RUINED"
+    ],
+    [
+      2.06,
+      2.88,
+      "ALI KRIEGER"
+    ],
+    [
+      2.91,
+      4.14,
+      "LAST MATCH"
+    ],
+    [
+      4.68,
+      5.08,
+      "GOTHAM"
+    ],
+    [
+      5.33,
+      6.11,
+      "2–1",
+      true
+    ],
+    [
+      6.48,
+      6.87,
+      "KEEPER"
+    ],
+    [
+      6.88,
+      7.36,
+      "HANDLED"
+    ],
+    [
+      7.37,
+      8.48,
+      "OUTSIDE THE BOX"
+    ],
+    [
+      8.7,
+      10.06,
+      "STOPPAGE TIME",
+      true
+    ],
+    [
+      10.69,
+      11.93,
+      "NO SUBS LEFT"
+    ],
+    [
+      11.99,
+      12.74,
+      "NEALY MARTIN"
+    ],
+    [
+      12.93,
+      13.68,
+      "IN GOAL",
+      true
+    ],
+    [
+      14.21,
+      14.61,
+      "BLOCKED"
+    ],
+    [
+      14.98,
+      16.09,
+      "FREE KICK"
+    ],
+    [
+      16.62,
+      17.13,
+      "KRIEGER"
+    ],
+    [
+      17.82,
+      18.48,
+      "300",
+      true
+    ],
+    [
+      18.48,
+      19.65,
+      "PLAY-OFF MINUTES"
+    ],
+    [
+      19.82,
+      20.44,
+      "RETIRED"
+    ],
+    [
+      20.57,
+      21.56,
+      "A CHAMPION",
+      true
+    ],
+    [
+      22.91,
+      23.93,
+      "BOTTOM"
+    ],
+    [
+      24.97,
+      26.5,
+      "FIRST LEAGUE TITLE",
+      true
+    ],
+    [
+      26.87,
+      27.5,
+      "FROM WORST"
+    ],
+    [
+      27.5,
+      28.38,
+      "TO FIRST",
+      true
+    ],
+    [
+      28.5,
+      29.52,
+      "NOBODY BACKED"
+    ],
+    [
+      29.52,
+      30.5,
+      "THIS TEAM"
+    ],
+    [
+      30.5,
+      31.12,
+      "TO DO"
+    ],
+    [
+      31.12,
+      32.53,
+      "WHAT WE DID"
+    ]
+  ],
+  "verbatim_quote": {
+    "source_begin": 468.26,
+    "first_frame": 644,
+    "end_frame": 781
+  }
+}

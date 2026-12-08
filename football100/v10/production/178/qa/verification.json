@@ -1,0 +1,52 @@
+{
+  "duration_s": 32.875,
+  "frame_count": 789,
+  "cuts": 12,
+  "opening_fixed_frames": 14,
+  "cover_frame_s": 0.4166666666666667,
+  "picture_frames": {
+    "opening": 14,
+    "archive": 205,
+    "photo": 197,
+    "corner": 33,
+    "freekick": 27,
+    "halfway": 64,
+    "quote": 249
+  },
+  "exact_event_motion_s": 18.916667,
+  "archive_shots": [
+    {
+      "clip": "archive",
+      "source_in": 449.62,
+      "source_out": 452.203333,
+      "frame_count": 62,
+      "whole_picture_ssim": 0.983707
+    },
+    {
+      "clip": "archive",
+      "source_in": 666.45,
+      "source_out": 669.575,
+      "frame_count": 75,
+      "whole_picture_ssim": 0.975862
+    },
+    {
+      "clip": "archive",
+      "source_in": 445.9,
+      "source_out": 448.733333,
+      "frame_count": 68,
+      "whole_picture_ssim": 0.9842
+    },
+    {
+      "clip": "quote",
+      "source_in": 459.12,
+      "source_out": 469.495,
+      "frame_count": 249,
+      "whole_picture_ssim": 0.984903
+    }
+  ],
+  "quote_audio_correlation": 0.882338,
+  "subtitle_cues": 43,
+  "subtitle_words": 84,
+  "source_sha256": "52526d7a91917e224fd3c51b2543d27587f4e0655c64169c977733e4355b6bba",
+  "master_sha256": "ddc186e0a19f6404bd8ff02c8a4860b43136b73a70e0b1d764eb3f69b43d09a2"
+}

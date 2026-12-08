@@ -1,0 +1,150 @@
+{
+  "cuts": 26,
+  "source_frames": {
+    "mls-messi-training": 568,
+    "mls-son-training": 108
+  },
+  "possible_change_steps": 650,
+  "change_steps": 649,
+  "maximum_picture_error": 1.612,
+  "caps_cues": 27,
+  "loudness": "Integrated loudness:\n    I:         -14.8 LUFS\n    Threshold: -25.9 LUFS\n\n  Loudness range:\n    LRA:         3.8 LU\n    Threshold: -35.8 LUFS\n    LRA low:   -17.9 LUFS\n    LRA high:  -14.2 LUFS\n\n  True peak:\n    Peak:       -2.4 dBFS\n[out#0/null @ 0x758c4c300] video:0KiB audio:4924KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:28.60 bitrate=N/A speed= 273x elapsed=0:00:00.10",
+  "digests": {
+    "118-mls-guaranteed-pay.mp4": "eb792896e35817517852678c6d7a68b539822e3a037189e58df9a7fb60a6a9ea",
+    "118-mls-guaranteed-pay.srt": "dd33106b22e7fb51fe3260917dd89ea3fe718e4a488004db6930b8d5701bce25",
+    "poster-1080x1920.jpg": "848d351252055386bb8e2b30439d8589c7ab1e508f74f879324b2f412d2c7883",
+    "poster-2160x3840.jpg": "707d84f0bc9680c63075f5dda4a5afcaeab74c94260d749f98cf5460ed389ae6"
+  },
+  "master": "118-mls-guaranteed-pay.mp4",
+  "sha256": "eb792896e35817517852678c6d7a68b539822e3a037189e58df9a7fb60a6a9ea",
+  "fps": 24,
+  "frames": 686,
+  "real_motion_ranges": [
+    [
+      10,
+      24
+    ],
+    [
+      37,
+      40
+    ],
+    [
+      40,
+      67
+    ],
+    [
+      67,
+      93
+    ],
+    [
+      93,
+      120
+    ],
+    [
+      120,
+      145
+    ],
+    [
+      145,
+      171
+    ],
+    [
+      171,
+      182
+    ],
+    [
+      198,
+      219
+    ],
+    [
+      219,
+      244
+    ],
+    [
+      244,
+      272
+    ],
+    [
+      272,
+      297
+    ],
+    [
+      297,
+      322
+    ],
+    [
+      335,
+      347
+    ],
+    [
+      347,
+      373
+    ],
+    [
+      373,
+      392
+    ],
+    [
+      392,
+      419
+    ],
+    [
+      419,
+      446
+    ],
+    [
+      446,
+      472
+    ],
+    [
+      472,
+      500
+    ],
+    [
+      500,
+      525
+    ],
+    [
+      525,
+      552
+    ],
+    [
+      552,
+      579
+    ],
+    [
+      579,
+      606
+    ],
+    [
+      606,
+      632
+    ],
+    [
+      632,
+      656
+    ],
+    [
+      656,
+      686
+    ]
+  ],
+  "generated_ranges": [
+    [
+      24,
+      37
+    ],
+    [
+      182,
+      198
+    ],
+    [
+      322,
+      335
+    ]
+  ],
+  "real_motion_frames": 634,
+  "generated_frames": 42,
+  "real_motion_pct": 92.4198,
+  "generated_pct": 6.1224
+}

@@ -1,0 +1,167 @@
+{
+  "fps": 24,
+  "duration": 52.625,
+  "source": "media/white-house-ceremony-480p.webm",
+  "shots": [
+    {
+      "scene": "poster",
+      "start_frame": 0,
+      "end_frame": 30,
+      "headline": "",
+      "detail": ""
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 30,
+      "end_frame": 80,
+      "headline": "MESSI’S ARGENTINA",
+      "detail": "THE RUNNERS-UP RECEIVE THEIR MEDALS",
+      "source_in": 547.35,
+      "source_out": 549.4333
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 80,
+      "end_frame": 166,
+      "headline": "SPAIN ON THE PODIUM",
+      "detail": "THE FINAL WAS SETTLED IN EXTRA TIME",
+      "source_in": 1032.2,
+      "source_out": 1035.7833
+    },
+    {
+      "scene": "yamal",
+      "start_frame": 166,
+      "end_frame": 199,
+      "headline": "YAMAL’S EARLY SHOT",
+      "detail": ""
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 199,
+      "end_frame": 252,
+      "headline": "LAMINE YAMAL",
+      "detail": "SPAIN’S NO. 19 AT THE CEREMONY",
+      "source_in": 879.4,
+      "source_out": 881.6083
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 252,
+      "end_frame": 326,
+      "headline": "0–0 AFTER 90",
+      "detail": "THE FINAL WENT TO EXTRA TIME",
+      "source_in": 563.8,
+      "source_out": 566.8833
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 326,
+      "end_frame": 456,
+      "headline": "FERRAN CAME ON AT 62′",
+      "detail": "SUBSTITUTION DURING THE MATCH",
+      "source_in": 787.7,
+      "source_out": 793.1167
+    },
+    {
+      "scene": "red",
+      "start_frame": 456,
+      "end_frame": 553,
+      "headline": "",
+      "detail": ""
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 553,
+      "end_frame": 600,
+      "headline": "ARGENTINA PLAYED WITH TEN",
+      "detail": "SECOND YELLOW IN ADDED TIME",
+      "source_in": 573.4,
+      "source_out": 575.3583
+    },
+    {
+      "scene": "build",
+      "start_frame": 600,
+      "end_frame": 674,
+      "headline": "",
+      "detail": ""
+    },
+    {
+      "scene": "cross",
+      "start_frame": 674,
+      "end_frame": 714,
+      "headline": "",
+      "detail": ""
+    },
+    {
+      "scene": "header",
+      "start_frame": 714,
+      "end_frame": 769,
+      "headline": "",
+      "detail": ""
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 769,
+      "end_frame": 822,
+      "headline": "106′ · THE WINNER",
+      "detail": "FERRAN TORRES, SPAIN",
+      "source_in": 1044.4,
+      "source_out": 1046.6083
+    },
+    {
+      "scene": "finish",
+      "start_frame": 822,
+      "end_frame": 894,
+      "headline": "",
+      "detail": ""
+    },
+    {
+      "scene": "messi",
+      "start_frame": 894,
+      "end_frame": 946,
+      "headline": "MESSI’S 117′ SHOT BLOCKED",
+      "detail": ""
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 946,
+      "end_frame": 1020,
+      "headline": "SPAIN 1–0 ARGENTINA",
+      "detail": "FULL TIME AFTER EXTRA TIME",
+      "source_in": 1062.35,
+      "source_out": 1065.4333
+    },
+    {
+      "scene": "ferran",
+      "start_frame": 1020,
+      "end_frame": 1085,
+      "headline": "HIS FIRST GOAL OF THE TOURNAMENT",
+      "detail": ""
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 1085,
+      "end_frame": 1156,
+      "headline": "SPAIN’S SECOND WORLD CUP",
+      "detail": "THE ACTUAL TROPHY LIFT",
+      "source_in": 1066.4,
+      "source_out": 1069.3583
+    },
+    {
+      "scene": "ceremony",
+      "start_frame": 1156,
+      "end_frame": 1195,
+      "headline": "WHAT DECIDED THE FINAL?",
+      "detail": "SPAIN CELEBRATES THE TITLE",
+      "source_in": 1074.2,
+      "source_out": 1075.825
+    },
+    {
+      "scene": "outro",
+      "start_frame": 1195,
+      "end_frame": 1263,
+      "headline": "",
+      "detail": ""
+    }
+  ]
+}

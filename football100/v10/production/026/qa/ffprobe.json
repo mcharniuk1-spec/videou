@@ -1,0 +1,30 @@
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "24/1",
+            "duration": "47.416667",
+            "nb_frames": "1138"
+        },
+        {
+            "codec_name": "aac",
+            "sample_rate": "44100",
+            "channels": 2,
+            "r_frame_rate": "0/0",
+            "duration": "47.416009",
+            "nb_frames": "2040"
+        }
+    ],
+    "format": {
+        "duration": "47.416667"
+    }
+}

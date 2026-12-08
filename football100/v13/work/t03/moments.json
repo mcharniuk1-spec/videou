@@ -1,0 +1,405 @@
+[
+ {
+  "id": "m01",
+  "desc": "Goal 1-1 (first-half equaliser): long counter-attack in wide shot, finish ~20.9 src, then Bruno Fernandes kneel-slide and run celebration close-ups",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oKtHiXM1KPA",
+  "title": "A Bruno Hat-Trick! | Man Utd 5-2 Ipswich | Highlights",
+  "channel": "Manchester United (official)",
+  "published": "2026-08-30",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 13.2,
+  "t_event": 9.8,
+  "in": 3.0,
+  "out": 13.0,
+  "source_range": "src 11.0-24.2",
+  "subject_hint": {
+   "t": 11.0,
+   "bbox": [
+    0.42,
+    0.35,
+    0.17,
+    0.6
+   ],
+   "how_identified": "#8 captain armband, close-up of kneeling celebration; build-up (t 3-9.5) is a wide high shot where players are ~20 px tall, tracking there is unreliable"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Scorebug (top-left, 0-1 then 1-1) and small MUFC badge top-right burned in; scoreboard went 0-1 to 1-1 at src 20-21 s, so this is the equaliser. Researcher listed it as the 40' goal; the reel has no match clock, minute NOT verified. Scorer identity: celebration close-ups show Bruno; the finishing shot itself is too wide to identify.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m02",
+  "desc": "Fernandes #8 (shirt reads FERNANDES) runs from halfway, then close-up strike at ~27.2 src; keeper dives; NOT a goal (scoreboard stays 1-1 until the second half)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oKtHiXM1KPA",
+  "title": "A Bruno Hat-Trick! | Man Utd 5-2 Ipswich | Highlights",
+  "channel": "Manchester United (official)",
+  "published": "2026-08-30",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 4.4,
+  "t_event": 3.2,
+  "in": 0.0,
+  "out": 4.0,
+  "source_range": "src 24.0-28.4",
+  "subject_hint": {
+   "t": 3.0,
+   "bbox": [
+    0.47,
+    0.18,
+    0.32,
+    0.76
+   ],
+   "how_identified": "#8 + name on shirt, red kit, captain armband; clear close-up side-on"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Best tracking/blur/zoom candidate: large subject, ball at foot, defender #23 in cream behind. Cuts to devil-logo transition at src 28.6 (raw ends just before). Do NOT describe as a goal. Ball destination after the strike is unclear (side-netting/save); fans behind goal react.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m03",
+  "desc": "Penalty goal 2-1 to 3-1: referee points to spot (0-1.9), wide shot of penalty struck ~64.0 src, then Fernandes celebration close-ups with teammates",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oKtHiXM1KPA",
+  "title": "A Bruno Hat-Trick! | Man Utd 5-2 Ipswich | Highlights",
+  "channel": "Manchester United (official)",
+  "published": "2026-08-30",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 9.0,
+  "t_event": 3.0,
+  "in": 0.0,
+  "out": 8.8,
+  "source_range": "src 61.0-70.0",
+  "subject_hint": {
+   "t": 5.0,
+   "bbox": [
+    0.3,
+    0.13,
+    0.45,
+    0.87
+   ],
+   "how_identified": "captain armband + #8 shirt in celebration close-up; taker not readable in the wide penalty shot, identified by the celebration and the reel title (hat-trick)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Scorebug 2-1 -> 3-1 at src 63-65. Wide penalty shot (t 1.0-3.6) has tiny players. Celebration close-ups (t 4-8.5) are excellent for punch-in. Researcher listed this as 61'; minute not on screen.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m04",
+  "desc": "Goal 3-1 to 4-1: long-range effort ~76.6 src in wide shot, keeper beaten, Fernandes celebrates arms out then runs to the corner (close-up #8)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oKtHiXM1KPA",
+  "title": "A Bruno Hat-Trick! | Man Utd 5-2 Ipswich | Highlights",
+  "channel": "Manchester United (official)",
+  "published": "2026-08-30",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 7.0,
+  "t_event": 2.6,
+  "in": 0.0,
+  "out": 6.8,
+  "source_range": "src 74.0-81.0",
+  "subject_hint": {
+   "t": 4.8,
+   "bbox": [
+    0.52,
+    0.17,
+    0.24,
+    0.78
+   ],
+   "how_identified": "#8, captain armband, running celebration toward camera"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Scorebug 3-1 -> 4-1 at src 77-78. In the wide shot Fernandes is the lone red player standing with arms out on the left at src 77.8, consistent with him being the scorer; shot itself is far away. Researcher listed 68'.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m05",
+  "desc": "Penalty goal (1-0 down to 1-1): touchline manager shot (0-0.9), Fernandes #8 in blue away kit takes penalty, strike ~67.4 src, keeper dives wrong way",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United (official)",
+  "published": "2026-11-26 (UTC upload; match 25 Nov)",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.0,
+  "t_event": 3.4,
+  "in": 0.9,
+  "out": 5.4,
+  "source_range": "src 64.0-70.0",
+  "subject_hint": {
+   "t": 3.4,
+   "bbox": [
+    0.41,
+    0.66,
+    0.11,
+    0.24
+   ],
+   "how_identified": "#8 with captain armband on blue kit, behind the ball; small in wide frame"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Full-time caption in the same reel reads 'Fernandes(pen 48), Fernandes(50)' so the goal minute 48' is source-confirmed. Scorebug small top-left. First 0.9 s is a close-up of a touchline coach in dark jacket; no on-screen name, do not caption a name from it.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m06",
+  "desc": "Fernandes long-range goal 1-1 to 1-2: close-ups of Fernandes (with #6 Martinez), dribble and strike ~78.1 src, ball bounces on the pitch (divot area) past the keeper, keeper dives in vain",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United (official)",
+  "published": "2026-11-26 (UTC upload; match 25 Nov)",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.6,
+  "t_event": 3.7,
+  "in": 0.5,
+  "out": 7.0,
+  "source_range": "src 74.4-82.0",
+  "subject_hint": {
+   "t": 3.7,
+   "bbox": [
+    0.36,
+    0.22,
+    0.17,
+    0.7
+   ],
+   "how_identified": "#8 on blue kit with captain armband, close side view at the strike"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Strongest goal clip: close side-on strike, then goal-side camera of the ball bouncing and the keeper diving. Scorebug 1-1 -> 1-2 at src 80-82 confirms goal. Matches the researcher's 50' (caption 'Fernandes(50)').",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m07",
+  "desc": "Penalty goal 0-2 to 1-2: referee points to spot, wide shot Fernandes #8 strikes ~35.8 src, keeper beaten, Fernandes runs into the net to fetch the ball",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=hxkxteCB62k",
+  "title": "Man Utd 4-4 Aston Villa | Highlights",
+  "channel": "Manchester United (official)",
+  "published": "2026-11-08",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.4,
+  "t_event": 3.0,
+  "in": 0.4,
+  "out": 6.4,
+  "source_range": "src 32.8-39.2",
+  "subject_hint": {
+   "t": 3.0,
+   "bbox": [
+    0.715,
+    0.5,
+    0.05,
+    0.17
+   ],
+   "how_identified": "#8 taking penalty, tiny in wide frame; close-up from t 4.6 (src 37.4)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Full-time caption in the reel: 'Fernandes(pen 16), Tielemans(44), Zirkzee(90+2), Dorgu(90+6)'. So the goal is a 16th-minute PENALTY making it 1-2, NOT a goal 'before half-time at 2-0 down' as the researcher wrote; correct the script. Upload date 2026-11-08 (matchday date not shown on screen).",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m08",
+  "desc": "Record-breaking 21st assist moment: goal that made it Brighton 0-1 Man Utd (Dorgu #13 goal), Dorgu runs to celebrate, Fernandes #8 hugs him",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=gGB5jGXfDOE",
+  "title": "Make That Twenty One | Brighton v Man Utd | Highlights",
+  "channel": "Manchester United (official)",
+  "published": "2026-05-24",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 12.52,
+  "t_event": 7.0,
+  "in": 6.8,
+  "out": 12.5,
+  "source_range": "src 13.0-25.5",
+  "subject_hint": {
+   "t": 10.5,
+   "bbox": [
+    0.4,
+    0.24,
+    0.22,
+    0.72
+   ],
+   "how_identified": "'FERNANDES 8' on shirt in the huddle; delivery in wide shot (t 0.5-6.5) is too far to identify"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Official reel is titled 'Make That Twenty One', published 2026-05-24 (final day). The assist is NOT shown close-up; wide set-piece/scramble then celebration. Small scorebug 'BHA 0-1 MU' top-left. Use the celebration + a stat card, do not claim to show the pass itself.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m09",
+  "desc": "Cutaway: Fernandes captain close-up walking by touchline photographers (0-2), then presentation of a framed number-8 shirt at Old Trafford (2-5)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=PKSSpQWVAho",
+  "title": "25/26: The Season Of Bruno Fernandes | BEST Goals, Assists & Highlights",
+  "channel": "Premier League (official)",
+  "published": "2026-05-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 5.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 2.2,
+  "source_range": "src 12.0-17.0",
+  "subject_hint": {
+   "t": 1.5,
+   "bbox": [
+    0.34,
+    0.1,
+    0.37,
+    0.9
+   ],
+   "how_identified": "close-up, captain armband"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Only the small Premier League logo top-right. Reason for the shirt presentation is not stated in the reel; do not caption it. 'Best of Bruno' red lower-third in this compilation appears only at src 0-5.5 (not used).",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m10",
+  "desc": "Cutaway: Fernandes serious close-up, head turned, dark stadium background",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=PKSSpQWVAho",
+  "title": "25/26: The Season Of Bruno Fernandes | BEST Goals, Assists & Highlights",
+  "channel": "Premier League (official)",
+  "published": "2026-05-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 2.2,
+  "t_event": null,
+  "in": 0.0,
+  "out": 2.2,
+  "source_range": "src 182.8-185.0",
+  "subject_hint": {
+   "t": 1.0,
+   "bbox": [
+    0.45,
+    0.05,
+    0.45,
+    0.95
+   ],
+   "how_identified": "single-subject close-up"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "Clean frame (PL logo only). Good for a nameplate follow and slow zoom; match/date of this clip not identified (undated season compilation), so use as generic 'Fernandes' B-roll only.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m11",
+  "desc": "Reaction close-up: Fernandes hands on head after a missed chance (match at 4-1)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oKtHiXM1KPA",
+  "title": "A Bruno Hat-Trick! | Man Utd 5-2 Ipswich | Highlights",
+  "channel": "Manchester United (official)",
+  "published": "2026-08-30",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 2.4,
+  "t_event": null,
+  "in": 0.0,
+  "out": 2.4,
+  "source_range": "src 92.6-95.0",
+  "subject_hint": {
+   "t": 1.2,
+   "bbox": [
+    0.28,
+    0.2,
+    0.47,
+    0.8
+   ],
+   "how_identified": "close-up #8 armband"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Scorebug 4-1 top-left; crop away. Good emotion beat ('frustration').",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m12",
+  "desc": "Full-time: referee and Fernandes #8 (armband) talking; official caption 'SPORTING CP 2-2 MANCHESTER UNITED, Fernandes(pen 48), Fernandes(50)'",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United (official)",
+  "published": "2026-11-26 (UTC upload; match 25 Nov)",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.6,
+  "t_event": null,
+  "in": 3.0,
+  "out": 6.6,
+  "source_range": "src 112.0-118.6",
+  "subject_hint": {
+   "t": 4.8,
+   "bbox": [
+    0.6,
+    0.07,
+    0.28,
+    0.72
+   ],
+   "how_identified": "#8 on blue kit, armband"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Heavy burned-in full-time graphic across the bottom and score bug 'SPO 2-3 MUN' top-left (pre-VAR); useful only as proof-of-source or if the graphic is intentionally cropped out.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ },
+ {
+  "id": "m13",
+  "desc": "Sound-less cutaway: Fernandes smiling in the post-match interview after the assist record (Brighton backdrop)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t03/raw/m13.mp4",
+  "src_url": "https://www.youtube.com/watch?v=Rmk24pgJX-0",
+  "title": "Bruno Fernandes FULL reaction to breaking PL assist record",
+  "channel": "Sky Sports Premier League (official)",
+  "published": "2026-05-25",
+  "res": "1920x1080",
+  "fps": 23.976,
+  "duration_s": 8.01,
+  "t_event": null,
+  "in": 0.0,
+  "out": 8.0,
+  "source_range": "src 30.0-38.0",
+  "subject_hint": {
+   "t": 2.0,
+   "bbox": [
+    0.1,
+    0.1,
+    0.55,
+    0.9
+   ],
+   "how_identified": "single subject, centred"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Sky Sports microphone flag visible; sponsor backdrop busy. Footage has no audio in this file (audio dropped); use muted only.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "verified_by_viewing_frames": true
+ }
+]

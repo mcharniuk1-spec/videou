@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 29.416666666666668,
+  "frames": 706,
+  "fps": 24,
+  "actual_moving_frames": 696,
+  "actual_moving_ratio": 0.9858356940509915,
+  "generated_frames": 24,
+  "generated_ratio": 0.0339943342776204,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.0339943342776204,
+  "cover_seconds": 0.35,
+  "caption_cues": 25,
+  "loudness": {
+    "input_i": "-14.61",
+    "input_tp": "-2.64",
+    "input_lra": "1.30",
+    "input_thresh": "-24.90",
+    "output_i": "-14.50",
+    "output_tp": "-2.42",
+    "output_lra": "1.30",
+    "output_thresh": "-24.76",
+    "normalization_type": "dynamic",
+    "target_offset": "0.00"
+  },
+  "sha256": {
+    "136-barca-travel-kit.mp4": "fd75fe5012a6e2ec52ad20c0d7eddd2a4e8064abb37807373110e727db65c329",
+    "136-barca-travel-kit.srt": "ea3f0fe006f966f964361f9e65bd724b4d5748b59dd5c0e487484f9bf0c9bfaf",
+    "poster-1080x1920.jpg": "c4ed2d73b82ab85caefa6f005faaf4228e4bb8b174084eb574d73157185faa90",
+    "poster-2160x3840.jpg": "5253f652011297b591367e75d15b88dbb86d0bedeb846b729dea270d8eb74b4f"
+  }
+}

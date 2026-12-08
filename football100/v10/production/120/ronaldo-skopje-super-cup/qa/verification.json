@@ -1,0 +1,247 @@
+{
+  "duration_s": 32.25,
+  "total_frames": 774,
+  "cuts": 20,
+  "source_matched_frames": 774,
+  "still_only_frames": 0,
+  "all_overlay_frames": 46,
+  "clean_moving_frames": 727,
+  "clean_moving_percent": 93.92764857881137,
+  "generated_overlay_frames": 32,
+  "generated_overlay_percent": 4.134366925064599,
+  "near_identical_clean_frames": [
+    545
+  ],
+  "srt_cues": 36,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.1,
+  "true_peak_dbfs": -2.0,
+  "media_sha256": {
+    "bjWDGx6Kd_0.mp4": "0650e44ee0f56efc4c8bec1c3e2f3a6d2270c0a2adcd3739fec9a6da2f1e66c8",
+    "d04JmvTk6VU.mp4": "79e7e50fcd49100e19de448c7e78d831dc27b731480cb2a63dd1c5d46a1f2d1d"
+  },
+  "master_sha256": "c2d0d94ef663d8443978c94ad70106000d7c8b5bfc8372d19a17f91da052abcc",
+  "camera_checks": [
+    {
+      "first": 0,
+      "end": 51,
+      "camera": "training",
+      "source_in": 36.15,
+      "source_out": 38.275,
+      "scene": "Ronaldo moves forward with the ball in the 5 August training drill",
+      "compared_frames": 51,
+      "max_mae_rgb": 2.09349,
+      "mean_mae_rgb": 1.88044
+    },
+    {
+      "first": 51,
+      "end": 87,
+      "camera": "training",
+      "source_in": 1.1,
+      "source_out": 2.6,
+      "scene": "Ronaldo walks onto the actual training pitch and looks over his shoulder",
+      "compared_frames": 36,
+      "max_mae_rgb": 2.24641,
+      "mean_mae_rgb": 2.02943
+    },
+    {
+      "first": 87,
+      "end": 126,
+      "camera": "training",
+      "source_in": 41.48,
+      "source_out": 43.105,
+      "scene": "Ronaldo runs onto a pass; short graphic accent for the reported cheer below",
+      "compared_frames": 39,
+      "max_mae_rgb": 2.21771,
+      "mean_mae_rgb": 1.84328
+    },
+    {
+      "first": 126,
+      "end": 158,
+      "camera": "training",
+      "source_in": 32.6,
+      "source_out": 33.933333,
+      "scene": "Ronaldo turns to meet the ball with teammates",
+      "compared_frames": 32,
+      "max_mae_rgb": 2.15401,
+      "mean_mae_rgb": 1.96579
+    },
+    {
+      "first": 158,
+      "end": 197,
+      "camera": "training",
+      "source_in": 5.14,
+      "source_out": 6.765,
+      "scene": "Squad conditioning in the first session back",
+      "compared_frames": 39,
+      "max_mae_rgb": 1.96026,
+      "mean_mae_rgb": 1.82483
+    },
+    {
+      "first": 197,
+      "end": 240,
+      "camera": "training",
+      "source_in": 9.1,
+      "source_out": 10.891667,
+      "scene": "Wider group session on the training ground",
+      "compared_frames": 43,
+      "max_mae_rgb": 1.7606,
+      "mean_mae_rgb": 1.65176
+    },
+    {
+      "first": 240,
+      "end": 278,
+      "camera": "training",
+      "source_in": 24.0,
+      "source_out": 25.583333,
+      "scene": "Focused ball work in the same full-squad session",
+      "compared_frames": 38,
+      "max_mae_rgb": 1.88281,
+      "mean_mae_rgb": 1.78555
+    },
+    {
+      "first": 278,
+      "end": 321,
+      "camera": "training",
+      "source_in": 27.2,
+      "source_out": 28.991667,
+      "scene": "Ronaldo works through the ball drills with his teammates",
+      "compared_frames": 43,
+      "max_mae_rgb": 1.95018,
+      "mean_mae_rgb": 1.79838
+    },
+    {
+      "first": 321,
+      "end": 369,
+      "camera": "training",
+      "source_in": 38.75,
+      "source_out": 40.75,
+      "scene": "The returning forward breaks into a sprint",
+      "compared_frames": 48,
+      "max_mae_rgb": 2.03362,
+      "mean_mae_rgb": 1.90788
+    },
+    {
+      "first": 369,
+      "end": 403,
+      "camera": "training",
+      "source_in": 49.6,
+      "source_out": 51.016667,
+      "scene": "Football and boots in a tight original-camera view",
+      "compared_frames": 34,
+      "max_mae_rgb": 2.03106,
+      "mean_mae_rgb": 1.82558
+    },
+    {
+      "first": 403,
+      "end": 444,
+      "camera": "dressing-room",
+      "source_in": 14.35,
+      "source_out": 16.058333,
+      "scene": "Modrić poses with the trophy in Skopje",
+      "compared_frames": 41,
+      "max_mae_rgb": 1.71804,
+      "mean_mae_rgb": 1.5819
+    },
+    {
+      "first": 444,
+      "end": 478,
+      "camera": "dressing-room",
+      "source_in": 18.18,
+      "source_out": 19.596667,
+      "scene": "The medal-wearing Madrid group arranges themselves for a picture with the cup",
+      "compared_frames": 34,
+      "max_mae_rgb": 1.90752,
+      "mean_mae_rgb": 1.70241
+    },
+    {
+      "first": 478,
+      "end": 508,
+      "camera": "dressing-room",
+      "source_in": 20.3,
+      "source_out": 21.55,
+      "scene": "Same-date movement around the trophy with medals visible",
+      "compared_frames": 30,
+      "max_mae_rgb": 1.8175,
+      "mean_mae_rgb": 1.59504
+    },
+    {
+      "first": 508,
+      "end": 544,
+      "camera": "dressing-room",
+      "source_in": 26.1,
+      "source_out": 27.6,
+      "scene": "Marcelo and teammates gather behind the trophy",
+      "compared_frames": 36,
+      "max_mae_rgb": 1.82811,
+      "mean_mae_rgb": 1.61619
+    },
+    {
+      "first": 544,
+      "end": 585,
+      "camera": "dressing-room",
+      "source_in": 2.45,
+      "source_out": 4.158333,
+      "scene": "Marcelo grins and lifts the trophy",
+      "compared_frames": 41,
+      "max_mae_rgb": 1.83277,
+      "mean_mae_rgb": 1.69437
+    },
+    {
+      "first": 585,
+      "end": 623,
+      "camera": "dressing-room",
+      "source_in": 11.3,
+      "source_out": 12.883333,
+      "scene": "Keylor Navas holds the trophy and his medal",
+      "compared_frames": 38,
+      "max_mae_rgb": 1.98463,
+      "mean_mae_rgb": 1.60001
+    },
+    {
+      "first": 623,
+      "end": 666,
+      "camera": "dressing-room",
+      "source_in": 54.45,
+      "source_out": 56.241667,
+      "scene": "Players set up the celebratory tunnel, no source voices or music",
+      "compared_frames": 43,
+      "max_mae_rgb": 1.70041,
+      "mean_mae_rgb": 1.52728
+    },
+    {
+      "first": 666,
+      "end": 707,
+      "camera": "dressing-room",
+      "source_in": 60.5,
+      "source_out": 62.208333,
+      "scene": "Marcelo leads a real dressing-room celebration",
+      "compared_frames": 41,
+      "max_mae_rgb": 1.86686,
+      "mean_mae_rgb": 1.69888
+    },
+    {
+      "first": 707,
+      "end": 743,
+      "camera": "dressing-room",
+      "source_in": 23.0,
+      "source_out": 24.5,
+      "scene": "The Madrid team holds up the actual Super Cup for a group shot",
+      "compared_frames": 36,
+      "max_mae_rgb": 1.71586,
+      "mean_mae_rgb": 1.56799
+    },
+    {
+      "first": 743,
+      "end": 774,
+      "camera": "dressing-room",
+      "source_in": 46.15,
+      "source_out": 47.441667,
+      "scene": "The players celebrate together after the match",
+      "compared_frames": 31,
+      "max_mae_rgb": 1.7813,
+      "mean_mae_rgb": 1.64264
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "177",
+  "event_key": "2022-11-23-wc-germany-japan-substitutes",
+  "duration": 49.416666666666664,
+  "frames": 1186,
+  "fps": 24,
+  "source_mode_counts": {
+    "actual_match_motion": 822,
+    "real_photo": 214,
+    "illustration": 150
+  },
+  "shots": [
+    {
+      "beat": 1,
+      "kind": "poster",
+      "mode": "real_photo",
+      "scene_role": "hook",
+      "first_frame": 0,
+      "end_frame_exclusive": 15,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-00.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 1,
+      "kind": "japan",
+      "mode": "actual_match_motion",
+      "scene_role": "hook",
+      "first_frame": 15,
+      "end_frame_exclusive": 127,
+      "source_offset_seconds": 1.0,
+      "segment": "frames/shot-01.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 1,
+      "kind": "both",
+      "mode": "real_photo",
+      "scene_role": "hook",
+      "first_frame": 127,
+      "end_frame_exclusive": 174,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-02.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 2,
+      "kind": "germany",
+      "mode": "actual_match_motion",
+      "scene_role": "stakes",
+      "first_frame": 174,
+      "end_frame_exclusive": 277,
+      "source_offset_seconds": 0.3,
+      "segment": "frames/shot-03.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 2,
+      "kind": "germany",
+      "mode": "actual_match_motion",
+      "scene_role": "stakes",
+      "first_frame": 277,
+      "end_frame_exclusive": 352,
+      "source_offset_seconds": 8.0,
+      "segment": "frames/shot-04.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 3,
+      "kind": "both",
+      "mode": "real_photo",
+      "scene_role": "switch",
+      "first_frame": 352,
+      "end_frame_exclusive": 393,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-05.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 3,
+      "kind": "germany",
+      "mode": "actual_match_motion",
+      "scene_role": "switch",
+      "first_frame": 393,
+      "end_frame_exclusive": 502,
+      "source_offset_seconds": 20.5,
+      "segment": "frames/shot-06.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 4,
+      "kind": "japan",
+      "mode": "actual_match_motion",
+      "scene_role": "equaliser",
+      "first_frame": 502,
+      "end_frame_exclusive": 567,
+      "source_offset_seconds": 10.5,
+      "segment": "frames/shot-07.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 4,
+      "kind": "equaliser",
+      "mode": "illustration",
+      "scene_role": "equaliser",
+      "first_frame": 567,
+      "end_frame_exclusive": 616,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-08.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 4,
+      "kind": "japan",
+      "mode": "actual_match_motion",
+      "scene_role": "equaliser",
+      "first_frame": 616,
+      "end_frame_exclusive": 654,
+      "source_offset_seconds": 19.0,
+      "segment": "frames/shot-09.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 5,
+      "kind": "japan",
+      "mode": "actual_match_motion",
+      "scene_role": "winner",
+      "first_frame": 654,
+      "end_frame_exclusive": 717,
+      "source_offset_seconds": 37.0,
+      "segment": "frames/shot-10.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 5,
+      "kind": "winner",
+      "mode": "illustration",
+      "scene_role": "winner",
+      "first_frame": 717,
+      "end_frame_exclusive": 783,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-11.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 5,
+      "kind": "asano",
+      "mode": "real_photo",
+      "scene_role": "winner",
+      "first_frame": 783,
+      "end_frame_exclusive": 815,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-12.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 5,
+      "kind": "japan",
+      "mode": "actual_match_motion",
+      "scene_role": "winner",
+      "first_frame": 815,
+      "end_frame_exclusive": 881,
+      "source_offset_seconds": 47.0,
+      "segment": "frames/shot-13.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 6,
+      "kind": "route",
+      "mode": "illustration",
+      "scene_role": "payoff",
+      "first_frame": 881,
+      "end_frame_exclusive": 916,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-14.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 6,
+      "kind": "japan",
+      "mode": "actual_match_motion",
+      "scene_role": "payoff",
+      "first_frame": 916,
+      "end_frame_exclusive": 1053,
+      "source_offset_seconds": 58.8,
+      "segment": "frames/shot-15.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 7,
+      "kind": "japan",
+      "mode": "actual_match_motion",
+      "scene_role": "question",
+      "first_frame": 1053,
+      "end_frame_exclusive": 1107,
+      "source_offset_seconds": 69.0,
+      "segment": "frames/shot-16.mp4",
+      "visible_credit": "Mehdi Mortazavian / Mehr News Agency / CC BY 4.0"
+    },
+    {
+      "beat": 7,
+      "kind": "asano",
+      "mode": "real_photo",
+      "scene_role": "question",
+      "first_frame": 1107,
+      "end_frame_exclusive": 1186,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-17.mp4",
+      "visible_credit": null
+    }
+  ],
+  "featured_goal_contacts_confirmed_in_source_motion": 0
+}

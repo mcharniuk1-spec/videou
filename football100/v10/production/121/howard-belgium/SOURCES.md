@@ -1,0 +1,20 @@
+# Tim Howard against Belgium and the July 2 phone call
+
+Event key `2014-07-01-wc-usa-belgium-tim-howard-saves-obama-call`. The source check identified a difference in save counts. The video attributes 16 to FIFA and 15 to U.S. Soccer. It makes no claim that the 2014 mark remains the outright current record.
+
+## Facts and audience evidence
+
+- FIFA’s 2026 retrospective gives Howard 16 saves against Belgium. U.S. Soccer assigns 15 in its current player profile and records that Howard was man of the match. The contemporary English FA report also used 15. Belgium and the USA remained at 0–0 after 90 minutes. Kevin De Bruyne and Romelu Lukaku scored in extra time, then Julian Green pulled one back for 2–1. [FIFA](https://www.fifa.com/en/articles/belgium-usa-2014) · [U.S. Soccer](https://www.ussoccer.com/players/h/tim-howard) · [DFB official match data](https://datencenter.dfb.de/en/data-center/fifa-world-cup/2014-in-brasil/round-of-sixteen/belgium-usa-513322)
+- The White House confirmed Obama joined staff to watch the match on 1 July and called Howard and team captain Clint Dempsey on 2 July. His beard advice is an uninterrupted quote from 58.43–60.88 of the official camera’s corresponding soundtrack. [White House watch-party summary](https://obamawhitehouse.archives.gov/blog/2014/07/04/weekly-wrap-team-usa-97-million-jobs-and-50-years-civil-rights-act) · [Official phone call readout](https://obamawhitehouse.archives.gov/the-press-office/2014/07/02/readout-presidents-call-clint-dempsey-and-tim-howard)
+- The public original White House call title showed 1,104,262 views on 1 December 2026. The parallel U.S. Soccer view showed 377,562 and gave no direct reuse licence. Independent footage from Soldier Field showed 182,793 views and no affirmative grant. Neither was used. [Official White House call](https://www.youtube.com/watch?v=jNK93KpHaJg) · [U.S. Soccer angle](https://www.youtube.com/watch?v=jYeD2nrLZRU)
+- This is the 1 July Belgium knockout game and the 2 July call. The other Brazil 2014 stories concern the Germany–Portugal opener, Portugal’s Manaus equaliser against the USA, Argentina–Iran and the Germany–Argentina final. The separate 2015 Carli Lloyd White House ceremony features a different World Cup, team, date and story.
+
+## Cleared cameras and photographs
+
+| Original camera | Exact use |
+| --- | --- |
+| [WHTV, behind the scenes with the USMNT](https://obamawhitehouse.archives.gov/node/283301) · [Original video](https://www.youtube.com/watch?v=G8pBqsYPZjE) | Official article identifies it as public domain. The direct original shows Tim Howard and the U.S. team on 16 June 2014 after the Ghana game in Natal. All keeper and dressing-room footage is marked Natal and dated 16 June as the group-stage archive. |
+| [WHTV, West Wing Week 27 June – 3 July](https://www.youtube.com/watch?v=1pqsn7ZpV-E) · [Official linked source page](https://obamawhitehouse.archives.gov/blog/2014/07/04/weekly-wrap-team-usa-97-million-jobs-and-50-years-civil-rights-act) | Only White House Television’s own ground-level camera of Obama and the audience watching USA–Belgium on 1 July. All match footage visible on the audience hall screens is excluded. No soundtrack from this production is used. |
+| [WHTV, the actual Oval Office call](https://www.youtube.com/watch?v=jNK93KpHaJg) · [Federal public domain archive](https://commons.wikimedia.org/wiki/File:President_Obama_Calls_Clint_Dempsey_%26_Tim_Howard.webm) | Obama’s original side of the 2 July call with Dempsey and Howard. The one quoted line uses matching camera and original WHTV voice in sync. All other source sound is excluded. |
+
+The portrait cover uses real stills from the Natal locker room, the Oval Office call and the exact 1 July watch party. Dates identify the individual shots. All three are U.S. federal government works in the public domain. Original brief comic Howard parry, sports foley, score and narration by About Football. The animated parry illustrates a general save, without implying a particular numbered stop.

@@ -1,0 +1,103 @@
+{
+ "no": 13,
+ "file": "<VIDEO_OPS>/research/football100/v4/stage/013_luis_figo.mp4",
+ "total": 42.13333333333333,
+ "outro_start": 36.06,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 4.4,
+   "end": 5.9,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 8.766666666666667,
+   "end": 10.766666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 12.2,
+   "end": 13.966666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 16.033333333333335,
+   "end": 18.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 22.4,
+   "end": 24.4,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 26.8,
+   "end": 28.3,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 31.1,
+   "end": 32.86666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Not a hobby",
+   "a": 29.766666666666666,
+   "b": 30.966666666666665
+  }
+ ],
+ "caption_sprites": 106,
+ "whoosh": [
+  0.0,
+  4.25,
+  8.616666666666667,
+  12.049999999999999,
+  15.883333333333335,
+  22.25,
+  26.650000000000002,
+  30.950000000000003,
+  35.959999999999994
+ ],
+ "shots": 12
+}

@@ -1,0 +1,606 @@
+{
+  "fps": 24,
+  "frames": 773,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Opening genuine editorial cover with Son and Neuer, both from the match",
+      "native_band": null
+    },
+    {
+      "first": 10,
+      "end": 45,
+      "camera": "airport-2.webm",
+      "source_in": 1.0,
+      "source_out": 2.4583333,
+      "context": "Son holding the microphone as supporters line the stage at Incheon on 29 June",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 45,
+      "end": 77,
+      "camera": "airport-1-720.webm",
+      "source_in": 55.0,
+      "source_out": 56.3333333,
+      "context": "Supporters raise their phones as the footballers approach the stage",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 77,
+      "end": 119,
+      "camera": "airport-1-720.webm",
+      "source_in": 265.8,
+      "source_out": 267.55,
+      "context": "South Korea players lined up for the airport welcome",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 119,
+      "end": 147,
+      "camera": "airport-1-720.webm",
+      "source_in": 31.7,
+      "source_out": 32.8666667,
+      "context": "Press and fans wait along the concourse before the ceremony",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 147,
+      "end": 175,
+      "camera": "airport-1-720.webm",
+      "source_in": 136.6,
+      "source_out": 137.7666667,
+      "context": "Wide team line-up set against the national association stage",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 175,
+      "end": 213,
+      "camera": "airport-1-720.webm",
+      "source_in": 402.3,
+      "source_out": 403.8833333,
+      "context": "Squad from the uncut arrival camera, flashes light up the team line",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 213,
+      "end": 249,
+      "camera": "airport-2.webm",
+      "source_in": 32.8,
+      "source_out": 34.3,
+      "context": "Original press appearance after Son\u2019s turn",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 249,
+      "end": 289,
+      "camera": "airport-1-720.webm",
+      "source_in": 220.9,
+      "source_out": 222.5666667,
+      "context": "Flags and scarves visible as the crowd records the South Korean team",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 289,
+      "end": 328,
+      "camera": "airport-2.webm",
+      "source_in": 10.7,
+      "source_out": 12.325,
+      "context": "Attendee camera picks up the player leaving the microphone",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 328,
+      "end": 359,
+      "camera": "airport-1-720.webm",
+      "source_in": 352.2,
+      "source_out": 353.4916667,
+      "context": "The returning squad in red scarves as real match photo appears above",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 359,
+      "end": 393,
+      "camera": "airport-2.webm",
+      "source_in": 47.8,
+      "source_out": 49.2166667,
+      "context": "Player approaches the microphones, foreground clear",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 393,
+      "end": 416,
+      "camera": "airport-1-720.webm",
+      "source_in": 539.1,
+      "source_out": 540.0583333,
+      "context": "Supporters raise banners around the South Korea line-up",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 416,
+      "end": 458,
+      "camera": "airport-2.webm",
+      "source_in": 4.3,
+      "source_out": 6.05,
+      "context": "Son in the pre-transition interview setup, 29 June",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 458,
+      "end": 490,
+      "camera": "airport-1-720.webm",
+      "source_in": 71.9,
+      "source_out": 73.2333333,
+      "context": "Handheld cameras and flag in the crowd before the team pose",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 490,
+      "end": 519,
+      "camera": "airport-1-720.webm",
+      "source_in": 186.6,
+      "source_out": 187.8083333,
+      "context": "Original widely framed team line as the other Group F result is told",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 519,
+      "end": 550,
+      "camera": "airport-1-720.webm",
+      "source_in": 489.0,
+      "source_out": 490.2916667,
+      "context": "Flashes and players turn in the formal team photograph",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 550,
+      "end": 582,
+      "camera": "airport-1-720.webm",
+      "source_in": 88.8,
+      "source_out": 90.1333333,
+      "context": "Attendees lift several phones and turn towards the national team",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 582,
+      "end": 604,
+      "camera": "airport-1-720.webm",
+      "source_in": 578.8,
+      "source_out": 579.7166667,
+      "context": "Crowd turns and lifts phones as footballers leave the KFA stage",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 604,
+      "end": 643,
+      "camera": "airport-1-720.webm",
+      "source_in": 310.3,
+      "source_out": 311.925,
+      "context": "The Korean line-up facing their home supporters",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 643,
+      "end": 681,
+      "camera": "airport-1-720.webm",
+      "source_in": 541.6,
+      "source_out": 543.1833333,
+      "context": "South Korea players turn towards home supporters before leaving the stage",
+      "native_band": [
+        172,
+        68,
+        736,
+        414
+      ]
+    },
+    {
+      "first": 681,
+      "end": 716,
+      "camera": "airport-1-720.webm",
+      "source_in": 446.1,
+      "source_out": 447.5583333,
+      "context": "Airport crowd cheers and photographers fire flashes",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 716,
+      "end": 773,
+      "camera": "airport-1-720.webm",
+      "source_in": 121.1,
+      "source_out": 123.475,
+      "context": "Supporters and players share the final frame of the homecoming",
+      "native_band": [
+        0,
+        540,
+        1080,
+        608
+      ]
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      29,
+      "SON HEUNG-MIN"
+    ],
+    [
+      29,
+      48,
+      "SCORED INTO"
+    ],
+    [
+      48,
+      72,
+      "AN EMPTY NET"
+    ],
+    [
+      77,
+      90,
+      "MEXICO"
+    ],
+    [
+      90,
+      112,
+      "WENT THROUGH"
+    ],
+    [
+      121,
+      138,
+      "IN KAZAN"
+    ],
+    [
+      147,
+      175,
+      "THE DEFENDING CHAMPIONS"
+    ],
+    [
+      175,
+      190,
+      "STILL NEEDED"
+    ],
+    [
+      190,
+      204,
+      "A GOAL"
+    ],
+    [
+      213,
+      235,
+      "WHEN KIM YOUNG-GWON"
+    ],
+    [
+      235,
+      257,
+      "STRUCK AFTER"
+    ],
+    [
+      257,
+      285,
+      "90+3\u2032"
+    ],
+    [
+      291,
+      318,
+      "AT 90+6\u2032"
+    ],
+    [
+      328,
+      346,
+      "MANUEL NEUER"
+    ],
+    [
+      346,
+      369,
+      "HAD GONE FORWARD"
+    ],
+    [
+      376,
+      397,
+      "KOREA SENT IT"
+    ],
+    [
+      397,
+      406,
+      "LONG"
+    ],
+    [
+      417,
+      432,
+      "SON HAD"
+    ],
+    [
+      432,
+      456,
+      "AN OPEN GOAL"
+    ],
+    [
+      465,
+      475,
+      "IN THE OTHER"
+    ],
+    [
+      475,
+      486,
+      "GAME"
+    ],
+    [
+      490,
+      508,
+      "MEXICO LOST"
+    ],
+    [
+      508,
+      520,
+      "3\u20130"
+    ],
+    [
+      520,
+      537,
+      "TO SWEDEN"
+    ],
+    [
+      548,
+      562,
+      "MEANWHILE"
+    ],
+    [
+      568,
+      590,
+      "MEXICO\u2019S FANS"
+    ],
+    [
+      590,
+      608,
+      "CELEBRATED"
+    ],
+    [
+      624,
+      645,
+      "SOUTH KOREA WON"
+    ],
+    [
+      645,
+      656,
+      "THE GAME"
+    ],
+    [
+      656,
+      677,
+      "AND WENT HOME"
+    ],
+    [
+      677,
+      714,
+      "MEXICO GOT"
+    ],
+    [
+      714,
+      724,
+      "THE TICKET"
+    ],
+    [
+      724,
+      734,
+      "TO THE"
+    ],
+    [
+      734,
+      756,
+      "LAST 16"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 432,
+    "end": 454,
+    "asset": "art/empty-net.png",
+    "region": "lower right over continuing original motion, clear of camera panel and subtitles"
+  },
+  "original_audio": [],
+  "confirmed_context_cues": [
+    [
+      10,
+      112,
+      "INCHEON \u00b7 29 JUN 2018"
+    ],
+    [
+      548,
+      621,
+      "KOREA HOMECOMING \u00b7 29 JUN"
+    ]
+  ],
+  "match_stills_overlay": [
+    [
+      251,
+      272,
+      "match-40.jpg"
+    ],
+    [
+      328,
+      350,
+      "match-48.jpg"
+    ]
+  ],
+  "main_moving_portrait_crops": {
+    "10": [
+      392,
+      156,
+      818,
+      608
+    ],
+    "45": [
+      277,
+      153,
+      710,
+      608
+    ],
+    "77": [
+      540,
+      151,
+      977,
+      608
+    ],
+    "119": [
+      163,
+      153,
+      611,
+      608
+    ],
+    "147": [
+      395,
+      181,
+      828,
+      608
+    ],
+    "175": [
+      553,
+      181,
+      995,
+      608
+    ],
+    "213": [
+      153,
+      172,
+      590,
+      608
+    ],
+    "289": [
+      328,
+      154,
+      766,
+      608
+    ],
+    "393": [
+      425,
+      164,
+      868,
+      608
+    ],
+    "416": [
+      269,
+      159,
+      705,
+      608
+    ],
+    "550": [
+      327,
+      177,
+      769,
+      608
+    ],
+    "604": [
+      411,
+      147,
+      850,
+      608
+    ],
+    "643": [
+      548,
+      168,
+      982,
+      608
+    ]
+  }
+}

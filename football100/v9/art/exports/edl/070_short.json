@@ -1,0 +1,618 @@
+{
+ "patched_shots": [],
+ "video": "070",
+ "kind": "short",
+ "file": "v9/art/exports/short/070_muller_says_no_relegation_makes_mls_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 502,
+ "endcard_frames": 115,
+ "total_frames": 620,
+ "duration_s": 25.8333,
+ "scenes": [
+  1,
+  3,
+  5,
+  7
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 40,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 30,
+   "out_first": 43
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 29,
+   "out_first": 73
+  },
+  {
+   "shot": "s3k1",
+   "src_first": 7,
+   "src_last": 60,
+   "out_first": 102
+  },
+  {
+   "shot": "s3k2",
+   "src_first": 1,
+   "src_last": 49,
+   "out_first": 156
+  },
+  {
+   "shot": "s3k3",
+   "src_first": 1,
+   "src_last": 54,
+   "out_first": 205
+  },
+  {
+   "shot": "s5k1",
+   "src_first": 7,
+   "src_last": 50,
+   "out_first": 259
+  },
+  {
+   "shot": "s5k2",
+   "src_first": 1,
+   "src_last": 39,
+   "out_first": 303
+  },
+  {
+   "shot": "s5k3",
+   "src_first": 1,
+   "src_last": 40,
+   "out_first": 342
+  },
+  {
+   "shot": "s7k1",
+   "src_first": 7,
+   "src_last": 40,
+   "out_first": 382
+  },
+  {
+   "shot": "s7k2",
+   "src_first": 1,
+   "src_last": 50,
+   "out_first": 416
+  },
+  {
+   "shot": "s7k3",
+   "src_first": 1,
+   "src_last": 39,
+   "out_first": 466
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 1,
+   "next_scene": 3,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 102,
+   "offset_to_beat_frames": -0.3
+  },
+  {
+   "after_scene": 3,
+   "next_scene": 5,
+   "trim_tail": 6,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 259,
+   "offset_to_beat_frames": -2.2
+  },
+  {
+   "after_scene": 5,
+   "next_scene": 7,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 382,
+   "offset_to_beat_frames": 1.6
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 4.201,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 3,
+   "src0": 11.153,
+   "src1": 17.651,
+   "out": 4.446,
+   "lag_s": 0.174
+  },
+  {
+   "scene": 5,
+   "src0": 24.971,
+   "src1": 30.318,
+   "out": 10.964,
+   "lag_s": 0.151
+  },
+  {
+   "scene": 7,
+   "src0": 34.497,
+   "src1": 39.44,
+   "out": 16.331,
+   "lag_s": 0.393
+  },
+  {
+   "scene": 8,
+   "src0": 39.79,
+   "src1": 43.847,
+   "out": 21.354,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "ball_kick",
+   "t": 0.475
+  },
+  {
+   "name": "net_swish",
+   "t": 14.6
+  },
+  {
+   "name": "crowd_roar",
+   "t": 14.6
+  },
+  {
+   "name": "whistle_short",
+   "t": 19.766
+  },
+  {
+   "name": "applause",
+   "t": 19.766
+  }
+ ],
+ "music": {
+  "track": "136",
+  "source_start_s": 0.165
+ },
+ "captions": [
+  {
+   "w": "Thomas",
+   "s": 0.225,
+   "e": 0.425,
+   "line": 0
+  },
+  {
+   "w": "Muller",
+   "s": 0.425,
+   "e": 0.805,
+   "line": 0
+  },
+  {
+   "w": "says",
+   "s": 0.805,
+   "e": 1.025,
+   "line": 0
+  },
+  {
+   "w": "MLS",
+   "s": 1.025,
+   "e": 1.605,
+   "line": 0
+  },
+  {
+   "w": "can",
+   "s": 1.605,
+   "e": 1.905,
+   "line": 0
+  },
+  {
+   "w": "be",
+   "s": 1.905,
+   "e": 2.045,
+   "line": 0
+  },
+  {
+   "w": "careless",
+   "s": 2.045,
+   "e": 2.365,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "s": 2.365,
+   "e": 2.585,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "s": 2.585,
+   "e": 2.645,
+   "line": 0
+  },
+  {
+   "w": "back.",
+   "s": 2.645,
+   "e": 2.905,
+   "line": 0
+  },
+  {
+   "w": "And",
+   "s": 3.265,
+   "e": 3.405,
+   "line": 0
+  },
+  {
+   "w": "he",
+   "s": 3.405,
+   "e": 3.505,
+   "line": 0
+  },
+  {
+   "w": "still",
+   "s": 3.505,
+   "e": 3.725,
+   "line": 0
+  },
+  {
+   "w": "plays",
+   "s": 3.725,
+   "e": 4.065,
+   "line": 0
+  },
+  {
+   "w": "there.",
+   "s": 4.065,
+   "e": 4.345,
+   "line": 0
+  },
+  {
+   "w": "He",
+   "s": 4.466,
+   "e": 4.533,
+   "line": 2
+  },
+  {
+   "w": "told",
+   "s": 4.533,
+   "e": 4.753,
+   "line": 2
+  },
+  {
+   "w": "Global",
+   "s": 4.753,
+   "e": 5.093,
+   "line": 2
+  },
+  {
+   "w": "News:",
+   "s": 5.093,
+   "e": 5.433,
+   "line": 2
+  },
+  {
+   "w": "with",
+   "s": 5.953,
+   "e": 6.033,
+   "line": 2
+  },
+  {
+   "w": "no",
+   "s": 6.033,
+   "e": 6.233,
+   "line": 2
+  },
+  {
+   "w": "promotion",
+   "s": 6.233,
+   "e": 6.673,
+   "line": 2
+  },
+  {
+   "w": "or",
+   "s": 6.673,
+   "e": 6.893,
+   "line": 2
+  },
+  {
+   "w": "relegation,",
+   "s": 6.893,
+   "e": 7.453,
+   "line": 2
+  },
+  {
+   "w": "players",
+   "s": 7.773,
+   "e": 8.013,
+   "line": 2
+  },
+  {
+   "w": "feel",
+   "s": 8.013,
+   "e": 8.273,
+   "line": 2
+  },
+  {
+   "w": "less",
+   "s": 8.273,
+   "e": 8.533,
+   "line": 2
+  },
+  {
+   "w": "pressure,",
+   "s": 8.533,
+   "e": 8.893,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "s": 8.893,
+   "e": 9.373,
+   "line": 2
+  },
+  {
+   "w": "ninety-minute",
+   "s": 9.288,
+   "e": 10.073,
+   "line": 2
+  },
+  {
+   "w": "focus",
+   "s": 9.913,
+   "e": 10.293,
+   "line": 2
+  },
+  {
+   "w": "suffers.",
+   "s": 10.293,
+   "e": 10.733,
+   "line": 2
+  },
+  {
+   "w": "But",
+   "s": 10.984,
+   "e": 11.053,
+   "line": 4
+  },
+  {
+   "w": "this",
+   "s": 11.053,
+   "e": 11.233,
+   "line": 4
+  },
+  {
+   "w": "is",
+   "s": 11.233,
+   "e": 11.433,
+   "line": 4
+  },
+  {
+   "w": "no",
+   "s": 11.433,
+   "e": 11.673,
+   "line": 4
+  },
+  {
+   "w": "demolition",
+   "s": 11.673,
+   "e": 12.213,
+   "line": 4
+  },
+  {
+   "w": "job:",
+   "s": 12.213,
+   "e": 12.593,
+   "line": 4
+  },
+  {
+   "w": "he",
+   "s": 12.593,
+   "e": 13.073,
+   "line": 4
+  },
+  {
+   "w": "praises",
+   "s": 13.073,
+   "e": 13.453,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "s": 13.453,
+   "e": 13.653,
+   "line": 4
+  },
+  {
+   "w": "attacking",
+   "s": 13.653,
+   "e": 14.033,
+   "line": 4
+  },
+  {
+   "w": "football",
+   "s": 14.033,
+   "e": 14.453,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "s": 14.453,
+   "e": 14.993,
+   "line": 4
+  },
+  {
+   "w": "its",
+   "s": 14.993,
+   "e": 15.133,
+   "line": 4
+  },
+  {
+   "w": "individual",
+   "s": 15.133,
+   "e": 15.633,
+   "line": 4
+  },
+  {
+   "w": "moments.",
+   "s": 15.633,
+   "e": 16.113,
+   "line": 4
+  },
+  {
+   "w": "Still,",
+   "s": 16.351,
+   "e": 16.554,
+   "line": 6
+  },
+  {
+   "w": "Muller",
+   "s": 16.554,
+   "e": 16.934,
+   "line": 6
+  },
+  {
+   "w": "has",
+   "s": 16.934,
+   "e": 17.074,
+   "line": 6
+  },
+  {
+   "w": "renewed",
+   "s": 17.074,
+   "e": 17.354,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "s": 17.354,
+   "e": 17.574,
+   "line": 6
+  },
+  {
+   "w": "contract.",
+   "s": 17.574,
+   "e": 18.054,
+   "line": 6
+  },
+  {
+   "w": "The",
+   "s": 18.054,
+   "e": 18.554,
+   "line": 6
+  },
+  {
+   "w": "man",
+   "s": 18.554,
+   "e": 18.794,
+   "line": 6
+  },
+  {
+   "w": "calling",
+   "s": 18.794,
+   "e": 19.094,
+   "line": 6
+  },
+  {
+   "w": "MLS",
+   "s": 19.094,
+   "e": 19.554,
+   "line": 6
+  },
+  {
+   "w": "careless",
+   "s": 19.554,
+   "e": 19.974,
+   "line": 6
+  },
+  {
+   "w": "is",
+   "s": 19.974,
+   "e": 20.454,
+   "line": 6
+  },
+  {
+   "w": "staying",
+   "s": 20.454,
+   "e": 20.754,
+   "line": 6
+  },
+  {
+   "w": "for",
+   "s": 20.754,
+   "e": 20.954,
+   "line": 6
+  },
+  {
+   "w": "more.",
+   "s": 20.954,
+   "e": 21.274,
+   "line": 6
+  },
+  {
+   "w": "Football",
+   "s": 21.374,
+   "e": 21.504,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 21.504,
+   "e": 21.984,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 21.984,
+   "e": 22.444,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 22.444,
+   "e": 22.824,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 22.824,
+   "e": 23.204,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 23.204,
+   "e": 23.624,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 23.624,
+   "e": 23.984,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 24.105,
+   "e": 24.936,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 24.604,
+   "e": 24.884,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 24.884,
+   "e": 25.184,
+   "line": 7
+  }
+ ]
+}

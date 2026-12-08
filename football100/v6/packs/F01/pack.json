@@ -1,0 +1,641 @@
+{
+ "id": "F01",
+ "source_id": "030",
+ "player": "Harry Kane",
+ "thesis": "Ballon d'Or winner. Still just Harry.",
+ "header_text": "KANE FILE",
+ "title": "KANE ENDS 25-YEAR WAIT, STAYS 'JUST HARRY' 🏆",
+ "poster": {
+  "headline": "BALLON D'OR. STILL HARRY.",
+  "badge": "25-YEAR WAIT OVER",
+  "scene_prompt": "Full-bleed 1080x1920 comic poster in sitcom-yellow style. Centre: Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag in a white England-style kit with no badge, holding a huge golden ball trophy on a short plinth (the one prop carrying the claim) and smugly pushing away a small velvet cushion that carries a toy knight's helmet. Hero fan in the left foreground, jaw dropped, England scarf in plain white and red stripes. Reporter on the right edge holding a plain microphone. Depth through three layered panels in gold and deep blue, radial speed lines behind the head, no frame, no generic burst or arrow clipart. Headline lettering BALLON D'OR. STILL HARRY. in chunky yellow comic type with red extrusion across the upper-middle band, small badge area left empty at lower left."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Kane has won the Ballon d'Or. Sir? Not yet.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": {
+    "type": "SLAM",
+    "text": "BALLON D'OR",
+    "sub": "KANE, 2026",
+    "anchor_word": "Ballon",
+    "lead_s": 0.2,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c1",
+    "c8"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Ballon d'Or winner. Still just Harry.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": null,
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "He joined Bayern in twenty twenty-three. Two league titles followed.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": {
+    "type": "COUNTER",
+    "text": "2 TITLES",
+    "sub": "Bundesliga, since joining Bayern",
+    "anchor_word": "titles",
+    "lead_s": 0.3,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c3",
+    "c4"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "CONTEXT",
+   "vo": "Sky says Germany has fallen in love with him.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": null,
+   "claim_ids": [
+    "c5"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "Last season: seventy-three goals for club and country.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": {
+    "type": "NUM",
+    "text": "73 GOALS",
+    "sub": "2025-26, club and country",
+    "anchor_word": "seventy-three",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "FACT",
+   "vo": "Fifth Englishman ever to win it. First in twenty-five years.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "SLAM",
+    "text": "25 YEARS",
+    "sub": "First English winner",
+    "anchor_word": "twenty-five",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "THESIS",
+   "vo": "Ballon d'Or winner. Still just Harry.",
+   "pause_after": 0.55,
+   "scene": "S08",
+   "banner": null,
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "i": 8,
+   "block": "QUOTE",
+   "vo": "On stage in London, he said this.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": {
+    "type": "QUOTE",
+    "text": "WOW, I'M ALMOST SPEECHLESS.",
+    "sub": "Kane, 26 Oct 2026, Sky Sports",
+    "anchor_word": "London",
+    "lead_s": 0.4,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "QUOTE",
+   "vo": "Asked about Sir Harry, he said this.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "LOWER",
+    "text": "KANE, 6 NOV 2026",
+    "sub": "SB Nation via Yahoo Sports",
+    "anchor_word": "Harry",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "PROVOCATION",
+   "vo": "Sir Harry, or is Harry enough?",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": null,
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "i": 11,
+   "block": "THESIS",
+   "vo": "Ballon d'Or winner. Still just Harry.",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "i": 12,
+   "block": "CTA",
+   "vo": "For more football news, analysis and forecasts, visit aboutfootball dot UK.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "medium",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "push-in",
+   "palette_a": "#F5C400",
+   "palette_b": "#12306B",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "start keyframe: the poster, first frame of the video",
+     "prompt": "Full-bleed 1080x1920 comic poster in sitcom-yellow style. Centre: Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag in a white England-style kit with no badge, holding a huge golden ball trophy on a short plinth (the one prop carrying the claim) and smugly pushing away a small velvet cushion that carries a toy knight's helmet. Hero fan in the left foreground, jaw dropped, England scarf in plain white and red stripes. Reporter on the right edge holding a plain microphone. Depth through three layered panels in gold and deep blue, radial speed lines behind the head, no frame, no generic burst or arrow clipart. Headline lettering BALLON D'OR. STILL HARRY. in chunky yellow comic type with red extrusion across the upper-middle band, small badge area left empty at lower left. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "BALLON D'OR. STILL HARRY."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "extreme-close",
+   "lines": [
+    1
+   ],
+   "seconds": 2.81,
+   "motion": "whip",
+   "palette_a": "#FFD90F",
+   "palette_b": "#C8102E",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Extreme close-up of Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag, smug wide grin, one eyebrow up, golden ball trophy shining in the corner of the frame, bold red-and-yellow background with speed lines. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S02b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same extreme close-up and composition as S02a. Now Kane wags one finger side to side, eyes squeezed shut, a small plain white sign beside his face reads SIR? . Background colour shifted to deep blue and yellow. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "SIR?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "PRESENT",
+   "distance": "wide",
+   "lines": [
+    2
+   ],
+   "seconds": 2.86,
+   "motion": "pull-out",
+   "palette_a": "#12306B",
+   "palette_b": "#F5C400",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "start keyframe",
+     "prompt": "Wide shot of an awards stage in London: red carpet, gold curtain, silhouette audience, a big plain golden ball trophy on a podium, Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag in a black dinner suit standing at the podium, stunned open-mouthed face. No logos, no readable signs. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S03b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same stage and composition as S03a. Kane now holds the golden ball trophy up with both hands, mouth wide in a speechless O, gold confetti falling, warmer golden colour grade. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "BACKGROUND",
+   "distance": "medium",
+   "lines": [
+    3,
+    4
+   ],
+   "seconds": 8.41,
+   "motion": "parallax",
+   "palette_a": "#7A8FA6",
+   "palette_b": "#C8102E",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start keyframe (flashback look, muted blue-grey)",
+     "prompt": "Flashback look: Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag in plain training kit arriving at a Munich airport hall with a suitcase and a nervous smile, grey-blue colour grade. A small plain sign reads 2023. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "2023"
+    },
+    {
+     "slot": "S04b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same airport composition as S04a, but colours now warm red and gold. Kane grins, and two small silver bowl trophies stand on the suitcase beside him. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S04c",
+     "role": "start keyframe",
+     "prompt": "Medium shot: a crowd of cartoon German fans in plain red scarves (no crests) cheering around Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag, who is in a plain red kit with number 9, heart-shaped eyes on the fans, Kane blushing. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S04d",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same crowd composition as S04c. Fans now hold up big plain red hearts, Kane covers half his face with one hand, shy smile, background colour shifts from red to gold. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "STAT_SCENE",
+   "distance": "insert",
+   "lines": [
+    5
+   ],
+   "seconds": 3.63,
+   "motion": "push-in",
+   "palette_a": "#2A7F3E",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Insert shot: a towering pile of footballs behind Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag, who is mid-kick in a plain white England-style kit, grass-green background, speed lines. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same composition as S05a. The pile of footballs is now much taller and Kane stands with hands on hips, proud grin, background shifted to sunny yellow. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S06",
+   "kind": "REVEAL",
+   "distance": "close",
+   "lines": [
+    6
+   ],
+   "seconds": 4.0,
+   "motion": "colour-morph",
+   "palette_a": "#E8E0C8",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Close shot: a dusty empty shelf full of cobwebs. Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag blows a cloud of dust off it while four faded grey statues of generic old-fashioned footballers stand behind him. The golden ball trophy waits in his other hand. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same composition as S06a. Kane now sets the golden ball on the clean shelf, the cobwebs fall away, the four grey statues have dropped jaws, warm golden grade. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "BLACK_BEAT",
+   "distance": "insert",
+   "lines": [
+    6
+   ],
+   "seconds": 0.4,
+   "motion": "shake",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "single frame, black screen held 0.4 s",
+     "prompt": "Pure black background, no characters. One word in chunky white comic lettering with a slim red extrusion, centred in the middle band. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "WINNER."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "GAG",
+   "distance": "wide",
+   "lines": [
+    7
+   ],
+   "seconds": 2.86,
+   "motion": "colour-morph",
+   "palette_a": "#FFD90F",
+   "palette_b": "#12306B",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "one-second visual pun",
+     "prompt": "Wide gag shot: Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag wears a sticker name tag that reads HELLO, I'M HARRY, politely pushing away a small squire in tin armour who offers a toy knight's helmet on a velvet cushion. Light-blue plain studio background. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "HELLO, I'M HARRY"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "QUOTE_SCENE",
+   "distance": "close",
+   "lines": [
+    8
+   ],
+   "seconds": 3.24,
+   "motion": "push-in",
+   "palette_a": "#12306B",
+   "palette_b": "#F5C400",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe",
+     "prompt": "Close shot of Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag in a black dinner suit at a stage microphone, eyes wide and stunned, golden ball trophy beside him. A large EMPTY white comic speech bubble with a tail pointing to Kane, in the middle band. Leave the bubble blank: the editor sets the exact words. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same composition and empty bubble as S09a. Kane now presses one hand to his chest, tearful-happy smile, background shifts to warmer gold. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "Wow, I'm almost speechless."
+  },
+  {
+   "id": "S10",
+   "kind": "QUOTE_SCENE",
+   "distance": "medium",
+   "lines": [
+    9,
+    10
+   ],
+   "seconds": 3.84,
+   "motion": "pull-out",
+   "palette_a": "#C8102E",
+   "palette_b": "#F5C400",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe",
+     "prompt": "Medium shot in a Munich press room: a reporter with a plain microphone leans toward Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag in a red club tracksuit. Kane smiles shyly. A large EMPTY white speech bubble with a tail pointing to Kane, in the middle band, left blank for the editor. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same composition and empty bubble as S10a. Kane scratches the back of his head with an awkward grin, the reporter leans in further, colour grade shifts from red to gold. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "It would sound good, but I'd feel weird when everyone calls me Sir. So we'll just keep it as Harry for now."
+  },
+  {
+   "id": "S11",
+   "kind": "QUESTION",
+   "distance": "insert",
+   "lines": [
+    10
+   ],
+   "seconds": 2.3,
+   "motion": "colour-morph",
+   "palette_a": "#FFD90F",
+   "palette_b": "#12306B",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Full-screen bold yellow background with subtle halftone dots, no characters. One question in chunky black comic lettering with white outline, centred in the middle band, x=60..900. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "SIR HARRY, OR JUST HARRY?"
+    },
+    {
+     "slot": "S11b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same layout and same words as S11a with colours inverted: deep blue background, yellow lettering with black outline. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "SIR HARRY, OR JUST HARRY?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "REACTION",
+   "distance": "wide",
+   "lines": [
+    11
+   ],
+   "seconds": 2.86,
+   "motion": "shake",
+   "palette_a": "#2A7F3E",
+   "palette_b": "#C8102E",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "single keyframe",
+     "prompt": "Wide reaction shot: the hero fan (white and red scarf) and the reporter (plain microphone) argue happily, the fan giving a big thumbs-up and the reporter a thumbs-down, with Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag tiny in the background shrugging. Bright split background, green on the left, red on the right. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "medium",
+   "lines": [
+    12
+   ],
+   "seconds": 4.23,
+   "motion": "push-in",
+   "palette_a": "#12306B",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start keyframe",
+     "prompt": "Medium shot: Harry Kane caricature: big square jaw, short light-brown brushed-back hair, light stubble, number 9, name label KANE on the shirt back or a floating tag in a plain white kit points at a generic smartphone (no logo) with a friendly grin, golden ball trophy under his other arm. Blue sunburst background. Leave y=800..1300 free for the site name lettering. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    },
+    {
+     "slot": "S13b",
+     "role": "end keyframe: same shot, changed expression/pose/colour",
+     "prompt": "Same composition as S13a. Kane winks, the phone screen now shows a small plain football pitch icon, background shifts to yellow sunburst. Full-bleed 1080x1920, top 12% and bottom 20% free of lettering and key action; key text inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 6,
+   "type": "hit",
+   "why": "lands the 25-year reveal banner"
+  },
+  {
+   "line": 11,
+   "type": "riser",
+   "why": "lifts into the call to action, after the quotes"
+  }
+ ],
+ "music_mood": "warm, steady, lightly cheeky acoustic groove",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Kane won the 2026 Ballon d'Or at a ceremony in London, the first English winner in 25 years",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13601934/harry-kane-wins-2026-ballon-dor-bayern-munich-striker-becomes-first-english-winner-of-award-in-25-years",
+   "source_date": "2026-10-27",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Kane is only the fifth Englishman to win the Ballon d'Or",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13605214/harry-kane-s-ballon-d-or-homecoming-with-bayern-munich-shows-why-germany-has-fallen-in-love-with-england-s-captain",
+   "source_date": "2026-10-29",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "Kane joined Bayern Munich in 2023",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13605214/harry-kane-s-ballon-d-or-homecoming-with-bayern-munich-shows-why-germany-has-fallen-in-love-with-england-s-captain",
+   "source_date": "2026-10-29",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "Since joining Bayern, Kane has won two Bundesliga titles",
+   "type": "fact",
+   "source_url": "https://www.flashscore.co.uk/news/football-champions-league-bayern-munich-risk-reaps-huge-reward-for-ballon-d-or-winner-harry-kane/4pTwsETI/",
+   "source_date": "2026-10 (page undated, written after the 26 Oct ceremony)",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "Sky Sports reports that Germany has fallen in love with England's captain (headline of the Sky piece)",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13605214/harry-kane-s-ballon-d-or-homecoming-with-bayern-munich-shows-why-germany-has-fallen-in-love-with-england-s-captain",
+   "source_date": "2026-10-29",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "Kane scored 73 goals for club and country in 2025-26",
+   "type": "stat",
+   "source_url": "https://www.bundesliga.com/en/bundesliga/news/harry-kane-wins-2026-ballon-dor-bayern-munich-england-world-cup-39730",
+   "source_date": "2026-10-27",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "Kane on stage accepting the Ballon d'Or: \"Wow, I'm almost speechless.\"",
+   "type": "quote",
+   "source_url": "https://www.skysports.com/football/news/13601934/harry-kane-wins-2026-ballon-dor-bayern-munich-striker-becomes-first-english-winner-of-award-in-25-years",
+   "source_date": "2026-10-26",
+   "verbatim": true
+  },
+  {
+   "id": "c8",
+   "text": "Kane, asked about Sir Harry: \"It would sound good, but I'd feel weird when everyone calls me Sir. So we'll just keep it as Harry for now.\"",
+   "type": "quote",
+   "source_url": "https://sports.yahoo.com/articles/harry-kane-addresses-sir-harry-093000856.html",
+   "source_date": "2026-11-06",
+   "verbatim": true
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Harry Kane",
+   "exact_words": "Wow, I'm almost speechless.",
+   "translated": false,
+   "outlet": "Sky Sports",
+   "date": "2026-10-26",
+   "url": "https://www.skysports.com/football/news/13601934/harry-kane-wins-2026-ballon-dor-bayern-munich-striker-becomes-first-english-winner-of-award-in-25-years",
+   "line": 8
+  },
+  {
+   "speaker": "Harry Kane",
+   "exact_words": "It would sound good, but I'd feel weird when everyone calls me Sir. So we'll just keep it as Harry for now.",
+   "translated": false,
+   "outlet": "SB Nation via Yahoo Sports (clip from X account @iMiaSanMia)",
+   "date": "2026-11-06",
+   "url": "https://sports.yahoo.com/articles/harry-kane-addresses-sir-harry-093000856.html",
+   "line": 9
+  }
+ ]
+}

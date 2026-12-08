@@ -1,0 +1,50 @@
+{
+  "v10/production/QUEUE.tsv": {
+    "lines_checked": 105,
+    "review_candidates": [],
+    "event_key_matches": 0
+  },
+  "v10/research/news/PROGRAMME_80.tsv": {
+    "lines_checked": 81,
+    "review_candidates": [
+      {
+        "line": 64,
+        "text": "SC-063\t2023-09-20-ucl-real-madrid-union-berlin-debut\t2023-09-20\tJude Bellingham\tpriority-player\tExplain Bellingham's positioning for the 90+4 winner on his Champions League debut for Real Madrid\tExplain Bellingham's positioning for the 90+4 winner on his Champions League debut for Real Madrid. Use t"
+      }
+    ],
+    "event_key_matches": 0
+  },
+  "v10/audit/legacy_stories.csv": {
+    "lines_checked": 101,
+    "review_candidates": [
+      {
+        "line": 66,
+        "text": "065,Estevao struggles for minutes at Chelsea under Xabi Alonso,\"Estevao: ten league games, one start\",scripts/065.json,\"[\"\"ESPN says Estevao has played in ten Premier League games this season with one start, the 2-0 home win over Man Utd (news id 31, espn.com/soccer/story/_/id/50523536)\"\", \"\"Alonso'"
+      }
+    ],
+    "event_key_matches": 0
+  },
+  "v10/audit/public_channel_metadata_20261201.jsonl": {
+    "lines_checked": 50,
+    "review_candidates": [],
+    "event_key_matches": 0
+  },
+  "v9/publish/PUBLISH_SHEET.md": {
+    "lines_checked": 461,
+    "review_candidates": [],
+    "event_key_matches": 0
+  },
+  "candidate_reviews": [
+    {
+      "source": "PROGRAMME_80.tsv",
+      "line": 64,
+      "result": "Different event. SC-063 discusses Bellingham; its redirect is the Chelsea–PSG 2026 women’s Champions League fixture."
+    },
+    {
+      "source": "legacy_stories.csv",
+      "line": 66,
+      "result": "Different event. 065 discusses Estevao’s Premier League minutes; Palmer is named in the background."
+    }
+  ],
+  "possible_exact_events_outside_reserved_059": 0
+}

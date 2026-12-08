@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 29.208333333333332,
+  "frames": 701,
+  "fps": 24,
+  "actual_moving_frames": 691,
+  "actual_moving_ratio": 0.985734664764622,
+  "generated_frames": 23,
+  "generated_ratio": 0.03281027104136947,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.03281027104136947,
+  "cover_seconds": 0.35,
+  "caption_cues": 30,
+  "loudness": {
+    "input_i": "-14.59",
+    "input_tp": "-2.85",
+    "input_lra": "1.00",
+    "input_thresh": "-24.74",
+    "output_i": "-14.54",
+    "output_tp": "-2.66",
+    "output_lra": "1.10",
+    "output_thresh": "-24.68",
+    "normalization_type": "dynamic",
+    "target_offset": "0.04"
+  },
+  "sha256": {
+    "040-yamal-laureus.mp4": "b3ed44b86762b9befd065308f829f515a24ce706f70e24f7cbca7b1338ea272b",
+    "040-yamal-laureus.srt": "b47ceea184a831c299179e22ff8c47e51d7e77523f53cb1c7ed1bcd432ee753e",
+    "poster-1080x1920.jpg": "9ad6640fbd156cb07b67ee6653eb25c0281a6528436c2b3671cdbaedd2d5ab92",
+    "poster-2160x3840.jpg": "7841dd0fd21c867a54cc88afe3e21ef366e2231641fcf165903b2e1df48d8a7f"
+  }
+}

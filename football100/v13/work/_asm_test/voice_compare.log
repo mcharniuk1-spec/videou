@@ -1,0 +1,16 @@
+<VIDEO_OPS>/research/football100/v13/voice13.py:2: SyntaxWarning: invalid escape sequence '\ '
+  """voice13.py - Kokoro narration for the v13 "broadcast-luxury" Shorts.
+W1205 16:06:23.181000 71120 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-05 16:06:27.902] [ctranslate2] [thread 23495293] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+bm_george {'dur_s': 13.52, 'chars_per_s': 13.0, 'f0_median_hz': 144.6, 'centroid_hz': 2381.0, 'low400_db': -0.8, 'presence_db': -13.9, 'presence_minus_low_db': -13.1, 'sibilant_hf_db': -18.5, 'loudness_std_db': 4.89, 'wer': 0.242, 'asr_mean_prob': 0.935, 'lufs': -16.0, 'sample_peak': 0.84, 'score': -5.409}
+bm_lewis {'dur_s': 13.36, 'chars_per_s': 13.2, 'f0_median_hz': 115.7, 'centroid_hz': 2478.0, 'low400_db': -2.4, 'presence_db': -11.6, 'presence_minus_low_db': -9.1, 'sibilant_hf_db': -19.9, 'loudness_std_db': 6.41, 'wer': 0.242, 'asr_mean_prob': 0.919, 'lufs': -16.3, 'sample_peak': 0.844, 'score': -4.336}
+am_michael SKIPPED (not cached)
+bm_fable {'dur_s': 12.85, 'chars_per_s': 13.7, 'f0_median_hz': 127.7, 'centroid_hz': 4032.0, 'low400_db': -2.8, 'presence_db': -13.6, 'presence_minus_low_db': -10.8, 'sibilant_hf_db': -9.8, 'loudness_std_db': 4.53, 'wer': 0.242, 'asr_mean_prob': 0.927, 'lufs': -16.1, 'sample_peak': 0.842, 'score': -4.74}
+best by metric: bm_lewis

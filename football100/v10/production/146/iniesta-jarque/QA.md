@@ -1,0 +1,7 @@
+# 146 · The shirt under Iniesta's jersey
+
+**Local master verified.** 29.958 s, 719 frames, 1080 × 1920, CFR 24 fps. H.264 / yuv420p with stereo AAC 44.1 kHz. Full video and audio decoded. Measured −14.5 LUFS and −3.0 dBTP. Master SHA-256 `845235cc9705030772759b3b3b0b927c85f9727baef77c4bc5d2be242bdd1151`.
+
+Every frame carries original moving footage from the Madrid reception. Twelve separately selected source windows retain the whole active picture. The decoded camera pixels match their corresponding frames with a largest mean error of 3.0192/255. After excluding 54 near-identical adjacent source frames, 665 frames remain (92.49%). The illustrated shirt occupies 44 frames below the camera image (6.12%). The source is standard definition and one acquired section has an intentionally preserved lower native sampling rate. The montage uses no still-only intervals, frame interpolation or match broadcast.
+
+The 23 uppercase timed cues carry the name, 116 minutes and minute 21. The original sound cues place the emphasis on the timing and the shirt, with music set back under narration. Both 1080 and 4K covers show the genuine Iniesta reception frame and genuine José Porras portrait of Jarque. The frame-selection candidate in Studio is 00:00.417. [Encoded contact sheet](qa/final-contact.jpg) · [Illustrated accent](qa/shirt-frame.jpg) · [Thumbnail frame](qa/thumbnail-frame.jpg) · [Captions](export/146.srt) · [Frame-by-frame verification](qa/verification.json) · [Source and attribution](SOURCES.md) · [Title and description](metadata.txt)

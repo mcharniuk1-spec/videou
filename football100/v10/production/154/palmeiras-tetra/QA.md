@@ -1,0 +1,12 @@
+# Final QA
+
+**154 locally finished and verified.** SOSA’S DAD SAID HE’D SCORE. THEN HE WON THE FINAL. Event key 2026-11-29-palmeiras-fourth-libertadores-homecoming.
+
+- The 1080 × 1920 H.264 Rec.709 master contains 695 frames at a fixed 24 fps and lasts 28.958 seconds. Audio is stereo AAC at 44.1 kHz. A full decode passed. Measured −14.61 LUFS integrated and −3.06 dBTP.
+- Fourteen separate camera windows contribute 685 real moving frames, 98.56% of the Short. The 10 opening cover frames are the only still-only frames. The camera footage comes from Tv Alviverde’s own 1080p street footage, the 29 November parade before sunrise. Full picture geometry and recorded signs stay intact. The timestamped rendering plan is in [the EDL](154-edl.json).
+- One original phone illustration animates for 22 frames, 3.17%. A separately drawn Paraguay icon marks the family reference for 18 frames. Together they occupy 40 frames, 5.76%, of the final video. Both sit below the source picture. Real movement stays visible throughout. The original source audio has been replaced with British voiceover, foley and percussion.
+- The big first-second portrait is Ramón Sosa from a dated 2026 archive. The first genuine video window shows Sosa’s identifiable cream hat, the parade team and the actual cup. A short São Paulo date cue distinguishes the street shots from the Montevideo final. The captioned club photographer image and the source’s matching clothing, cap and trophy are recorded as [source evidence](SOURCES.md).
+- The embedded cover can be selected at 0.35 seconds. The 1080 and 2160 portrait JPEGs use two real, labelled photos and a real frame of the trophy. The [mobile contact sheet](qa/final-story-contact.jpg) includes the hook, actor identities, animation, flags, trophy, score, pre-dawn crowds and archived portrait. Thirty-one uppercase subtitle cues match the timed on-screen text with one to three words per cue.
+- [YouTube metadata](metadata.txt) includes the uppercase title, source credits, final facts, hashtags and AboutFootball.uk. The MP4 embeds the CC BY-SA 4.0 adaptation licence. [Hashes](export/SHA256SUMS.txt) and [machine checks](qa/verification.json) pass. Studio actions are owned by the programme controller.
+
+Rebuild using the existing Kokoro voice environment for voice.py, followed by system Python and FFmpeg for render.py, sound.py and verify.py. The replay writes only inside this episode folder.

@@ -1,0 +1,292 @@
+{
+  "id": "102",
+  "event_key": "laliga-2026-11-28-madrid-alaves",
+  "duration": 47.583333333333336,
+  "frames": 1142,
+  "fps": 24,
+  "source_mode_counts": {
+    "actual_review_motion": 794,
+    "real_match_or_archive_photo": 243,
+    "illustration": 105
+  },
+  "shots": [
+    {
+      "beat": 1,
+      "kind": "poster",
+      "mode": "real_match_or_archive_photo",
+      "scene_role": "hook",
+      "first_frame": 0,
+      "end_frame_exclusive": 18,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-00.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    },
+    {
+      "beat": 1,
+      "kind": "fan",
+      "mode": "actual_review_motion",
+      "scene_role": "hook",
+      "first_frame": 18,
+      "end_frame_exclusive": 117,
+      "source_offset_seconds": 0.1,
+      "segment": "frames/shot-01.mp4",
+      "graphic_cut_frame": 67,
+      "graphic_cards": [
+        [
+          "86'",
+          "PENALTY",
+          "INITIAL CALL"
+        ],
+        [
+          "88'",
+          "SECOND",
+          "YELLOW"
+        ]
+      ],
+      "visible_credit": "Soudi / Student of the Game / CC BY"
+    },
+    {
+      "beat": 1,
+      "kind": "bellingham",
+      "mode": "real_match_or_archive_photo",
+      "scene_role": "hook",
+      "first_frame": 117,
+      "end_frame_exclusive": 170,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-02.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    },
+    {
+      "beat": 2,
+      "kind": "point",
+      "mode": "illustration",
+      "scene_role": "first call",
+      "first_frame": 170,
+      "end_frame_exclusive": 211,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-03.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    },
+    {
+      "beat": 2,
+      "kind": "fan",
+      "mode": "actual_review_motion",
+      "scene_role": "first call",
+      "first_frame": 211,
+      "end_frame_exclusive": 320,
+      "source_offset_seconds": 4.6,
+      "segment": "frames/shot-04.mp4",
+      "graphic_cut_frame": 265,
+      "graphic_cards": [
+        [
+          "86'",
+          "PENALTY",
+          "AWARDED"
+        ],
+        [
+          "1–2",
+          "CHANCE",
+          "TO LEVEL"
+        ]
+      ],
+      "visible_credit": "Soudi / Student of the Game / CC BY"
+    },
+    {
+      "beat": 3,
+      "kind": "fan",
+      "mode": "actual_review_motion",
+      "scene_role": "review",
+      "first_frame": 320,
+      "end_frame_exclusive": 473,
+      "source_offset_seconds": 10.25,
+      "segment": "frames/shot-05.mp4",
+      "graphic_cut_frame": 396,
+      "graphic_cards": [
+        [
+          "VAR",
+          "REVIEW",
+          "CALLED"
+        ],
+        [
+          "VAR",
+          "PITCHSIDE",
+          "MONITOR"
+        ]
+      ],
+      "visible_credit": "Soudi / Student of the Game / CC BY"
+    },
+    {
+      "beat": 4,
+      "kind": "monitor",
+      "mode": "illustration",
+      "scene_role": "the reversal",
+      "first_frame": 473,
+      "end_frame_exclusive": 508,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-06.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    },
+    {
+      "beat": 4,
+      "kind": "fan",
+      "mode": "actual_review_motion",
+      "scene_role": "the reversal",
+      "first_frame": 508,
+      "end_frame_exclusive": 627,
+      "source_offset_seconds": 45.7,
+      "segment": "frames/shot-07.mp4",
+      "graphic_cut_frame": 567,
+      "graphic_cards": [
+        [
+          "87'",
+          "NO",
+          "PENALTY"
+        ],
+        [
+          "74'",
+          "EARLIER",
+          "BOOKING"
+        ]
+      ],
+      "visible_credit": "Soudi / Student of the Game / CC BY"
+    },
+    {
+      "beat": 5,
+      "kind": "fan",
+      "mode": "actual_review_motion",
+      "scene_role": "the dismissal",
+      "first_frame": 627,
+      "end_frame_exclusive": 748,
+      "source_offset_seconds": 54.1,
+      "segment": "frames/shot-08.mp4",
+      "graphic_cut_frame": 679,
+      "graphic_cards": [
+        [
+          "88'",
+          "REFEREE’S",
+          "DECISION"
+        ],
+        [
+          "2ND",
+          "YELLOW",
+          "SENT OFF"
+        ]
+      ],
+      "visible_credit": "Soudi / Student of the Game / CC BY"
+    },
+    {
+      "beat": 5,
+      "kind": "cards",
+      "mode": "illustration",
+      "scene_role": "the dismissal",
+      "first_frame": 748,
+      "end_frame_exclusive": 777,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-09.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    },
+    {
+      "beat": 5,
+      "kind": "referee",
+      "mode": "real_match_or_archive_photo",
+      "scene_role": "the dismissal",
+      "first_frame": 777,
+      "end_frame_exclusive": 792,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-10.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    },
+    {
+      "beat": 6,
+      "kind": "fan",
+      "mode": "actual_review_motion",
+      "scene_role": "the dispute",
+      "first_frame": 792,
+      "end_frame_exclusive": 880,
+      "source_offset_seconds": 60,
+      "segment": "frames/shot-11.mp4",
+      "graphic_cut_frame": 836,
+      "graphic_cards": [
+        [
+          "CLAIM",
+          "PLAYER’S",
+          "ACCOUNT"
+        ],
+        [
+          "CASE",
+          "MADRID",
+          "CHALLENGE"
+        ]
+      ],
+      "visible_credit": "Soudi / Student of the Game / CC BY"
+    },
+    {
+      "beat": 6,
+      "kind": "bellingham",
+      "mode": "real_match_or_archive_photo",
+      "scene_role": "the dispute",
+      "first_frame": 880,
+      "end_frame_exclusive": 928,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-12.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    },
+    {
+      "beat": 7,
+      "kind": "fan",
+      "mode": "actual_review_motion",
+      "scene_role": "question",
+      "first_frame": 928,
+      "end_frame_exclusive": 1033,
+      "source_offset_seconds": 22.0,
+      "segment": "frames/shot-13.mp4",
+      "graphic_cut_frame": 980,
+      "graphic_cards": [
+        [
+          "87'",
+          "NO",
+          "PENALTY"
+        ],
+        [
+          "88'",
+          "SECOND",
+          "YELLOW"
+        ]
+      ],
+      "visible_credit": "Soudi / Student of the Game / CC BY"
+    },
+    {
+      "beat": 7,
+      "kind": "poster",
+      "mode": "real_match_or_archive_photo",
+      "scene_role": "question",
+      "first_frame": 1033,
+      "end_frame_exclusive": 1142,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-14.mp4",
+      "graphic_cut_frame": null,
+      "graphic_cards": null,
+      "visible_credit": null
+    }
+  ],
+  "in_stadium_replay_excluded": [
+    32,
+    45
+  ],
+  "original_source_offset_seconds": 0,
+  "field_of_view": "Complete 720 × 1280 original phone image including source marks"
+}

@@ -1,0 +1,37 @@
+{
+  "music_bpm": 124,
+  "effects": [
+    [
+      0.31,
+      "red-card whistle"
+    ],
+    [
+      5.33,
+      "scoring thud"
+    ],
+    [
+      10.73,
+      "substitution desk tap"
+    ],
+    [
+      12.68,
+      "glove pop"
+    ],
+    [
+      15.05,
+      "blocked ball"
+    ],
+    [
+      17.82,
+      "three hundred minutes beep"
+    ]
+  ],
+  "quote_source_time": [
+    468.26,
+    473.9683333333333
+  ],
+  "quote_output_time": [
+    26.833333333333332,
+    32.541666666666664
+  ]
+}

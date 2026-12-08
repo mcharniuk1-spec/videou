@@ -1,0 +1,178 @@
+{
+  "frame_rate": 24,
+  "frames": 1141,
+  "exact_event_moving_video_seconds": 0,
+  "asset_use": [
+    {
+      "first_frame": 0,
+      "end_frame": 14,
+      "source_type": "photo_composite",
+      "visual": "poster",
+      "beat": 1,
+      "source_in": 0.0,
+      "source_out": 0.583
+    },
+    {
+      "first_frame": 14,
+      "end_frame": 65,
+      "source_type": "archive_photo",
+      "visual": "yamal",
+      "beat": 1,
+      "source_in": 0.583,
+      "source_out": 2.708
+    },
+    {
+      "first_frame": 65,
+      "end_frame": 116,
+      "source_type": "archive_photo",
+      "visual": "yamal-spain",
+      "beat": 1,
+      "source_in": 2.708,
+      "source_out": 4.833
+    },
+    {
+      "first_frame": 116,
+      "end_frame": 172,
+      "source_type": "archive_photo",
+      "visual": "olmo",
+      "beat": 2,
+      "source_in": 4.833,
+      "source_out": 7.167
+    },
+    {
+      "first_frame": 172,
+      "end_frame": 228,
+      "source_type": "archive_photo",
+      "visual": "yamal",
+      "beat": 2,
+      "source_in": 7.167,
+      "source_out": 9.5
+    },
+    {
+      "first_frame": 228,
+      "end_frame": 296,
+      "source_type": "archive_photo",
+      "visual": "riazor",
+      "beat": 3,
+      "source_in": 9.5,
+      "source_out": 12.333
+    },
+    {
+      "first_frame": 296,
+      "end_frame": 364,
+      "source_type": "archive_photo",
+      "visual": "olmo",
+      "beat": 3,
+      "source_in": 12.333,
+      "source_out": 15.167
+    },
+    {
+      "first_frame": 364,
+      "end_frame": 414,
+      "source_type": "archive_photo",
+      "visual": "raphinha",
+      "beat": 4,
+      "source_in": 15.167,
+      "source_out": 17.25
+    },
+    {
+      "first_frame": 414,
+      "end_frame": 463,
+      "source_type": "photo_composite",
+      "visual": "pair",
+      "beat": 4,
+      "source_in": 17.25,
+      "source_out": 19.292
+    },
+    {
+      "first_frame": 463,
+      "end_frame": 505,
+      "source_type": "illustration",
+      "visual": "head",
+      "beat": 5,
+      "source_in": 19.292,
+      "source_out": 21.042
+    },
+    {
+      "first_frame": 505,
+      "end_frame": 587,
+      "source_type": "archive_photo",
+      "visual": "raphinha-2",
+      "beat": 6,
+      "source_in": 21.042,
+      "source_out": 24.458
+    },
+    {
+      "first_frame": 587,
+      "end_frame": 668,
+      "source_type": "archive_photo",
+      "visual": "raphinha",
+      "beat": 6,
+      "source_in": 24.458,
+      "source_out": 27.833
+    },
+    {
+      "first_frame": 668,
+      "end_frame": 713,
+      "source_type": "illustration",
+      "visual": "right",
+      "beat": 7,
+      "source_in": 27.833,
+      "source_out": 29.708
+    },
+    {
+      "first_frame": 713,
+      "end_frame": 789,
+      "source_type": "archive_photo",
+      "visual": "yamal-spain",
+      "beat": 8,
+      "source_in": 29.708,
+      "source_out": 32.875
+    },
+    {
+      "first_frame": 789,
+      "end_frame": 866,
+      "source_type": "archive_photo",
+      "visual": "yamal",
+      "beat": 8,
+      "source_in": 32.875,
+      "source_out": 36.083
+    },
+    {
+      "first_frame": 866,
+      "end_frame": 926,
+      "source_type": "illustration",
+      "visual": "left",
+      "beat": 9,
+      "source_in": 36.083,
+      "source_out": 38.583
+    },
+    {
+      "first_frame": 926,
+      "end_frame": 1023,
+      "source_type": "photo_composite",
+      "visual": "score",
+      "beat": 9,
+      "source_in": 38.583,
+      "source_out": 42.625
+    },
+    {
+      "first_frame": 1023,
+      "end_frame": 1082,
+      "source_type": "photo_composite",
+      "visual": "score",
+      "beat": 10,
+      "source_in": 42.625,
+      "source_out": 45.083
+    },
+    {
+      "first_frame": 1082,
+      "end_frame": 1141,
+      "source_type": "photo_composite",
+      "visual": "cta",
+      "beat": 10,
+      "source_in": 45.083,
+      "source_out": 47.542
+    }
+  ]
+}

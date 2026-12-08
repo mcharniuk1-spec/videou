@@ -1,0 +1,516 @@
+{
+ "no": 69,
+ "title": "Arteta bans self-picks in Fantasy Premier League",
+ "logline": "Tzolis captains himself in fantasy football, the clue leaks team news, and Arteta locks the armband away.",
+ "recurring_prop": "a yellow captain armband with a big letter C",
+ "cast": [
+  {
+   "id": "tzolis",
+   "name": "Christos Tzolis",
+   "real_person": true,
+   "role": "Arsenal player who picked himself",
+   "look": "yellow-sitcom skin with light olive shading; short dark hair, longer on top; slim face with pointed chin; light stubble; lean build",
+   "outfit": "plain red training shirt with white sleeves, white shorts, no crest",
+   "signature_prop": "yellow captain armband with a big letter C"
+  },
+  {
+   "id": "arteta",
+   "name": "Mikel Arteta",
+   "real_person": true,
+   "role": "Arsenal manager",
+   "look": "yellow-sitcom skin; very neat dark brown hair swept to the side; angular face; thick dark brows; clean shaven or faint stubble; slim upright build",
+   "outfit": "black knit jumper, black trousers",
+   "signature_prop": "a small padlock tin"
+  },
+  {
+   "id": "priya",
+   "name": "Priya",
+   "real_person": false,
+   "role": "original character: obsessive fantasy football player",
+   "look": "yellow skin with warm brown shading; small slight adult woman, round face, high black ponytail, enormous round glasses",
+   "outfit": "mustard hoodie, headphones round neck",
+   "signature_prop": "phone with a plain generic fantasy team screen"
+  },
+  {
+   "id": "kitman",
+   "name": "Reg",
+   "real_person": false,
+   "role": "original character: Arsenal kit man, loves gossip, fears the manager",
+   "look": "yellow skin; broad solid build, square head, bald crown with two white tufts, bushy white moustache, thick forearms",
+   "outfit": "dark red polo, tape measure round neck",
+   "signature_prop": "laundry basket"
+  }
+ ],
+ "locations": [
+  {
+   "id": "dressing_room",
+   "desc": "red-and-white dressing room with wooden benches, pegs and a noticeboard"
+  },
+  {
+   "id": "bus_stop",
+   "desc": "rainy British bus stop with a shelter, a blank poster frame and a red-brick street"
+  },
+  {
+   "id": "training_ground",
+   "desc": "grey-sky training ground with goals, cones and a clubhouse door"
+  },
+  {
+   "id": "manager_office",
+   "desc": "tidy manager's office with a glass desk, tactics board with plain magnets and a blind"
+  },
+  {
+   "id": "blue_corridor",
+   "desc": "a different club's blue corridor with a staff noticeboard and swing doors"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Arsenal's Christos Tzolis picked himself in fantasy football. Then he made himself captain.",
+   "card": "Picked himself",
+   "link_from_previous": "Opening image: a thumb hovers over a player tile bearing Tzolis's face.",
+   "scene": {
+    "location": "dressing_room",
+    "summary": "Tzolis adds himself, then crowns himself with the armband.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "tzolis"
+      ],
+      "action_start": "A phone shows an empty team slot",
+      "action_mid": "His thumb drags a tile with his own face into it",
+      "action_end": "The tile lands with a little bounce",
+      "expression": "only thumb visible",
+      "camera": "tight overhead",
+      "on_screen_text": "Picked himself"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "tzolis"
+      ],
+      "action_start": "He sits on the bench holding a yellow armband marked C",
+      "action_mid": "He considers it, glances left and right",
+      "action_end": "He slides it up his own arm and flexes",
+      "expression": "very pleased with himself",
+      "camera": "slow push-in",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "tzolis",
+       "kitman"
+      ],
+      "action_start": "Tzolis taps the screen and a C badge appears on his tile",
+      "action_mid": "Reg's moustache rises slowly into frame behind his shoulder",
+      "action_end": "Reg's eyes go wide",
+      "expression": "Tzolis smug, Reg scandalised",
+      "camera": "rack focus to Reg",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "That is Fantasy Premier League, played by millions, while real managers hide team news until late.",
+   "card": "Team news: secret",
+   "link_from_previous": "The phone screen with Tzolis's tile now appears on a stranger's phone across town.",
+   "scene": {
+    "location": "bus_stop",
+    "summary": "Priya and many others wait for team news that the manager keeps locked away.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "Priya squints at her fantasy screen in the rain",
+      "action_mid": "She swaps one player in and out, in and out",
+      "action_end": "She bites her headphone cable",
+      "expression": "agonised",
+      "camera": "jittery handheld",
+      "on_screen_text": "millions"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "She stands at the front of a queue",
+      "action_mid": "The camera reveals the whole pavement full of people staring at phones",
+      "action_end": "All thumbs hover at once",
+      "expression": "collective worry",
+      "camera": "crane up and back",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "arteta"
+      ],
+      "action_start": "A team sheet lies on a glass desk",
+      "action_mid": "Arteta's hands drop it into a tin and snap a padlock shut",
+      "action_end": "He pats the tin",
+      "expression": "only hands visible",
+      "camera": "match cut then push-in",
+      "on_screen_text": "Team news",
+      "location": "manager_office"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "And before the Liverpool game, that captaincy dropped a hint: Tzolis would be starting.",
+   "card": "Captain hint",
+   "link_from_previous": "Priya's thumb finds a new notification: Tzolis has captained himself.",
+   "scene": {
+    "location": "bus_stop",
+    "summary": "Priya reads the armband as a clue and copies it.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "Her phone buzzes and shows Tzolis's team with the C on his own face",
+      "action_mid": "She lowers her glasses, then looks at the locked-secret poster frame",
+      "action_end": "A light of understanding spreads across her face",
+      "expression": "detective delight",
+      "camera": "push into glasses",
+      "on_screen_text": "Captain hint"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "The armband icon glows on the screen",
+      "action_mid": "A dotted line draws itself from the C to a blank line-up of eleven circles",
+      "action_end": "One circle fills with Tzolis's face",
+      "expression": "no face",
+      "camera": "animated top-down",
+      "on_screen_text": "starting"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "priya",
+       "tzolis"
+      ],
+      "action_start": "Priya drags him into her own team and punches the air",
+      "action_mid": "A thought bubble rises above her, showing her imagined picture of Tzolis jogging out to start",
+      "action_end": "She cheers at the daydream until the bubble pops, leaving only her phone",
+      "expression": "Priya triumphant",
+      "camera": "push up into the thought bubble",
+      "on_screen_text": "before Liverpool"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "A week later he took himself, Ezri Konsa and Riccardo Calafiori out of his team.",
+   "card": "Three transfers out",
+   "link_from_previous": "A week on: Tzolis is on the training ground with the same phone and armband.",
+   "scene": {
+    "location": "training_ground",
+    "summary": "Tzolis removes three tiles, himself first; Priya's alarm travels to Reg.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "tzolis"
+      ],
+      "action_start": "He sits on a stack of cones, armband on",
+      "action_mid": "He flicks his own tile off the screen and peels off the armband",
+      "action_end": "He drops the armband into Reg's passing laundry basket",
+      "expression": "casual",
+      "camera": "pan following the armband",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "tzolis"
+      ],
+      "action_start": "Two plain name tiles remain highlighted: Konsa and Calafiori, no faces",
+      "action_mid": "His thumb flicks each away in turn",
+      "action_end": "Three empty slots blink",
+      "expression": "only thumb",
+      "camera": "tight screen shot",
+      "on_screen_text": "Three out"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "On her own bus seat, Priya sees three transfers",
+      "action_mid": "Her glasses fog",
+      "action_end": "She frantically starts removing tiles too",
+      "expression": "panic",
+      "camera": "dutch tilt",
+      "on_screen_text": "",
+      "location": "bus_stop"
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "kitman"
+      ],
+      "action_start": "Reg stares into his basket",
+      "action_mid": "He lifts out the armband with two fingers",
+      "action_end": "He turns towards the manager's window",
+      "expression": "dread",
+      "camera": "slow push-in",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "But Arsenal manager Mikel Arteta says leaks must stop, because confidentiality builds trust. Self-picks are banned.",
+   "card": "Self-picks banned",
+   "link_from_previous": "Reg carries the armband in through the manager's door.",
+   "scene": {
+    "location": "manager_office",
+    "summary": "Arteta locks the armband in the same tin and issues the rule.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "kitman",
+       "arteta"
+      ],
+      "action_start": "Reg places the armband on the glass desk",
+      "action_mid": "Arteta looks from the armband to the phone Reg shows him",
+      "action_end": "He rises slowly from his chair",
+      "expression": "Reg nervous, Arteta stern",
+      "camera": "low push-in",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "close-up",
+      "chars": [
+       "arteta"
+      ],
+      "action_start": "He holds up one finger",
+      "action_mid": "He taps the padlock tin",
+      "action_end": "He folds his hands",
+      "expression": "grave and calm",
+      "camera": "steady hold",
+      "on_screen_text": "trust"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "arteta"
+      ],
+      "action_start": "The tin stands open",
+      "action_mid": "He drops the armband inside and clicks the padlock",
+      "action_end": "He pins a card showing a hand mirror struck through on the noticeboard",
+      "expression": "only hands",
+      "camera": "top-down then tilt to card",
+      "on_screen_text": "Self-picks banned"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "Chelsea also reminded staff, after people linked to the club moved Joao Pedro out of fantasy teams.",
+   "card": "Chelsea reminded staff too",
+   "link_from_previous": "Priya's phone buzzes with the same kind of problem at another club.",
+   "scene": {
+    "location": "blue_corridor",
+    "summary": "The same problem appears at Chelsea: a tile leaves fantasy teams and staff get a reminder.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "On her phone a blank tile labelled Joao Pedro sits in a team",
+      "action_mid": "It slides out, then copies of it slide out of many tiny screens",
+      "action_end": "The slots stand empty",
+      "expression": "no face",
+      "camera": "grid pull-back",
+      "on_screen_text": "Joao Pedro"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [],
+      "action_start": "Swing doors open onto a blue corridor with a blank noticeboard",
+      "action_mid": "An unseen hand pins a reminder card to the board",
+      "action_end": "Staff silhouettes read it and pocket their phones",
+      "expression": "silhouettes only",
+      "camera": "slow track forward",
+      "on_screen_text": "Chelsea reminded staff too"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "Priya looks from one blank slot on her phone to another",
+      "action_mid": "She leans in as if spotting a new clue",
+      "action_end": "A padlock icon snaps shut over her screen and she slumps",
+      "expression": "detective hopes dashed",
+      "camera": "whip pan",
+      "on_screen_text": "",
+      "location": "bus_stop"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "Which leaves Arsenal players one simple rule: never pick the man in the mirror.",
+   "card": "Not the mirror",
+   "link_from_previous": "Back in the Arsenal dressing room, where Tzolis sits on the same bench as the opening.",
+   "scene": {
+    "location": "dressing_room",
+    "summary": "Callback: Tzolis reaches for himself again and the armband goes to someone else.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "tzolis",
+       "arteta"
+      ],
+      "action_start": "Tzolis hovers his thumb over his own face tile, glancing in a small mirror",
+      "action_mid": "Arteta's finger taps his shoulder",
+      "action_end": "Tzolis slowly moves his thumb away",
+      "expression": "guilty grin",
+      "camera": "two-shot push-in",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "tzolis",
+       "arteta",
+       "kitman"
+      ],
+      "action_start": "Arteta unlocks the tin and offers the armband",
+      "action_mid": "Tzolis looks at the mirror, then at Reg",
+      "action_end": "He slips the armband onto Reg's arm over the polo sleeve",
+      "expression": "Reg overwhelmed with pride",
+      "camera": "locked wide",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "priya"
+      ],
+      "action_start": "Cutaway to the rainy bus stop: Priya's phone shows Tzolis's new team with the C on a blank faceless tile",
+      "action_mid": "She stares, then checks the screen again",
+      "action_end": "She throws up her hands and laughs",
+      "expression": "baffled",
+      "camera": "slow pull back",
+      "on_screen_text": "Not the mirror"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 2
+     },
+     {
+      "name": "whistle_full_time",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Tzolis picked and captained himself in FPL before the Liverpool game, hinting he would start",
+   "source": "news id 61"
+  },
+  {
+   "claim": "FPL is played by millions and managers hide team news until the last moment",
+   "source": "news id 61 background"
+  },
+  {
+   "claim": "The next week he transferred out himself, Konsa and Calafiori",
+   "source": "news id 61"
+  },
+  {
+   "claim": "Arteta said leaks must stop, confidentiality underpins trust, and players may no longer select themselves",
+   "source": "news id 61"
+  },
+  {
+   "claim": "Chelsea reminded staff after people linked to the club transferred Joao Pedro out of FPL teams",
+   "source": "news id 61"
+  }
+ ],
+ "dropped_or_changed": [
+  "Left out the injury and recovery context for Tzolis and Joao Pedro.",
+  "Dropped 'First rule of voting: not for yourself'; replaced by the mirror callback.",
+  "Priya, Reg, the tin and the armband are comic devices; a real FPL captaincy has no physical armband. 'Never pick the man in the mirror' restates the sourced bar on selecting themselves.",
+  "Fact check: removed 'anyone you like' (not sourced) and the visual of Tzolis actually starting (the source only says the pick hinted he would).",
+  "Added 'Arsenal' and 'manager' so a new viewer knows who is who; Chelsea line now says people linked to the club made the transfers.",
+  "The pinned card no longer shows a crossed-out player face.",
+  "Series pass: invented kit man renamed Reg (059 already has a Stan).",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

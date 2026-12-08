@@ -1,0 +1,34 @@
+{
+  "event": "2016-08-04-rio-olympics-brazil-south-africa-neymar-goalless-opener",
+  "queue": {
+    "checked": 104,
+    "this_replacement_slot": 1,
+    "candidates": []
+  },
+  "legacy_scripts": {
+    "checked": 100,
+    "candidates": []
+  },
+  "studio_audit": {
+    "checked": 49,
+    "candidates": []
+  },
+  "public_snapshot": {
+    "checked": 50,
+    "candidates": []
+  },
+  "live_v10_log": {
+    "checked": 10,
+    "candidates": []
+  },
+  "published_v9.json": {
+    "checked": 10,
+    "matched_identity_rows": 10,
+    "candidates": []
+  },
+  "published_v9_full.json": {
+    "checked": 10,
+    "matched_identity_rows": 10,
+    "candidates": []
+  }
+}

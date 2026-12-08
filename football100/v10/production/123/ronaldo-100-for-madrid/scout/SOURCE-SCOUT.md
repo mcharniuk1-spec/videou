@@ -1,0 +1,9 @@
+# 123 · Source decisions, 2 December 2026
+
+| Lead | Evidence | Rights decision |
+| --- | --- | --- |
+| Lionel Messi, New England Revolution 1–2 Inter Miami | [Club match report](https://www.intermiamicf.com/news/match-recap-inter-miami-cf-secures-1-2-comeback-victory-on-the-road-over-new-england-revolution). The local game was Sunday 1 November. Some international results index it as 2 November UTC. Messi supplied the equaliser and scored the winner. | Hold. Public metadata for ESPN Deportes `s1T7n72asP4` (573,808), MLS `OYgZTTHOIDI` (113,626) and Inter Miami `nTaGud1vyz0` (20,072) did not establish an affirmative reuse grant. `JPOsh8FkG3w` was region-restricted and not acquired. The actual venue [ticket terms](https://www.gillettestadium.com/ticket-terms/) and separate [MLS credential terms](https://www.mlssoccer.com/legal/credentials) cannot be resolved into a valid filming/reuse grant for these items. No MLS imagery or sound used. |
+| Exact 2022 Real Madrid–PSG 3–1 | Official Madrid uploads `BBFl0PAn3rQ` (876,847) and `KjC2ywJpulI` (4,111,541). | Hold. No affirmative metadata grant, and it is a separate fixture from the 2018 record. |
+| Cristiano Ronaldo’s first 100 for one club, Real Madrid 3–1 PSG in 2018 | [UEFA milestone](https://www.uefa.com/uefachampionsleague/news/0242-0e98623c8058-3122e8f5fc6e-1000--ronaldo-s-madrid-100-most-goals-for-one-ucl-club/) and [Real Madrid pre-match film](https://www.youtube.com/watch?v=q27oxPdvCPw) (1,585,708). | Go. Camera produced by the verified club, exact date, live Creative Commons Attribution declaration, clips and cover tied to the same event. Source contains genuine club footage, with football match play told as verified narration. |
+
+View figures are individual public snapshots taken during this scout. They describe the cited source posts, not measured performance of About Football edits.

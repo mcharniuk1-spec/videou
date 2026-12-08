@@ -1,0 +1,138 @@
+{
+  "duration_s": 29.5,
+  "total_frames": 708,
+  "cuts": 11,
+  "moving_source_frames": 708,
+  "still_only_frames": 0,
+  "all_overlay_frames": 64,
+  "all_overlay_pct": 9.03954802259887,
+  "generated_overlay_frames": 37,
+  "generated_overlay_pct": 5.2259887005649714,
+  "clean_motion_frames": 644,
+  "clean_motion_pct": 90.96045197740114,
+  "near_identical_source_frames": [],
+  "strictly_changed_clean_pct": 90.96045197740114,
+  "srt_cues": 32,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.0,
+  "true_peak_dbfs": -2.7,
+  "media_sha256": {
+    "moncloa-reception-original.mp4": "2bb39ef435635bfabd3f43b1bc58b6488be135a3a82bce62a6a4f2604bc1266d",
+    "olga-moncloa-photo-original.jpg": "4e30f5527a253e914fbc4c1267835537d88e2cdb603d5c6e6ff68a0b7b9f9a73",
+    "spain-moncloa-team-photo-original.jpg": "a61922aab264496619179c9e693c57eec51e0ec5c6af8c9ae8e5ec930448a58c"
+  },
+  "master_sha256": "f8eb026e4c727a74208e924d93ad43a53ef897c43b6697bf4034469290324e6e",
+  "camera_frame_checks": [
+    {
+      "first": 0,
+      "end": 59,
+      "source_in": 119.2,
+      "source_out": 121.658333,
+      "scene": "Olga smiles and poses with her medal",
+      "compared_frames": 59,
+      "max_mae_rgb": 1.89725,
+      "mean_mae_rgb": 1.64308
+    },
+    {
+      "first": 59,
+      "end": 112,
+      "source_in": 21.05,
+      "source_out": 23.258333,
+      "scene": "Olga stands next to Salma and Ivana",
+      "compared_frames": 53,
+      "max_mae_rgb": 2.0201,
+      "mean_mae_rgb": 1.75433
+    },
+    {
+      "first": 112,
+      "end": 184,
+      "source_in": 57.75,
+      "source_out": 60.75,
+      "scene": "Olga and team-mates in the front row",
+      "compared_frames": 72,
+      "max_mae_rgb": 1.74219,
+      "mean_mae_rgb": 1.57438
+    },
+    {
+      "first": 184,
+      "end": 251,
+      "source_in": 108.65,
+      "source_out": 111.441667,
+      "scene": "Olga speaks with the sunlight in her eyes",
+      "compared_frames": 67,
+      "max_mae_rgb": 1.89495,
+      "mean_mae_rgb": 1.64101
+    },
+    {
+      "first": 251,
+      "end": 313,
+      "source_in": 24.65,
+      "source_out": 27.233333,
+      "scene": "Olga listens with the front row",
+      "compared_frames": 62,
+      "max_mae_rgb": 1.85049,
+      "mean_mae_rgb": 1.61802
+    },
+    {
+      "first": 313,
+      "end": 375,
+      "source_in": 68.95,
+      "source_out": 71.533333,
+      "scene": "Ivana holds the trophy and Olga is in the line",
+      "compared_frames": 62,
+      "max_mae_rgb": 2.01473,
+      "mean_mae_rgb": 1.63496
+    },
+    {
+      "first": 375,
+      "end": 443,
+      "source_in": 122.1,
+      "source_out": 124.933333,
+      "scene": "Olga walks towards camera wearing the medal",
+      "compared_frames": 68,
+      "max_mae_rgb": 1.92727,
+      "mean_mae_rgb": 1.71074
+    },
+    {
+      "first": 443,
+      "end": 512,
+      "source_in": 130.45,
+      "source_out": 133.325,
+      "scene": "Olga on the move in the foreground",
+      "compared_frames": 69,
+      "max_mae_rgb": 1.80791,
+      "mean_mae_rgb": 1.63148
+    },
+    {
+      "first": 512,
+      "end": 573,
+      "source_in": 80.45,
+      "source_out": 82.991667,
+      "scene": "Ivana holds the World Cup up close",
+      "compared_frames": 61,
+      "max_mae_rgb": 1.92016,
+      "mean_mae_rgb": 1.57631
+    },
+    {
+      "first": 573,
+      "end": 633,
+      "source_in": 112.6,
+      "source_out": 115.1,
+      "scene": "Olga smiles and her team is further back",
+      "compared_frames": 60,
+      "max_mae_rgb": 1.87274,
+      "mean_mae_rgb": 1.63281
+    },
+    {
+      "first": 633,
+      "end": 708,
+      "source_in": 72.05,
+      "source_out": 75.175,
+      "scene": "Squad and trophy on the Moncloa steps",
+      "compared_frames": 75,
+      "max_mae_rgb": 1.94029,
+      "mean_mae_rgb": 1.6866
+    }
+  ]
+}

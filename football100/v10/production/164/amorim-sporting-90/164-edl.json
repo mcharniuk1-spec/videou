@@ -1,0 +1,165 @@
+{
+  "fps": 24,
+  "frames": 736,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 41,
+      "camera": "lusa-april",
+      "source_in": 3.8,
+      "source_out": 5.508333,
+      "scene": "Original failure admission, with synced Portuguese sound"
+    },
+    {
+      "first": 41,
+      "end": 94,
+      "camera": "lusa-april",
+      "source_in": 13.0,
+      "source_out": 15.208333,
+      "scene": "Same press conference, Amorim lifts his face and addresses the room"
+    },
+    {
+      "first": 94,
+      "end": 149,
+      "camera": "lusa-april",
+      "source_in": 7.3,
+      "source_out": 9.591667,
+      "scene": "Amorim discusses the responsibility after the Juventus elimination"
+    },
+    {
+      "first": 149,
+      "end": 196,
+      "camera": "lusa-april",
+      "source_in": 24.0,
+      "source_out": 25.958333,
+      "scene": "Amorim looks into the room during his April candid assessment"
+    },
+    {
+      "first": 196,
+      "end": 245,
+      "camera": "lusa-april",
+      "source_in": 32.7,
+      "source_out": 34.741667,
+      "scene": "April archive, Amorim looks down and back to the press"
+    },
+    {
+      "first": 245,
+      "end": 280,
+      "camera": "lusa-december",
+      "source_in": 8.9,
+      "source_out": 10.358333,
+      "scene": "December press appearance, dark club top and broader desk"
+    },
+    {
+      "first": 280,
+      "end": 326,
+      "camera": "lusa-december",
+      "source_in": 13.85,
+      "source_out": 15.766667,
+      "scene": "Amorim gestures while discussing preparation for the big games"
+    },
+    {
+      "first": 326,
+      "end": 363,
+      "camera": "lusa-december",
+      "source_in": 56.75,
+      "source_out": 58.291667,
+      "scene": "Actual more-steel answer at the December press conference"
+    },
+    {
+      "first": 363,
+      "end": 406,
+      "camera": "lusa-champions",
+      "source_in": 31.7,
+      "source_out": 33.491667,
+      "scene": "City hall and the supporters during the May 2024 title reception"
+    },
+    {
+      "first": 406,
+      "end": 455,
+      "camera": "lusa-december",
+      "source_in": 20.6,
+      "source_out": 22.641667,
+      "scene": "Amorim turns as the original comic tactics cels briefly animate below"
+    },
+    {
+      "first": 455,
+      "end": 493,
+      "camera": "lusa-champions",
+      "source_in": 49.65,
+      "source_out": 51.233333,
+      "scene": "Sporting supporters raise green-and-white scarves in Lisbon"
+    },
+    {
+      "first": 493,
+      "end": 533,
+      "camera": "lusa-champions",
+      "source_in": 22.0,
+      "source_out": 23.666667,
+      "scene": "The club delegation applauds at the genuine city hall reception"
+    },
+    {
+      "first": 533,
+      "end": 583,
+      "camera": "lusa-champions",
+      "source_in": 35.8,
+      "source_out": 37.883333,
+      "scene": "Original balcony angle with real Sporting players looking out"
+    },
+    {
+      "first": 583,
+      "end": 627,
+      "camera": "lusa-champions",
+      "source_in": 44.12,
+      "source_out": 45.953333,
+      "scene": "Club delegation and the captain move along the balcony"
+    },
+    {
+      "first": 627,
+      "end": 670,
+      "camera": "lusa-champions",
+      "source_in": 52.3,
+      "source_out": 54.091667,
+      "scene": "Green flags and phones rise among spectators at the title reception"
+    },
+    {
+      "first": 670,
+      "end": 702,
+      "camera": "lusa-champions",
+      "source_in": 46.1,
+      "source_out": 47.433333,
+      "scene": "The actual league trophy appears beside the club delegation on the balcony"
+    },
+    {
+      "first": 702,
+      "end": 736,
+      "camera": "lusa-champions",
+      "source_in": 55.65,
+      "source_out": 57.066667,
+      "scene": "A genuine crowd response closes the documentary cut"
+    }
+  ],
+  "original_audio": {
+    "source": "lusa-april",
+    "source_in": 3.8,
+    "frames": 41
+  },
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 411,
+      "end": 443
+    }
+  ]
+}

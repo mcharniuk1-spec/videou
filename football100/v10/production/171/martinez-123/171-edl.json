@@ -1,0 +1,149 @@
+{
+  "fps": 24,
+  "frames": 750,
+  "camera_area": [
+    0,
+    467,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "sequence": "Dated real portrait cover"
+    },
+    {
+      "first": 10,
+      "end": 57,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 236.8,
+      "source_out": 238.758333
+    },
+    {
+      "first": 57,
+      "end": 94,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 300.8,
+      "source_out": 302.341667
+    },
+    {
+      "first": 94,
+      "end": 138,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 39.5,
+      "source_out": 41.333333
+    },
+    {
+      "first": 138,
+      "end": 185,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 58.2,
+      "source_out": 60.158333
+    },
+    {
+      "first": 185,
+      "end": 227,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 73.1,
+      "source_out": 74.85
+    },
+    {
+      "first": 227,
+      "end": 271,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 84.9,
+      "source_out": 86.733333
+    },
+    {
+      "first": 271,
+      "end": 311,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 127.6,
+      "source_out": 129.266667
+    },
+    {
+      "first": 311,
+      "end": 353,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 157.2,
+      "source_out": 158.95
+    },
+    {
+      "first": 353,
+      "end": 393,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 177.3,
+      "source_out": 178.966667
+    },
+    {
+      "first": 393,
+      "end": 432,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 195.9,
+      "source_out": 197.525
+    },
+    {
+      "first": 432,
+      "end": 471,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 207.1,
+      "source_out": 208.725
+    },
+    {
+      "first": 471,
+      "end": 511,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 222.2,
+      "source_out": 223.866667
+    },
+    {
+      "first": 511,
+      "end": 553,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 247.0,
+      "source_out": 248.75
+    },
+    {
+      "first": 553,
+      "end": 599,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 263.0,
+      "source_out": 264.916667
+    },
+    {
+      "first": 599,
+      "end": 640,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 274.2,
+      "source_out": 275.908333
+    },
+    {
+      "first": 640,
+      "end": 685,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 288.0,
+      "source_out": 289.875
+    },
+    {
+      "first": 685,
+      "end": 725,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 314.6,
+      "source_out": 316.266667
+    },
+    {
+      "first": 725,
+      "end": 750,
+      "camera": "S6NQhYgxR6g.mp4",
+      "source_in": 331.0,
+      "source_out": 332.041667
+    }
+  ],
+  "generated_overlay": {
+    "first": 407,
+    "end": 441,
+    "asset": "media/neon-boot-save.png"
+  }
+}

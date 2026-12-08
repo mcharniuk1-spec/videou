@@ -1,0 +1,105 @@
+{
+ "no": 59,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/059_fleetwood_town_knock_arsenal_out_of.mp4",
+ "total": 38.3,
+ "outro_start": 31.31,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/059/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 5.666666666666667,
+   "end": 7.166666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/059/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 9.9,
+   "end": 11.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/059/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 13.466666666666667,
+   "end": 15.233333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/059/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 17.233333333333334,
+   "end": 19.233333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/059/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 23.1,
+   "end": 25.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/059/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 28.1,
+   "end": 29.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/059/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [
+  "s08 dropped (no room)"
+ ],
+ "cards": [
+  {
+   "text": "Never practised penalties",
+   "a": 8.333333333333334,
+   "b": 9.733333333333333
+  },
+  {
+   "text": "A drone, eight minutes",
+   "a": 19.4,
+   "b": 21.533333333333335
+  },
+  {
+   "text": "First time ever",
+   "a": 25.266666666666666,
+   "b": 27.466666666666665
+  }
+ ],
+ "caption_sprites": 98,
+ "whoosh": [
+  0.0,
+  5.516666666666667,
+  9.75,
+  13.316666666666666,
+  17.083333333333336,
+  22.950000000000003,
+  27.950000000000003,
+  31.21
+ ],
+ "shots": 12
+}

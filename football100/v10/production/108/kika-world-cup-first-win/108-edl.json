@@ -1,0 +1,176 @@
+{
+  "fps": 24,
+  "frames": 708,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 38,
+      "camera": "kika",
+      "source_in": 118.92,
+      "source_out": 120.503333,
+      "scene": "Kika smiles at LUSA on the training pitch before the tournament"
+    },
+    {
+      "first": 38,
+      "end": 74,
+      "camera": "sendoff",
+      "source_in": 45.87,
+      "source_out": 47.37,
+      "scene": "The Portugal women gather on stage prior to departing for the finals"
+    },
+    {
+      "first": 74,
+      "end": 110,
+      "camera": "kika",
+      "source_in": 56.72,
+      "source_out": 58.22,
+      "scene": "Kika turns back to the interviewer in the afternoon sunlight"
+    },
+    {
+      "first": 110,
+      "end": 144,
+      "camera": "sendoff",
+      "source_in": 68.13,
+      "source_out": 69.546667,
+      "scene": "A Portugal captain hands over a red national shirt at Belém"
+    },
+    {
+      "first": 144,
+      "end": 183,
+      "camera": "kika",
+      "source_in": 12.01,
+      "source_out": 13.635,
+      "scene": "Kika speaks near the Portugal banner"
+    },
+    {
+      "first": 183,
+      "end": 220,
+      "camera": "sendoff",
+      "source_in": 74.04,
+      "source_out": 75.581667,
+      "scene": "The official first-tournament send-off presents the squad shirt"
+    },
+    {
+      "first": 220,
+      "end": 257,
+      "camera": "kika",
+      "source_in": 7.79,
+      "source_out": 9.331667,
+      "scene": "Close pitchside portrait of Kika during the July camp"
+    },
+    {
+      "first": 257,
+      "end": 296,
+      "camera": "sendoff",
+      "source_in": 31.32,
+      "source_out": 32.945,
+      "scene": "Wide native camera follows players filing onto the raised platform"
+    },
+    {
+      "first": 296,
+      "end": 330,
+      "camera": "sendoff",
+      "source_in": 48.96,
+      "source_out": 50.376667,
+      "scene": "Camera comes closer to the front line of the Portugal women"
+    },
+    {
+      "first": 330,
+      "end": 371,
+      "camera": "kika",
+      "source_in": 26.72,
+      "source_out": 28.428333,
+      "scene": "Kika nods and speaks to the LUSA journalist"
+    },
+    {
+      "first": 371,
+      "end": 409,
+      "camera": "sendoff",
+      "source_in": 61.94,
+      "source_out": 63.523333,
+      "scene": "Portrait perspective of a Portugal player carrying the shirt"
+    },
+    {
+      "first": 409,
+      "end": 447,
+      "camera": "sendoff",
+      "source_in": 52.13,
+      "source_out": 53.713333,
+      "scene": "A close pan across the Portuguese first-team squad"
+    },
+    {
+      "first": 447,
+      "end": 486,
+      "camera": "kika",
+      "source_in": 97.64,
+      "source_out": 99.265,
+      "scene": "Kika faces forward during the pre-tournament interview"
+    },
+    {
+      "first": 486,
+      "end": 525,
+      "camera": "sendoff",
+      "source_in": 82.96,
+      "source_out": 84.585,
+      "scene": "Players and officials handle the football and scarf at the send-off"
+    },
+    {
+      "first": 525,
+      "end": 564,
+      "camera": "kika",
+      "source_in": 44.86,
+      "source_out": 46.485,
+      "scene": "Kika gestures beside the training grass"
+    },
+    {
+      "first": 564,
+      "end": 600,
+      "camera": "sendoff",
+      "source_in": 55.46,
+      "source_out": 56.96,
+      "scene": "The Portugal squad in team gear as they assemble"
+    },
+    {
+      "first": 600,
+      "end": 637,
+      "camera": "sendoff",
+      "source_in": 88.16,
+      "source_out": 89.701667,
+      "scene": "Native video of the send-off group, football and scarf"
+    },
+    {
+      "first": 637,
+      "end": 674,
+      "camera": "kika",
+      "source_in": 106.66,
+      "source_out": 108.201667,
+      "scene": "Kika listens and answers at the edge of the training pitch"
+    },
+    {
+      "first": 674,
+      "end": 708,
+      "camera": "kika",
+      "source_in": 122.62,
+      "source_out": 124.036667,
+      "scene": "Kika looks back and smiles during the build-up interview"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 452,
+      "end": 489
+    }
+  ]
+}

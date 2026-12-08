@@ -1,0 +1,24 @@
+export const meta = {
+  name: 'inventory-remaining-edited',
+  description: 'Read-only inventory of finished-but-unpublished edited Shorts (v10/v11/v12 etc.) with publish-readiness verdicts',
+  phases: [{ title: 'Inventory', detail: 'collect ids, files, metadata from local records' }, { title: 'Verify', detail: 'independent check of files/duplicates/QA' }],
+}
+const ROOT = '<VIDEO_OPS>/research/football100'
+const ITEM = { type: 'object', properties: {
+  story: { type: 'string' }, subject: { type: 'string' }, edition: { type: 'string' }, file: { type: 'string' }, upload_file: { type: 'string' },
+  title: { type: 'string' }, description_path: { type: 'string' }, metadata_path: { type: 'string' }, duration_s: { type: 'number' }, size_mb: { type: 'number' },
+  qa_path: { type: 'string' }, already_on_youtube: { type: 'boolean' }, evidence_published: { type: 'string' }, same_event_published_elsewhere: { type: 'string' },
+  news_date: { type: 'string' }, stale_risk: { type: 'string' }, ready: { type: 'string', enum: ['ready', 'needs_fix', 'hold'] }, why: { type: 'string' } },
+  required: ['story', 'file', 'ready', 'why'] }
+const SCHEMA = { type: 'object', properties: { items: { type: 'array', items: ITEM }, notes: { type: 'string' }, manifest_path: { type: 'string' } }, required: ['items', 'notes'] }
+
+phase('Inventory')
+const inv = await agent(`READ-ONLY inventory task (do not publish, upload, move or modify any existing file; you may create the single manifest file named below).
+Goal: list every FINISHED, ALREADY-EDITED Short in ${ROOT} that is NOT yet public on the About Football YouTube channel, excluding the new v13 DOT pack (v13/ is still being built; ignore it).
+Where to look: ${ROOT}/publish/STATUS_100.md and status_100.json, publish/published*.json (ALL of them: published.json, published_v4, v7, v9, v9_full, v10, v10_batch2, v11_neon ... also v12/publish/published_v12.json), v10/STATE.md, v10/production/PUBLICATION_PROGRESS.md and QUEUE.tsv, v10/production/**, v11/out/**, v11/TEXTING_10.md, v12/**, FINAL_100_v7/videos, publish/upload_*, v9/art/exports/upload_full, memory notes in ~/.claude/projects/-Volumes-MAXITO-Video-Operations/memory/*.md (football100-*.md).
+For each candidate determine: story number/subject, edition (v7/v9/v10/v11/...), the best finished video file (final master) and the <=10 MB upload copy if one exists (make_upload_copies.sh in publish/ shows how copies are made; do NOT create them now), the title/description source (metadata json), duration, size, QA doc, whether ANY edition of the same event/story is already Public (published_*.json / STATUS_100 'Editions and links'; mark same_event_published_elsewhere), the news date and staleness risk (forward-looking claims about matches that already happened, facts older than ~10 days), and a verdict: ready (file+metadata exist, QA passed, not a duplicate of a public video), needs_fix (what), or hold (why: missing rights/footage per the QA doc, duplicate, stale, private-draft already in Studio like 155 PlEry-cNGGE and 167 ML46CYQcRUY which only need to be set Public).
+Be exhaustive: count everything, reconcile counts (total known stories vs published vs candidates). Use ffprobe for duration/size where cheap. Write the manifest JSON (array of the items + counts + sources used) to ${ROOT}/publish/inventory_remaining_20261206.json and return the items. Order the 'ready' ones by recency of news and by channel performance hint (Messi/Yamal/Ronaldo/Mbappe/Dembele topics first).`, { label: 'inventory', phase: 'Inventory', schema: SCHEMA })
+phase('Verify')
+const ver = await agent(`INDEPENDENT VERIFIER (read-only). An inventory agent produced ${ROOT}/publish/inventory_remaining_20261206.json (items below). Do not trust it. Verify: (1) every 'ready' item's final file and upload copy really exist, are 1080x1920 (or the Shorts format used on the channel), <= 60 s, H.264/AAC, upload copy <= 10 MB (ffprobe), (2) the story is not already public in any published*.json / STATUS_100.md / v12 publish records (search by story number AND by subject+event; an edition of the same event counts as duplicate unless STATE.md names it an allowed recut), (3) the metadata (title/description) exists and has no betting wording, no false claims about footage ('licensed'), and no stale forward-looking facts as of 2026-12-06, (4) the QA doc exists and says pass or lists blockers (rights/footage). Extract 2 frames from each ready video (first 1 s, middle) to <TMP> and LOOK at them (Read tool): flag black frames, sponsor/betting boards, wrong sport, text defects. Return corrected items (same schema) with an updated verdict and reason, and update the manifest file in place with your corrections (keep a 'verified_by' field).
+Inventory items: ${JSON.stringify(inv.items).slice(0, 60000)}`, { label: 'verify', phase: 'Verify', schema: SCHEMA })
+return { inventory_notes: inv.notes, verified: ver }

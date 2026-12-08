@@ -1,0 +1,113 @@
+{
+ "no": 94,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/094_liverpool_have_won_once_at_anfield_i.mp4",
+ "total": 38.1,
+ "outro_start": 32.65,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.533333333333333,
+   "end": 5.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 10.1,
+   "end": 11.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 13.1,
+   "end": 14.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 16.266666666666666,
+   "end": 18.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 21.166666666666668,
+   "end": 23.166666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 25.6,
+   "end": 27.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 29.333333333333332,
+   "end": 31.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/094/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Drawbridge down",
+   "a": 7.566666666666666,
+   "b": 9.766666666666667
+  },
+  {
+   "text": "One win in five",
+   "a": 11.733333333333333,
+   "b": 12.933333333333334
+  },
+  {
+   "text": "Hit the target?",
+   "a": 28.066666666666666,
+   "b": 29.2
+  }
+ ],
+ "caption_sprites": 105,
+ "whoosh": [
+  0.0,
+  3.433333333333333,
+  10.0,
+  13.0,
+  16.166666666666664,
+  21.066666666666666,
+  25.5,
+  29.23333333333333,
+  32.55
+ ],
+ "shots": 12
+}

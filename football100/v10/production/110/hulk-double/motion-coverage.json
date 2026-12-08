@@ -1,0 +1,30 @@
+{
+  "master": "110-hulk-double.mp4",
+  "sha256": "d2b566a88202a28da57fe7bf79fc37fdb7b3c209f720d62d05411b712def2247",
+  "fps": 24,
+  "frames": 756,
+  "real_motion_ranges": [
+    [
+      14,
+      61
+    ],
+    [
+      62,
+      352
+    ],
+    [
+      384,
+      756
+    ]
+  ],
+  "generated_ranges": [
+    [
+      352,
+      384
+    ]
+  ],
+  "real_motion_frames": 709,
+  "generated_frames": 32,
+  "real_motion_pct": 93.7831,
+  "generated_pct": 4.2328
+}

@@ -1,0 +1,140 @@
+{
+  "cuts": 25,
+  "source_frames": {
+    "_ydQ7fvj5us": 460,
+    "luz-true-moments": 213
+  },
+  "change_steps": 640,
+  "possible_change_steps": 648,
+  "maximum_picture_error": 3.2018,
+  "caps_cues": 22,
+  "quote_correlation": 0.98554,
+  "quote_offset_millis": 0.0,
+  "loudness": "Integrated loudness:\n    I:         -14.7 LUFS\n    Threshold: -25.9 LUFS\n\n  Loudness range:\n    LRA:         3.6 LU\n    Threshold: -35.8 LUFS\n    LRA low:   -17.8 LUFS\n    LRA high:  -14.2 LUFS\n\n  True peak:\n    Peak:       -2.5 dBFS\n[out#0/null @ 0xaecc4c300] video:0KiB audio:4896KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:28.46 bitrate=N/A speed= 234x elapsed=0:00:00.12",
+  "digests": {
+    "104-ronaldo-goal-900.mp4": "4977a0cd87415d46c05ac964cc04a0af413066ee1b0cf41dc290b5eef39642c8",
+    "104-ronaldo-goal-900.srt": "f324ea62f1532a9cb0dc301921102e7a914f6eb775e8d00709c7763371cb58c5",
+    "poster-1080x1920.jpg": "2198a9a483183b777cc87dd35f6ddace483ab051394778f7269caf3f1a3dd634",
+    "poster-2160x3840.jpg": "79f9e324dbf21662be21361f6de9ed851daf2768fcbad6246c28169382f25972"
+  },
+  "master": "104-ronaldo-goal-900.mp4",
+  "sha256": "4977a0cd87415d46c05ac964cc04a0af413066ee1b0cf41dc290b5eef39642c8",
+  "fps": 24,
+  "frames": 683,
+  "real_motion_ranges": [
+    [
+      10,
+      36
+    ],
+    [
+      36,
+      64
+    ],
+    [
+      64,
+      94
+    ],
+    [
+      94,
+      122
+    ],
+    [
+      122,
+      150
+    ],
+    [
+      150,
+      177
+    ],
+    [
+      177,
+      209
+    ],
+    [
+      209,
+      235
+    ],
+    [
+      235,
+      264
+    ],
+    [
+      264,
+      288
+    ],
+    [
+      288,
+      313
+    ],
+    [
+      332,
+      340
+    ],
+    [
+      362,
+      368
+    ],
+    [
+      368,
+      394
+    ],
+    [
+      394,
+      422
+    ],
+    [
+      422,
+      449
+    ],
+    [
+      449,
+      475
+    ],
+    [
+      475,
+      505
+    ],
+    [
+      505,
+      532
+    ],
+    [
+      532,
+      556
+    ],
+    [
+      556,
+      582
+    ],
+    [
+      582,
+      606
+    ],
+    [
+      606,
+      635
+    ],
+    [
+      635,
+      659
+    ],
+    [
+      659,
+      683
+    ]
+  ],
+  "generated_ranges": [
+    [
+      313,
+      332
+    ],
+    [
+      340,
+      362
+    ]
+  ],
+  "real_motion_frames": 632,
+  "generated_frames": 41,
+  "real_motion_pct": 92.5329,
+  "generated_pct": 6.0029
+}

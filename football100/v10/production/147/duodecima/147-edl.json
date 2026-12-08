@@ -1,0 +1,128 @@
+{
+  "fps": 24,
+  "frames": 816,
+  "shots": [
+    {
+      "first": 0,
+      "end": 63,
+      "source_in": 87.05,
+      "source_out": 89.675,
+      "scene": "Ramos lifts the trophy beside Marcelo above Cibeles"
+    },
+    {
+      "first": 63,
+      "end": 117,
+      "source_in": 75.8,
+      "source_out": 78.05,
+      "scene": "Cibeles and the CHAMP12NS display"
+    },
+    {
+      "first": 117,
+      "end": 177,
+      "source_in": 18.42,
+      "source_out": 20.92,
+      "scene": "Champions bus approaches with the cup at the front"
+    },
+    {
+      "first": 177,
+      "end": 227,
+      "source_in": 68.25,
+      "source_out": 70.333333,
+      "scene": "Cristiano Ronaldo calls to the crowd"
+    },
+    {
+      "first": 227,
+      "end": 291,
+      "source_in": 47.02,
+      "source_out": 49.686667,
+      "scene": "Ramos, Marcelo and the cup on the bus"
+    },
+    {
+      "first": 291,
+      "end": 349,
+      "source_in": 70.54,
+      "source_out": 72.956667,
+      "scene": "Madrid players with the 12 on their commemorative shirts"
+    },
+    {
+      "first": 349,
+      "end": 421,
+      "source_in": 30.05,
+      "source_out": 33.05,
+      "scene": "Crowds line the route around Cibeles"
+    },
+    {
+      "first": 421,
+      "end": 480,
+      "source_in": 83.17,
+      "source_out": 85.628333,
+      "scene": "The crowd waits at the fountain"
+    },
+    {
+      "first": 480,
+      "end": 539,
+      "source_in": 33.73,
+      "source_out": 36.188333,
+      "scene": "The open-top bus reaches the square in confetti"
+    },
+    {
+      "first": 539,
+      "end": 576,
+      "source_in": 78.39,
+      "source_out": 79.931667,
+      "scene": "Ramos and Marcelo walk up together"
+    },
+    {
+      "first": 576,
+      "end": 606,
+      "source_in": 90.68,
+      "source_out": 91.93,
+      "scene": "The cup is held overhead"
+    },
+    {
+      "first": 606,
+      "end": 659,
+      "source_in": 98.38,
+      "source_out": 100.588333,
+      "scene": "The captains place the colours around the statue"
+    },
+    {
+      "first": 659,
+      "end": 701,
+      "source_in": 102.2,
+      "source_out": 103.95,
+      "scene": "Ramos leans in next to Cibeles and Marcelo"
+    },
+    {
+      "first": 701,
+      "end": 758,
+      "source_in": 104.06,
+      "source_out": 106.435,
+      "scene": "Ramos and Marcelo stand over the dressed statue"
+    },
+    {
+      "first": 758,
+      "end": 816,
+      "source_in": 108.12,
+      "source_out": 110.536667,
+      "scene": "The bus thanks Madrid supporters on the way out"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "parade context",
+      "first": 14,
+      "end": 30
+    },
+    {
+      "layer": "comic accent",
+      "first": 659,
+      "end": 699
+    }
+  ]
+}

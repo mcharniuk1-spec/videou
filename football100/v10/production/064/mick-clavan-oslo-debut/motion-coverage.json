@@ -1,0 +1,30 @@
+{
+  "master": "064-mick-clavan-oslo-debut.mp4",
+  "sha256": "e39ff2754de984cdf2d57b045b4d7e8bf63b1624511954e1a5641316edea4338",
+  "fps": 24,
+  "frames": 743,
+  "real_motion_ranges": [
+    [
+      0,
+      201
+    ],
+    [
+      225,
+      554
+    ],
+    [
+      582,
+      743
+    ]
+  ],
+  "generated_ranges": [
+    [
+      554,
+      582
+    ]
+  ],
+  "real_motion_frames": 691,
+  "generated_frames": 28,
+  "real_motion_pct": 93.0013,
+  "generated_pct": 3.7685
+}

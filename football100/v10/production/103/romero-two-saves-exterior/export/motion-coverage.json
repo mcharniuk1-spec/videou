@@ -1,0 +1,42 @@
+{
+  "master": "103-romero-two-saves-exterior.mp4",
+  "sha256": "ec8fd9538b61f7cc166ac28566eb335456866c2e8c1297d05aa2721d1d7f8cb1",
+  "fps": 24,
+  "frames": 763,
+  "real_motion_ranges": [
+    [
+      12,
+      272
+    ],
+    [
+      287,
+      357
+    ],
+    [
+      373,
+      425
+    ],
+    [
+      441,
+      763
+    ]
+  ],
+  "generated_ranges": [
+    [
+      272,
+      287
+    ],
+    [
+      357,
+      373
+    ],
+    [
+      425,
+      441
+    ]
+  ],
+  "real_motion_frames": 704,
+  "generated_frames": 47,
+  "real_motion_pct": 92.2674,
+  "generated_pct": 6.1599
+}

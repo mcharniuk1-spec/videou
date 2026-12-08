@@ -1,0 +1,568 @@
+{
+  "fps": 24,
+  "frames": 756,
+  "normalised_source_size": [
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 31,
+      "camera": "ceremony",
+      "source_in": 4.24,
+      "source_out": 5.531667,
+      "scene": "Ronaldo walks directly towards the ALMG camera",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        132,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        325,
+        1080,
+        692
+      ]
+    },
+    {
+      "first": 31,
+      "end": 59,
+      "camera": "ceremony",
+      "source_in": 137.3,
+      "source_out": 138.466667,
+      "scene": "Ronaldo looks down at his prepared speech, tight",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        390,
+        0,
+        1080,
+        560
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        876
+      ]
+    },
+    {
+      "first": 59,
+      "end": 88,
+      "camera": "fans",
+      "source_in": 23.0,
+      "source_out": 24.208333,
+      "scene": "A supporter draped in a Cruzeiro flag approaches Mineirão",
+      "stamp": "MINEIRÃO ARCHIVE / 2015",
+      "native_crop": [
+        134,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        696
+      ]
+    },
+    {
+      "first": 88,
+      "end": 116,
+      "camera": "ceremony",
+      "source_in": 6.32,
+      "source_out": 7.486667,
+      "scene": "Ronaldo receives the printed honour between Tadeu and Cleiton",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 116,
+      "end": 146,
+      "camera": "ceremony",
+      "source_in": 76.25,
+      "source_out": 77.5,
+      "scene": "Ronaldo watches the proceedings at the chamber desk",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        295,
+        0,
+        1080,
+        584
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        804
+      ]
+    },
+    {
+      "first": 146,
+      "end": 173,
+      "camera": "fans",
+      "source_in": 38.82,
+      "source_out": 39.945,
+      "scene": "Cruzeiro supporters gather outside Mineirão",
+      "stamp": "MINEIRÃO ARCHIVE / 2015",
+      "native_crop": [
+        190,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        736
+      ]
+    },
+    {
+      "first": 173,
+      "end": 204,
+      "camera": "ceremony",
+      "source_in": 143.08,
+      "source_out": 144.371667,
+      "scene": "Ronaldo stands with notes at the lectern",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        307,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        848
+      ]
+    },
+    {
+      "first": 204,
+      "end": 234,
+      "camera": "ceremony",
+      "source_in": 172.15,
+      "source_out": 173.4,
+      "scene": "Ronaldo looks up as he turns a page of his 2024 remarks",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        175,
+        0,
+        1080,
+        599
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        716
+      ]
+    },
+    {
+      "first": 234,
+      "end": 269,
+      "camera": "fans",
+      "source_in": 44.92,
+      "source_out": 46.378333,
+      "scene": "Cruzeiro fans walk and wave outside the stadium",
+      "stamp": "MINEIRÃO ARCHIVE / 2015",
+      "native_crop": [
+        82,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        656
+      ]
+    },
+    {
+      "first": 269,
+      "end": 295,
+      "camera": "ceremony",
+      "source_in": 150.06,
+      "source_out": 151.143333,
+      "scene": "Two audience members watch and react from the benches",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        134,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        696
+      ]
+    },
+    {
+      "first": 295,
+      "end": 323,
+      "camera": "ceremony",
+      "source_in": 170.12,
+      "source_out": 171.286667,
+      "scene": "Ronaldo flips pages during his speech",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        345,
+        0,
+        1080,
+        599
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        880
+      ]
+    },
+    {
+      "first": 323,
+      "end": 353,
+      "camera": "ceremony",
+      "source_in": 9.82,
+      "source_out": 11.07,
+      "scene": "Ronaldo looks down at the plaque he is holding",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 353,
+      "end": 384,
+      "camera": "ceremony",
+      "source_in": 167.02,
+      "source_out": 168.311667,
+      "scene": "Ronaldo steps back and turns a page",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        380,
+        0,
+        1080,
+        539
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        832
+      ]
+    },
+    {
+      "first": 384,
+      "end": 410,
+      "camera": "ceremony",
+      "source_in": 176.35,
+      "source_out": 177.433333,
+      "scene": "Blue-shirted Cruzeiro guest in the ALMG audience",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        153,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        708
+      ]
+    },
+    {
+      "first": 410,
+      "end": 438,
+      "camera": "ceremony",
+      "source_in": 154.65,
+      "source_out": 155.816667,
+      "scene": "Side camera on Ronaldo speaking with original name subtitle",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 438,
+      "end": 468,
+      "camera": "fans",
+      "source_in": 72.23,
+      "source_out": 73.48,
+      "scene": "Cruzeiro fans raise their arms in the curved stand",
+      "stamp": "MINEIRÃO ARCHIVE / 2015",
+      "native_crop": [
+        92,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        664
+      ]
+    },
+    {
+      "first": 468,
+      "end": 497,
+      "camera": "ceremony",
+      "source_in": 178.54,
+      "source_out": 179.748333,
+      "scene": "Cruzeiro guest and other audience members in the chamber",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        223,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        768
+      ]
+    },
+    {
+      "first": 497,
+      "end": 528,
+      "camera": "ceremony",
+      "source_in": 174.2,
+      "source_out": 175.491667,
+      "scene": "Ronaldo briefly looks up from the lectern",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        235,
+        0,
+        1080,
+        582
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        744
+      ]
+    },
+    {
+      "first": 528,
+      "end": 557,
+      "camera": "ceremony",
+      "source_in": 184.16,
+      "source_out": 185.368333,
+      "scene": "Ronaldo reads in the chamber, centred realistic medium",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        300,
+        0,
+        1080,
+        560
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        776
+      ]
+    },
+    {
+      "first": 557,
+      "end": 583,
+      "camera": "ceremony",
+      "source_in": 14.39,
+      "source_out": 15.473333,
+      "scene": "Guests in the chamber listen to a speech",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 583,
+      "end": 615,
+      "camera": "ceremony",
+      "source_in": 2.73,
+      "source_out": 4.063333,
+      "scene": "Opening procession: Ronaldo and Cleiton in the centre aisle",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 615,
+      "end": 644,
+      "camera": "ceremony",
+      "source_in": 185.57,
+      "source_out": 186.778333,
+      "scene": "Ronaldo at the lectern raises his face between sentences",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        224,
+        0,
+        1080,
+        560
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        708
+      ]
+    },
+    {
+      "first": 644,
+      "end": 674,
+      "camera": "ceremony",
+      "source_in": 8.34,
+      "source_out": 9.59,
+      "scene": "The honouree lifts his plaque for the official photo",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        275,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 674,
+      "end": 702,
+      "camera": "ceremony",
+      "source_in": 146.3,
+      "source_out": 147.466667,
+      "scene": "Low and wide across benches to Ronaldo at the lectern",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        341,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        888
+      ]
+    },
+    {
+      "first": 702,
+      "end": 730,
+      "camera": "ceremony",
+      "source_in": 138.8,
+      "source_out": 139.966667,
+      "scene": "Ronaldo shifts gaze off his prepared remarks",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        412,
+        0,
+        1080,
+        582
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        940
+      ]
+    },
+    {
+      "first": 730,
+      "end": 756,
+      "camera": "ceremony",
+      "source_in": 79.48,
+      "source_out": 80.563333,
+      "scene": "Ronaldo looks towards the audience at his own homecoming honour",
+      "stamp": "MINAS GERAIS / MAR 2024",
+      "native_crop": [
+        360,
+        0,
+        1080,
+        600
+      ],
+      "picture_window": [
+        0,
+        203,
+        1080,
+        900
+      ]
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "hook",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 237,
+      "end": 269
+    }
+  ]
+}

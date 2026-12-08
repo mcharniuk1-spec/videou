@@ -1,0 +1,17 @@
+{
+  "camera_matches": 759,
+  "camera_windows": 19,
+  "distinct_motion_transitions": 739,
+  "mean_luma_error": 1.9069,
+  "max_luma_error": 2.5448,
+  "caps_cues": 28,
+  "actual_generated_visual_frames": 30,
+  "master": "168-golden-shoe-39-31.mp4",
+  "sha256": "7f22a4c62cbd70929e14cb1564a697a9665c5eb721cfde79496a310d27e678bd",
+  "fps": 24,
+  "frames": 769,
+  "real_motion_frames": 759,
+  "generated_frames": 58,
+  "real_motion_pct": 98.6996,
+  "generated_pct": 7.5423
+}

@@ -1,0 +1,10 @@
+[prep] transcoding vp9 source for AVFoundation ...
+[prep] tracking ...
+[track] seed frame pts=2.4 size=1920x1080 fps=25.0
+[track fwd] frames=45 tracked=42 det=3 hold=0
+[track bwd] frames=26 tracked=24 det=1 hold=1
+[prep] tracking took 1.1s
+[prep] output 48 frames = 1.60s (source 1.60s)
+[render] 30/48  3.2s
+[render] done 48 frames in 4.7s (mask hits 47, fails 1, vt used 0, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v13/work/p02/clips/02.mp4  (1.60s, 14.1s total, 8.8 s/out-s, upscale x1.78)

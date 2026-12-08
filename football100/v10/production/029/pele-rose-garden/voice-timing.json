@@ -1,0 +1,282 @@
+{
+  "total_frames": 797,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.052971,
+      "spoken": "Pele turned up in a suit, then he played football at the White House."
+    },
+    {
+      "start": 4.291666666666667,
+      "end": 9.612551,
+      "spoken": "In 1982, the three -time World Cup winner gave two youth teams a lesson."
+    },
+    {
+      "start": 9.875,
+      "end": 13.442211,
+      "spoken": "First, he asked President Reagan to get the ball rolling."
+    },
+    {
+      "start": 13.666666666666666,
+      "end": 17.5,
+      "spoken": "We can just kick the ball for us."
+    },
+    {
+      "start": 17.708333333333332,
+      "end": 23.346723,
+      "spoken": "Pele traded passes with Steve Moyers, who played for his old club, the New York Cosmos."
+    },
+    {
+      "start": 23.583333333333332,
+      "end": 29.040839,
+      "spoken": "Then Reagan tossed the ball into the Rose Garden. The two pros played on opposite sides."
+    },
+    {
+      "start": 29.333333333333332,
+      "end": 31.887551,
+      "spoken": "Imagine seeing Perley on the other team."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.2,
+      "text": "PELÉ",
+      "beat": 0
+    },
+    {
+      "start": 0.2,
+      "end": 0.84,
+      "text": "TURNED UP",
+      "beat": 0
+    },
+    {
+      "start": 0.84,
+      "end": 1.96,
+      "text": "IN A SUIT.",
+      "beat": 0
+    },
+    {
+      "start": 1.96,
+      "end": 2.54,
+      "text": "THEN HE PLAYED",
+      "beat": 0
+    },
+    {
+      "start": 2.54,
+      "end": 2.98,
+      "text": "FOOTBALL",
+      "beat": 0
+    },
+    {
+      "start": 2.98,
+      "end": 3.28,
+      "text": "AT THE",
+      "beat": 0
+    },
+    {
+      "start": 3.28,
+      "end": 4.053,
+      "text": "WHITE HOUSE.",
+      "beat": 0
+    },
+    {
+      "start": 4.2917,
+      "end": 5.8517,
+      "text": "IN 1982,",
+      "beat": 1
+    },
+    {
+      "start": 5.8517,
+      "end": 6.4917,
+      "text": "THE THREE-TIME",
+      "beat": 1
+    },
+    {
+      "start": 6.4917,
+      "end": 7.0917,
+      "text": "WORLD CUP",
+      "beat": 1
+    },
+    {
+      "start": 7.0917,
+      "end": 7.9117,
+      "text": "WINNER GAVE",
+      "beat": 1
+    },
+    {
+      "start": 7.9117,
+      "end": 8.8917,
+      "text": "TWO YOUTH TEAMS",
+      "beat": 1
+    },
+    {
+      "start": 8.8917,
+      "end": 9.6126,
+      "text": "A LESSON.",
+      "beat": 1
+    },
+    {
+      "start": 9.875,
+      "end": 10.815,
+      "text": "FIRST HE ASKED",
+      "beat": 2
+    },
+    {
+      "start": 10.815,
+      "end": 11.715,
+      "text": "PRESIDENT REAGAN",
+      "beat": 2
+    },
+    {
+      "start": 11.715,
+      "end": 12.495,
+      "text": "TO GET THE",
+      "beat": 2
+    },
+    {
+      "start": 12.495,
+      "end": 13.4422,
+      "text": "BALL ROLLING.",
+      "beat": 2
+    },
+    {
+      "start": 13.7067,
+      "end": 14.3067,
+      "text": "YOU CAN",
+      "beat": 3
+    },
+    {
+      "start": 14.3167,
+      "end": 14.9967,
+      "text": "JUST KICK,",
+      "beat": 3
+    },
+    {
+      "start": 15.0467,
+      "end": 16.5267,
+      "text": "JUST KICK",
+      "beat": 3
+    },
+    {
+      "start": 16.5367,
+      "end": 16.9067,
+      "text": "THE BALL",
+      "beat": 3
+    },
+    {
+      "start": 16.9067,
+      "end": 17.4467,
+      "text": "FOR US.",
+      "beat": 3
+    },
+    {
+      "start": 17.7083,
+      "end": 17.9483,
+      "text": "PELÉ",
+      "beat": 4
+    },
+    {
+      "start": 17.9483,
+      "end": 18.7683,
+      "text": "TRADED PASSES",
+      "beat": 4
+    },
+    {
+      "start": 18.7683,
+      "end": 20.2483,
+      "text": "WITH STEVE MOYERS,",
+      "beat": 4
+    },
+    {
+      "start": 20.2483,
+      "end": 20.9483,
+      "text": "WHO PLAYED FOR",
+      "beat": 4
+    },
+    {
+      "start": 20.9483,
+      "end": 22.0883,
+      "text": "HIS OLD CLUB,",
+      "beat": 4
+    },
+    {
+      "start": 22.0883,
+      "end": 22.5683,
+      "text": "THE NEW YORK",
+      "beat": 4
+    },
+    {
+      "start": 22.5683,
+      "end": 23.3467,
+      "text": "COSMOS.",
+      "beat": 4
+    },
+    {
+      "start": 23.5833,
+      "end": 24.0833,
+      "text": "THEN REAGAN",
+      "beat": 5
+    },
+    {
+      "start": 24.0833,
+      "end": 24.9833,
+      "text": "TOSSED THE BALL",
+      "beat": 5
+    },
+    {
+      "start": 24.9833,
+      "end": 25.5033,
+      "text": "INTO THE",
+      "beat": 5
+    },
+    {
+      "start": 25.5033,
+      "end": 26.7433,
+      "text": "ROSE GARDEN.",
+      "beat": 5
+    },
+    {
+      "start": 26.7433,
+      "end": 27.3433,
+      "text": "THE TWO PROS",
+      "beat": 5
+    },
+    {
+      "start": 27.3433,
+      "end": 27.9433,
+      "text": "PLAYED ON",
+      "beat": 5
+    },
+    {
+      "start": 27.9433,
+      "end": 29.0408,
+      "text": "OPPOSITE SIDES.",
+      "beat": 5
+    },
+    {
+      "start": 29.3333,
+      "end": 30.1333,
+      "text": "IMAGINE SEEING",
+      "beat": 6
+    },
+    {
+      "start": 30.1333,
+      "end": 30.6933,
+      "text": "PELÉ",
+      "beat": 6
+    },
+    {
+      "start": 30.6933,
+      "end": 31.1533,
+      "text": "ON THE",
+      "beat": 6
+    },
+    {
+      "start": 31.1533,
+      "end": 31.8876,
+      "text": "OTHER TEAM.",
+      "beat": 6
+    }
+  ]
+}

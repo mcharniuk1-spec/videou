@@ -1,0 +1,25 @@
+export const meta = {
+  name: 'football-shorts-analysis',
+  description: 'Analyse 293 collected football Shorts (metadata) + visually sample ~12 top ones in Chrome; extract title/hook/cut/overlay/font patterns',
+  phases: [
+    { title: 'Slices', detail: '6 metadata analysts' },
+    { title: 'Visual', detail: 'sequential Chrome frame sampling of top Shorts' },
+    { title: 'Synthesis', detail: 'style findings for our 10 flagships' },
+  ],
+}
+const R = '<VIDEO_OPS>/research/football100/v6/research'
+const SL = { type: 'object', properties: { file: { type: 'string' }, patterns: { type: 'array', items: { type: 'string' } }, top_examples: { type: 'array', items: { type: 'string' } } }, required: ['file', 'patterns'] }
+const RULES = 'Do NOT download third-party video files. Never invent numbers: compute from the JSON. Write only under ' + R + '/.'
+phase('Slices')
+const sliceP = [0, 1, 2, 3, 4, 5].map(i => agent(`Analyse slice ${i} of 6 of ${R}/shorts_full.json (a JSON array of ~293 football YouTube Shorts: id, title, views, dur, channel, upload_date, like_count, comment_count, channel_follower_count, tags, description). Take items where index % 6 == ${i}. ${RULES}
+Compute with Python: distribution of duration (s), views, like rate, comment rate, views/follower, title length in words, caps vs sentence case, emoji use, question vs statement titles, presence of numbers/stats in title, star-name in title, hashtag use, upload recency. Find: (1) the title/hook formulas of the top 25% by views (quote real titles with ids), (2) what separates cut-montage/edit channels from news/storytelling channels, (3) how stats/key facts are signalled in titles/descriptions, (4) description + CTA patterns, (5) which players/topics dominate and recency effects (flag that view counts depend on age). Save ${R}/slice_${i}.md. Return patterns (10 short bullets) and 5 top example ids with titles.`, { phase: 'Slices', label: 'slice-' + i, schema: SL }))
+const slices = (await Promise.all(sliceP)).filter(Boolean)
+
+phase('Visual')
+const visual = await agent(`You will visually sample real football Shorts to learn editing grammar. Use the claude-in-chrome browser tools (load them via ToolSearch first; open a NEW tab, do not touch other tabs, do not sign in or change anything, do not like/subscribe/comment). ${RULES}
+Pick ~12 diverse Shorts from ${R}/shorts_full.json (top by views among those with a star player: Messi, Yamal, Kane, Musiala, Ronaldo, Mbappe, Haaland; include 3 cut-montage edits, 3 stat/explainer, 3 news/storytelling, 3 animated/comic). Open https://www.youtube.com/watch?v=<id> (or /shorts/<id>), let it play, and take screenshots (use the computer screenshot action) at about 0.5s, 2s, 5s, 10s, 20s of each. For each describe: shot sizes and how often the framing changes (cuts per 10 s), camera distance variety (wide, medium, close-up, extreme close), on-screen text style (font weight/shape, colour, outline, position, size), where stat banners/key facts appear and how they animate, caption position and highlight style, thumbnail/first-frame treatment, transitions, music/sound design cues you can infer, and how the hook is delivered in the first 2 s. Do not claim to have heard audio. Save ${R}/VISUAL_SAMPLE.md with a table per video (id, channel, title, observations) and a final list of the 12 most reusable grammar rules. Return counts and the rules.`, { phase: 'Visual', label: 'chrome-sampler', schema: { type: 'object', properties: { videos_sampled: { type: 'number' }, rules: { type: 'array', items: { type: 'string' } }, file: { type: 'string' } }, required: ['videos_sampled', 'rules'] } })
+
+phase('Synthesis')
+const syn = await agent(`Synthesise ${R}/slice_*.md, ${R}/VISUAL_SAMPLE.md, and ${R}/our_stats.json (our own published Shorts: tiny numbers; 003 Ronaldo 985 goals 1240, 011 Messi staff job 1224, 019 Dembele Ballon d'Or 1468, 017 Owen 1055; zero-ish: 004-009, 012). ${RULES}
+Write ${R}/STYLE_FINDINGS.md for the producers of 10 flagship football Shorts (UK audience, English VO, comic/sitcom-yellow art, FFmpeg assembly): (a) title/hook formulas ranked with evidence, (b) hook structure in the first 2 s, (c) cut cadence and camera-distance variation plan (how to vary distance on comic panels: wide/medium/close/extreme close, push-in, whip, speed lines), (d) stat banner system: which 2-4 facts, banner types (lower-third, corner counter, big number slam, comparison bar), entry/exit animation timing, (e) subtitle style, (f) sound design: minimum, 1-2 accents per video max, (g) cover/first-frame rules that are clear and not banal, (h) description + CTA patterns, (i) what we did wrong in 004-009/012 vs what worked, hedged because audiences are tiny. Mark FACT vs INTERPRETATION. Return 10 headline rules.`, { phase: 'Synthesis', label: 'style-synthesis', schema: { type: 'object', properties: { rules: { type: 'array', items: { type: 'string' } }, file: { type: 'string' } }, required: ['rules'] } })
+return { slices: slices.map(s => s.patterns.slice(0, 4)), visual, syn }

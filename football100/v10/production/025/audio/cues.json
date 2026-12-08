@@ -1,0 +1,38 @@
+{
+  "bpm": 118,
+  "copyright": "Original procedural About Football arrangement, no third-party samples",
+  "cues": [
+    {
+      "time": 0.15,
+      "label": "opening digital tally"
+    },
+    {
+      "time": 17.852,
+      "label": "corner contact"
+    },
+    {
+      "time": 19.342,
+      "label": "saved header"
+    },
+    {
+      "time": 25.283,
+      "label": "first pass"
+    },
+    {
+      "time": 26.483,
+      "label": "second pass"
+    },
+    {
+      "time": 27.673,
+      "label": "scoring impact"
+    },
+    {
+      "time": 42.312,
+      "label": "half-time whistle"
+    },
+    {
+      "time": 52.695,
+      "label": "soft site ident"
+    }
+  ]
+}

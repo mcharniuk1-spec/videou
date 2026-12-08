@@ -1,0 +1,596 @@
+{
+ "id": "F08",
+ "source_id": "064",
+ "player": "Erling Haaland",
+ "thesis": "Haaland keeps on scoring",
+ "header_text": "HAALAND FILE",
+ "title": "DENMARK LED 2-0. HAALAND STILL WON 🔥",
+ "poster": {
+  "headline": "2-0 DOWN. HAALAND WON.",
+  "badge": "NORWAY 3-2",
+  "scene_prompt": "Full-bleed 1080x1920 comic poster, sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Centre: the Haaland caricature (blond hair in a bun, red Norway shirt number 9, name label HAALAND), calm half-smile, holding a football under one arm. Behind him a huge stadium scoreboard reads DEN 2  NOR 0 and is cracking apart in layered panels; the prop that carries the claim is that scoreboard. Left foreground: hero fan (round yellow face, red beanie) with jaw dropped. Speed lines radiate from Haaland, depth from three layered panels (scoreboard far, Haaland mid, fan near), no frame, no generic burst or arrow clipart, no real crests or logos. Headline lettering '2-0 DOWN. HAALAND WON.' in SLAM style (yellow face, orange extrude, dark outline) in the upper third below the top 12% margin, inside x=60..900. Small badge 'NORWAY 3-2' near the lower-left above the bottom 20% margin. Keep top 12% and bottom 20% free of lettering and key action."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Denmark led two-nil, yet Haaland still won it.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": null,
+   "claim_ids": [
+    "c1",
+    "c5"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Remember this: Haaland keeps on scoring.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": null,
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "He is Norway's record scorer: sixty-eight goals in sixty-one games.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": {
+    "type": "NUM",
+    "text": "68 GOALS",
+    "sub": "IN 61 NORWAY GAMES",
+    "anchor_word": "sixty-eight",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "QUOTE",
+   "vo": "Afterwards he said, \"It's great to be Norwegian!\"",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "QUOTE",
+    "text": "It's great to be Norwegian!",
+    "sub": "Haaland, 17 Nov 2026, ESPN",
+    "anchor_word": "great",
+    "lead_s": 0.2,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c3"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "Denmark were two-nil up inside fifteen minutes.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": {
+    "type": "SLAM",
+    "text": "2-0 IN 15 MIN",
+    "sub": "Denmark ahead early",
+    "anchor_word": "two-nil",
+    "lead_s": 0.3,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "FACT",
+   "vo": "Haaland pulled one back; Odegaard equalised in the eighty-seventh.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": null,
+   "claim_ids": [
+    "c4"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "FACT",
+   "vo": "Then VAR awarded a penalty for handball, and Haaland scored.",
+   "pause_after": 0.55,
+   "scene": "S08",
+   "banner": {
+    "type": "LOWER",
+    "text": "95:45",
+    "sub": "Latest Norway goal of his career",
+    "anchor_word": "penalty",
+    "lead_s": 0.4,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c5"
+   ]
+  },
+  {
+   "i": 8,
+   "block": "THESIS",
+   "vo": "Twenty-five Nations League goals, a record. Haaland keeps on scoring.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": {
+    "type": "COUNTER",
+    "text": "25 NATIONS LEAGUE GOALS",
+    "sub": "An all-time competition record",
+    "anchor_word": "Twenty-five",
+    "lead_s": 0.0,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "TWIST",
+   "vo": "Then he took his shirt off and was booked.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "BREAKING",
+    "text": "BOOKED",
+    "sub": "Excessive celebration after shirt off",
+    "anchor_word": "booked",
+    "lead_s": 0.3,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "PROVOCATION",
+   "vo": "Booked for a shirt: fair or harsh?",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 11,
+   "block": "CTA",
+   "vo": "Haaland keeps on scoring; for football news, analysis and forecasts, visit aboutfootball dot UK.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "medium",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "push-in",
+   "palette_a": "#1B2A6B",
+   "palette_b": "#E8362B",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "start keyframe (also the poster)",
+     "prompt": "Full-bleed 1080x1920 comic poster, sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Centre: the Haaland caricature (blond hair in a bun, red Norway shirt number 9, name label HAALAND), calm half-smile, holding a football under one arm. Behind him a huge stadium scoreboard reads DEN 2  NOR 0 and is cracking apart in layered panels; the prop that carries the claim is that scoreboard. Left foreground: hero fan (round yellow face, red beanie) with jaw dropped. Speed lines radiate from Haaland, depth from three layered panels (scoreboard far, Haaland mid, fan near), no frame, no generic burst or arrow clipart, no real crests or logos. Headline lettering '2-0 DOWN. HAALAND WON.' in SLAM style (yellow face, orange extrude, dark outline) in the upper third below the top 12% margin, inside x=60..900. Small badge 'NORWAY 3-2' near the lower-left above the bottom 20% margin. Keep top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null,
+     "art_text_orig": "2-0 DOWN. HAALAND WON."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "extreme-close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "shake",
+   "palette_a": "#E8362B",
+   "palette_b": "#FFFFFF",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Extreme close-up of a stadium scoreboard: big white digits DEN 2 and NOR 0, the zero glowing, a few yellow-skinned Danish fans in white kit with red scarves cheering at the edges, flat colours. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "HOOK",
+   "distance": "wide",
+   "lines": [
+    1
+   ],
+   "seconds": 1.23,
+   "motion": "pull-out",
+   "palette_a": "#FFFFFF",
+   "palette_b": "#1B2A6B",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "start keyframe",
+     "prompt": "Wide shot of a night stadium pitch: tiny cartoon Danish players in white kit celebrating in a huddle at one side; in the centre circle the Haaland caricature (blond hair in a bun, red Norway shirt number 9, navy shorts) stands alone, arms folded, calm half-smile. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "PRESENT",
+   "distance": "close",
+   "lines": [
+    2
+   ],
+   "seconds": 2.86,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#E8362B",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start keyframe",
+     "prompt": "Close-up of the Haaland caricature looking straight into camera, one finger raised as if making a point, eyebrows level, red Norway shirt number 9, plain bright yellow-to-orange backdrop with soft speed lines. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null,
+     "art_text_orig": "REMEMBER THIS"
+    },
+    {
+     "slot": "S04b",
+     "role": "end keyframe: same shot, eyebrow up, grin, backdrop shifted warmer orange",
+     "prompt": "Same composition as S04a: Haaland caricature, finger raised, now one eyebrow raised with a confident grin, backdrop colour graded warmer red-orange. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "BACKGROUND",
+   "distance": "medium",
+   "lines": [
+    3
+   ],
+   "seconds": 4.4,
+   "motion": "parallax",
+   "palette_a": "#1B2A6B",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Medium shot: Haaland caricature standing beside a huge stadium record board topped with a pile of sixty-eight footballs; board heading reads NORWAY'S TOP SCORER; hero fan (original character: round yellow face, red beanie, red scarf) looks up amazed. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null,
+     "art_text_orig": "68"
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same shot, board lit gold, Haaland flexing, fan's mouth wide open",
+     "prompt": "Same composition as S05a, but the record board is now lit up gold, Haaland shows a proud flex, the fan's mouth is wide open; colour grade warmer gold. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S06",
+   "kind": "QUOTE_SCENE",
+   "distance": "close",
+   "lines": [
+    4
+   ],
+   "seconds": 3.63,
+   "motion": "push-in",
+   "palette_a": "#E8362B",
+   "palette_b": "#FFFFFF",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Close shot: reporter (original character: round yellow face, glasses, grey blazer) holding a plain black microphone toward the Haaland caricature, who smiles broadly in his red number 9 shirt. A white comic speech bubble above Haaland contains exactly: It's great to be Norwegian! Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, arms wide, bigger smile, colour shift",
+     "prompt": "Same composition as S06a, Haaland now with arms spread wide and a bigger smile, same speech bubble with exactly: It's great to be Norwegian! Backdrop colour graded warmer. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "It's great to be Norwegian!"
+  },
+  {
+   "id": "S07",
+   "kind": "STAT_SCENE",
+   "distance": "wide",
+   "lines": [
+    5,
+    6
+   ],
+   "seconds": 7.25,
+   "motion": "pan",
+   "palette_a": "#FFFFFF",
+   "palette_b": "#1B2A6B",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "start keyframe",
+     "prompt": "Wide stadium shot: scoreboard reads DEN 2 NOR 0 with match clock 14; Danish players in white kit with red trim celebrating; Norway players in red shirts with hands on hips, looking down. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    },
+    {
+     "slot": "S07b",
+     "role": "middle keyframe: Haaland pulls one back, scoreboard 2-1",
+     "prompt": "Wide shot of the same stadium: scoreboard now DEN 2 NOR 1; Haaland caricature (red shirt number 9) walking out of the goal net carrying the ball under his arm with a calm smirk; goalkeeper in white kit sitting in the net looking stunned. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    },
+    {
+     "slot": "S07c",
+     "role": "end keyframe: the equaliser, scoreboard 2-2",
+     "prompt": "Wide shot of the same stadium: scoreboard now DEN 2 NOR 2 with clock 87; a neat-haired Norway midfielder in red with name label ODEGAARD doing a fist pump; Haaland caricature smiling behind him. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "REVEAL",
+   "distance": "extreme-close",
+   "lines": [
+    7
+   ],
+   "seconds": 4.4,
+   "motion": "colour-morph",
+   "palette_a": "#0B6E4F",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "start keyframe",
+     "prompt": "Extreme close-up of a VAR monitor: a magnifying glass over a cartoon arm and hand in a white sleeve touching a ball; the referee's round yellow eyes reflected in the screen. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null,
+     "art_text_orig": "VAR"
+    },
+    {
+     "slot": "S08b",
+     "role": "end keyframe: same monitor, spot glowing, colour morph to green",
+     "prompt": "Same composition as S08a, but the screen now shows a glowing white penalty spot with the ball on it, the referee's reflected eyes pointing down; colour graded green. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "REACTION",
+   "distance": "medium",
+   "lines": [
+    8
+   ],
+   "seconds": 4.4,
+   "motion": "push-in",
+   "palette_a": "#E8362B",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe",
+     "prompt": "Medium shot of a red-clad crowd: hero fan (red beanie, scarf) jumping with arms up, the reporter next to him with mouth open and microphone dropped, Haaland caricature blurred in the background. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: fan holds a foam finger with 25, colour shift",
+     "prompt": "Same composition as S09a, hero fan now holding a big foam hand with the number 25 on it, reporter fainting backwards comically, colour graded warmer. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S10",
+   "kind": "GAG",
+   "distance": "insert",
+   "lines": [
+    9
+   ],
+   "seconds": 3.46,
+   "motion": "whip",
+   "palette_a": "#FFD90F",
+   "palette_b": "#1B2A6B",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe",
+     "prompt": "Insert gag: Haaland caricature in a plain undershirt pulling his red number 9 shirt over his head in celebration; in the foreground the referee (original, round yellow face, black kit) holds a small notebook with the word BOOK on the cover and a pencil. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: shirt landed on the referee's head, he is still writing",
+     "prompt": "Same composition as S10a, but the red shirt has landed on the referee's head, deadpan face, pencil writing in the notebook, Haaland still grinning with arms up. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S11",
+   "kind": "BLACK_BEAT",
+   "distance": "close",
+   "lines": [
+    9
+   ],
+   "seconds": 0.55,
+   "motion": "push-in",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Pure black 1080x1920 background, one word centred in large white outlined letters, nothing else. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null,
+     "art_text_orig": "OOF."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "QUESTION",
+   "distance": "insert",
+   "lines": [
+    10
+   ],
+   "seconds": 3.24,
+   "motion": "shake",
+   "palette_a": "#FF3D81",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "start keyframe",
+     "prompt": "Full-screen flat bold hot-pink card with a thick dark outline border-free design, one big question in the centre in huge white letters with a dark outline and a yellow offset shadow; no characters. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null,
+     "art_text_orig": "FAIR OR HARSH?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "wide",
+   "lines": [
+    11
+   ],
+   "seconds": 5.38,
+   "motion": "pull-out",
+   "palette_a": "#1B2A6B",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start keyframe",
+     "prompt": "Wide shot: Haaland caricature, hero fan and reporter in a red stadium stand pointing at a big plain laptop whose screen shows the text aboutfootball.uk; all three smiling at camera. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    },
+    {
+     "slot": "S13b",
+     "role": "end keyframe: thumbs up, colour shift",
+     "prompt": "Same composition as S13a, all three now giving thumbs up, laptop screen still shows aboutfootball.uk, colour graded warmer gold. Style: sitcom-yellow caricature, yellow skin, round eyes, overbite, flat colours, 3px dark outline, full-bleed 1080x1920, no frame. Keep the top 12% and bottom 20% free of lettering and key action.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 7,
+   "type": "riser",
+   "why": "builds into the VAR penalty reveal"
+  },
+  {
+   "line": 9,
+   "type": "hit",
+   "why": "lands the booking twist, into the OOF black beat"
+  }
+ ],
+ "music_mood": "light, steady, cheeky sitcom groove",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Norway beat Denmark 3-2 in the Nations League on 17 Nov 2026; Denmark led 2-0 inside the first 15 minutes (Hojlund, Hojbjerg).",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Haaland has 68 international goals in 61 caps and is Norway's all-time leading scorer.",
+   "type": "stat",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "Haaland post-match: \"It's great to be Norwegian!\"",
+   "type": "quote",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "source_date": "2026-11-17",
+   "verbatim": true
+  },
+  {
+   "id": "c4",
+   "text": "Haaland pulled one back before half-time; Odegaard equalised in the 87th minute.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "VAR awarded a penalty for a Joachim Andersen handball; Haaland scored it at 95:45, the latest goal of his Norway career, to win 3-2.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "Haaland has 25 Nations League goals, the most in the competition's history.",
+   "type": "stat",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "Haaland was booked for excessive celebration after removing his shirt.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Erling Haaland",
+   "exact_words": "It's great to be Norwegian!",
+   "translated": false,
+   "outlet": "ESPN",
+   "date": "2026-11-17",
+   "url": "https://www.espn.com/soccer/story/_/id/50513761",
+   "line": 4
+  }
+ ]
+}

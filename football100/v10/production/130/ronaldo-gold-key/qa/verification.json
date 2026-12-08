@@ -1,0 +1,37 @@
+{
+  "source_shots": 21,
+  "pixels_total_frames_compared": 728,
+  "within_shot_changes": 678,
+  "peak_mean_luma_error": 2.4848,
+  "mean_luma_error": 1.7614,
+  "quote_waveform_correlation": 0.9127,
+  "caps_cues": 23,
+  "master": "130-ronaldo-gold-key.mp4",
+  "sha256": "555d021db186af539debd00796f84163b54c0f751ecd4b0bd07740da98b40f0e",
+  "fps": 24,
+  "frames": 738,
+  "real_motion_ranges": [
+    [
+      10,
+      80
+    ],
+    [
+      107,
+      592
+    ],
+    [
+      617,
+      738
+    ]
+  ],
+  "generated_ranges": [
+    [
+      80,
+      107
+    ]
+  ],
+  "real_motion_frames": 676,
+  "generated_frames": 27,
+  "real_motion_pct": 91.5989,
+  "generated_pct": 3.6585
+}

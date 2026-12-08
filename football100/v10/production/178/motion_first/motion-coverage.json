@@ -1,0 +1,66 @@
+{
+  "master": "178-carli-lloyd-motion-first.mp4",
+  "sha256": "1469246515baf4e7050208c1ac835db4aec80d3c98832dddfec312e00cfb38be",
+  "fps": 24,
+  "frames": 785,
+  "real_motion_ranges": [
+    [
+      0,
+      61
+    ],
+    [
+      61,
+      124
+    ],
+    [
+      124,
+      179
+    ],
+    [
+      179,
+      228
+    ],
+    [
+      228,
+      263
+    ],
+    [
+      300,
+      364
+    ],
+    [
+      364,
+      384
+    ],
+    [
+      384,
+      441
+    ],
+    [
+      459,
+      489
+    ],
+    [
+      489,
+      536
+    ],
+    [
+      536,
+      785
+    ]
+  ],
+  "generated_ranges": [
+    [
+      263,
+      300
+    ],
+    [
+      364,
+      384
+    ]
+  ],
+  "real_motion_frames": 730,
+  "generated_frames": 57,
+  "real_motion_pct": 92.9936,
+  "generated_pct": 7.2611
+}

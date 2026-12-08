@@ -1,0 +1,34 @@
+{
+  "score": {
+    "bpm": 109,
+    "start_seconds": 0,
+    "ends_seconds": 29.375
+  },
+  "foley": [
+    2.1,
+    4.645,
+    18.88,
+    21.405,
+    23.455
+  ],
+  "crowd_first_intro": {
+    "output_seconds": [
+      0,
+      0.27
+    ],
+    "source_seconds": [
+      4.67,
+      4.94
+    ]
+  },
+  "crowd_finish": {
+    "output_seconds": [
+      29.375,
+      32
+    ],
+    "source_seconds": [
+      119.7,
+      122.32499999999999
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "no": 5,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/005_fabio_cannavaro.mp4",
+ "total": 41.6,
+ "outro_start": 35.61,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/005/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 6.033333333333333,
+   "end": 9.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/005/s02.mp4",
+   "clip_dur": 3.0,
+   "frames": 72
+  },
+  {
+   "id": "s03",
+   "kind": "PROVOC",
+   "start": 14.7,
+   "end": 16.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/005/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 21.7,
+   "end": 24.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/005/s04.mp4",
+   "clip_dur": 3.0,
+   "frames": 72
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 26.8,
+   "end": 28.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/005/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "STATS",
+   "start": 31.1,
+   "end": 32.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/005/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 33.233333333333334,
+   "end": 35.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/005/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Esanov double, Doha",
+   "a": 11.5,
+   "b": 13.7
+  },
+  {
+   "text": "Fewer men, more spirit",
+   "a": 17.7,
+   "b": 19.9
+  }
+ ],
+ "caption_sprites": 98,
+ "whoosh": [
+  0.0,
+  5.883333333333333,
+  14.549999999999999,
+  21.55,
+  26.650000000000002,
+  30.950000000000003,
+  33.083333333333336,
+  35.51
+ ],
+ "shots": 14
+}

@@ -1,0 +1,370 @@
+{
+  "master": "047-gabigol-three-minutes.mp4",
+  "sha256": "cf99d396d41baf2d7dadf6efbf0748582137a16f0e85fee54a505dbe9485a9c8",
+  "event_key": "2019-11-23-flamengo-gabigol-three-minute-libertadores-comeback",
+  "event_key_sha256": "a3277a1a6de24c9f5c0ce80401ddda4718eef98eddab77a13919f2fbd06b90a5",
+  "decoded_frames": 706,
+  "duration_seconds": 29.416666666666668,
+  "edit_cuts": 19,
+  "subtitles": {
+    "cues": 30,
+    "shortest_ms": 300,
+    "last_cue_seconds": 27.583
+  },
+  "catalogue": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "camera": {
+    "verified_authentic_frames": 706,
+    "frames_with_still_or_illustration": {
+      "art_overlay": 26,
+      "photo_inset": 30
+    },
+    "union_frames_with_static_or_original_illustration": 56,
+    "camera_only_frame_count": 650,
+    "decoded_source_change_matches": 683,
+    "reference_source_change_steps": 683,
+    "source_cadence_repeats_or_low_motion_steps": 3
+  },
+  "per_cut": [
+    {
+      "frames": [
+        0,
+        34
+      ],
+      "source": "rolim",
+      "source_fps": 25,
+      "source_seconds": [
+        17.1,
+        18.5166667
+      ],
+      "per_frame_max_mean_error": 4.0975,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        34,
+        69
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        443.6,
+        445.0583333
+      ],
+      "per_frame_max_mean_error": 2.7623,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        69,
+        107
+      ],
+      "source": "rolim",
+      "source_fps": 25,
+      "source_seconds": [
+        48.45,
+        50.0333333
+      ],
+      "per_frame_max_mean_error": 3.5756,
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        107,
+        145
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        131.5,
+        133.0833333
+      ],
+      "per_frame_max_mean_error": 4.2048,
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        145,
+        174
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        113.0,
+        114.2083333
+      ],
+      "per_frame_max_mean_error": 3.7945,
+      "source_change_steps": 28,
+      "recovered_changes": 28,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        174,
+        208
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        124.9,
+        126.3166667
+      ],
+      "per_frame_max_mean_error": 3.6717,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        208,
+        242
+      ],
+      "source": "rolim",
+      "source_fps": 25,
+      "source_seconds": [
+        33.65,
+        35.0666667
+      ],
+      "per_frame_max_mean_error": 2.9389,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        242,
+        278
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        482.2,
+        483.7
+      ],
+      "per_frame_max_mean_error": 4.2111,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        278,
+        313
+      ],
+      "source": "farias",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        312.4,
+        313.8583333
+      ],
+      "per_frame_max_mean_error": 3.1317,
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 3
+    },
+    {
+      "frames": [
+        313,
+        350
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        133.6,
+        135.1416667
+      ],
+      "per_frame_max_mean_error": 3.9711,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        350,
+        385
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        490.65,
+        492.1083333
+      ],
+      "per_frame_max_mean_error": 4.4993,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        385,
+        422
+      ],
+      "source": "rolim",
+      "source_fps": 25,
+      "source_seconds": [
+        45.9,
+        47.4416667
+      ],
+      "per_frame_max_mean_error": 3.1608,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        422,
+        457
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        450.9,
+        452.3583333
+      ],
+      "per_frame_max_mean_error": 3.7365,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        457,
+        489
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        583.6,
+        584.9333333
+      ],
+      "per_frame_max_mean_error": 4.2179,
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        489,
+        529
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        623.8,
+        625.4666667
+      ],
+      "per_frame_max_mean_error": 3.6565,
+      "source_change_steps": 39,
+      "recovered_changes": 39,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        529,
+        567
+      ],
+      "source": "rolim",
+      "source_fps": 25,
+      "source_seconds": [
+        57.4,
+        58.9833333
+      ],
+      "per_frame_max_mean_error": 3.0799,
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        567,
+        601
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        967.0,
+        968.4166667
+      ],
+      "per_frame_max_mean_error": 3.4259,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        601,
+        634
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        65.2,
+        66.575
+      ],
+      "per_frame_max_mean_error": 2.7044,
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        634,
+        668
+      ],
+      "source": "mega",
+      "source_fps": 59.94005994005994,
+      "source_seconds": [
+        516.0,
+        517.4166667
+      ],
+      "per_frame_max_mean_error": 3.6181,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        668,
+        706
+      ],
+      "source": "rolim",
+      "source_fps": 25,
+      "source_seconds": [
+        21.3,
+        22.8833333
+      ],
+      "per_frame_max_mean_error": 3.6347,
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    }
+  ]
+}

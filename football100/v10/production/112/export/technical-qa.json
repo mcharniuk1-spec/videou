@@ -1,0 +1,42 @@
+{
+  "video": {
+    "size": "14126943",
+    "duration": "54.500000"
+  },
+  "video_sha256": "f9c3ca9f8cc635476b59618b3730e7cafed07b72ce58d99ec1f47796973916c6",
+  "picture": {
+    "width": 1080,
+    "height": 1920,
+    "seconds": 54.458333,
+    "fps": 24.0,
+    "frames": 1307,
+    "max_shot_seconds": 3.4166666666666665,
+    "pixel_format": "yuv420p",
+    "colour": "limited-range Rec.709"
+  },
+  "audio": {
+    "seconds": 54.5,
+    "rate": "44100",
+    "channels": 2,
+    "lufs_i": -14.1,
+    "dBTP": -1.6
+  },
+  "caption_cues": 47,
+  "authentic_context_archive_fraction": 0.7513389441469013,
+  "frame_counts": {
+    "poster": 14,
+    "photo": 982,
+    "comic": 250,
+    "diagram": 61
+  },
+  "exact_match_frames": 0,
+  "archive_sha256": {
+    "maddison.jpg": "0c86e0e056b6a961fa8952e242389af45975a9f8a4d06a488a2dfc01b2647217",
+    "maddison-warmup.jpg": "845df89bb5a451545c1eb38f5c9323510288934279764ae5571dd28396641ba4",
+    "robertson.jpg": "fce6c16142910393838a35e709b601775f3c0de4b81a5dac1c0129e0f49d02da",
+    "roefs.jpg": "9e8b32ca8aa536527b798f0cbb7428bf7dbc4c0d309d494611016c719c5549a5",
+    "stadium.jpg": "efa2ecf59eada28a6021517e90cc0e220b730d685acee34eca033a9f85623e50"
+  },
+  "decode": "full pass",
+  "fast_start": "moov atom precedes mdat"
+}

@@ -1,0 +1,761 @@
+{
+  "fps": 24,
+  "frames": 696,
+  "normalised_source_size": [
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 29,
+      "camera": "signing",
+      "source_in": 13.02,
+      "source_out": 14.228333,
+      "scene": "Kroos and Pérez after the contract",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        210,
+        0,
+        790,
+        499
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        928
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 29,
+      "end": 59,
+      "camera": "training",
+      "source_in": 23.0,
+      "source_out": 24.25,
+      "scene": "The squad joins the ball session beside the training ground",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        562,
+        4,
+        1019,
+        557
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        1308
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 59,
+      "end": 90,
+      "camera": "interview",
+      "source_in": 40.14,
+      "source_out": 41.431667,
+      "scene": "Kroos answers a question in the club room",
+      "stamp": "MADRID INTERVIEW / 2021",
+      "native_crop": [
+        226,
+        2,
+        694,
+        486
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        1116
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 90,
+      "end": 118,
+      "camera": "signing",
+      "source_in": 45.52,
+      "source_out": 46.686667,
+      "scene": "Closer angle on Kroos holding the new jersey",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        251,
+        0,
+        838,
+        516
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        948
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 118,
+      "end": 150,
+      "camera": "interview",
+      "source_in": 55.26,
+      "source_out": 56.593333,
+      "scene": "Kroos recalls arriving after winning the World Cup",
+      "stamp": "MADRID INTERVIEW / 2021",
+      "native_crop": [
+        171,
+        4,
+        655,
+        486
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        1076
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 150,
+      "end": 177,
+      "camera": "training",
+      "source_in": 36.22,
+      "source_out": 37.345,
+      "scene": "Players warm up near a football net",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        445,
+        7,
+        1078,
+        586
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        988
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 177,
+      "end": 205,
+      "camera": "signing",
+      "source_in": 3.47,
+      "source_out": 4.636667,
+      "scene": "Kroos and Pérez hand over the signing paperwork",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        166,
+        0,
+        874,
+        530
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        808
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 205,
+      "end": 235,
+      "camera": "signing",
+      "source_in": 7.07,
+      "source_out": 8.32,
+      "scene": "Closer angle as Kroos turns a contract page",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        113,
+        142,
+        839,
+        582
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        656
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 235,
+      "end": 264,
+      "camera": "signing",
+      "source_in": 21.45,
+      "source_out": 22.658333,
+      "scene": "Madrid presents a commemorative gift",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        160,
+        122,
+        925,
+        572
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        636
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 264,
+      "end": 290,
+      "camera": "signing",
+      "source_in": 27.01,
+      "source_out": 28.093333,
+      "scene": "Kroos holds the gift beside Pérez",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        150,
+        0,
+        893,
+        557
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        808
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 290,
+      "end": 319,
+      "camera": "training",
+      "source_in": 71.19,
+      "source_out": 72.398333,
+      "scene": "A football fills the foreground in front of the drill",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        608
+      ]
+    },
+    {
+      "first": 319,
+      "end": 346,
+      "camera": "interview",
+      "source_in": 185.86,
+      "source_out": 186.985,
+      "scene": "Kroos smiles during the retrospective",
+      "stamp": "MADRID INTERVIEW / 2021",
+      "native_crop": [
+        206,
+        3,
+        706,
+        505
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        1084
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 346,
+      "end": 375,
+      "camera": "training",
+      "source_in": 78.05,
+      "source_out": 79.258333,
+      "scene": "Low camera on a player touching the ball",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        134,
+        194,
+        873,
+        607
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        604
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 375,
+      "end": 405,
+      "camera": "training",
+      "source_in": 86.38,
+      "source_out": 87.63,
+      "scene": "Players work through a drill, beneath an illustrative corner",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        70,
+        0,
+        1024,
+        608
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        688
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 405,
+      "end": 433,
+      "camera": "training",
+      "source_in": 103.22,
+      "source_out": 104.386667,
+      "scene": "Angle towards the training goal",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        244,
+        0,
+        1020,
+        608
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        848
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 433,
+      "end": 462,
+      "camera": "training",
+      "source_in": 111.05,
+      "source_out": 112.258333,
+      "scene": "Behind the net in a practice drill",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        197,
+        15,
+        1031,
+        597
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        752
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 462,
+      "end": 494,
+      "camera": "signing",
+      "source_in": 37.94,
+      "source_out": 39.273333,
+      "scene": "Kroos and Pérez stand before Madrid’s trophy display",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        103,
+        10,
+        982,
+        573
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        692
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 494,
+      "end": 525,
+      "camera": "signing",
+      "source_in": 35.18,
+      "source_out": 36.471667,
+      "scene": "Kroos and Pérez set up for the 2022 jersey photo",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        188,
+        0,
+        937,
+        600
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        864
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 525,
+      "end": 553,
+      "camera": "interview",
+      "source_in": 199.08,
+      "source_out": 200.246667,
+      "scene": "Kroos glances towards the interviewer",
+      "stamp": "MADRID INTERVIEW / 2021",
+      "native_crop": [
+        307,
+        7,
+        806,
+        497
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        1060
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 553,
+      "end": 580,
+      "camera": "interview",
+      "source_in": 165.53,
+      "source_out": 166.655,
+      "scene": "Kroos looks up as he speaks about football",
+      "stamp": "MADRID INTERVIEW / 2021",
+      "native_crop": [
+        201,
+        0,
+        703,
+        492
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        1060
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 580,
+      "end": 609,
+      "camera": "training",
+      "source_in": 53.26,
+      "source_out": 54.468333,
+      "scene": "Madrid’s squad moves through a footwork drill",
+      "stamp": "MADRID TRAINING / 2021",
+      "native_crop": [
+        12,
+        0,
+        838,
+        608
+      ],
+      "picture_window": [
+        0,
+        268,
+        1080,
+        796
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 609,
+      "end": 638,
+      "camera": "signing",
+      "source_in": 15.77,
+      "source_out": 16.978333,
+      "scene": "Kroos and Pérez shake hands",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        177,
+        2,
+        868,
+        565
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        880
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 638,
+      "end": 668,
+      "camera": "interview",
+      "source_in": 95.34,
+      "source_out": 96.59,
+      "scene": "Kroos in the club interview room",
+      "stamp": "MADRID INTERVIEW / 2021",
+      "native_crop": [
+        296,
+        12,
+        772,
+        499
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        1104
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    },
+    {
+      "first": 668,
+      "end": 696,
+      "camera": "signing",
+      "source_in": 48.57,
+      "source_out": 49.736667,
+      "scene": "Signing portrait of Kroos and Pérez with the shirt",
+      "stamp": "MADRID / 2016",
+      "native_crop": [
+        240,
+        0,
+        896,
+        558
+      ],
+      "picture_window": [
+        0,
+        202,
+        1080,
+        920
+      ],
+      "original_mark_box": [
+        952,
+        14,
+        1050,
+        108
+      ],
+      "original_mark_position": [
+        961,
+        10
+      ]
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "hook",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 375,
+      "end": 405
+    },
+    {
+      "layer": "photo",
+      "first": 478,
+      "end": 494
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "master": "071-mctominay-fourth-scudetto.mp4",
+  "sha256": "1ddbe1fda9edd89975e4a5cbe88f2fb6ae387ec866efe8358944188570b6f8f3",
+  "fps": 24,
+  "frames": 755,
+  "real_motion_ranges": [
+    [
+      30,
+      373
+    ],
+    [
+      399,
+      755
+    ]
+  ],
+  "generated_ranges": [
+    [
+      373,
+      399
+    ]
+  ],
+  "real_motion_frames": 699,
+  "generated_frames": 26,
+  "real_motion_pct": 92.5828,
+  "generated_pct": 3.4437
+}

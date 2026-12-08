@@ -1,0 +1,96 @@
+{
+ "no": 14,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/014_luis_figo.mp4",
+ "total": 40.333333333333336,
+ "outro_start": 34.07,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/014/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 5.133333333333334,
+   "end": 6.633333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/014/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 11.466666666666667,
+   "end": 13.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/014/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 17.8,
+   "end": 20.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/014/s04.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 23.3,
+   "end": 25.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/014/s05.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 31.166666666666668,
+   "end": 33.43333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/014/s06.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  }
+ ],
+ "missing": [],
+ "dropped": [
+  "s07 dropped (no room)",
+  "s08 dropped (no room)"
+ ],
+ "cards": [
+  {
+   "text": "Two-one Madrid",
+   "a": 9.066666666666666,
+   "b": 11.266666666666667
+  },
+  {
+   "text": "Two out of four",
+   "a": 13.766666666666667,
+   "b": 15.966666666666667
+  },
+  {
+   "text": "Bold, Luis",
+   "a": 28.433333333333334,
+   "b": 30.633333333333333
+  }
+ ],
+ "caption_sprites": 98,
+ "whoosh": [
+  0.0,
+  4.983333333333333,
+  11.316666666666666,
+  17.650000000000002,
+  23.150000000000002,
+  31.01666666666667,
+  33.97
+ ],
+ "shots": 13
+}

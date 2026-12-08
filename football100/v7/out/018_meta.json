@@ -1,0 +1,113 @@
+{
+ "no": 18,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/018_michael_owen.mp4",
+ "total": 54.266666666666666,
+ "outro_start": 48.2,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 6.066666666666666,
+   "end": 8.333333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "PROVOC",
+   "start": 13.933333333333334,
+   "end": 15.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 21.3,
+   "end": 23.3,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "STATS",
+   "start": 28.0,
+   "end": 29.5,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "NEWS",
+   "start": 32.03333333333333,
+   "end": 34.03333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 36.5,
+   "end": 38.5,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 45.13333333333333,
+   "end": 47.13333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/018/s08.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "A yard off",
+   "a": 11.9,
+   "b": 13.8
+  },
+  {
+   "text": "Eighth and tenth",
+   "a": 29.666666666666668,
+   "b": 31.2
+  },
+  {
+   "text": "More now",
+   "a": 43.03333333333333,
+   "b": 45.0
+  }
+ ],
+ "caption_sprites": 142,
+ "whoosh": [
+  0.0,
+  5.916666666666666,
+  13.783333333333333,
+  21.150000000000002,
+  27.85,
+  31.883333333333333,
+  36.35,
+  44.983333333333334,
+  48.1
+ ],
+ "shots": 18
+}

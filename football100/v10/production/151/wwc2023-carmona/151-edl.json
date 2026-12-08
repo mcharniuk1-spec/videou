@@ -1,0 +1,100 @@
+{
+  "fps": 24,
+  "frames": 708,
+  "shots": [
+    {
+      "first": 0,
+      "end": 59,
+      "source_in": 119.2,
+      "source_out": 121.658333,
+      "scene": "Olga smiles and poses with her medal"
+    },
+    {
+      "first": 59,
+      "end": 112,
+      "source_in": 21.05,
+      "source_out": 23.258333,
+      "scene": "Olga stands next to Salma and Ivana"
+    },
+    {
+      "first": 112,
+      "end": 184,
+      "source_in": 57.75,
+      "source_out": 60.75,
+      "scene": "Olga and team-mates in the front row"
+    },
+    {
+      "first": 184,
+      "end": 251,
+      "source_in": 108.65,
+      "source_out": 111.441667,
+      "scene": "Olga speaks with the sunlight in her eyes"
+    },
+    {
+      "first": 251,
+      "end": 313,
+      "source_in": 24.65,
+      "source_out": 27.233333,
+      "scene": "Olga listens with the front row"
+    },
+    {
+      "first": 313,
+      "end": 375,
+      "source_in": 68.95,
+      "source_out": 71.533333,
+      "scene": "Ivana holds the trophy and Olga is in the line"
+    },
+    {
+      "first": 375,
+      "end": 443,
+      "source_in": 122.1,
+      "source_out": 124.933333,
+      "scene": "Olga walks towards camera wearing the medal"
+    },
+    {
+      "first": 443,
+      "end": 512,
+      "source_in": 130.45,
+      "source_out": 133.325,
+      "scene": "Olga on the move in the foreground"
+    },
+    {
+      "first": 512,
+      "end": 573,
+      "source_in": 80.45,
+      "source_out": 82.991667,
+      "scene": "Ivana holds the World Cup up close"
+    },
+    {
+      "first": 573,
+      "end": 633,
+      "source_in": 112.6,
+      "source_out": 115.1,
+      "scene": "Olga smiles and her team is further back"
+    },
+    {
+      "first": 633,
+      "end": 708,
+      "source_in": 72.05,
+      "source_out": 75.175,
+      "scene": "Squad and trophy on the Moncloa steps"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "reception context",
+      "first": 14,
+      "end": 27
+    },
+    {
+      "layer": "comic accent",
+      "first": 446,
+      "end": 483
+    }
+  ]
+}

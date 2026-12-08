@@ -1,0 +1,108 @@
+{
+ "no": 70,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/070_thomas_muller_says_mls_has_no_relega.mp4",
+ "total": 45.3,
+ "outro_start": 39.11,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.6,
+   "end": 6.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.133333333333333,
+   "end": 9.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 11.933333333333334,
+   "end": 13.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 18.9,
+   "end": 20.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 26.133333333333333,
+   "end": 28.133333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 29.8,
+   "end": 31.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 33.03333333333333,
+   "end": 34.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/070/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Survive or fall",
+   "a": 10.666666666666666,
+   "b": 11.8
+  },
+  {
+   "text": "Honest and staying",
+   "a": 34.93333333333333,
+   "b": 36.2
+  }
+ ],
+ "caption_sprites": 114,
+ "whoosh": [
+  0.0,
+  4.449999999999999,
+  7.9833333333333325,
+  11.783333333333333,
+  18.75,
+  25.983333333333334,
+  29.650000000000002,
+  32.88333333333333,
+  39.01
+ ],
+ "shots": 15
+}

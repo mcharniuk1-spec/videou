@@ -1,0 +1,5 @@
+# 102 · Bellingham motion-first Short
+
+**Final local master.** 699 frames at 24 fps and 29.125 seconds. All 699 show Soudi’s intact moving picture from the Alavés match. An original illustrated card appears over 37 frames, 1.542 seconds or 5.293% of the edit, beneath the active captions while the pitch stays visible. Both previous photo-only cuts were replaced with same-match motion. The standalone cover uses the dated archive Bellingham portrait and a real same-match still of Soto Grado. The source’s stadium-replay section remains excluded. [Master](102-penalty-to-red.mp4) · [Motion record](motion-coverage.json) · [Sources](../../SOURCES.md)
+
+H.264 yuv420p at 1080 × 1920 and stereo AAC at 44.1 kHz. Whole-file A/V decode passed. All 13 source cut comparisons passed. Original whistle, review tap and card snap are timed to the spoken football beats. Preserved 33 timed uppercase cues and the 87′ reversal, 88′ booking and 1–2 fact pulses. [Source-timestamped EDL](edl.json) · [Encoded contact](qa/encoded-contact.jpg) · [Verification](qa/verification.json) · [Metadata](metadata.txt) · [Captions](102.srt) · [Cover](poster.jpg)

@@ -1,0 +1,899 @@
+{
+  "id": "t03",
+  "title": "Bruno Fernandes reportedly extended to 2028. Ornstein sees a very good chance he goes.",
+  "topic": "FERNANDES FUTURE",
+  "hook": "FERNANDES REPORTEDLY EXTENDED. ORNSTEIN: VERY GOOD CHANCE HE LEAVES.",
+  "status": {
+    "tag": "REPORTED",
+    "color": "#FFAA1E"
+  },
+  "news_date": "2026-12-04",
+  "voice": {
+    "name": "bm_george",
+    "speed": 1.0
+  },
+  "music": {
+    "track": "dot-loner",
+    "start_s": 2.78,
+    "level": 0
+  },
+  "style": {
+    "renderer": "dot",
+    "drift": 0.03
+  },
+  "lead_s": 0.04,
+  "gap_s": 0.05,
+  "quiz": {
+    "type": "date_or_count",
+    "question": "WHEN IS HIS EXIT MORE LIKELY?",
+    "question_short": "ORNSTEIN: WHEN HE GOES",
+    "options": [
+      {
+        "key": "A",
+        "text": "THIS JANUARY"
+      },
+      {
+        "key": "B",
+        "text": "NEXT SUMMER"
+      },
+      {
+        "key": "C",
+        "text": "SUMMER 2028"
+      }
+    ],
+    "correct": "B",
+    "answer_text": "NEXT SUMMER",
+    "answer_source": "Ornstein via Football365, 2 Dec 2026 (REPORTED)",
+    "trigger_words": {
+      "card": "When",
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "think_s": 2.5
+  },
+  "lines": [
+    {
+      "role": "claim",
+      "beat": 1,
+      "vo": "Fernandes reportedly extended. Ornstein: very good chance he leaves.",
+      "hi": [
+        "extended",
+        "leaves"
+      ],
+      "shots": [
+        {
+          "clip": "01",
+          "rate": 0.41
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 3.2,
+          "props": {
+            "name": "ARCHIVE · PL SEASON REEL",
+            "role": "Fernandes · match not identified"
+          },
+          "t_offset": 0.4
+        }
+      ]
+    },
+    {
+      "role": "quiz_q",
+      "beat": 1,
+      "vo": "When is his exit more likely? A, this January; B, next summer; C, summer twenty twenty-eight.",
+      "shots": [
+        {
+          "clip": "02",
+          "rate": 0.42
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 4.0,
+          "props": {
+            "name": "ARCHIVE · 30 AUG 2026",
+            "role": "Man Utd 5-2 Ipswich · Fernandes"
+          },
+          "t_offset": 0.2
+        }
+      ],
+      "gap_s": 0.7
+    },
+    {
+      "role": "story",
+      "beat": 2,
+      "vo": "Captain, signed from Sporting, with a league-record twenty-one assists last season.",
+      "hi": [
+        "twenty-one"
+      ],
+      "hero": {
+        "kicker": "Last season",
+        "word": "21",
+        "sub": "Assists · Premier League record · ESPN · 24 May 2026",
+        "dot": "none",
+        "trigger_word": "twenty-one",
+        "len": 1.8,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "03",
+          "dur_s": 2.3
+        },
+        {
+          "clip": "04",
+          "into": "dissolve",
+          "into_frames": 6,
+          "rate": 0.57
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.1,
+          "props": {
+            "name": "ARCHIVE · 25 NOV 2026",
+            "role": "Sporting 2-2 Man Utd (Champions League)"
+          },
+          "t_offset": 0.1
+        },
+        {
+          "type": "lower_third",
+          "len": 2.7,
+          "props": {
+            "name": "ARCHIVE · 24 MAY 2026",
+            "role": "Brighton v Man Utd · the 21st assist"
+          },
+          "t_offset": 2.27
+        }
+      ],
+      "transition_in": {
+        "kind": "dot_wipe",
+        "anchor": {
+          "track": "clip:03"
+        },
+        "anchor_out": {
+          "track": "clip:03"
+        },
+        "theme": "ink"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 3,
+      "vo": "First, twenty twenty-eight: Reuters reports United took up his option.",
+      "hi": [
+        "twenty-eight"
+      ],
+      "hero": {
+        "kicker": "New end date",
+        "word": "2028",
+        "sub": "REPORTED · Reuters · 27 Nov 2026",
+        "dot": "none",
+        "trigger_word": "twenty-eight",
+        "len": 2.0,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "05",
+          "rate": 0.5,
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.6,
+          "props": {
+            "name": "ARCHIVE · MAY 2026",
+            "role": "Sky Sports interview after the assist record"
+          },
+          "t_offset": 0.4
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 4,
+      "vo": "But twenty twenty-seven is the year Ornstein names, five days later.",
+      "hi": [
+        "twenty-seven"
+      ],
+      "hero": {
+        "kicker": "Five days later",
+        "word": "2027",
+        "sub": "Ornstein · The Athletic FC podcast via Football365 · 2 Dec 2026",
+        "dot": "letter:1",
+        "trigger_word": "twenty-seven",
+        "len": 2.2,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "06",
+          "rate": 0.6
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.6,
+          "props": {
+            "name": "ARCHIVE · MAY 2026",
+            "role": "Sky Sports interview after the assist record"
+          },
+          "t_offset": 0.1
+        },
+        {
+          "type": "lower_third",
+          "at_word": "five",
+          "len": 1.5,
+          "props": {
+            "name": "27 NOV → 2 DEC",
+            "role": "Reuters report, then Ornstein's podcast"
+          }
+        }
+      ],
+      "transition_in": {
+        "kind": "dot_wipe",
+        "anchor": {
+          "track": "clip:06"
+        },
+        "anchor_out": {
+          "track": "clip:06"
+        },
+        "theme": "ink"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 5,
+      "vo": "Eleven winless league games; Football Insider reports he is increasingly unhappy.",
+      "hi": [
+        "Eleven",
+        "unhappy"
+      ],
+      "hero": {
+        "kicker": "Winless in",
+        "word": "11",
+        "sub": "Premier League games · ESPN · 5 Dec 2026",
+        "dot": "none",
+        "trigger_word": "Eleven",
+        "len": 1.9,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "07",
+          "dur_s": 3.0,
+          "rate": 0.61
+        },
+        {
+          "clip": "08",
+          "into": "dissolve",
+          "into_frames": 6,
+          "rate": 0.55
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.4,
+          "props": {
+            "name": "ARCHIVE · 8 NOV 2026",
+            "role": "Man Utd 4-4 Aston Villa · a draw in the run"
+          },
+          "t_offset": 0.1
+        },
+        {
+          "type": "lower_third",
+          "len": 1.9,
+          "props": {
+            "name": "ARCHIVE · PL SEASON REEL",
+            "role": "Fernandes · match not identified"
+          },
+          "t_offset": 3.05
+        },
+        {
+          "type": "rumour_card",
+          "at_word": "Football",
+          "len": 2.4,
+          "props": {
+            "status": "REPORTED",
+            "player": "Bruno Fernandes",
+            "headline": "Increasingly unhappy at United",
+            "source": "Football Insider via Football365",
+            "date": "4 Dec 2026",
+            "kicker": "REPORTED"
+          },
+          "t_offset": 0.55
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 6,
+      "vo": "Then Saturday, Coventry: Fernandes scored one, set up two.",
+      "hi": [
+        "one",
+        "two"
+      ],
+      "hero": {
+        "kicker": "Reportedly unhappy",
+        "word": "1G+2A",
+        "sub": "3-1 v Coventry · The Analyst (Opta) · 5 Dec 2026",
+        "dot": "none",
+        "trigger_word": "Fernandes",
+        "len": 1.6,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "09",
+          "rate": 0.68
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 3.4,
+          "props": {
+            "name": "ARCHIVE · MAY 2026",
+            "role": "Sky Sports interview · not Coventry footage"
+          },
+          "t_offset": 0.4
+        }
+      ],
+      "transition_in": {
+        "kind": "streak",
+        "label": "SATURDAY",
+        "theme": "ink",
+        "frames": 26
+      }
+    },
+    {
+      "role": "story",
+      "beat": 7,
+      "vo": "Football Insider says January is unlikely. My read: he stays through January.",
+      "hi": [
+        "unlikely",
+        "stays"
+      ],
+      "hero": {
+        "kicker": "Hypothesis",
+        "word": "MY READ",
+        "sub": "Not odds · not betting advice",
+        "dot": "none",
+        "trigger_word": "read",
+        "len": 1.9,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "10",
+          "dur_s": 3.4,
+          "rate": 0.63
+        },
+        {
+          "clip": "11",
+          "rate": 0.5,
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [
+        {
+          "type": "rumour_card",
+          "at_word": "January",
+          "len": 2.2,
+          "props": {
+            "status": "REPORTED",
+            "player": "Bruno Fernandes",
+            "headline": "Football Insider: January exit unlikely",
+            "source": "Football Insider via Football365",
+            "date": "4 Dec 2026",
+            "kicker": "REPORTED"
+          }
+        },
+        {
+          "type": "lower_third",
+          "len": 3.4,
+          "props": {
+            "name": "ARCHIVE · 30 AUG 2026",
+            "role": "Man Utd 5-2 Ipswich · Fernandes"
+          },
+          "t_offset": 0.2
+        }
+      ]
+    },
+    {
+      "role": "lock_in",
+      "beat": 8,
+      "vo": "Lock in your answer.",
+      "shots": [
+        {
+          "clip": "03"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.4,
+          "props": {
+            "name": "ARCHIVE · 25 NOV 2026",
+            "role": "Sporting 2-2 Man Utd (Champions League)"
+          },
+          "t_offset": 0.1
+        }
+      ]
+    },
+    {
+      "role": "think",
+      "beat": 8,
+      "vo": "",
+      "hold_s": 2.5,
+      "shots": [
+        {
+          "clip": "01",
+          "rate": 0.55
+        }
+      ]
+    },
+    {
+      "role": "reveal",
+      "beat": 8,
+      "vo": "It's B: next summer. Ornstein says summer is more likely.",
+      "hi": [
+        "B",
+        "summer"
+      ],
+      "shots": [
+        {
+          "clip": "12",
+          "dur_s": 1.8,
+          "rate": 0.5
+        },
+        {
+          "clip": "04",
+          "rate": 0.66
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.6,
+          "props": {
+            "name": "ARCHIVE · 30 AUG 2026",
+            "role": "Man Utd 5-2 Ipswich · a Fernandes strike"
+          },
+          "t_offset": 0.2
+        },
+        {
+          "type": "lower_third",
+          "len": 1.4,
+          "props": {
+            "name": "ARCHIVE · 24 MAY 2026",
+            "role": "Brighton v Man Utd · the 21st assist"
+          },
+          "t_offset": 3.0
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "t_offset": 0.05,
+          "gain": -6
+        }
+      ]
+    },
+    {
+      "role": "closer",
+      "beat": 8,
+      "vo": "Extended, but perhaps not for long. Did you pick B?",
+      "gap_s": 1.2,
+      "shots": [
+        {
+          "clip": "13",
+          "dur_s": 2.2,
+          "rate": 0.55
+        },
+        {
+          "clip": "01",
+          "drift": 0
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.95,
+          "props": {
+            "name": "ARCHIVE · 30 AUG 2026",
+            "role": "Man Utd 5-2 Ipswich · Fernandes"
+          },
+          "t_offset": 0.1
+        },
+        {
+          "type": "lower_third",
+          "len": 1.1,
+          "props": {
+            "name": "ARCHIVE · PL SEASON REEL",
+            "role": "Fernandes · match not identified"
+          },
+          "t_offset": 2.35
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Ornstein (The Athletic FC podcast, reported by Football365): a very good chance Fernandes goes in 2027; a January move is possible but summer is more likely; he knows of no move right now",
+      "url": "https://www.football365.com/news/man-utd-ornstein-reveals-fernandes-exit-bombshell-likelihood-january-transfer",
+      "name": "Football365 (quoting Ornstein)",
+      "date": "2026-12-02",
+      "show": true
+    },
+    {
+      "claim": "Football Insider (Pete O'Rourke) via Football365: Fernandes increasingly unhappy; any January deal likely ruled out because he is key to Pochettino's plans; an exit is more plausible next summer if things do not improve (second-hand, single outlet)",
+      "url": "https://www.football365.com/news/bruno-fernandes-reaches-verdict-quitting-man-utd-ornstein-reveals-bombshell-update",
+      "name": "Football365 (citing Football Insider)",
+      "date": "2026-12-04",
+      "show": true
+    },
+    {
+      "claim": "Reuters, anonymous team source: United activated the one-year extension in Fernandes's contract, to June 2028 (Friday 27 Nov 2026). Not an official club statement; none found",
+      "url": "https://www.flashscore.co.uk/news/football-premier-league-man-utd-reportedly-activate-one-year-extension-in-fernandes-contract/lMKg9NXF/",
+      "name": "Reuters via Flashscore",
+      "date": "2026-11-28",
+      "show": false
+    },
+    {
+      "claim": "Headline: Manchester United extend Bruno Fernandes contract until 2028 (page not opened, headline only)",
+      "url": "https://www.itv.com/news/granada/2026-11-27/manchester-united-extend-bruno-fernandes-contract-until-2028",
+      "name": "ITV News Granada",
+      "date": "2026-11-27",
+      "show": false
+    },
+    {
+      "claim": "Man Utd 3-1 Coventry, 5 Dec 2026: Pochettino's first win, ended an 11-game league winless run",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879210",
+      "name": "ESPN",
+      "date": "2026-12-05",
+      "show": false
+    },
+    {
+      "claim": "Man Utd league results 2026-27: Ipswich 5-2 on 30 Aug 2026 (last league win before Coventry), then 11 league games without a win from Everton 6 Sep to Newcastle 2 Dec, including Aston Villa 4-4 on 8 Nov 2026",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_United_F.C._season",
+      "name": "Wikipedia (accessed 2026-12-06)",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "Sky Sports match report, Man Utd 3-1 Coventry",
+      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
+      "name": "Sky Sports",
+      "date": "2026-12-05",
+      "show": false
+    },
+    {
+      "claim": "Fernandes against Coventry: 1 goal and 2 assists (Opta data)",
+      "url": "https://theanalyst.com/articles/man-utd-vs-coventry-city-stats-premier-league-protests-delayed-kick-off-12-2026",
+      "name": "The Analyst (Opta)",
+      "date": "2026-12-05",
+      "show": false
+    },
+    {
+      "claim": "Fernandes's 21st league assist of 2025/26 broke the Premier League single-season record (Brighton v Man Utd, 24 May 2026)",
+      "url": "https://www.espn.com/soccer/story/_/id/48862153/bruno-fernandes-breaks-record-most-assists-premier-league-season",
+      "name": "ESPN",
+      "date": "2026-05-24",
+      "show": false
+    },
+    {
+      "claim": "Fernandes signed from Sporting in January 2020; United captain since 2023",
+      "url": "https://en.wikipedia.org/wiki/Bruno_Fernandes",
+      "name": "Wikipedia (accessed 2026-12-06)",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "Fernandes scored two at Sporting in the 2-2 Champions League draw, 25 Nov 2026",
+      "url": "https://www.timeslive.co.za/sport/soccer/2026-11-26-fernandes-shines-on-sporting-return-as-man-united-held-lille-stun-bayern/",
+      "name": "Reuters via TimesLIVE",
+      "date": "2026-11-26",
+      "show": false
+    }
+  ],
+  "footage_credits": [
+    "Manchester United (official club channel): 'A Bruno Hat-Trick! | Man Utd 5-2 Ipswich', uploaded 2026-08-30, match 30 Aug 2026 (moments m01, m02, m03, m04); 'Sporting 2-2 Man Utd', Champions League, uploaded 2026-11-26, match 25 Nov 2026 (moment m06, close-up only); 'Man Utd 4-4 Aston Villa', uploaded 2026-11-08, match 8 Nov 2026 (moment m07); 'Make That Twenty One | Brighton v Man Utd', uploaded 2026-05-24 (moment m08).",
+    "Premier League (official channel): '25/26: The Season Of Bruno Fernandes', uploaded 2026-05-26 (moments m09, m10; match not identified).",
+    "Sky Sports Premier League: 'Bruno Fernandes FULL reaction to breaking PL assist record', uploaded 2026-05-25, interview after the 24 May match (moment m13, three separate windows, each used once).",
+    "Rights: uncleared third-party broadcast footage; no licence held; needs clearance or counsel decision. Never described as licensed. All clips are from earlier matches or interviews, none from the Coventry game."
+  ],
+  "publish": {
+    "title": "FERNANDES REPORTEDLY EXTENDED. WHEN IS HIS EXIT MORE LIKELY?",
+    "description": "Fernandes reportedly extended. Ornstein: very good chance he leaves. When is his exit more likely? A, B or C. The answer is in the video.\n\nFacts (all REPORTED): Reuters, one anonymous team source, 27 Nov 2026: United took up his option, to 2028; no official club statement was found. Ornstein on The Athletic FC podcast, via Football365, 2 Dec 2026: a very good chance he goes in 2027; his view on the timing is revealed in the video. Football Insider, via Football365, 4 Dec 2026: he is increasingly unhappy, and a January deal is unlikely. Man Utd 3-1 Coventry, 5 Dec 2026, ended an 11-game league winless run (ESPN). My read, a hypothesis: he stays through January (wrong if he leaves by 31 Jan 2027). No odds were used.\n\nDid you pick the right letter?\n\nRumours are labelled REPORTED with the named source and date, for information only, not betting advice. Footage: official Manchester United, Premier League and Sky Sports channels, earlier matches and interviews, not the Coventry game; uncleared third-party broadcast footage, no licence held, used for commentary and news reporting. Narration is an AI-generated synthetic voice. Music: \"Loner\" by Arulo, Mixkit.\n\nMore football stories: https://aboutfootball.uk\n#Shorts #ManUtd #Fernandes",
+    "tags": [
+      "Bruno Fernandes",
+      "Manchester United",
+      "Man Utd",
+      "Ornstein",
+      "David Ornstein",
+      "Fernandes contract",
+      "transfer news",
+      "Premier League",
+      "Pochettino",
+      "football quiz",
+      "football shorts"
+    ],
+    "pinned_comment": "Did you pick B? Drop your pick (A, B or C) and why. Ornstein's view and the source are in the video.",
+    "category": "Sports"
+  },
+  "clips_plan": [
+    {
+      "clip": "01",
+      "moment": "m10",
+      "in_s": 0.0,
+      "out_s": 2.2,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.39,
+        0.04,
+        0.36,
+        0.95
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.1,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Frame-1 hero: Fernandes serious close-up (peek s01a, box 1; PL season reel, kit/match not identified, so the label says so). Mood only under the claim, nothing asserted. Plays slow (0.58x) under the whole claim; reused as the think-time slow shot and the last closer shot so the Short loops to frame 1. Only a small PL logo top-right, no scorebug. [clips lane 2026-12-06: box moved left so the nose stays in the 9:16 window; plays at 0.41x under the 5.37 s claim line (no freeze).]"
+    },
+    {
+      "clip": "02",
+      "moment": "m03",
+      "in_s": 4.3,
+      "out_s": 7.4,
+      "subject_t": 4.8,
+      "subject_box": [
+        0.3281,
+        0.1667,
+        0.4036,
+        0.8231
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Ipswich 5-2 (30 Aug 2026, Wikipedia match list): Fernandes shouting in celebration after the penalty (peek s15a, box 2). Single slow shot under the quiz question; the card dims it, it is atmosphere only. 3-1 scorebug sits at x 0.05-0.25 and is cropped by the centred 9:16 window (check after cutting). Do not use 8.5 s+ (wide). [clips lane 2026-12-06: window 4.3-7.4 (raw m03 4.0 is a wide shot; Fernandes is only in frame 4.3-7.4); waypoints keep the window right of x 0.30 so the Ipswich scorebug stays outside; plays at 0.46x; a cream #26 shirt crosses the frame about 5.7-5.9 s (real footage, ~0.6 s after slow-mo).]",
+      "waypoints": "4.45:0.34,0.17,0.35,0.82;5.3:0.36,0.15,0.22,0.85;5.7:0.36,0.15,0.22,0.85;6.1:0.2656,0.1111,0.4474,0.8787;6.8:0.3094,0.1,0.4786,0.8898;7.3:0.45,0.13,0.25,0.86"
+    },
+    {
+      "clip": "03",
+      "moment": "m06",
+      "in_s": 0.85,
+      "out_s": 3.15,
+      "subject_t": 1.5,
+      "subject_box": [
+        0.4313,
+        0.2611,
+        0.3036,
+        0.7343
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Sporting 2-2 Man Utd (25 Nov): Fernandes close-up in the blue away kit with the captain's armband (peek s16a box 2). Under 'Captain, signed from Sporting': he was playing his former club that night. Start 1.0 s: at 0.5 s a Sporting player hides him and 0-0.4 s shows a bet365 pitch board. Reused briefly under 'Lock in your answer.'. [clips lane 2026-12-06: window 0.85-3.15: close-up with armband, a broadcast dissolve at ~1.85 s into the dribble in the blue away kit; no bet365 board in frame (board only at 0-0.5 s).]"
+    },
+    {
+      "clip": "04",
+      "moment": "m08",
+      "in_s": 9.75,
+      "out_s": 11.5,
+      "subject_t": 10.5,
+      "subject_box": [
+        0.2938,
+        0.25,
+        0.388,
+        0.7398
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Brighton v Man Utd, 24 May 2026: hug after Dorgu's opener, FERNANDES 8 on the back (peek s06a, s18a). Reel title 'Make That Twenty One'; ESPN: the record 21st assist was the pass for this goal. Under 'league-record twenty-one assists' (line 3) and again as the second shot of the reveal. The pass itself is not shown. Scorebug outside the centred crop. Out at 12.0 s: the last frame at 12.4 s has Maguire in front of him. [clips lane 2026-12-06: window 9.75-11.5: Fernandes enters the hug at 9.8; later the window is held at x>=0.30 so the red BHA 0-1 MU scorebug cell stays out; no face-on shot after 11.5 (face is left of the bug).]",
+      "waypoints": "11.0:0.30,0.2,0.30,0.78;11.4:0.30,0.2,0.30,0.78"
+    },
+    {
+      "clip": "05",
+      "moment": "m13",
+      "in_s": 5.7,
+      "out_s": 8.0,
+      "subject_t": 6.6,
+      "subject_box": [
+        0.28,
+        0.04,
+        0.34,
+        0.95
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Sky interview, later part: eyes down while speaking (peek s08a, serious). Under 'Reuters reports United took up his option': neutral talking head, labelled ARCHIVE MAY 2026. 2.0 s window played at 0.55x (23.976 fps talking head, silent, slow-mo not noticeable); freeze under 1 s. Used ONCE. [clips lane 2026-12-06: window 5.7-8.0 (2.3 s) so 0.5x covers the 4.6 s slot with no freeze; contiguous with clip 06 (no frame used twice).]"
+    },
+    {
+      "clip": "06",
+      "moment": "m13",
+      "in_s": 2.8,
+      "out_s": 5.7,
+      "subject_t": 3.8,
+      "subject_box": [
+        0.28,
+        0.06,
+        0.36,
+        0.93
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Sky interview: smile then eyes down (peek t06a, head-tight box). Under 'twenty twenty-seven ... five days later': neutral close-up carrying the 2027 hero and a 27 Nov to 2 Dec date line. Replaces the Sporting goal that implied a link to the date. Used ONCE. [clips lane 2026-12-06: window 2.8-5.7; rate 0.60.]"
+    },
+    {
+      "clip": "07",
+      "moment": "m07",
+      "in_s": 4.62,
+      "out_s": 6.4,
+      "subject_t": 5.2,
+      "subject_box": [
+        0.5813,
+        0.1333,
+        0.1849,
+        0.8565
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Man Utd 4-4 Aston Villa (8 Nov 2026, Wikipedia; 8th game of the 11-game winless run per the league results table): Fernandes runs into the net after his 16' penalty made it 1-2 (peek s09a). The draw is a game inside the run; label says so. 9:16 window crops the 1-2 scorebug. [clips lane 2026-12-06: window 4.62-6.4: raw 4.4-4.5 is a wide shot; a yellow goalkeeper crosses at ~4.8-5.0 and goal netting is in front after 5.1 (real broadcast shot); rate 0.61.]",
+      "waypoints": "4.7:0.3688,0.15,0.3661,0.8343"
+    },
+    {
+      "clip": "08",
+      "moment": "m09",
+      "in_s": 0.4,
+      "out_s": 1.9,
+      "subject_t": 0.8,
+      "subject_box": [
+        0.4,
+        0.2556,
+        0.238,
+        0.7343
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Captain walking past touchline photographers, head down (peek s10a box 2; PL season reel, match not identified). Neutral shot under 'increasingly unhappy', carried by the REPORTED rumour card and the label. Window ends at 1.8 s (framed-shirt presentation at 1.95 s). [clips lane 2026-12-06: window 0.4-1.9: raw 0-0.3 is the tail of another blurred shot; shirt presentation starts at ~2.0 s; rate 0.55.]"
+    },
+    {
+      "clip": "09",
+      "moment": "m13",
+      "in_s": 0.0,
+      "out_s": 2.8,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.3,
+        0.07,
+        0.34,
+        0.92
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Sky interview smile (peek s07a, head-tight box) under 'Then Saturday, Coventry: Fernandes scored one, set up two'. A positive neutral close-up, labelled 'Sky Sports interview, not Coventry footage'; no Coventry footage exists. The 1G+2A hero carries the fact. Used ONCE. [clips lane 2026-12-06: window 0.0-2.8 (contiguous with 06); rate 0.68.]"
+    },
+    {
+      "clip": "10",
+      "moment": "m04",
+      "in_s": 4.65,
+      "out_s": 6.8,
+      "subject_t": 4.9,
+      "subject_box": [
+        0.5156,
+        0.1778,
+        0.2224,
+        0.8009
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Ipswich 4-1 goal celebration (30 Aug): arms out, run to the corner (peek t05a, s13a). Under 'he stays through January': Fernandes at Old Trafford in United kit, labelled ARCHIVE 30 AUG 2026. 50 fps source, slowed 0.68x. 4-1 scorebug cropped by the window. [clips lane 2026-12-06: window 4.65-6.8 (raw 4.5 is the wide shot); rate 0.63.]"
+    },
+    {
+      "clip": "11",
+      "moment": "m01",
+      "in_s": 10.5,
+      "out_s": 11.75,
+      "subject_t": 10.6,
+      "subject_box": [
+        0.3875,
+        0.2056,
+        0.2005,
+        0.7676
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Ipswich equaliser: Fernandes running toward the camera then the kneel-slide start (peek t04a). Second shot of line 8, same label. 50 fps. [clips lane 2026-12-06: window 10.5-11.75: from 10.2 the window overlapped the 1-1 scorebug; rate 0.50 (50 fps real frames).]"
+    },
+    {
+      "clip": "12",
+      "moment": "m02",
+      "in_s": 2.5,
+      "out_s": 3.4,
+      "subject_t": 3.0,
+      "subject_box": [
+        0.4656,
+        0.2389,
+        0.2786,
+        0.6731
+      ],
+      "event_t": 3.2,
+      "event_kind": "strike",
+      "zoom_punch": 1.1,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Ipswich, close-up strike with the keeper diving (peek s11a). NOT a goal (scoreboard stays 1-1), label says 'a Fernandes strike'. 0.5x slow under the reveal. Out at 3.4 s: a Betway pitch board enters at 3.5 s."
+    },
+    {
+      "clip": "13",
+      "moment": "m01",
+      "in_s": 11.75,
+      "out_s": 13.0,
+      "subject_t": 12.0,
+      "subject_box": [
+        0.3344,
+        0.1389,
+        0.2193,
+        0.7954
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Ipswich: kneel-slide celebration finishing, then he stands (peek t03a). Closer shot before the frame-1 echo (clip 01). [clips lane 2026-12-06: window 11.75-13.0 (contiguous with 11); rate 0.55.]"
+    }
+  ],
+  "hook_props": {
+    "kicker": "Fernandes reportedly extended. Ornstein:",
+    "hero": "VERY GOOD CHANCE",
+    "sub": "he leaves · Football365 · 2 Dec 2026",
+    "avoid": {
+      "x": 0,
+      "y": 120,
+      "w": 640,
+      "h": 760
+    }
+  }
+}

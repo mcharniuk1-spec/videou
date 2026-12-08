@@ -1,0 +1,5 @@
+# 091 · Illustration key poses
+
+[Atlas](091-art-atlas.png) generated with built-in ImageGen, 1 December 2026. A separate generic fan voting on a touchscreen is at the top. A generic kit helper unfolds an unmarked shirt at the bottom. These are concept shots for two 2-second inserts. No real footballer, actual match footage or named player has been fabricated. The 1536 × 1024 raster has six equal scenes and visible motion in both rows. Both backgrounds are original fictional Moorea-inspired settings. The genuine-player poster foreground remains open.
+
+Prompt applied an original 1990s television-sitcom-influenced football comic with convincing anatomy, ochre shading, controlled linework, cinematic light and navy/amber detail. Three actions in the first row were a hovering fingertip, a selection tap and a lifted hand with a check. Three actions in the second row were holding a folded green jersey, unfolding it and placing it back-up on a bench. Kept each backdrop and camera consistent. Excluded logos, lettering, actual people and any synthetic claims of a match occurrence. Add numeric overlays in the renderer.

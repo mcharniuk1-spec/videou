@@ -1,0 +1,108 @@
+{
+  "camera_frames_compared": 673,
+  "source_shot_count": 21,
+  "within_shot_transitions_over_0_1_luma": 650,
+  "mean_luma_error": 1.7905,
+  "max_luma_error": 2.1999,
+  "caps_srt_cues": 26,
+  "master": "121-howard-belgium.mp4",
+  "sha256": "9d2b62ff9d69c3784b6fde71a9241d15aa5f3f5ef6bf140b06079c9795e983c0",
+  "fps": 24,
+  "frames": 682,
+  "real_motion_ranges": [
+    [
+      9,
+      47
+    ],
+    [
+      47,
+      80
+    ],
+    [
+      80,
+      111
+    ],
+    [
+      111,
+      145
+    ],
+    [
+      145,
+      179
+    ],
+    [
+      179,
+      215
+    ],
+    [
+      215,
+      243
+    ],
+    [
+      243,
+      277
+    ],
+    [
+      277,
+      308
+    ],
+    [
+      308,
+      343
+    ],
+    [
+      343,
+      366
+    ],
+    [
+      366,
+      401
+    ],
+    [
+      401,
+      435
+    ],
+    [
+      435,
+      467
+    ],
+    [
+      467,
+      497
+    ],
+    [
+      497,
+      529
+    ],
+    [
+      529,
+      553
+    ],
+    [
+      553,
+      584
+    ],
+    [
+      584,
+      612
+    ],
+    [
+      612,
+      671
+    ],
+    [
+      671,
+      682
+    ]
+  ],
+  "generated_ranges": [
+    [
+      23,
+      48
+    ]
+  ],
+  "real_motion_frames": 673,
+  "generated_frames": 25,
+  "real_motion_pct": 98.6804,
+  "generated_pct": 3.6657
+}

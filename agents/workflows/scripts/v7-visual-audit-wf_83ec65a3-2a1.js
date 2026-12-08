@@ -1,0 +1,21 @@
+export const meta = {
+  name: 'v7-visual-audit',
+  description: 'Independent visual audit of 100 Football Shorts contact sheets, with adversarial verification of each finding',
+  phases: [{ title: 'Review', detail: '5 reviewers x 20 contact sheets' }, { title: 'Verify', detail: 'refute each flagged issue' }],
+}
+const DIR = '<VIDEO_OPS>/research/football100/v7/qa'
+const GROUPS = [0, 1, 2, 3, 4].map(g => Array.from({ length: 20 }, (_, i) => String(g * 20 + i + 1).padStart(3, '0')))
+const FIND = { type: 'object', properties: { findings: { type: 'array', items: { type: 'object', properties: {
+  video: { type: 'string' }, kind: { type: 'string', enum: ['forbidden_word', 'caption_problem', 'text_cutoff_or_overlap', 'bad_cover', 'bad_outro', 'blank_or_black_frame', 'bad_crop', 'style_inconsistency', 'other'] },
+  severity: { type: 'string', enum: ['high', 'medium', 'low'] }, frame_index: { type: 'integer' }, note: { type: 'string' } }, required: ['video', 'kind', 'severity', 'note'] } },
+  reviewed: { type: 'integer' } }, required: ['findings', 'reviewed'] }
+const VER = { type: 'object', properties: { real: { type: 'boolean' }, reason: { type: 'string' } }, required: ['real', 'reason'] }
+const RUBRIC = `Each file ${DIR}/NNN.jpg is a contact sheet of one finished vertical 9:16 football Short: a 4x2 grid of frames (each 270x480 px, magenta timestamp top-left). Frame 0 = cover/poster at t=0.05s, frames 1-4 = middles of the first animated cartoon interludes, frame 5 = footage just after the last interlude, frame 6 = mid-video, frame 7 = end card.
+Look at every sheet with the Read tool (it shows images). For each video report ONLY real, visible defects. Check: (1) any visible text containing the words betting, bet, tips, gamble, BeGambleAware, odds, bookmaker anywhere (forbidden_word, high); (2) burned-in subtitles cut off at the frame edge, overlapping another text block, unreadable or missing where a speaker line is plainly on screen (caption_problem / text_cutoff_or_overlap); (3) cover frame blank, unreadable or cropped badly (bad_cover); (4) end card (frame 7) missing logo, wrong or garbled text, mostly empty (bad_outro) - the expected end card is a dark navy card with ball logo, 'aboutfootball.uk', 'NEWS - ANALYSIS - FORECASTS' and 'MORE AT ABOUTFOOTBALL.UK'; (5) black, white or flat frames in the middle of a video (blank_or_black_frame - a fully dark footage moment with only subtitles counts, note it as low); (6) badly cropped or stretched footage (bad_crop). Dark moments in source footage are common; rate them low. Do not invent problems; if a sheet looks fine add no finding. Give frame_index (0-7) for each finding.`
+const reviews = await parallel(GROUPS.map((ids, g) => () => agent(`${RUBRIC}\n\nYour sheets: ${ids.map(i => `${DIR}/${i}.jpg`).join(', ')}.\nReturn all findings and set reviewed to the number of sheets you actually opened.`, { label: `review-${ids[0]}-${ids[19]}`, phase: 'Review', schema: FIND })))
+const all = reviews.filter(Boolean).flatMap(r => r.findings)
+log(`reviewers returned ${reviews.filter(Boolean).length}/5; reviewed counts: ${reviews.filter(Boolean).map(r => r.reviewed).join(',')}; findings: ${all.length}`)
+const toVerify = all.filter(f => f.severity !== 'low')
+const verdicts = await parallel(toVerify.map(f => () => agent(`A reviewer flagged this defect in a football Short contact sheet. Try to REFUTE it: open ${DIR}/${f.video}.jpg with the Read tool (4x2 grid of 270x480 frames, frame index = row*4+col, 0-based) and look at the exact frame. Claimed defect: kind=${f.kind}, severity=${f.severity}, frame ${f.frame_index}: ${f.note}. Say real=true only if you clearly see it yourself; if it is a normal part of the design, a dark source-footage moment, or you cannot see it, real=false.`, { label: `verify-${f.video}-${f.kind}`, phase: 'Verify', schema: VER }).then(v => ({ ...f, verdict: v }))))
+const confirmed = verdicts.filter(Boolean).filter(v => v.verdict && v.verdict.real)
+return { reviewed: reviews.filter(Boolean).map(r => r.reviewed), totalFindings: all.length, low: all.filter(f => f.severity === 'low'), verifiedCount: toVerify.length, confirmed, refuted: verdicts.filter(Boolean).filter(v => v.verdict && !v.verdict.real).map(v => ({ video: v.video, kind: v.kind, why: v.verdict.reason })) }

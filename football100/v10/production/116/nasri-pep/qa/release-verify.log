@@ -1,0 +1,34 @@
+{
+  "duration_seconds": 28.041666666666668,
+  "frames": 673,
+  "fps": 24,
+  "camera_windows": 24,
+  "any_actual_moving_frames": 663,
+  "strict_release_moving_frames": 643,
+  "strict_release_moving_pct": 95.5423,
+  "generated_frames": 20,
+  "generated_pct": 2.9718,
+  "photographic_cover_frames": 10,
+  "overlay_photo_frames": 0,
+  "cover_seconds": 0.35,
+  "caption_cues": 30,
+  "loudness": {
+    "input_i": "-14.94",
+    "input_tp": "-2.19",
+    "input_lra": "3.80",
+    "input_thresh": "-25.81",
+    "output_i": "-14.87",
+    "output_tp": "-2.07",
+    "output_lra": "2.70",
+    "output_thresh": "-25.70",
+    "normalization_type": "dynamic",
+    "target_offset": "0.37"
+  },
+  "sha256": {
+    "116-nasri-pep.mp4": "bd0808b2c33ae8833430fe2914c61c66064549fd7e420b613f9b037b5369b19c",
+    "116-nasri-pep.srt": "a83fcec6eb90a603b0d6a3608720d00717f4efc9cb13196a8c59d7b2127e416c",
+    "poster-1080x1920.jpg": "11b6291fcca4ca03a2ab443e730c7b10a3280a5b5473ebe552b9845c947a7fb7",
+    "poster-2160x3840.jpg": "8395a255212e0d98b2a59787192e4f8b52fb6096aea4cf87299a2e7d0d212d42",
+    "motion-coverage.json": "e53cc13cffbc7e99645f78bd7392a640895250c9f9ed97c28c5af2f93fcd73b3"
+  }
+}

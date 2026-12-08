@@ -1,0 +1,574 @@
+{
+ "patched_shots": [
+  "s5k3",
+  "s6k2",
+  "s6k3"
+ ],
+ "video": "074",
+ "kind": "short",
+ "file": "v9/art/exports/short/074_parker_s_first_game_3_3_at_cardiff_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 480,
+ "endcard_frames": 112,
+ "total_frames": 595,
+ "duration_s": 24.7917,
+ "scenes": [
+  1,
+  4,
+  5,
+  6
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 46,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 35,
+   "out_first": 49
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 84
+  },
+  {
+   "shot": "s4k1",
+   "src_first": 7,
+   "src_last": 46,
+   "out_first": 120
+  },
+  {
+   "shot": "s4k2",
+   "src_first": 1,
+   "src_last": 35,
+   "out_first": 160
+  },
+  {
+   "shot": "s4k3",
+   "src_first": 1,
+   "src_last": 46,
+   "out_first": 195
+  },
+  {
+   "shot": "s5k1",
+   "src_first": 1,
+   "src_last": 46,
+   "out_first": 241
+  },
+  {
+   "shot": "s5k2",
+   "src_first": 1,
+   "src_last": 34,
+   "out_first": 287
+  },
+  {
+   "shot": "s5k3",
+   "src_first": 1,
+   "src_last": 47,
+   "out_first": 321
+  },
+  {
+   "shot": "s6k1",
+   "src_first": 1,
+   "src_last": 34,
+   "out_first": 368
+  },
+  {
+   "shot": "s6k2",
+   "src_first": 1,
+   "src_last": 46,
+   "out_first": 402
+  },
+  {
+   "shot": "s6k3",
+   "src_first": 1,
+   "src_last": 35,
+   "out_first": 448
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 1,
+   "next_scene": 4,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 120,
+   "offset_to_beat_frames": 1.8
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 4.737,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 4,
+   "src0": 16.773,
+   "src1": 21.759,
+   "out": 5.022,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 5,
+   "src0": 22.109,
+   "src1": 26.956,
+   "out": 10.167,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 6,
+   "src0": 27.306,
+   "src1": 32.025,
+   "out": 15.364,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 8,
+   "src0": 38.905,
+   "src1": 42.968,
+   "out": 20.305,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "crowd_roar",
+   "t": 2.392
+  },
+  {
+   "name": "net_swish",
+   "t": 8.475
+  },
+  {
+   "name": "crowd_chant",
+   "t": 13.725
+  },
+  {
+   "name": "net_swish",
+   "t": 17.1
+  },
+  {
+   "name": "crowd_roar",
+   "t": 19.016
+  }
+ ],
+ "music": {
+  "track": "51",
+  "source_start_s": 11.042
+ },
+ "captions": [
+  {
+   "w": "Three-nil",
+   "s": 0.225,
+   "e": 0.766,
+   "line": 0
+  },
+  {
+   "w": "down",
+   "s": 0.505,
+   "e": 0.745,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "s": 0.745,
+   "e": 0.905,
+   "line": 0
+  },
+  {
+   "w": "half-time.",
+   "s": 1.199,
+   "e": 1.794,
+   "line": 0
+  },
+  {
+   "w": "Three-all",
+   "s": 1.794,
+   "e": 2.335,
+   "line": 0
+  },
+  {
+   "w": "at",
+   "s": 2.085,
+   "e": 2.225,
+   "line": 0
+  },
+  {
+   "w": "full",
+   "s": 2.225,
+   "e": 2.445,
+   "line": 0
+  },
+  {
+   "w": "time.",
+   "s": 2.445,
+   "e": 2.745,
+   "line": 0
+  },
+  {
+   "w": "Welcome",
+   "s": 3.105,
+   "e": 3.385,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "s": 3.385,
+   "e": 3.625,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "s": 3.625,
+   "e": 3.705,
+   "line": 0
+  },
+  {
+   "w": "job,",
+   "s": 3.705,
+   "e": 4.005,
+   "line": 0
+  },
+  {
+   "w": "Scott",
+   "s": 4.225,
+   "e": 4.405,
+   "line": 0
+  },
+  {
+   "w": "Parker.",
+   "s": 4.405,
+   "e": 4.785,
+   "line": 0
+  },
+  {
+   "w": "Half-time",
+   "s": 5.042,
+   "e": 5.584,
+   "line": 3
+  },
+  {
+   "w": "arrived",
+   "s": 5.389,
+   "e": 5.749,
+   "line": 3
+  },
+  {
+   "w": "at",
+   "s": 5.749,
+   "e": 5.949,
+   "line": 3
+  },
+  {
+   "w": "three-nil.",
+   "s": 6.181,
+   "e": 6.778,
+   "line": 3
+  },
+  {
+   "w": "So",
+   "s": 6.709,
+   "e": 6.889,
+   "line": 3
+  },
+  {
+   "w": "Parker",
+   "s": 6.889,
+   "e": 7.189,
+   "line": 3
+  },
+  {
+   "w": "made",
+   "s": 7.189,
+   "e": 7.409,
+   "line": 3
+  },
+  {
+   "w": "changes,",
+   "s": 7.409,
+   "e": 7.829,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "s": 7.829,
+   "e": 8.329,
+   "line": 3
+  },
+  {
+   "w": "Divine",
+   "s": 8.329,
+   "e": 8.629,
+   "line": 3
+  },
+  {
+   "w": "Mukasa",
+   "s": 8.629,
+   "e": 9.149,
+   "line": 3
+  },
+  {
+   "w": "pulled",
+   "s": 9.149,
+   "e": 9.489,
+   "line": 3
+  },
+  {
+   "w": "one",
+   "s": 9.489,
+   "e": 9.709,
+   "line": 3
+  },
+  {
+   "w": "back.",
+   "s": 9.709,
+   "e": 9.949,
+   "line": 3
+  },
+  {
+   "w": "But",
+   "s": 10.187,
+   "e": 10.278,
+   "line": 4
+  },
+  {
+   "w": "suddenly",
+   "s": 10.278,
+   "e": 10.638,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "s": 10.638,
+   "e": 10.938,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "s": 10.938,
+   "e": 11.038,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "s": 11.038,
+   "e": 11.158,
+   "line": 4
+  },
+  {
+   "w": "contest.",
+   "s": 11.158,
+   "e": 11.498,
+   "line": 4
+  },
+  {
+   "w": "Arne",
+   "s": 12.118,
+   "e": 12.278,
+   "line": 4
+  },
+  {
+   "w": "Engels",
+   "s": 12.278,
+   "e": 12.598,
+   "line": 4
+  },
+  {
+   "w": "scored",
+   "s": 12.598,
+   "e": 12.898,
+   "line": 4
+  },
+  {
+   "w": "his",
+   "s": 12.898,
+   "e": 13.098,
+   "line": 4
+  },
+  {
+   "w": "first",
+   "s": 13.098,
+   "e": 13.338,
+   "line": 4
+  },
+  {
+   "w": "West",
+   "s": 13.338,
+   "e": 13.618,
+   "line": 4
+  },
+  {
+   "w": "Ham",
+   "s": 13.618,
+   "e": 13.878,
+   "line": 4
+  },
+  {
+   "w": "goal:",
+   "s": 13.878,
+   "e": 14.158,
+   "line": 4
+  },
+  {
+   "w": "three-two.",
+   "s": 14.37,
+   "e": 14.984,
+   "line": 4
+  },
+  {
+   "w": "Then",
+   "s": 15.384,
+   "e": 15.484,
+   "line": 5
+  },
+  {
+   "w": "Jarrod",
+   "s": 15.484,
+   "e": 15.864,
+   "line": 5
+  },
+  {
+   "w": "Bowen",
+   "s": 15.864,
+   "e": 16.224,
+   "line": 5
+  },
+  {
+   "w": "crossed,",
+   "s": 16.224,
+   "e": 16.504,
+   "line": 5
+  },
+  {
+   "w": "Max",
+   "s": 16.924,
+   "e": 17.104,
+   "line": 5
+  },
+  {
+   "w": "Kilman",
+   "s": 17.104,
+   "e": 17.504,
+   "line": 5
+  },
+  {
+   "w": "turned",
+   "s": 17.504,
+   "e": 17.764,
+   "line": 5
+  },
+  {
+   "w": "it",
+   "s": 17.764,
+   "e": 17.924,
+   "line": 5
+  },
+  {
+   "w": "in,",
+   "s": 17.924,
+   "e": 18.104,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "s": 18.424,
+   "e": 18.524,
+   "line": 5
+  },
+  {
+   "w": "three-nil",
+   "s": 18.444,
+   "e": 18.886,
+   "line": 5
+  },
+  {
+   "w": "had",
+   "s": 18.904,
+   "e": 19.104,
+   "line": 5
+  },
+  {
+   "w": "become",
+   "s": 19.104,
+   "e": 19.364,
+   "line": 5
+  },
+  {
+   "w": "three-all.",
+   "s": 19.469,
+   "e": 20.053,
+   "line": 5
+  },
+  {
+   "w": "Football",
+   "s": 20.325,
+   "e": 20.44,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 20.44,
+   "e": 20.86,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 21.24,
+   "e": 21.4,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 21.4,
+   "e": 21.78,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 21.78,
+   "e": 22.18,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 22.18,
+   "e": 22.58,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 22.58,
+   "e": 22.94,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 22.94,
+   "e": 23.58,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 23.892,
+   "e": 24.13,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 23.912,
+   "e": 24.1,
+   "line": 7
+  }
+ ]
+}

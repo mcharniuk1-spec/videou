@@ -1,0 +1,30 @@
+{
+  "master": "128-rapinoe-equal-pay.mp4",
+  "sha256": "023f7f7e4335d78d50145f798ea6928594cbff6b7efee2d88c995578b936b095",
+  "fps": 24,
+  "frames": 785,
+  "real_motion_ranges": [
+    [
+      10,
+      541
+    ],
+    [
+      582,
+      740
+    ],
+    [
+      761,
+      785
+    ]
+  ],
+  "generated_ranges": [
+    [
+      740,
+      761
+    ]
+  ],
+  "real_motion_frames": 713,
+  "generated_frames": 21,
+  "real_motion_pct": 90.828,
+  "generated_pct": 2.6752
+}

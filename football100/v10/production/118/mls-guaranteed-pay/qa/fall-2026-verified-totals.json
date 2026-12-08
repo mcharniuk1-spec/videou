@@ -1,0 +1,218 @@
+{
+  "source": "https://www.mlsplayers.org/salary-guide",
+  "data_as_of": "2026-10-09",
+  "all_rows": 970,
+  "duplicates": [],
+  "top_players": [
+    {
+      "first": "Lionel",
+      "last": "Messi",
+      "club": "Inter Miami",
+      "position": "Right Wing",
+      "base": 25000000,
+      "guaranteed": 28333333
+    },
+    {
+      "first": "Robert",
+      "last": "Lewandowski",
+      "club": "Chicago Fire",
+      "position": "Center Forward",
+      "base": 16000000,
+      "guaranteed": 19510000
+    },
+    {
+      "first": "Antoine",
+      "last": "Griezmann",
+      "club": "Orlando City SC",
+      "position": "Center Forward",
+      "base": 10443243,
+      "guaranteed": 13938354
+    },
+    {
+      "first": "Heung-min",
+      "last": "Son",
+      "club": "LAFC",
+      "position": "Left Wing",
+      "base": 10368750,
+      "guaranteed": 11152852
+    },
+    {
+      "first": "Breel",
+      "last": "Embolo",
+      "club": "Atlanta United",
+      "position": "Center Forward",
+      "base": 9740000,
+      "guaranteed": 10811400
+    },
+    {
+      "first": "Rodrigo",
+      "last": "De Paul",
+      "club": "Inter Miami",
+      "position": "Central Midfield",
+      "base": 7569000,
+      "guaranteed": 9688320
+    }
+  ],
+  "club_totals": [
+    {
+      "club": "Inter Miami",
+      "players": 32,
+      "guaranteed": 59374083
+    },
+    {
+      "club": "Chicago Fire",
+      "players": 31,
+      "guaranteed": 41284567
+    },
+    {
+      "club": "Atlanta United",
+      "players": 28,
+      "guaranteed": 38351663
+    },
+    {
+      "club": "LA Galaxy",
+      "players": 30,
+      "guaranteed": 34905056
+    },
+    {
+      "club": "LAFC",
+      "players": 31,
+      "guaranteed": 32910187
+    },
+    {
+      "club": "Columbus Crew",
+      "players": 34,
+      "guaranteed": 28141566
+    },
+    {
+      "club": "Orlando City SC",
+      "players": 30,
+      "guaranteed": 28130180
+    },
+    {
+      "club": "Charlotte FC",
+      "players": 34,
+      "guaranteed": 26539230
+    },
+    {
+      "club": "New York City FC",
+      "players": 37,
+      "guaranteed": 25880688
+    },
+    {
+      "club": "Nashville SC",
+      "players": 31,
+      "guaranteed": 24966257
+    },
+    {
+      "club": "New England Revolution",
+      "players": 36,
+      "guaranteed": 24911916
+    },
+    {
+      "club": "FC Cincinnati",
+      "players": 34,
+      "guaranteed": 24816753
+    },
+    {
+      "club": "Vancouver Whitecaps",
+      "players": 34,
+      "guaranteed": 24731144
+    },
+    {
+      "club": "Toronto FC",
+      "players": 33,
+      "guaranteed": 23968502
+    },
+    {
+      "club": "St. Louis City SC",
+      "players": 34,
+      "guaranteed": 22823946
+    },
+    {
+      "club": "Seattle Sounders FC",
+      "players": 29,
+      "guaranteed": 22681592
+    },
+    {
+      "club": "San Jose Earthquakes",
+      "players": 35,
+      "guaranteed": 21317528
+    },
+    {
+      "club": "New York Red Bulls",
+      "players": 36,
+      "guaranteed": 21082078
+    },
+    {
+      "club": "Portland Timbers",
+      "players": 28,
+      "guaranteed": 18977494
+    },
+    {
+      "club": "San Diego FC",
+      "players": 32,
+      "guaranteed": 18659802
+    },
+    {
+      "club": "Austin FC",
+      "players": 25,
+      "guaranteed": 18010601
+    },
+    {
+      "club": "Houston Dynamo",
+      "players": 26,
+      "guaranteed": 17497005
+    },
+    {
+      "club": "Real Salt Lake",
+      "players": 42,
+      "guaranteed": 17027285
+    },
+    {
+      "club": "Colorado Rapids",
+      "players": 30,
+      "guaranteed": 16596864
+    },
+    {
+      "club": "Minnesota United",
+      "players": 34,
+      "guaranteed": 16251167
+    },
+    {
+      "club": "FC Dallas",
+      "players": 36,
+      "guaranteed": 15485758
+    },
+    {
+      "club": "CF Montreal",
+      "players": 32,
+      "guaranteed": 15015578
+    },
+    {
+      "club": "DC United",
+      "players": 29,
+      "guaranteed": 14551126
+    },
+    {
+      "club": "Sporting Kansas City",
+      "players": 29,
+      "guaranteed": 13299801
+    },
+    {
+      "club": "Philadelphia Union",
+      "players": 31,
+      "guaranteed": 12639486
+    },
+    {
+      "club": "MLS Pool",
+      "players": 6,
+      "guaranteed": 3524503
+    },
+    {
+      "club": "Retired",
+      "players": 1,
+      "guaranteed": 175000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "short_source_time": 6.979,
+    "precise_source_time": 7277,
+    "source_offset_seconds": 7270.021,
+    "normalized_correlation": 0.9999873724239899
+  },
+  {
+    "short_source_time": 11.979,
+    "precise_source_time": 7282,
+    "source_offset_seconds": 7270.021,
+    "normalized_correlation": 0.9999333434344727
+  },
+  {
+    "short_source_time": 16.979,
+    "precise_source_time": 7287,
+    "source_offset_seconds": 7270.021,
+    "normalized_correlation": 0.9999704548335361
+  },
+  {
+    "short_source_time": 20.979,
+    "precise_source_time": 7291,
+    "source_offset_seconds": 7270.021,
+    "normalized_correlation": 0.9999658804646667
+  }
+]

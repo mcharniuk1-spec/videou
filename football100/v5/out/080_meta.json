@@ -1,0 +1,98 @@
+{
+ "no": 80,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/080_inter_beat_como_2_0_to_trail_lazio_b.mp4",
+ "total": 38.733333333333334,
+ "outro_start": 32.38,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/080/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.8,
+   "end": 6.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/080/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.366666666666667,
+   "end": 12.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/080/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "PROVOC",
+   "start": 16.2,
+   "end": 17.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/080/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 19.4,
+   "end": 21.166666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/080/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "NEWS",
+   "start": 23.7,
+   "end": 25.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/080/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 28.6,
+   "end": 30.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/080/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Lazio stumble",
+   "a": 21.333333333333332,
+   "b": 22.333333333333332
+  },
+  {
+   "text": "One point back",
+   "a": 25.6,
+   "b": 27.8
+  }
+ ],
+ "caption_sprites": 96,
+ "whoosh": [
+  0.0,
+  4.6499999999999995,
+  10.216666666666667,
+  16.05,
+  19.25,
+  23.55,
+  28.450000000000003,
+  32.28
+ ],
+ "shots": 12
+}

@@ -1,0 +1,155 @@
+{
+  "id": "179",
+  "event_key": "2026-03-05-messi-inter-miami-mls-cup-ceremony",
+  "title": "MESSI’S PINK BALL. MIAMI’S FIRST MLS CUP.",
+  "date": "2026-03-05",
+  "style": "comic realism",
+  "voice": "bm_george",
+  "beats": [
+    {
+      "role": "hook",
+      "overlay": "MESSI’S PINK BALL",
+      "detail": "INTER MIAMI’S FIRST MLS CUP",
+      "voice": [
+        "Lionel Messi handed over a pink football.",
+        "Here’s what Inter Miami had won."
+      ],
+      "shots": [
+        {
+          "kind": "poster",
+          "frames": 15
+        },
+        {
+          "kind": "ceremony",
+          "in": 38.2,
+          "frames": 118
+        },
+        {
+          "kind": "messi"
+        }
+      ]
+    },
+    {
+      "role": "stakes",
+      "overlay": "A FIRST FOR MIAMI",
+      "detail": "INTER MIAMI 3–1 VANCOUVER",
+      "voice": [
+        "Three months earlier, Miami beat Vancouver three-one.",
+        "That was the club's first Major League Soccer Cup."
+      ],
+      "shots": [
+        {
+          "kind": "ceremony",
+          "in": 13.6
+        }
+      ]
+    },
+    {
+      "role": "the turn",
+      "overlay": "NO GOALS. TWO ASSISTS.",
+      "detail": "MESSI AT 1–1 IN THE FINAL",
+      "voice": [
+        "Messi didn't score in the final.",
+        "His first assist broke the one-all draw."
+      ],
+      "shots": [
+        {
+          "kind": "ceremony",
+          "in": 25,
+          "frames": 90
+        },
+        {
+          "kind": "messi"
+        }
+      ]
+    },
+    {
+      "role": "the winner",
+      "overlay": "71′. DE PAUL.",
+      "detail": "MESSI’S PASS MAKES IT 2–1",
+      "voice": [
+        "On seventy-one minutes,",
+        "Messi picked out Rodrigo De Paul on the break.",
+        "De Paul put Miami ahead."
+      ],
+      "shots": [
+        {
+          "kind": "ceremony",
+          "in": 31,
+          "frames": 110
+        },
+        {
+          "kind": "first",
+          "frames": 48
+        },
+        {
+          "kind": "ceremony",
+          "in": 49
+        }
+      ]
+    },
+    {
+      "role": "the closer",
+      "overlay": "90+6′. ALLENDE.",
+      "detail": "MESSI’S SECOND ASSIST SEALS 3–1",
+      "voice": [
+        "In the sixth minute of stoppage time,",
+        "Messi found Tadeo Allende.",
+        "Three-one."
+      ],
+      "shots": [
+        {
+          "kind": "ceremony",
+          "in": 59,
+          "frames": 81
+        },
+        {
+          "kind": "second",
+          "frames": 48
+        },
+        {
+          "kind": "ceremony",
+          "in": 68
+        }
+      ]
+    },
+    {
+      "role": "the return",
+      "overlay": "TWO ASSISTS. MVP.",
+      "detail": "MIAMI BRINGS THE CUP TO WASHINGTON",
+      "voice": [
+        "Two assists. Cup final MVP.",
+        "On March the fifth, Miami brought the trophy to Washington."
+      ],
+      "shots": [
+        {
+          "kind": "ledger",
+          "frames": 35
+        },
+        {
+          "kind": "ceremony",
+          "in": 75
+        }
+      ]
+    },
+    {
+      "role": "question",
+      "overlay": "WHICH PASS MATTERED?",
+      "detail": "71′ GO-AHEAD  /  90+6′ CLOSER",
+      "voice": [
+        "Which pass mattered most?",
+        "The winner or the one that made it safe?"
+      ],
+      "shots": [
+        {
+          "kind": "ceremony",
+          "in": 94,
+          "frames": 90
+        },
+        {
+          "kind": "pair"
+        }
+      ]
+    }
+  ]
+}

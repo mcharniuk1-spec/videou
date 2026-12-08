@@ -1,0 +1,109 @@
+{
+ "src_url": "https://www.youtube.com/watch?v=9eNepSg6YO8",
+ "src_file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m09.mp4",
+ "src_in": 3.9,
+ "src_out": 4.08,
+ "src_fps": 25.0,
+ "src_res": [
+  1920,
+  1080
+ ],
+ "speed_map": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.2,
+   1.0
+  ]
+ ],
+ "subject_track": [
+  {
+   "t": 0.0,
+   "cx": 0.5254,
+   "cy": 0.6166,
+   "w": 1.6991,
+   "h": 0.7702
+  },
+  {
+   "t": 0.0333,
+   "cx": 0.516,
+   "cy": 0.6159,
+   "w": 1.7008,
+   "h": 0.773
+  },
+  {
+   "t": 0.0667,
+   "cx": 0.5041,
+   "cy": 0.6137,
+   "w": 1.7008,
+   "h": 0.7773
+  },
+  {
+   "t": 0.1,
+   "cx": 0.4918,
+   "cy": 0.6098,
+   "w": 1.6991,
+   "h": 0.7826
+  },
+  {
+   "t": 0.1333,
+   "cx": 0.4811,
+   "cy": 0.605,
+   "w": 1.6962,
+   "h": 0.7885
+  },
+  {
+   "t": 0.1667,
+   "cx": 0.4734,
+   "cy": 0.6006,
+   "w": 1.6926,
+   "h": 0.7944
+  }
+ ],
+ "events": [],
+ "notes": "upscaled x1.78 (max x1.78) from 1920x1080 source; slow-mo method: none; blur 0.5",
+ "prep": {
+  "tool": "prep_clip.py",
+  "out_size": [
+   1080,
+   1920
+  ],
+  "out_fps": 30,
+  "frames": 6,
+  "duration": 0.2,
+  "zoom_base": 1.0,
+  "zoom_punch": null,
+  "event_t_src": null,
+  "subject_t": 3.95,
+  "subject_box": [
+   0.4094,
+   0.2444,
+   0.5755,
+   0.7454
+  ],
+  "upscale_mean": 1.778,
+  "upscale_max": 1.778,
+  "upscale_min": 1.778,
+  "crop_px_h": [
+   1080.0,
+   1080.0
+  ],
+  "tracker": {
+   "frames": 6,
+   "hold_frac": 0.0,
+   "det_frac": 0.0,
+   "mean_conf": 0.921
+  },
+  "blur": 0.5,
+  "blur_mode": "auto",
+  "grade": "subtle",
+  "smooth_s": 0.32,
+  "slowmo": null,
+  "slowmo_method": null,
+  "render_seconds": 1.5,
+  "total_seconds": 5.0,
+  "sec_per_out_sec": 25.09
+ }
+}

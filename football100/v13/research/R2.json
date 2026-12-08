@@ -1,0 +1,212 @@
+{
+  "slice": "OFF THE PITCH",
+  "stories": [
+    {
+      "id": "t01",
+      "working_title": "41% - the number that says Manchester United could go down",
+      "personalities": ["Mauricio Pochettino", "Bruno Fernandes", "Luke Shaw", "Sir Jim Ratcliffe"],
+      "angle": "Opta's model gives Man United a 41.3% relegation risk (3 Dec) while bookmakers price it at about 16-18%. Provable hot take: two serious sources, two very different probabilities. Pochettino is the first United manager since 1921 to lose his first three league games; two directors gone in a week.",
+      "status": "MARKET",
+      "news_date": "2026-12-03",
+      "summary": "Man Utd are 19th with 8 points from 13 games, winless in 11 league games (one win all season, 30 Aug 5-2 v Ipswich). Opta supercomputer: 41.3% relegation (up from 2.8% pre-season; 38.06% on 30 Nov). Bookmaker snapshot: +450 (implied about 18.2%) per TSN on 3 Dec, opening price +40000; Sky Bet / bet365 5/1 (about 16.7%) on 30 Nov per Squawka. Pochettino (appointed after Michael Carrick was sacked on 12 Nov) lost 4-0 to Brentford (28 Nov) and 2-1 at Newcastle (2 Dec). Director of football Jason Wilcox left on 1 Dec; director of performance Sam Erith reportedly dismissed days later (The Sun, via Yahoo). Next: Coventry at home (Sat 5 Dec), then Crystal Palace away.",
+      "facts": [
+        {"claim": "Opta supercomputer gives Man United a 41.3% chance of relegation (10,000 simulations); pre-season it was 2.8%. United have 8 points from 13 games (0.62 per game), winless in last 11 league games.", "source_url": "https://theanalyst.com/articles/man-utd-premier-league-relegation-threat-stats", "source_name": "The Analyst (Opta)", "date": "2026-12-03"},
+        {"claim": "Earlier Opta figure: 38.06% relegation chance, most likely finish 16th, 10.82% chance of finishing 20th.", "source_url": "https://aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league", "source_name": "Al Jazeera", "date": "2026-11-30"},
+        {"claim": "Historical context from Opta: of 17 teams with exactly 8 points after 13 matchdays, 10 went down (58.8%); of teams with fewer than 9 points at this stage, 69.4% were relegated.", "source_url": "https://theanalyst.com/articles/man-utd-premier-league-relegation-threat-stats", "source_name": "The Analyst (Opta)", "date": "2026-12-03"},
+        {"claim": "Pochettino is the first United manager since John Chapman (1921) to lose his first three league games; Newcastle 2-1 Man Utd on Wed 2 Dec, United 19th, only league win this season v Ipswich in August.", "source_url": "https://sports.yahoo.com/soccer/articles/pochettino-makes-worst-man-utd-002058610.html", "source_name": "Yahoo Sports", "date": "2026-12-03"},
+        {"claim": "Newcastle 2-1 Man Utd at St James' Park, 2 Dec: Harvey Barnes 30' and 85', Luke Shaw header 88' from a Bryan Mbeumo cross (ESPN/Sky/NBC all list the result; Shaw minute 88 in most, 89 in one).", "source_url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united", "source_name": "ESPN (match page, seen in search results; page not opened)", "date": "2026-12-02"},
+        {"claim": "Man Utd lost 4-0 at home to Brentford on Sat 28 Nov (Callum Wilson 2, Kristoffer Ajer, Kevin Schade).", "source_url": "https://aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league", "source_name": "Al Jazeera", "date": "2026-11-30"},
+        {"claim": "Director of football Jason Wilcox's exit announced Tuesday 1 Dec, three weeks after Pochettino arrived; Wilcox was partly blamed for a summer recruitment drive of nearly GBP 150m.", "source_url": "https://www.sportbible.com/football/football-news/man-utd/gareth-southgate-not-surprised-by-jason-wilcox-sacking-man-utd-336489-20261205", "source_name": "SportBible", "date": "2026-12-05"},
+        {"claim": "Director of performance Sam Erith reportedly sacked (The Sun) days after Wilcox; the article says Ratcliffe played a decisive role in both departures (no direct Ratcliffe quote). Press framing, no official club statement.", "source_url": "https://sports.yahoo.com/soccer/articles/another-old-trafford-axe-sir-162723157.html", "source_name": "Yahoo Sports (citing The Sun)", "date": "2026-12-04"},
+        {"claim": "Michael Carrick was sacked by United on 12 Nov and Pochettino appointed as replacement.", "source_url": "https://www.skysports.com/football/news/13610882/mauricio-pochettino-appointed-as-manchester-united-head-coach-after-michael-carricks-sacking-at-old-trafford", "source_name": "Sky Sports (headline seen in search; date 12 Nov taken from Oddschecker search summary, page not opened)", "date": "2026-11-12"}
+      ],
+      "odds": [
+        {"market": "Man Utd to be relegated, 2026/27 Premier League", "value": "+450 (implied about 18.2% before margin); opening price +40000", "source": "TSN (sportsbook not named)", "date": "2026-12-03", "url": "https://www.tsn.ca/betting/article/what-are-the-odds-manchester-united-is-relegated-from-the-epl/"},
+        {"market": "Man Utd to be relegated (Sky Bet and bet365)", "value": "5/1 (implied about 16.7%); Sky Bet cut from 17/1 a week earlier", "source": "Squawka (page returned HTTP 403 on fetch; figure from search-result summary, UNVERIFIED by fetch)", "date": "2026-11-30", "url": "https://www.squawka.com/en/news/man-utd-relegation-odds-cut-5-1/"},
+        {"market": "Man Utd relegation, best price", "value": "+550 (implied 15.4%)", "source": "Oddschecker (HTTP 403 on fetch; figure from search-result summary, UNVERIFIED by fetch)", "date": "2026-12-02", "url": "https://www.oddschecker.com/us/insight/soccer/20261202-man-united-relegation-odds-how-to-bet-on-the-2026-27-premier-league-relegation"}
+      ],
+      "outcome_or_rumour": "OPEN. Season-long outcome unresolved. The Sat 5 Dec home game v Coventry (Man Utd -185 favourites per TSN) had no final score at research time (VAVEL live page showed 0-0 pre-kick-off). Re-check before scripting; if United won, hook flips to 'first win after 11'. Video must frame model vs market as a snapshot, not a prediction.",
+      "moments_needed": [
+        {"what": "Luke Shaw header pulling one back after Mbeumo cross", "player": "Luke Shaw", "match": "Newcastle 2-1 Man Utd", "date": "2026-12-02", "competition": "Premier League", "minute_hint": "88'"},
+        {"what": "Bruno Fernandes hat-trick goals (open play 40', penalty 61', 68')", "player": "Bruno Fernandes", "match": "Man Utd 5-2 Ipswich", "date": "2026-08-30", "competition": "Premier League", "minute_hint": "40', 61', 68'"},
+        {"what": "Bruno Fernandes penalty and divot-assisted long-range goal", "player": "Bruno Fernandes", "match": "Sporting 2-2 Man Utd", "date": "2026-11-25", "competition": "Champions League", "minute_hint": "48', 50'"},
+        {"what": "Callum Wilson / Schade goals in Brentford rout (the low point, opposition B-roll with Old Trafford reaction)", "player": "Callum Wilson", "match": "Man Utd 0-4 Brentford", "date": "2026-11-28", "competition": "Premier League", "minute_hint": "any of 4 goals"},
+        {"what": "Pochettino touchline reaction / Old Trafford exterior (any official clip 28 Nov-5 Dec)", "player": "Mauricio Pochettino", "match": "Newcastle v Man Utd or Man Utd v Brentford", "date": "2026-12-02", "competition": "Premier League", "minute_hint": "post-goal / full time"}
+      ],
+      "hook_ideas": [
+        "Forty-one percent. That is Opta's chance that Manchester United get relegated - and the bookmakers say sixteen.",
+        "Nobody has started a United job this badly since 1921, and two directors were gone before he got his first point.",
+        "Pre-season, relegation was a four-hundred-to-one joke. Now the supercomputer is not laughing."
+      ],
+      "score": 9.2
+    },
+    {
+      "id": "t02",
+      "working_title": "From 33/1 to sack-race favourite in a fortnight - then Estevao saved Alonso",
+      "personalities": ["Xabi Alonso", "Estevao", "Levi Colwill"],
+      "angle": "Xabi Alonso went from long shot to the sack-race market's top name after three straight league defeats, then Chelsea won 2-1 with goals on 90+4 and 90+6. Odds snapshot plus a last-gasp outcome: 'two goals between Alonso and the sack'.",
+      "status": "MARKET",
+      "news_date": "2026-12-03",
+      "summary": "Chelsea lost 1-4 at home to Leeds (22 Nov, first Leeds league win at Stamford Bridge since 1999) and lost two more to stand on a three-game losing run. On Wed 2 Dec they trailed Crystal Palace (bottom, seven straight league losses) 0-1 from the 49th minute until Levi Colwill equalised in stoppage time and Estevao won it a couple of minutes later (assist Valentin Barco). Alonso: 'more paper talk than real talk'. Sack-race odds moved sharply (Sky Bet 10/1 late Nov; a Squawka 3 Dec headline names Alonso favourite). Chelsea 8th on 19 points; Liverpool visit Stamford Bridge Sat 5 Dec.",
+      "facts": [
+        {"claim": "Chelsea 2-1 Crystal Palace, Stamford Bridge, Wed 2 Dec: Mateta 49' (after an Emiliano Martinez spill), Colwill 90+4', Estevao 90+6' (assist Valentin Barco). Minute of the last two varies by source (NBC lists 94' and 96'/97').", "source_url": "https://www.vavel.com/en/football/2026/12/02/1281760-chelsea-vs-crystal-palace-live-latest-score-goals-and-premier-league-updates.html", "source_name": "VAVEL", "date": "2026-12-02"},
+        {"claim": "Win ended a three-game losing streak; Chelsea moved from 11th (16 pts) to 8th (19 pts); Palace were bottom and had lost seven straight league games; recap said Alonso was minutes from facing really uncomfortable questions.", "source_url": "https://www.nbcsports.com/soccer/live/chelsea-vs-crystal-palace-live-updates-can-blues-stop-the-rot-against-last-place-eagles", "source_name": "NBC Sports", "date": "2026-12-02"},
+        {"claim": "Leeds 4-1 Chelsea at Stamford Bridge on Sat 22 Nov: Chelsea's third league defeat in four; Moises Caicedo injured early; home fans booed; Alonso called the team 'fragile'.", "source_url": "https://sports.yahoo.com/articles/alonso-admits-chelsea-fragile-4-195644869.html", "source_name": "Yahoo Sports (result confirmed via search summary; page not opened)", "date": "2026-11-22"},
+        {"claim": "Alonso on the sack talk: 'That is more paper talk than real talk'. Chelsea 9th on 19 points after 13 games (W6 D1 L6), next game Liverpool at Stamford Bridge on Saturday.", "source_url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/xabi-alonso-chelsea-sack-more-paper-talk-than-real", "source_name": "FootballTransfers", "date": "2026-12-05"},
+        {"claim": "FootballTransfers reports Chelsea decided against sacking Alonso after the Palace comeback (no board statement quoted; page undated in body).", "source_url": "https://www.livescore.com/en/news/football/club-world-cup/chelseas-xabi-alonso-sack-decision-confirmed-footballtransfers/", "source_name": "LiveScore (FootballTransfers report)", "date": "2026-12-03"},
+        {"claim": "Football365 ranking (2 Dec, based on Oddschecker next-manager-to-leave market) puts Le Bris (Sunderland) first, Glasner second, Frank and Alonso tied third; no actual odds figures listed. Note: ranking was written before the Palace comeback.", "source_url": "https://www.football365.com/news/premier-league-sack-race-next-manager-leave", "source_name": "Football365", "date": "2026-12-02"}
+      ],
+      "odds": [
+        {"market": "Next Premier League manager to leave: Xabi Alonso", "value": "10/1 (Sky Bet and Paddy Power), after the Leeds defeat; William Hill also 10/1", "source": "Squawka table 23 Nov / Oddschecker 27 Nov via search-result summaries (pages HTTP 403, UNVERIFIED by fetch)", "date": "2026-11-23", "url": "https://www.squawka.com/en/outright-markets/next-premier-league-manager-sacked-odds-23-11-2026/"},
+        {"market": "Next Premier League manager to leave: Xabi Alonso", "value": "9/4 favourite (Sky Bet), versus 33/1 after the November international break - reported in a search-result summary of Squawka 3 Dec headline 'Alonso favourite after poor Chelsea run'; I could NOT open the page, so treat the 9/4 and 33/1 figures as UNVERIFIED", "source": "Squawka (HTTP 403)", "date": "2026-12-03", "url": "https://www.squawka.com/en/outright-markets/next-premier-league-manager-sacked-odds-03-12-2026/"}
+      ],
+      "outcome_or_rumour": "Partly resolved: the 2 Dec comeback bought Alonso time (FootballTransfers: Chelsea retain faith 'for the time being'); Chelsea v Liverpool on Sat 5 Dec has no result at research time. Do not claim the odds still stand after 2 Dec; either use only the verified-by-two-sources narrative (three defeats, 90+6 winner, Alonso quote) or re-snapshot the odds on a fetchable bookmaker page before scripting.",
+      "moments_needed": [
+        {"what": "Levi Colwill bundles in the equaliser from an uncleared corner", "player": "Levi Colwill", "match": "Chelsea 2-1 Crystal Palace", "date": "2026-12-02", "competition": "Premier League", "minute_hint": "90+4'"},
+        {"what": "Estevao solo finish for the winner after Barco pass + Stamford Bridge reaction + Alonso celebrating", "player": "Estevao", "match": "Chelsea 2-1 Crystal Palace", "date": "2026-12-02", "competition": "Premier League", "minute_hint": "90+6'"},
+        {"what": "Mateta goal after Martinez's spill (the moment the sack talk peaked)", "player": "Jean-Philippe Mateta", "match": "Chelsea 2-1 Crystal Palace", "date": "2026-12-02", "competition": "Premier League", "minute_hint": "49'"},
+        {"what": "Emmanuel Emegha opener then Okafor / Aaronson goals; fans booing Alonso substitutions", "player": "Xabi Alonso", "match": "Chelsea 1-4 Leeds", "date": "2026-11-22", "competition": "Premier League", "minute_hint": "58' Okafor second, 90+ Aaronson"}
+      ],
+      "hook_ideas": [
+        "Two minutes. That is how far Xabi Alonso was from the sack when Levi Colwill's corner bounced in.",
+        "In November the bookmakers gave Alonso thirty-three to one to be sacked. Then Chelsea lost three in a row.",
+        "He was booed off, called his team fragile - and a teenager's goal in the ninety-sixth minute rewrote the story."
+      ],
+      "score": 8.6
+    },
+    {
+      "id": "t03",
+      "working_title": "'A very good chance he goes in 2027' - Ornstein on Bruno Fernandes",
+      "personalities": ["Bruno Fernandes", "David Ornstein", "Mauricio Pochettino"],
+      "angle": "Man United captain on a sinking ship: Ornstein says there is a very good chance Fernandes leaves in 2027, summer more likely than January; United just exercised an extension to 2028, reportedly to protect his value. Status: REPORTED (Ornstein) with rumour element (clubs in Europe and Saudi Arabia).",
+      "status": "REPORTED",
+      "news_date": "2026-12-02",
+      "summary": "On The Athletic FC podcast, David Ornstein said there is a 'very good chance' Fernandes leaves in 2027 but knows of no January moves; a summer exit is more likely. United have exercised their option to extend his contract on the same terms until 2028 (reported as protecting the club's asset). Football Insider's Pete O'Rourke adds that Fernandes is increasingly unhappy and a January sale is unlikely given his importance to Pochettino. Fernandes has 4 PL goals and 2 assists this season and scored a brace at Sporting on 25 Nov; he broke the Premier League single-season assist record (21) in 2025/26.",
+      "facts": [
+        {"claim": "Ornstein (The Athletic FC podcast): 'a very good chance we see him go in the year of 2027'; knows of no January moves; summer more likely; expects United to be very active on incomings in January.", "source_url": "https://www.football365.com/news/man-utd-ornstein-reveals-fernandes-exit-bombshell-likelihood-january-transfer", "source_name": "Football365", "date": "2026-12-02"},
+        {"claim": "United exercised an option to extend Fernandes's contract on the same terms until 2028 (article says to protect the asset); journalist Pete O'Rourke (Football Insider): Fernandes increasingly unhappy, January sale unlikely, decision could come next summer.", "source_url": "https://www.football365.com/news/bruno-fernandes-reaches-verdict-quitting-man-utd-ornstein-reveals-bombshell-update", "source_name": "Football365", "date": "2026-12-04"},
+        {"claim": "Interest reported from clubs in Europe and Saudi Arabia (no named club in the article); Fernandes nearly joined the Saudi Pro League in 2025.", "source_url": "https://www.football365.com/news/man-utd-ornstein-reveals-fernandes-exit-bombshell-likelihood-january-transfer", "source_name": "Football365", "date": "2026-12-02"},
+        {"claim": "Fernandes: 4 Premier League goals and 2 assists in 2026/27 (Premier League stats page and FotMob agree); set a Premier League record 21 assists in 2025/26.", "source_url": "https://www.espn.com/soccer/story/_/id/48862153/bruno-fernandes-breaks-record-most-assists-premier-league-season", "source_name": "ESPN (seen in search; 4G/2A figure from FotMob/Premier League stats pages in search results)", "date": "2026-12-05"},
+        {"claim": "Man Utd 5-2 Ipswich, Old Trafford, 30 Aug: Fernandes hat-trick at 40', 61' (penalty), 68'; also Greaves own goal 56', Mbeumo 82'.", "source_url": "https://www.espn.com/soccer/match/_/gameId/401879293/ipswich-town-manchester-united", "source_name": "ESPN", "date": "2026-08-30"},
+        {"claim": "Sporting 2-2 Man Utd (Champions League, 25 Nov): Fernandes scored both - penalty 48' and a long shot at 50' that took a divot - per search-result summary of Washington Times / Irish Examiner / ESPN coverage (pages not opened).", "source_url": "https://www.washingtontimes.com/news/2026/nov/25/bruno-fernandes-scores-bizarre-man-united-goal-shot-hits-divot-made/", "source_name": "Washington Times (HTTP 403 on fetch; details from search summary)", "date": "2026-11-25"}
+      ],
+      "odds": [],
+      "outcome_or_rumour": "RUMOUR / REPORTED, open. No odds found for a Fernandes move. Honest framing: Ornstein did NOT report any January deal; both the extension to 2028 and the 'increasingly unhappy' claim are single-outlet reports. No Milan link was in the fetched articles (a Yahoo headline about Milan exists; not opened, do not use).",
+      "moments_needed": [
+        {"what": "Fernandes hat-trick: break-away goal, penalty, third goal", "player": "Bruno Fernandes", "match": "Man Utd 5-2 Ipswich", "date": "2026-08-30", "competition": "Premier League", "minute_hint": "40', 61', 68'"},
+        {"what": "Fernandes penalty then divot goal (brace)", "player": "Bruno Fernandes", "match": "Sporting 2-2 Man Utd", "date": "2026-11-25", "competition": "Champions League", "minute_hint": "48', 50'"},
+        {"what": "Fernandes goal before half-time at 2-0 down in the 4-4 draw with Villa", "player": "Bruno Fernandes", "match": "Man Utd 4-4 Aston Villa", "date": "2026-11-08 (approx., exact date unconfirmed; recap dated 9 Nov)", "competition": "Premier League", "minute_hint": "before half-time"},
+        {"what": "Record-breaking 21st assist of 2025/26 (Premier League official clip)", "player": "Bruno Fernandes", "match": "2025/26 season finale", "date": "2026-05 (exact date to be found)", "competition": "Premier League", "minute_hint": "assist moment"}
+      ],
+      "hook_ideas": [
+        "He just signed on until 2028 - and the best-informed journalist in England says he probably leaves in 2027.",
+        "Ornstein did not say January. He said something worse for United: 'a very good chance'.",
+        "Twenty-one assists, a record nobody had ever touched, and a club sitting nineteenth: what would you do?"
+      ],
+      "score": 8.3
+    },
+    {
+      "id": "t04",
+      "working_title": "'Not for sale, not even at 300 million' - Olise, the quiet Ballon d'Or outsider",
+      "personalities": ["Michael Olise", "Herbert Hainer", "Florentino Perez"],
+      "angle": "Olise returns from injury and scores again (11th minute, 4 Dec) while Bayern's president says they would not sell him even for around EUR 300m and Sport Bild says Bayern will not sell him 'under any circumstances'. Ballon d'Or 2027 market: third-shortest at 8/1 (bet365, 17 Nov). Status: OFFICIAL (club stance, president) / MARKET. Do NOT compare Yamal v Mbappe.",
+      "status": "OFFICIAL",
+      "news_date": "2026-12-04",
+      "summary": "Michael Olise scored the only goal (11') in Bayern's 1-0 home win over Paderborn on Fri 4 Dec, back from injury, putting Bayern top of the Bundesliga by two points with 10 first-teamers missing. SB Nation (3 Dec, citing Sport Bild) says Bayern are 'extremely relaxed' but want his plans by next summer; no concrete talks yet; 'Olise will not be sold under any circumstances'. Bayern president Herbert Hainer told t-online (reported 20 Nov) Bayern would not sell Olise for about EUR 300m (hypothetical figure per BeIN), and said Perez assured him Real Madrid never held talks with Olise or his agent. Contract to June 2029. Ballon d'Or 2027: Olise 8/1 per OLBG/bet365 (17 Nov). World Cup 2026: set a single-tournament record of 7 assists.",
+      "facts": [
+        {"claim": "Bayern 1-0 Paderborn on Fri 4 Dec: Olise scored in the 11th minute (Lennart Karl intercepted a Tom Baack pass and found Olise unmarked just inside the box). Bayern top, two points clear of Dortmund, only unbeaten Bundesliga side; Kane, Kimmich (suspended), Neuer missing, 10 first-teamers absent.", "source_url": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn", "source_name": "Al Jazeera", "date": "2026-12-05"},
+        {"claim": "Olise was 'another member of Bayern's injured brigade until this week'; the cup win over Hertha (6-1, Tuesday 1 Dec) was Bayern's first victory in four games in all competitions.", "source_url": "https://www.france24.com/en/live-news/20261204-olise-returns-short-handed-bayern-to-bundesliga-summit", "source_name": "France 24 (AFP)", "date": "2026-12-04"},
+        {"claim": "Sport Bild (via SB Nation): Olise's future discussed at the supervisory board; Bayern 'extremely relaxed', want his plans by next summer, no concrete talks yet; 'Olise will not be sold under any circumstances'.", "source_url": "https://sports.yahoo.com/soccer/articles/bayern-munich-expect-answer-michael-093000289.html", "source_name": "Yahoo Sports / SB Nation (citing Sport Bild)", "date": "2026-12-03"},
+        {"claim": "Bayern president Herbert Hainer (t-online): Bayern would not sell Olise even for an offer of about EUR 300m (figure hypothetical); Perez assured him Real Madrid never held talks with Olise or his representatives; contract runs to June 2029; no release clause mentioned.", "source_url": "https://www.beinsports.com/en-us/soccer/bundesliga/articles/not-even-300-million-could-convince-bayern-munich-to-sell-michael-olise-2026-11-20", "source_name": "beIN SPORTS (page date from URL)", "date": "2026-11-20"},
+        {"claim": "Olise set a World Cup record for assists in a single tournament (7), passing Pele's 6, with two assists for Mbappe in France's third-place match v England in Miami; he scored no goals at the tournament.", "source_url": "https://www.aninews.in/news/sports/football/fifa-world-cup-2026-frances-olise-surpasses-peles-tally-for-most-assists-in-single-edition-breaks-record-that-stood-for-56-years20260719062338/", "source_name": "ANI (HTTP 403 on fetch; detail from search summary; Racing Post also cites the 7-assist record)", "date": "2026-07-19"},
+        {"claim": "Racing Post 27 Oct: Olise 10/1 for Ballon d'Or 2027 and cites the World Cup record of seven assists.", "source_url": "https://www.racingpost.com/sport/football-tips/ballon-dor-2027-odds-and-predictions-kane-mbappe-yamal-almi05c0PhXg/", "source_name": "Racing Post", "date": "2026-10-27"}
+      ],
+      "odds": [
+        {"market": "Ballon d'Or 2027 winner: Michael Olise", "value": "8/1 (implied 11.1% before margin); third-shortest after two others", "source": "OLBG, bet365 prices", "date": "2026-11-17", "url": "https://www.olbg.com/news/ballon-dor-2027-odds-uk-betting-sites-keep-lamine-yamal-3-1-kane-out-16-1-back-back"},
+        {"market": "Ballon d'Or 2027 winner: Michael Olise (earlier)", "value": "10/1 (Racing Post table); 11/1 best price William Hill (Oddschecker, via search summary)", "source": "Racing Post", "date": "2026-10-27", "url": "https://www.racingpost.com/sport/football-tips/ballon-dor-2027-odds-and-predictions-kane-mbappe-yamal-almi05c0PhXg/"},
+        {"market": "Ballon d'Or 2027 winner: Harry Kane (defending winner)", "value": "16/1, drifted from 14/1", "source": "OLBG, bet365 prices", "date": "2026-11-17", "url": "https://www.olbg.com/news/ballon-dor-2027-odds-uk-betting-sites-keep-lamine-yamal-3-1-kane-out-16-1-back-back"}
+      ],
+      "outcome_or_rumour": "OFFICIAL club stance (not for sale) vs. no confirmed interest. Real Madrid interest is NOT confirmed: Perez reportedly denied talks. Frame as 'Bayern say no', not 'Olise to Madrid'. A 4 Dec odds re-snapshot was not found; label Olise's 8/1 as a 17 Nov bet365 snapshot. Season totals (one source said 18 goals, 8 assists in 18 apps; another tracker 12G 6A in 15) disagree, so leave season totals out.",
+      "moments_needed": [
+        {"what": "Olise finishes first-time inside the box after Karl's interception", "player": "Michael Olise", "match": "Bayern 1-0 Paderborn", "date": "2026-12-04", "competition": "Bundesliga", "minute_hint": "11'"},
+        {"what": "Olise record-breaking assists to Mbappe (two) in the third-place match", "player": "Michael Olise", "match": "France v England (third place), Miami", "date": "2026-07-18 (match day inferred from 19 Jul report)", "competition": "FIFA World Cup 2026", "minute_hint": "two assists, minutes to be found"},
+        {"what": "Olise goal or assist in Bayern's 6-1 cup win v Hertha, or Bundesliga win before the injury", "player": "Michael Olise", "match": "Hertha Berlin 1-6 Bayern (DFB-Pokal) or earlier Bundesliga game", "date": "2026-12-01", "competition": "DFB-Pokal", "minute_hint": "to be found (Olise may not have played - hunter to confirm)"},
+        {"what": "Olise Champions League moment from 2026-27 league phase (any goal/assist, e.g. v Arsenal or earlier)", "player": "Michael Olise", "match": "Bayern league-phase match, hunter to choose", "date": "2026-10/11", "competition": "Champions League", "minute_hint": "to be found"}
+      ],
+      "hook_ideas": [
+        "Bayern's president says that even three hundred million euros will not buy this man.",
+        "He scored in the eleventh minute, straight off the injury table - and the Ballon d'Or market just noticed him.",
+        "Real Madrid say they never spoke to him. Bayern say it would not matter. So why is everyone still asking?"
+      ],
+      "score": 8.0
+    },
+    {
+      "id": "t05",
+      "working_title": "City's 115 charges, a mid-December appeal - and a rumour that Haaland is Madrid's 2027 plan",
+      "personalities": ["Erling Haaland", "Florentino Perez", "Manchester City"],
+      "angle": "Off-pitch saga: City found guilty on 114 of 115 charges (29 Sep), appeal hearing mid-December; Haaland's contract to 2034 has no release clause, yet a second-hand report says Perez is increasingly confident of signing him next summer. City say they are fully confident he stays unless sanctions change things. Status: RUMOUR. OVERLAP WARNING: Haaland's 100th Etihad goal is already published; use this only with the transfer/legal angle and a different B-roll set.",
+      "status": "RUMOUR",
+      "news_date": "2026-12-01",
+      "summary": "An independent commission found Man City guilty of 114 of 115 charges on 29 Sep. City appealed on 1 Oct; the closed-door hearing is due mid-December with a ruling expected in 2027; a separate sanctions hearing only follows if City lose. Kieran Maguire floated a 40-60 point deduction (analyst estimate, not a decision). Meanwhile Madrid reportedly watch the case; Nick Harris reported (second-hand, via a contact who lunched with Perez) that Perez is increasingly confident of landing Haaland for next season. City reportedly 'not at all worried' and under no pressure to sell unless Haaland asks or sanctions force it; his agent has denied talks.",
+      "facts": [
+        {"claim": "Commission found City guilty of 114 of 115 charges on 29 Sep 2026; City lodged an appeal on 1 Oct; hearing due mid-December (closed doors), ruling expected in 2027; sanctions hearing only if City lose.", "source_url": "https://premierleaguenewsnow.com/2026/12/05/man-city-stripped-titles-115-charges-explained/", "source_name": "Premier League News Now", "date": "2026-12-05"},
+        {"claim": "City statement: 'disappointed and surprised'; commission found 'sham' commercial contracts; punishments under Rule W64 include fines, points deduction, expulsion; expert guess 40-60 points (no set tariff).", "source_url": "https://www.aljazeera.com/sports/2026/9/30/what-will-happen-to-man-city-after-the-premier-leagues-guilty-verdict", "source_name": "Al Jazeera", "date": "2026-09-30"},
+        {"claim": "Madrid president Perez increasingly confident of signing Haaland next summer - traced to one journalist (Nick Harris) citing a contact; neither club confirmed talks; Haaland contract to 2034, no release clause reported.", "source_url": "https://www.goal.com/en/news/president-florentino-perez-reportedly-confident-will-erling-haaland-move-to-real-madrid/blt474e2938ca183677", "source_name": "Goal (and Yahoo Sports, TheHardTackle 16 Nov, Dongqiudi; all trace to one report)", "date": "2026-11-16"},
+        {"claim": "City 'not at all worried', confident Haaland will not leave in 2027 unless sanctions change things; reportedly no pressure to sell unless the player asks (Madrid Universal citing TEAMtalk/SPORT).", "source_url": "https://sports.yahoo.com/soccer/articles/manchester-city-fully-confident-erling-100000637.html", "source_name": "Yahoo Sports / Madrid Universal", "date": "2026-12-01"},
+        {"claim": "Football Whispers Index rates a 2027 Haaland-Madrid move 'unlikely' (38/100); agent Rafaela Pimenta denied negotiations (as reported in search summary).", "source_url": "https://footballwhispers.com/blog/erling-haaland-to-real-madrid-football-whispers-index/", "source_name": "Football Whispers", "date": "2026-11 (date not confirmed)"},
+        {"claim": "Man City 2-0 Leeds, 2 Dec: Enzo Fernandez 28', Haaland 40' (100th Etihad goal, 178th for City, second on club all-time list behind Aguero); ended a five-game league winless run.", "source_url": "https://www.espn.com/soccer/report/_/gameId/401879218", "source_name": "ESPN (match page seen in search summary; page not opened)", "date": "2026-12-02"}
+      ],
+      "odds": [],
+      "outcome_or_rumour": "RUMOUR (single-source, second-hand) + pending legal outcome. Verifiable payoff date: appeal hearing mid-December 2026; ruling 2027. No odds found for the transfer itself. Avoid implying a deal exists; label 'RUMOUR' and quote City's denial. The hook is the legal calendar, not a transfer claim.",
+      "moments_needed": [
+        {"what": "Haaland through on Ndiaye pass, finishing past Trafford", "player": "Erling Haaland", "match": "Man City 2-0 Leeds", "date": "2026-12-02", "competition": "Premier League", "minute_hint": "40'"},
+        {"what": "Haaland Champions League goal(s) of the 2026-27 league phase (he has 5; hunter to pick the best 2)", "player": "Erling Haaland", "match": "league-phase match, hunter to choose", "date": "2026-09/11", "competition": "Champions League", "minute_hint": "to be found"},
+        {"what": "Haaland Premier League goal from the 2025/26 Golden Boot season (27 goals), e.g. a hat-trick clip", "player": "Erling Haaland", "match": "2025/26 match, hunter to choose", "date": "2025/26", "competition": "Premier League", "minute_hint": "to be found"},
+        {"what": "Real Madrid Bernabeu / Madrid stadium B-roll (no player needed) - ONLY if official footage; otherwise skip", "player": "Real Madrid", "match": "any recent Real Madrid home match", "date": "2026-11/12", "competition": "La Liga / Champions League", "minute_hint": "crowd"}
+      ],
+      "hook_ideas": [
+        "A hundred and fourteen guilty verdicts later, one man at Manchester City might be the only asset that cannot be frozen.",
+        "Mid-December, behind closed doors, City fight for their titles. And a lunch in Madrid has everyone whispering about Haaland.",
+        "Contract until 2034, no release clause, and still Madrid think 2027 is the year. Here is what is actually confirmed."
+      ],
+      "score": 7.4
+    },
+    {
+      "id": "t06",
+      "working_title": "Haaland 11, Isak 7 - and the only man the Golden Boot market gives a chance",
+      "personalities": ["Alexander Isak", "Erling Haaland", "Dominik Szoboszlai"],
+      "angle": "Golden Boot race snapshot: Haaland is -185 (about 65% implied) on 25 Nov with 9 goals; by 3 Dec he has 11 in 13. Alexander Isak (7 in 12, +650) is the only player within reach; no one else has more than 6. Isak scored in six straight away league games until the 29 Nov Merseyside derby, and reached 10 goals for Liverpool faster than in any previous English season. Status: MARKET. Haaland is only the foil (overlap warning).",
+      "status": "MARKET",
+      "news_date": "2026-12-03",
+      "summary": "Yahoo's live table (3 Dec): Haaland 11 goals in 13, Isak 7 in 12 (no penalties for either), then six players on 6. DraftKings snapshot (25 Nov): Haaland -185, Isak +650, Nicolas Jackson +1800, Joao Pedro +2000. Isak's double at Club Brugge (25 Nov, 0-3) took him to 10 goals in all competitions (7 PL, 3 UCL); his run of scoring in six successive away league matches ended in the 1-1 derby at Everton (29 Nov), where he missed Liverpool's best chances. Liverpool 3rd on 25 points (Arsenal lead on 30).",
+      "facts": [
+        {"claim": "Golden Boot table after games of Thu 3 Dec: Haaland 11 goals (13 matches), Isak 7 (12), then Evanilson, McBurnie, Barry, Barnes, Calvert-Lewin, Tavernier, Jackson on 6; Joao Pedro, Cherki, Rogers on 5.", "source_url": "https://sports.yahoo.com/articles/premier-league-live-golden-boot-151746900.html", "source_name": "Yahoo Sports", "date": "2026-12-03"},
+        {"claim": "Isak: 10 goals in 14 appearances for Liverpool (7 PL in 10 apps, 3 UCL in 4); Club Brugge 0-3 Liverpool on Wed 25 Nov, Isak double (slotted after a Szoboszlai pass; chip over the keeper after a pass out of Alisson); sixth straight away game with a goal; 8 away goals level with Haaland.", "source_url": "https://thefalse9.com/2026/11/alexander-isak-goals-this-season-10-brugge-26-november.html", "source_name": "The False 9", "date": "2026-11-26"},
+        {"claim": "Everton 1-1 Liverpool (249th Merseyside derby, Sun 29 Nov): Szoboszlai scored inside five minutes, Frimpong own goal equalised; Isak missed Liverpool's two best chances and his run of scoring in six successive away league games ended.", "source_url": "https://www.skysports.com/football/news/13613224/everton-1-1-liverpool-dominik-szoboszlai-scores-stunner-in-merseyside-derby-but-reds-held-to-frustrating-draw", "source_name": "Sky Sports (headline/result via search summary; page not opened; corroborated by LiverpoolFC.com, ESPN, TribalFootball, VAVEL)", "date": "2026-11-29"},
+        {"claim": "Isak reached 10 goals faster than in any previous season in England (headline).", "source_url": "https://www.thisisanfield.com/2026/11/alexander-isak-10-goals-liverpool-record-england/", "source_name": "This Is Anfield (HTTP 403 on fetch; headline only)", "date": "2026-11-26"},
+        {"claim": "Brit Brief (29 Nov): Isak 10 goals in all competitions, 7 in the Premier League, 8 of 10 away from home.", "source_url": "https://britbrief.co.uk/sports/football/isak-aims-to-extend-liverpool-form-in-merseyside-derby.html", "source_name": "Brit Brief", "date": "2026-11-29"},
+        {"claim": "Haaland won the 2025/26 Golden Boot with 27 goals, five clear of Brentford's Igor Thiago, his third in four years (search summary of Squawka/TNT pages).", "source_url": "https://www.tntsports.co.uk/betting/tips/premier-league-golden-boot-odds/", "source_name": "TNT Sports (via search summary; page not opened)", "date": "2026-12 (date not confirmed)"}
+      ],
+      "odds": [
+        {"market": "Premier League Golden Boot 2026/27: Erling Haaland (9 goals at snapshot)", "value": "-185 (implied about 64.9% before margin)", "source": "DraftKings Sportsbook via SportsBettingDime", "date": "2026-11-25", "url": "https://www.sportsbettingdime.com/soccer/futures/epl-golden-boot-odds/"},
+        {"market": "Premier League Golden Boot 2026/27: Alexander Isak (7 goals at snapshot)", "value": "+650 (implied about 13.3% before margin)", "source": "DraftKings Sportsbook via SportsBettingDime", "date": "2026-11-25", "url": "https://www.sportsbettingdime.com/soccer/futures/epl-golden-boot-odds/"},
+        {"market": "Golden Boot: Nicolas Jackson / Joao Pedro", "value": "+1800 / +2000", "source": "DraftKings Sportsbook via SportsBettingDime", "date": "2026-11-25", "url": "https://www.sportsbettingdime.com/soccer/futures/epl-golden-boot-odds/"}
+      ],
+      "outcome_or_rumour": "OPEN (season-long). No resolved outcome. Odds are a 25 Nov snapshot, older than the 3 Dec goal table; do not mix them in one claim without stating both dates. Weakest on freshness/fame of the six; keep as the reserve if t05 is dropped for the Haaland overlap.",
+      "moments_needed": [
+        {"what": "Isak slots in after Szoboszlai pass (first goal)", "player": "Alexander Isak", "match": "Club Brugge 0-3 Liverpool", "date": "2026-11-25", "competition": "Champions League", "minute_hint": "first goal, minute to be found"},
+        {"what": "Isak chips the keeper after a long pass from Alisson (second goal)", "player": "Alexander Isak", "match": "Club Brugge 0-3 Liverpool", "date": "2026-11-25", "competition": "Champions League", "minute_hint": "second goal, minute to be found"},
+        {"what": "Isak's two away goals at Ipswich (start of the away scoring run)", "player": "Alexander Isak", "match": "Ipswich v Liverpool", "date": "2026-08/09 (date to be found)", "competition": "Premier League", "minute_hint": "two goals"},
+        {"what": "Isak winner in the 1-0 at Bournemouth", "player": "Alexander Isak", "match": "Bournemouth 0-1 Liverpool", "date": "2026-09/10 (date to be found)", "competition": "Premier League", "minute_hint": "winning goal"},
+        {"what": "Isak misses a big chance (derby) - contrast shot", "player": "Alexander Isak", "match": "Everton 1-1 Liverpool", "date": "2026-11-29", "competition": "Premier League", "minute_hint": "second half chance"}
+      ],
+      "hook_ideas": [
+        "Eleven goals against seven. In the Golden Boot race there is Haaland, and there is Alexander Isak - and nobody else.",
+        "Isak scored in six straight away games, then missed the two best chances of the Merseyside derby. The streak ended there.",
+        "The market says Haaland wins this with about two chances in three. Who is the one man who can make it uncomfortable?"
+      ],
+      "score": 6.8
+    }
+  ],
+  "notes": "Method: WebSearch (extended) and WebFetch on dated 2026 pages, 2026-12-05. Only items from search results were used; nothing from memory. Limitations: (1) Several key odds pages (Oddschecker, Squawka, This Is Anfield, ANI, Washington Times) returned HTTP 403 or timeouts to WebFetch; where a number comes only from a search-result summary it is labelled UNVERIFIED by fetch in the facts/odds. Verified by fetched page: Opta 41.3% (The Analyst, 3 Dec), TSN +450, Yahoo Golden Boot table, DraftKings golden-boot snapshot, OLBG Ballon d'Or 17 Nov, Racing Post 27 Oct, Football365 Ornstein pieces, VAVEL/NBC Chelsea v Palace, Al Jazeera on Olise/City. (2) Alonso sack-race odds (Sky Bet 9/4 on 3 Dec; 33/1 earlier) are NOT verified; 10/1 after the Leeds loss is from Squawka/Oddschecker search summaries. Re-snapshot before use. (3) yt-dlp could not reach YouTube from this sandbox (timeouts), so availability of official highlight footage is not verified for any story; the match pages for each moment (Sky Sports, ESPN, NBC, manutd.com 'highlights' pages) do exist, and the Premier League / UEFA / Bundesliga / FIFA channels are the obvious sources; the hunter must confirm. (4) The Man Utd v Coventry (5 Dec) and Chelsea v Liverpool (5 Dec) results were unknown at research time; both could change t01/t02 hooks. (5) Source conflicts: Man Utd points/games (8 pts from 12 vs 13 matches: 13 is correct after 2 Dec); Liverpool league position (4th on 22 after the derby, 3rd on 25 on 5 Dec); Colwill/Estevao goal minutes (90+4/90+6 vs 94'/96-97'); Shaw goal 88' vs 89'; Haaland goal totals (Yahoo 11 in 13 vs Racing Post '13 goals in ten games' on 27 Oct, which likely counts all competitions). Skipped candidates and why: Guardiola next job/USMNT (sources conflict: 16 Nov 'set to reject US approach, 5/1' vs 25 Nov Yahoo 'USMNT top choice'; also no player on-pitch footage); Liverpool winger/Salah items (sources mixed or unrelated to 2026/27 window); Champions League winner odds (Kalshi 30 Nov: Barcelona 21%, Real Madrid 19%, PSG 16%, Arsenal 13%, Bayern 12%; bet365 about 1 day old PSG and Barcelona 7/2, MD6 on 8-9 Dec; fresh but overlaps the published Arsenal v Real Madrid story and Raphinha); Man City title odds (overlaps the published Arsenal title story); Vinicius (Ornstein: no winter move, new contract); Sunderland's Le Bris (not famous enough). Stories already published and avoided: Yamal v Mbappe Ballon d'Or comparison (the Olise piece must not frame it), Arsenal title odds, Haaland 100th Etihad goal (t05/t06 use Haaland only through the transfer/legal and Golden Boot angles). Status pills: t01 MARKET, t02 MARKET, t03 REPORTED, t04 OFFICIAL, t05 RUMOUR, t06 MARKET. Odds are described as snapshots; implied probabilities are before bookmaker margin. No betting advice is implied. File written: <VIDEO_OPS>/research/football100/v13/research/R2.json"
+}

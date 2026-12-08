@@ -1,0 +1,61 @@
+{
+  "cuts": 26,
+  "portrait_cuts": 24,
+  "verified_camera_frames": 766,
+  "native_camera_change_steps": 717,
+  "cameras": {
+    "i6XXEs-097k": 489,
+    "H2g_0ImU3X0": 277
+  },
+  "maximum_picture_error": 1.0893,
+  "caps_cues": 26,
+  "loudness": "Integrated loudness:\n    I:         -14.8 LUFS\n    Threshold: -25.9 LUFS\n\n  Loudness range:\n    LRA:         3.5 LU\n    Threshold: -35.8 LUFS\n    LRA low:   -17.8 LUFS\n    LRA high:  -14.3 LUFS\n\n  True peak:\n    Peak:       -2.7 dBFS\n[out#0/null @ 0xc77038300] video:0KiB audio:5560KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:32.34 bitrate=N/A speed= 210x elapsed=0:00:00.15",
+  "digests": {
+    "export/119-klose-record-7-1.mp4": "2b9fd2d903dccfeeeb3c3cc72da99dfcc6e46c21de9d15cc64c48d946a0936c5",
+    "export/119-klose-record-7-1.srt": "11fba0ce21da51a1ac9d0fc1879a96bfb4dd91ad6f46991618cbcb566b39bb42",
+    "export/poster-1080x1920.jpg": "7e7ac2413043658d97921f7033ae42d5a31e527726f21f2287677ef406dfafda",
+    "export/poster-2160x3840.jpg": "24be2d812fd9934ff8526d38b8511fa2ca7562c3f21602e60c0205a0f8c6b768",
+    "media/H2g_0ImU3X0.mp4": "b457d39f680556ea5752561b1a1e0adeb367dab36f4c3549877e2502201ead99",
+    "media/i6XXEs-097k.mp4": "b8599b1e8236207356485070b90c2910436dec5adf873ce1a5910350c476573a"
+  },
+  "master": "119-klose-record-7-1.mp4",
+  "sha256": "2b9fd2d903dccfeeeb3c3cc72da99dfcc6e46c21de9d15cc64c48d946a0936c5",
+  "fps": 24,
+  "frames": 776,
+  "real_motion_ranges": [
+    [
+      10,
+      179
+    ],
+    [
+      193,
+      255
+    ],
+    [
+      271,
+      325
+    ],
+    [
+      341,
+      776
+    ]
+  ],
+  "generated_ranges": [
+    [
+      179,
+      193
+    ],
+    [
+      255,
+      271
+    ],
+    [
+      325,
+      341
+    ]
+  ],
+  "real_motion_frames": 720,
+  "generated_frames": 46,
+  "real_motion_pct": 92.7835,
+  "generated_pct": 5.9278
+}

@@ -1,0 +1,103 @@
+{
+ "no": 28,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/028_ronaldo_nazario_r9.mp4",
+ "total": 59.6,
+ "outro_start": 53.61,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 4.4,
+   "end": 6.666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 9.1,
+   "end": 11.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s03.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 17.333333333333332,
+   "end": 19.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s04.mp4",
+   "clip_dur": 2.266,
+   "frames": 54
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 25.733333333333334,
+   "end": 28.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s05.mp4",
+   "clip_dur": 2.266,
+   "frames": 54
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 31.8,
+   "end": 33.56666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 37.233333333333334,
+   "end": 39.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s07.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 46.333333333333336,
+   "end": 48.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/028/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Quick transfers",
+   "a": 48.266666666666666,
+   "b": 49.266666666666666
+  }
+ ],
+ "caption_sprites": 143,
+ "whoosh": [
+  0.0,
+  4.25,
+  8.95,
+  17.183333333333334,
+  25.583333333333336,
+  31.650000000000002,
+  37.083333333333336,
+  46.18333333333334,
+  53.51
+ ],
+ "shots": 19
+}

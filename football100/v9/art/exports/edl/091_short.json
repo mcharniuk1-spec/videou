@@ -1,0 +1,606 @@
+{
+ "patched_shots": [],
+ "video": "091",
+ "kind": "short",
+ "file": "v9/art/exports/short/091_one_winger_six_confederations_one_fu_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 538,
+ "endcard_frames": 112,
+ "total_frames": 653,
+ "duration_s": 27.2083,
+ "scenes": [
+  1,
+  4,
+  5,
+  6
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 36
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 24,
+   "out_first": 69
+  },
+  {
+   "shot": "s4k1",
+   "src_first": 7,
+   "src_last": 44,
+   "out_first": 93
+  },
+  {
+   "shot": "s4k2",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 131
+  },
+  {
+   "shot": "s4k3",
+   "src_first": 1,
+   "src_last": 56,
+   "out_first": 175
+  },
+  {
+   "shot": "s4k4",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 231
+  },
+  {
+   "shot": "s5k1",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 275
+  },
+  {
+   "shot": "s5k2",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 308
+  },
+  {
+   "shot": "s5k3",
+   "src_first": 1,
+   "src_last": 34,
+   "out_first": 341
+  },
+  {
+   "shot": "s5k4",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 375
+  },
+  {
+   "shot": "s6k1",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 408
+  },
+  {
+   "shot": "s6k2",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 441
+  },
+  {
+   "shot": "s6k3",
+   "src_first": 1,
+   "src_last": 34,
+   "out_first": 474
+  },
+  {
+   "shot": "s6k4",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 508
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 1,
+   "next_scene": 4,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 93,
+   "offset_to_beat_frames": 1.4
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 4.018,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 4,
+   "src0": 15.69,
+   "src1": 23.066,
+   "out": 4.263,
+   "lag_s": 0.366
+  },
+  {
+   "scene": 5,
+   "src0": 23.416,
+   "src1": 28.633,
+   "out": 11.659,
+   "lag_s": 0.226
+  },
+  {
+   "scene": 6,
+   "src0": 28.983,
+   "src1": 34.235,
+   "out": 17.0,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 8,
+   "src0": 41.229,
+   "src1": 45.286,
+   "out": 22.722,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "net_swish",
+   "t": 17.35
+  },
+  {
+   "name": "crowd_roar",
+   "t": 20.1
+  }
+ ],
+ "music": {
+  "track": "47",
+  "source_start_s": 4.134
+ },
+ "captions": [
+  {
+   "w": "Six",
+   "s": 0.225,
+   "e": 0.365,
+   "line": 0
+  },
+  {
+   "w": "confederations,",
+   "s": 0.365,
+   "e": 1.225,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "s": 1.565,
+   "e": 1.725,
+   "line": 0
+  },
+  {
+   "w": "winger,",
+   "s": 1.725,
+   "e": 2.005,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "s": 2.265,
+   "e": 2.405,
+   "line": 0
+  },
+  {
+   "w": "one",
+   "s": 2.405,
+   "e": 2.565,
+   "line": 0
+  },
+  {
+   "w": "passport",
+   "s": 2.565,
+   "e": 3.005,
+   "line": 0
+  },
+  {
+   "w": "that",
+   "s": 3.005,
+   "e": 3.285,
+   "line": 0
+  },
+  {
+   "w": "barely",
+   "s": 3.285,
+   "e": 3.565,
+   "line": 0
+  },
+  {
+   "w": "closes.",
+   "s": 3.565,
+   "e": 4.045,
+   "line": 0
+  },
+  {
+   "w": "The",
+   "s": 4.283,
+   "e": 4.353,
+   "line": 3
+  },
+  {
+   "w": "sixth",
+   "s": 4.353,
+   "e": 4.593,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "s": 4.593,
+   "e": 4.833,
+   "line": 3
+  },
+  {
+   "w": "Tahiti,",
+   "s": 4.833,
+   "e": 5.213,
+   "line": 3
+  },
+  {
+   "w": "an",
+   "s": 5.613,
+   "e": 5.693,
+   "line": 3
+  },
+  {
+   "w": "outfield",
+   "s": 5.693,
+   "e": 6.133,
+   "line": 3
+  },
+  {
+   "w": "first",
+   "s": 6.133,
+   "e": 6.473,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "s": 6.473,
+   "e": 6.713,
+   "line": 3
+  },
+  {
+   "w": "FIFA-affiliated",
+   "s": 6.975,
+   "e": 7.977,
+   "line": 3
+  },
+  {
+   "w": "leagues,",
+   "s": 7.453,
+   "e": 7.853,
+   "line": 3
+  },
+  {
+   "w": "ESPN",
+   "s": 8.193,
+   "e": 8.713,
+   "line": 3
+  },
+  {
+   "w": "says.",
+   "s": 8.713,
+   "e": 9.073,
+   "line": 3
+  },
+  {
+   "w": "But",
+   "s": 9.593,
+   "e": 9.713,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "s": 9.713,
+   "e": 9.833,
+   "line": 3
+  },
+  {
+   "w": "September",
+   "s": 9.833,
+   "e": 10.113,
+   "line": 3
+  },
+  {
+   "w": "he",
+   "s": 10.553,
+   "e": 10.653,
+   "line": 3
+  },
+  {
+   "w": "arrived",
+   "s": 10.653,
+   "e": 10.973,
+   "line": 3
+  },
+  {
+   "w": "clubless.",
+   "s": 10.973,
+   "e": 11.473,
+   "line": 3
+  },
+  {
+   "w": "So",
+   "s": 11.679,
+   "e": 11.803,
+   "line": 4
+  },
+  {
+   "w": "about",
+   "s": 11.803,
+   "e": 11.983,
+   "line": 4
+  },
+  {
+   "w": "three",
+   "s": 12.144,
+   "e": 12.454,
+   "line": 4
+  },
+  {
+   "w": "hundred",
+   "s": 12.454,
+   "e": 12.867,
+   "line": 4
+  },
+  {
+   "w": "followers",
+   "s": 12.474,
+   "e": 13.003,
+   "line": 4
+  },
+  {
+   "w": "chipped",
+   "s": 13.003,
+   "e": 13.503,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "s": 13.503,
+   "e": 13.703,
+   "line": 4
+  },
+  {
+   "w": "six",
+   "s": 13.952,
+   "e": 14.159,
+   "line": 4
+  },
+  {
+   "w": "dollars",
+   "s": 14.159,
+   "e": 14.573,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "s": 14.179,
+   "e": 14.423,
+   "line": 4
+  },
+  {
+   "w": "month",
+   "s": 14.423,
+   "e": 14.643,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "s": 14.643,
+   "e": 15.103,
+   "line": 4
+  },
+  {
+   "w": "voted",
+   "s": 15.103,
+   "e": 15.363,
+   "line": 4
+  },
+  {
+   "w": "on",
+   "s": 15.363,
+   "e": 15.563,
+   "line": 4
+  },
+  {
+   "w": "decisions",
+   "s": 15.563,
+   "e": 15.883,
+   "line": 4
+  },
+  {
+   "w": "by",
+   "s": 15.883,
+   "e": 16.403,
+   "line": 4
+  },
+  {
+   "w": "WhatsApp.",
+   "s": 16.403,
+   "e": 16.783,
+   "line": 4
+  },
+  {
+   "w": "On",
+   "s": 17.02,
+   "e": 17.08,
+   "line": 5
+  },
+  {
+   "w": "debut",
+   "s": 17.04,
+   "e": 17.357,
+   "line": 5
+  },
+  {
+   "w": "he",
+   "s": 17.357,
+   "e": 17.557,
+   "line": 5
+  },
+  {
+   "w": "scored",
+   "s": 17.557,
+   "e": 17.797,
+   "line": 5
+  },
+  {
+   "w": "twice",
+   "s": 17.797,
+   "e": 18.137,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "s": 18.137,
+   "e": 18.457,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "s": 18.457,
+   "e": 18.557,
+   "line": 5
+  },
+  {
+   "w": "five-one",
+   "s": 18.716,
+   "e": 19.225,
+   "line": 5
+  },
+  {
+   "w": "win;",
+   "s": 18.977,
+   "e": 19.217,
+   "line": 5
+  },
+  {
+   "w": "five",
+   "s": 19.637,
+   "e": 19.817,
+   "line": 5
+  },
+  {
+   "w": "games",
+   "s": 19.817,
+   "e": 20.197,
+   "line": 5
+  },
+  {
+   "w": "brought",
+   "s": 20.197,
+   "e": 20.437,
+   "line": 5
+  },
+  {
+   "w": "four",
+   "s": 20.437,
+   "e": 20.757,
+   "line": 5
+  },
+  {
+   "w": "goals",
+   "s": 20.757,
+   "e": 21.097,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "s": 21.097,
+   "e": 21.397,
+   "line": 5
+  },
+  {
+   "w": "four",
+   "s": 21.397,
+   "e": 21.657,
+   "line": 5
+  },
+  {
+   "w": "assists.",
+   "s": 21.657,
+   "e": 22.097,
+   "line": 5
+  },
+  {
+   "w": "Football",
+   "s": 22.753,
+   "e": 22.873,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 22.873,
+   "e": 23.293,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 23.673,
+   "e": 23.833,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 23.833,
+   "e": 24.213,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 24.213,
+   "e": 24.593,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 24.593,
+   "e": 24.973,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 24.973,
+   "e": 25.353,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 25.353,
+   "e": 26.013,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 26.304,
+   "e": 26.542,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 26.324,
+   "e": 26.533,
+   "line": 7
+  }
+ ]
+}

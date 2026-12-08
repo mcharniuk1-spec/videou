@@ -1,0 +1,26 @@
+{
+  "master": "123-ronaldo-100-for-madrid.mp4",
+  "sha256": "acd2244c00eade766f6a0d36ea2be9e0af758128b8c6a34865ff1ed7a3b57946",
+  "fps": 24,
+  "frames": 729,
+  "real_motion_ranges": [
+    [
+      10,
+      49
+    ],
+    [
+      69,
+      729
+    ]
+  ],
+  "generated_ranges": [
+    [
+      49,
+      69
+    ]
+  ],
+  "real_motion_frames": 699,
+  "generated_frames": 20,
+  "real_motion_pct": 95.8848,
+  "generated_pct": 2.7435
+}

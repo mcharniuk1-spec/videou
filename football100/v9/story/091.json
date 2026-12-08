@@ -1,0 +1,551 @@
+{
+ "no": 91,
+ "title": "One winger, six confederations, one full passport",
+ "logline": "A journeyman winger completes his sixth confederation in Tahiti, leans on a follower group chat, shines for five games and then meets the price of leaving.",
+ "recurring_prop": "A fat red-brown passport that bulges with stamps and is held shut by a green elastic band",
+ "cast": [
+  {
+   "id": "barboza",
+   "name": "Sergio Barboza",
+   "real_person": true,
+   "role": "Brazilian winger, hero",
+   "look": "Yellow-sitcom caricature of an adult winger; close-cropped dark hair, oval face, thick straight brows, bright hopeful eyes, clean-shaven, lean wiry build, medium-warm yellow shading",
+   "outfit": "Plain white football shirt with sea-blue trim and blue shorts at the pitch; green zip tracksuit top and jeans when travelling; no crest, no number",
+   "signature_prop": "The bulging passport"
+  },
+  {
+   "id": "admin",
+   "name": "The group admin (original)",
+   "real_person": false,
+   "role": "One of the paying followers; runs the vote",
+   "look": "Round yellow face, curly ginger hair, thick square glasses, small adult",
+   "outfit": "Purple hoodie, headphones round the neck",
+   "signature_prop": "A phone with an oversized screen and a thumb ready to tap"
+  },
+  {
+   "id": "clerk",
+   "name": "The check-in clerk (original)",
+   "real_person": false,
+   "role": "Airline clerk who delivers the bill",
+   "look": "Tall narrow yellow face, grey-black hair in a high bun, half-moon glasses",
+   "outfit": "Plain teal blazer, no airline badge",
+   "signature_prop": "A rubber stamp"
+  }
+ ],
+ "locations": [
+  {
+   "id": "checkin_desk",
+   "desc": "Small open-air airport check-in desk in Tahiti, palm trees and a big window onto the runway and sea"
+  },
+  {
+   "id": "passport_pages",
+   "desc": "A giant open passport used as a landscape: each page is a painted pop-up pitch the winger can step across"
+  },
+  {
+   "id": "arrivals",
+   "desc": "Arrivals hall next to the check-in desk, rattan benches, flower garlands on a rail"
+  },
+  {
+   "id": "tahiti_pitch",
+   "desc": "Sunny pitch in Tahiti with green mountains behind and a small wooden stand"
+  },
+  {
+   "id": "admin_room",
+   "desc": "The admin's cluttered bedroom at night, lit by the phone and a desk lamp"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Six confederations, one winger, and one passport that barely closes.",
+   "card": "Six confederations",
+   "link_from_previous": "Opening image.",
+   "scene": {
+    "location": "checkin_desk",
+    "summary": "Barboza tries to shut his overstuffed passport at the desk; it springs open and drags us into its pages.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Two hands press a bulging passport on the desk",
+      "action_mid": "The green elastic band stretches and quivers",
+      "action_end": "The band snaps and the passport leaps open",
+      "expression": "Hands tense, then flung apart",
+      "camera": "Fast push-in on the passport",
+      "on_screen_text": "Six confederations"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "barboza",
+       "clerk"
+      ],
+      "action_start": "Barboza stands proudly while the clerk lifts her stamp",
+      "action_mid": "Pages fan upward between them like an accordion",
+      "action_end": "The clerk is hidden behind a tower of stamped pages",
+      "expression": "Barboza grins; clerk raises one eyebrow above her glasses",
+      "camera": "Tilt up following the pages",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Barboza peers into the open passport",
+      "action_mid": "Six faint circle outlines hover above the pages, waiting for stamps",
+      "action_end": "He tips forward and drops into the page",
+      "expression": "Delighted, then mildly surprised",
+      "camera": "Pull back, then swoop into the page",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "Meet Sergio Barboza, a Brazilian who left Flamengo's youth ranks in twenty eleven.",
+   "card": "Sergio Barboza",
+   "link_from_previous": "He drops into the passport and lands on its first page.",
+   "scene": {
+    "location": "passport_pages",
+    "summary": "On the first page a younger-career moment: he walks out of a red-and-black youth training ground with a kit bag and the new passport.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Barboza falls from the top of frame towards a paper pitch",
+      "action_mid": "He bounces on the page like a mattress",
+      "action_end": "He lands on his feet, kit bag on shoulder",
+      "expression": "Wide eyes, then a confident smile",
+      "camera": "Camera drops with him and settles",
+      "on_screen_text": "Sergio Barboza"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "He stands at a paper gate in a plain red-and-black striped training bib, adult build, thin new passport in hand",
+      "action_mid": "He pulls off the bib and hangs it on the gate",
+      "action_end": "He walks away through the gate with the passport raised",
+      "expression": "Nervous glance back, then determined",
+      "camera": "Side track with his walk",
+      "on_screen_text": "twenty eleven"
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "His boot hovers over the page edge",
+      "action_mid": "The next page rises like a drawbridge",
+      "action_end": "He steps across onto it",
+      "expression": "Chin up",
+      "camera": "Low tilt as the page lifts",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "Since then, football has taken him to Costa Rica, Laos, India, Nepal, Malta, Angola and more.",
+   "card": "Travel diary CV",
+   "link_from_previous": "From that first step, page after page turns under his feet.",
+   "scene": {
+    "location": "passport_pages",
+    "summary": "He sprints across turning pages collecting stamps; five of the six circles light and one stays stubbornly empty.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Barboza runs with a ball across a page painted with palm hills",
+      "action_mid": "Pages flip under him to temples, mountains, a walled harbour and red earth",
+      "action_end": "A fresh stamp thumps onto each page behind him",
+      "expression": "Breathless, grinning",
+      "camera": "Fast lateral track in step with the page turns",
+      "on_screen_text": "Laos, India, Nepal, Malta"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Passport open in his hand with five coloured circles lit",
+      "action_mid": "A sixth stamp swings down and stops short, with no ink",
+      "action_end": "Five circles glow and the sixth stays dark",
+      "expression": "Thumb taps the empty circle",
+      "camera": "Snap zoom on the empty circle",
+      "on_screen_text": "Travel diary CV"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "He stands on the last page, panting",
+      "action_mid": "He spots one more page far off, painted as a blue lagoon",
+      "action_end": "He takes a running jump towards it, passport held overhead",
+      "expression": "Tired, then determined",
+      "camera": "Slow orbit, then follow the jump",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "ball_kick",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "The sixth was Tahiti, an outfield first in FIFA-affiliated leagues, ESPN says. But in September he arrived clubless.",
+   "card": "Tahiti, no club",
+   "link_from_previous": "His jump from the last page lands him in the Tahiti arrivals hall.",
+   "scene": {
+    "location": "arrivals",
+    "summary": "He lands in Tahiti with the sixth circle still dark: there is no club to play for. A follower's phone buzzes.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "The passport lands open on a rattan bench with five circles lit and one dark",
+      "action_mid": "A sixth stamp hangs above the dark circle, a hibiscus flower painted on its handle",
+      "action_end": "The stamp stops just short of the page and stays there",
+      "expression": "Hand hovers, then drops",
+      "camera": "Snap zoom on the dark sixth circle",
+      "on_screen_text": "an outfield first, ESPN says"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "He looks left and right for a club representative",
+      "action_mid": "The bench beside him and the hall are empty",
+      "action_end": "He sits on his kit bag, passport on knee",
+      "expression": "Hope fading into a shrug",
+      "camera": "Slow pull back to make him small",
+      "on_screen_text": "Tahiti, no club"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "admin"
+      ],
+      "action_start": "Cutaway to the admin's bedroom: he lies half asleep with his phone on his chest",
+      "action_mid": "The phone buzzes and he jolts upright",
+      "action_end": "He holds it up as little avatar faces pop onto the screen",
+      "expression": "Sleepy, then fired up",
+      "camera": "Push-in on the glasses reflecting the screen",
+      "on_screen_text": ""
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Barboza's own phone pings on the bench",
+      "action_mid": "He reads as bubbles float out around his head",
+      "action_end": "He looks up with a hopeful grin as the bubbles gather",
+      "expression": "Eyebrows up, big grin",
+      "camera": "Rise with him",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "So about three hundred followers chipped in six dollars a month and voted on decisions by WhatsApp.",
+   "card": "WhatsApp vote",
+   "link_from_previous": "The bubbles on his phone turn out to be his followers, and they have a say.",
+   "scene": {
+    "location": "admin_room",
+    "summary": "About three hundred followers pay in and vote; Barboza waits for the count on which boots to wear (an illustrative decision), while the admin acts like his manager.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "admin"
+      ],
+      "action_start": "A thumb taps a coin icon marked six",
+      "action_mid": "Rows of tiny follower faces fill the screen",
+      "action_end": "A group chat bubble swells and fills the frame",
+      "expression": "Thumb moves with ceremony",
+      "camera": "Zoom out as faces multiply",
+      "on_screen_text": "about three hundred followers"
+     },
+     {
+      "k": 2,
+      "framing": "over-shoulder",
+      "chars": [
+       "admin"
+      ],
+      "action_start": "Over the admin's shoulder, a poll with two plain arrow buttons",
+      "action_mid": "Dozens of tiny avatars slide towards one arrow",
+      "action_end": "The admin hits send with a flourish",
+      "expression": "Judge-like seriousness",
+      "camera": "Slow push over the shoulder",
+      "on_screen_text": "WhatsApp vote"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "barboza",
+       "admin"
+      ],
+      "action_start": "On the admin's phone screen, Barboza stands in the arrivals hall, a blue boot in one hand and a white boot in the other",
+      "action_mid": "His phone pings; he tosses the white boot over his shoulder",
+      "action_end": "He hugs the blue boot and hops off pulling it on",
+      "expression": "Frozen patience, then relief",
+      "camera": "Locked wide, quick pan as he goes",
+      "on_screen_text": ""
+     },
+     {
+      "k": 4,
+      "framing": "close-up",
+      "chars": [
+       "admin"
+      ],
+      "action_start": "The admin folds his arms in his chair",
+      "action_mid": "He puts on a whistle lanyard like a manager",
+      "action_end": "He points at the screen as if from a touchline",
+      "expression": "Smug, important",
+      "camera": "Low push-in",
+      "on_screen_text": "six dollars a month"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "On debut he scored twice in a five-one win; five games brought four goals and four assists.",
+   "card": "Four and four",
+   "link_from_previous": "Boots chosen, he runs out onto a Tahiti pitch.",
+   "scene": {
+    "location": "tahiti_pitch",
+    "summary": "He delivers: two goals and an assist on debut, the sixth circle lights, and the tally reaches four and four over five games.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Barboza receives the ball on the wing in his white shirt",
+      "action_mid": "He cuts inside past two generic defenders",
+      "action_end": "He shoots and the net bulges",
+      "expression": "Focused, then roaring",
+      "camera": "Track and crash zoom to the net",
+      "on_screen_text": "five-one"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "The ball returns to his feet for a second attack",
+      "action_mid": "He strikes again, then later squares a pass to a generic teammate",
+      "action_end": "He raises two fingers, then one",
+      "expression": "Joyful, generous",
+      "camera": "Whip pan from shot to pass",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "admin"
+      ],
+      "action_start": "The admin holds the phone inches from his nose",
+      "action_mid": "He leaps and his headphones fly up",
+      "action_end": "He lands hugging the phone",
+      "expression": "Ecstatic",
+      "camera": "Shake on the landing",
+      "on_screen_text": ""
+     },
+     {
+      "k": 4,
+      "framing": "insert",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "The hanging sixth stamp finally thumps down and all six circles glow",
+      "action_mid": "Four ball stickers are slapped onto the facing page, then four boot stickers in a second row",
+      "action_end": "The pages are so packed the passport bounces",
+      "expression": "Hands pat it fondly",
+      "camera": "Top-down, stickers hit one by one",
+      "on_screen_text": "four goals and four assists"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 1
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "Unpaid bar a room, then a cyclone doubled his return flight to about three thousand dollars. Africa still calls.",
+   "card": "Africa still calling",
+   "link_from_previous": "He carries the stickered passport back to the desk where we began.",
+   "scene": {
+    "location": "checkin_desk",
+    "summary": "The clerk doubles the fare as a cyclone swirls outside; Barboza snaps the passport band on and points to Africa for later.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "barboza",
+       "clerk"
+      ],
+      "action_start": "Barboza puts down a room key and empty pockets turned out",
+      "action_mid": "He slides the fat passport across",
+      "action_end": "The clerk looks past him at the window darkening",
+      "expression": "Hopeful, then wary",
+      "camera": "Slow push to the window",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "clerk"
+      ],
+      "action_start": "A ticket shows a fare while a grey swirl fills the window behind",
+      "action_mid": "The clerk's stamp comes down twice",
+      "action_end": "The price tag unfolds to double its length and reads about three thousand dollars",
+      "expression": "Clerk's hand perfectly calm",
+      "camera": "Tilt down the unfolding tag",
+      "on_screen_text": "about three thousand dollars"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "barboza"
+      ],
+      "action_start": "Barboza stares at the long tag",
+      "action_mid": "He swallows, then opens the passport to one blank corner",
+      "action_end": "He taps the corner and winks",
+      "expression": "Shock, then stubborn optimism",
+      "camera": "Push-in to the wink",
+      "on_screen_text": "Africa still calling"
+     },
+     {
+      "k": 4,
+      "framing": "wide",
+      "chars": [
+       "barboza",
+       "clerk"
+      ],
+      "action_start": "He tries to close the passport on the desk again",
+      "action_mid": "He stretches a new elastic band round it",
+      "action_end": "It springs open once more and he laughs",
+      "expression": "Clerk finally cracks a smile",
+      "camera": "Pull back, mirroring the first shot",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_full_time",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Barboza, a Brazilian winger, has played in all six confederations",
+   "source": "news 157"
+  },
+  {
+   "claim": "Flamengo youth player who left in 2011; has since played in Costa Rica, Laos, Cambodia, India, Nepal, Malta, Angola and the US (no order claimed)",
+   "source": "news 157 background"
+  },
+  {
+   "claim": "Countries played in before Tahiti include Costa Rica, Laos, India, Nepal, Malta, Angola and the US",
+   "source": "news 157 background"
+  },
+  {
+   "claim": "ESPN calls him the first outfield player to do so in FIFA-affiliated leagues",
+   "source": "news 157 facts"
+  },
+  {
+   "claim": "Reached Tahiti on 21 September with no club; about 300 followers paid 6 dollars a month and voted on decisions in a WhatsApp group",
+   "source": "news 157 facts"
+  },
+  {
+   "claim": "Two goals and an assist in a 5-1 debut win; four goals and four assists in five games; unpaid apart from accommodation",
+   "source": "news 157 facts"
+  },
+  {
+   "claim": "A cyclone doubled his return flight to about 3,000 dollars; he plans to go back to Africa",
+   "source": "news 157 facts"
+  }
+ ],
+ "dropped_or_changed": [
+  "ESPN's claim is spoken as 'an outfield first in FIFA-affiliated leagues, ESPN says'.",
+  "That Tahiti was the sixth confederation is inferred: it is the only Oceania stop listed.",
+  "The country list is not in a claimed order; Cambodia and the US are covered by 'and more'.",
+  "'Africa still calls' stands for his stated plan to go back to Africa to score and assist there; he was also expected to return to Brazil.",
+  "Age, club name AS Tohie'a, family and cost reasons are left out.",
+  "'Three hundred assistant managers' and the cyclone warning gag are removed.",
+  "The boot-colour vote, the debut assist drawing and the airport business are illustration; the source names no specific decision.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

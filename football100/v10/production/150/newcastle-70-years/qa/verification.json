@@ -1,0 +1,29 @@
+{
+  "duration_seconds": 28.958333333333332,
+  "frames": 695,
+  "fps": 24,
+  "actual_moving_frames": 685,
+  "actual_moving_ratio": 0.9856115107913669,
+  "generated_frames": 23,
+  "generated_ratio": 0.033093525179856115,
+  "cover_seconds": 0.35,
+  "caption_cues": 33,
+  "loudness": {
+    "input_i": "-14.51",
+    "input_tp": "-2.81",
+    "input_lra": "1.10",
+    "input_thresh": "-24.86",
+    "output_i": "-14.51",
+    "output_tp": "-2.72",
+    "output_lra": "0.80",
+    "output_thresh": "-24.78",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  },
+  "sha256": {
+    "150-newcastle-70-years.mp4": "cf1116533fe53ed5f0367c9ed7fe663c8d288d0330c48a834fd31b43f2cdcd9a",
+    "150.srt": "9925b372e17dda24628561a9d0787fa8acdf2139bf5b6e5014068ab16b9cf5d9",
+    "poster-1080x1920.jpg": "8156099e33943290362b72180533afb98a655e11005575139821bdec425c8cb7",
+    "poster-2160x3840.jpg": "acbee0c01a2fd61c872dc05e31e1aea66fc3444a44da82770a8c55b7b22a3034"
+  }
+}

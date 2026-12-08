@@ -1,0 +1,172 @@
+{
+  "fps": 24,
+  "frames": 773,
+  "camera_area": [
+    0,
+    468,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "sequence": "Photographic cover"
+    },
+    {
+      "first": 10,
+      "end": 53,
+      "camera": "benfica-costa-context.mp4",
+      "source_in": 13.95,
+      "source_out": 15.741667,
+      "sequence": "Carole Costa listening before a club match"
+    },
+    {
+      "first": 53,
+      "end": 95,
+      "camera": "lusa-qualification.webm",
+      "source_in": 1.15,
+      "source_out": 2.9,
+      "sequence": "Portugal squad receiving a welcome"
+    },
+    {
+      "first": 95,
+      "end": 134,
+      "camera": "lusa-qualification.webm",
+      "source_in": 5.3,
+      "source_out": 6.925,
+      "sequence": "Players laughing behind the president"
+    },
+    {
+      "first": 134,
+      "end": 176,
+      "camera": "lusa-qualification.webm",
+      "source_in": 8.95,
+      "source_out": 10.7,
+      "sequence": "Close reaction in the welcoming line"
+    },
+    {
+      "first": 176,
+      "end": 218,
+      "camera": "lusa-qualification.webm",
+      "source_in": 18.2,
+      "source_out": 19.95,
+      "sequence": "Wide shot of the qualified squad"
+    },
+    {
+      "first": 218,
+      "end": 258,
+      "camera": "lusa-qualification.webm",
+      "source_in": 88.35,
+      "source_out": 90.016667,
+      "sequence": "Homecoming group and Portuguese scarves"
+    },
+    {
+      "first": 258,
+      "end": 299,
+      "camera": "lusa-qualification.webm",
+      "source_in": 105.75,
+      "source_out": 107.458333,
+      "sequence": "Welcome and handshakes"
+    },
+    {
+      "first": 299,
+      "end": 339,
+      "camera": "benfica-costa-context.mp4",
+      "source_in": 25.2,
+      "source_out": 26.866667,
+      "sequence": "Benfica huddle and dressing room"
+    },
+    {
+      "first": 339,
+      "end": 379,
+      "camera": "lusa-qualification.webm",
+      "source_in": 96.72,
+      "source_out": 98.386667,
+      "sequence": "Homecoming group shifts around the president"
+    },
+    {
+      "first": 379,
+      "end": 435,
+      "camera": "benfica-costa-context.mp4",
+      "source_in": 11.25,
+      "source_out": 13.583333,
+      "sequence": "Carole Costa close-up in the dressing room"
+    },
+    {
+      "first": 435,
+      "end": 477,
+      "camera": "lusa-qualification.webm",
+      "source_in": 76.12,
+      "source_out": 77.87,
+      "sequence": "President raises his arm beside the squad"
+    },
+    {
+      "first": 477,
+      "end": 523,
+      "camera": "lusa-qualification.webm",
+      "source_in": 85.65,
+      "source_out": 87.566667,
+      "sequence": "Portugal squad takes up position"
+    },
+    {
+      "first": 523,
+      "end": 569,
+      "camera": "lusa-qualification.webm",
+      "source_in": 102.15,
+      "source_out": 104.066667,
+      "sequence": "Two players smiling during the welcome"
+    },
+    {
+      "first": 569,
+      "end": 611,
+      "camera": "lusa-qualification.webm",
+      "source_in": 108.26,
+      "source_out": 110.01,
+      "sequence": "Wide Portuguese squad close"
+    },
+    {
+      "first": 611,
+      "end": 654,
+      "camera": "benfica-costa-context.mp4",
+      "source_in": 15.92,
+      "source_out": 17.711667,
+      "sequence": "Carole Costa portrait angle"
+    },
+    {
+      "first": 654,
+      "end": 697,
+      "camera": "benfica-costa-context.mp4",
+      "source_in": 34.02,
+      "source_out": 35.811667,
+      "sequence": "Benfica huddle after the coach speaks"
+    },
+    {
+      "first": 697,
+      "end": 737,
+      "camera": "lusa-qualification.webm",
+      "source_in": 82.4,
+      "source_out": 84.066667,
+      "sequence": "Wide team and president"
+    },
+    {
+      "first": 737,
+      "end": 773,
+      "camera": "lusa-qualification.webm",
+      "source_in": 91.25,
+      "source_out": 92.75,
+      "sequence": "Players applaud at the reception"
+    }
+  ],
+  "generated_overlay": {
+    "first": 450,
+    "end": 478,
+    "asset": "media/penalty-accent.png"
+  },
+  "photo_overlay": {
+    "first": 139,
+    "end": 153,
+    "asset": "media/diana-benfica-2025.png"
+  }
+}

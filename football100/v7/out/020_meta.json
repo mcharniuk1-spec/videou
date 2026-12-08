@@ -1,0 +1,113 @@
+{
+ "no": 20,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/020_ousmane_dembele.mp4",
+ "total": 37.36666666666667,
+ "outro_start": 31.29,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.9,
+   "end": 6.9,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 8.9,
+   "end": 10.4,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 12.5,
+   "end": 14.5,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 15.933333333333334,
+   "end": 17.7,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 19.766666666666666,
+   "end": 21.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 24.266666666666666,
+   "end": 25.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 28.533333333333335,
+   "end": 30.3,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Hat-trick by 32'",
+   "a": 7.066666666666666,
+   "b": 8.133333333333333
+  },
+  {
+   "text": "The equaliser",
+   "a": 18.5,
+   "b": 19.6
+  },
+  {
+   "text": "105m, then 50.4m",
+   "a": 26.3,
+   "b": 28.4
+  }
+ ],
+ "caption_sprites": 85,
+ "whoosh": [
+  0.0,
+  4.75,
+  8.75,
+  12.35,
+  15.783333333333333,
+  19.616666666666667,
+  24.116666666666667,
+  28.383333333333336,
+  31.19
+ ],
+ "shots": 12
+}

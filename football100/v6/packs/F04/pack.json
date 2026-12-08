@@ -1,0 +1,659 @@
+{
+ "id": "F04",
+ "source_id": "062",
+ "player": "Vinicius Junior",
+ "thesis": "Honesty is fine, but goals decide.",
+ "header_text": "VINI FILE",
+ "title": "VINI TRAINED LESS, YET SCORED 5 FOR BRAZIL 😬",
+ "poster": {
+  "headline": "TRAINED LESS. SCORED 5.",
+  "badge": null,
+  "scene_prompt": "Comic poster. VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) centre, arms wide, one foot tangled in a tiny beach hammock, holding a giant stopwatch under one arm and five small footballs bouncing around him. Left, a hero fan (round face, oversized white scarf, foam hand) gasps with mouth open. Behind: layered comic panels, a cracked scoreboard and radial speed lines in yellow and orange. Headline lettering in heavy yellow SLAM style, upper-middle (y 260-520): TRAINED LESS. SCORED 5. Name tag VINI JR visible on chest, uncovered. No generic burst or arrow clipart. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Vinicius trained less, yet scored five for Brazil.",
+   "pause_after": 0.55,
+   "scene": "S02",
+   "banner": {
+    "type": "NUM",
+    "text": "5 GOALS",
+    "sub": "2 BRAZIL FRIENDLIES",
+    "anchor_word": "five",
+    "lead_s": 0.2,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Honesty is fine, but goals decide.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "Some called him Madrid's biggest problem.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": null,
+   "claim_ids": [
+    "c3"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "FACT",
+   "vo": "Diomande contests his place; he has one league goal.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": {
+    "type": "COUNTER",
+    "text": "1 LALIGA GOAL",
+    "sub": "THIS SEASON",
+    "anchor_word": "one",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c4",
+    "c5"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "He hit a twenty-one minute hat-trick against Singapore.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": null,
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "QUOTE",
+   "vo": "He said: \"I trained less than in previous summers.\"",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "QUOTE",
+    "text": "VINICIUS JR",
+    "sub": "16 NOV, ESPN, TRANSLATED",
+    "anchor_word": "said",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "QUOTE",
+   "vo": "Mourinho: \"Maybe he shouldn't have said it, but I don't like to criticise honesty.\"",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": {
+    "type": "QUOTE",
+    "text": "MOURINHO",
+    "sub": "NEWS CONFERENCE, 20 NOV, ESPN",
+    "anchor_word": "Mourinho",
+    "lead_s": 0.0,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c8"
+   ]
+  },
+  {
+   "i": 8,
+   "block": "THESIS",
+   "vo": "Honesty is fine, but goals decide.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 9,
+   "block": "FACT",
+   "vo": "Against PSV, he scored in minute eighty-seven.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "SLAM",
+    "text": "87TH MINUTE",
+    "sub": "FIRST CHAMPIONS LEAGUE GOAL OF SEASON",
+    "anchor_word": "eighty-seven",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "QUOTE",
+   "vo": "Bellingham: \"Everyone wants an excuse to just hammer him.\"",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": {
+    "type": "QUOTE",
+    "text": "BELLINGHAM",
+    "sub": "TNT SPORTS, 24 NOV, VIA ESPN",
+    "anchor_word": "Bellingham",
+    "lead_s": 0.0,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "i": 11,
+   "block": "PROVOCATION",
+   "vo": "Honesty is fine, but goals decide: Vinicius or Diomande?",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": [
+    "c4"
+   ]
+  },
+  {
+   "i": 12,
+   "block": "CTA",
+   "vo": "Visit aboutfootball dot UK for news, analysis and forecasts.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.0,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#D6461C",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "poster / first frame",
+     "prompt": "Comic poster. VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) centre, arms wide, one foot tangled in a tiny beach hammock, holding a giant stopwatch under one arm and five small footballs bouncing around him. Left, a hero fan (round face, oversized white scarf, foam hand) gasps with mouth open. Behind: layered comic panels, a cracked scoreboard and radial speed lines in yellow and orange. Headline lettering in heavy yellow SLAM style, upper-middle (y 260-520): TRAINED LESS. SCORED 5. Name tag VINI JR visible on chest, uncovered. No generic burst or arrow clipart. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "TRAINED LESS. SCORED 5."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "wide",
+   "lines": [
+    1
+   ],
+   "seconds": 2.63,
+   "motion": "whip",
+   "palette_a": "#2D6CDF",
+   "palette_b": "#FFD90F",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Wide shot of a bright stadium tunnel mouth. VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) stands alone, hands on hips, a stopwatch hanging from his neck, shrugging with a sheepish grin. Faint empty gym weights on the floor beside him. Cool blue light, strong depth. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    },
+    {
+     "slot": "S02b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same wide shot and composition as S02a. VINI JR in a plain canary-yellow Brazil-style shirt with green trim (no badge), same hair, headband and name tag now, arms raised in triumph, five goal-ball icons floating over him, warm yellow-orange light, big smile. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    2,
+    3
+   ],
+   "seconds": 5.72,
+   "motion": "push-in",
+   "palette_a": "#7B3FE4",
+   "palette_b": "#FFD90F",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "start keyframe",
+     "prompt": "Medium shot, newsstand. VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) stands at a newspaper stand reading a paper with a blank grey front page and a thumbs-down cartoon drawn on it, frowning. The hero fan (round face, oversized white scarf, foam hand) stands beside him arms crossed. Purple dusk background. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "BIGGEST PROBLEM?"
+    },
+    {
+     "slot": "S03b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same medium shot and composition as S03a. The paper's drawing is now a thumbs-up, VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) is smiling, the hero fan (round face, oversized white scarf, foam hand) points at him; warmer yellow colour grade. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "kind": "STAT_SCENE",
+   "distance": "insert",
+   "lines": [
+    4
+   ],
+   "seconds": 4.01,
+   "motion": "pull-out",
+   "palette_a": "#1F8A4C",
+   "palette_b": "#FFD90F",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start keyframe",
+     "prompt": "Insert shot: a cartoon stadium bench seen from the front. DIOMANDE (tall, short dark hair, plain white kit, name tag DIOMANDE) sits on the right of the frame holding a boot, looking pleased; VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) sits tiny and glum on the far left of the bench. Between them a chalkboard with one chalk tally mark. Green pitch grass behind. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "ONE LEAGUE GOAL"
+    },
+    {
+     "slot": "S04b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same insert composition as S04a. The tally mark is circled, VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) now looks up with a determined face, DIOMANDE (tall, short dark hair, plain white kit, name tag DIOMANDE) looks toward him. Slightly warmer light. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "kind": "REVEAL",
+   "distance": "wide",
+   "lines": [
+    5
+   ],
+   "seconds": 3.63,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#1F8A4C",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Wide shot of a cartoon stadium with a giant scoreboard showing 7-0 and a stopwatch reading 21:00. VINI JR in a plain canary-yellow Brazil-style shirt with green trim (no badge), same hair, headband and name tag runs with arms spread, three footballs hovering behind him in a row. Tiny cheering crowd in blue and white. Bright daylight. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "HAT-TRICK"
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same wide composition as S05a. VINI JR in a plain canary-yellow Brazil-style shirt with green trim (no badge), same hair, headband and name tag now slides on his knees, fists clenched, mouth open in a roar, the three footballs now in the net behind. Colour pushed toward saturated gold. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "kind": "QUOTE_SCENE",
+   "distance": "medium",
+   "lines": [
+    6
+   ],
+   "seconds": 4.01,
+   "motion": "push-in",
+   "palette_a": "#2D6CDF",
+   "palette_b": "#7B3FE4",
+   "speech_bubble": "I trained less than in previous summers.",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Medium shot, interview. A reporter (beige trench coat, plain grey microphone with no logo, name tag REPORTER) holds a plain grey microphone toward VINI JR in a plain canary-yellow Brazil-style shirt with green trim (no badge), same hair, headband and name tag, who looks honest and slightly sheepish, one hand rubbing the back of his neck. Plain blue backdrop. Leave empty clear space above his head for a speech bubble that the editor adds. Draw no lettering. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same medium composition as S06a. VINI JR in a plain canary-yellow Brazil-style shirt with green trim (no badge), same hair, headband and name tag now looks straight ahead, serious and open, hand lowered; backdrop tinted purple. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "kind": "QUOTE_SCENE",
+   "distance": "close",
+   "lines": [
+    7
+   ],
+   "seconds": 5.53,
+   "motion": "push-in",
+   "palette_a": "#222B45",
+   "palette_b": "#D6461C",
+   "speech_bubble": "Maybe he shouldn't have said it, but I don't like to criticise honesty.",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "start keyframe",
+     "prompt": "Close shot at a news-conference table with a plain microphone. MOURINHO (older man, swept-back grey-white hair, heavy serious brows, long dark overcoat, flat-palm gestures, name tag MOURINHO) sits with arms folded, one eyebrow raised, calm. Dark navy backdrop. Leave empty clear space above him for a speech bubble that the editor adds. Draw no lettering. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    },
+    {
+     "slot": "S07b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same close composition as S07a. MOURINHO (older man, swept-back grey-white hair, heavy serious brows, long dark overcoat, flat-palm gestures, name tag MOURINHO) now has one palm raised, flat and calm, eyes half closed, a very small smile; backdrop warms to orange-red. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "kind": "BLACK_BEAT",
+   "distance": "extreme-close",
+   "lines": [
+    7
+   ],
+   "seconds": 0.4,
+   "motion": "shake",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "black beat held 0.4 s",
+     "prompt": "Pure black full frame with ONE word in huge white outlined comic lettering, centred (y about 900): OOF. Nothing else. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "OOF."
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "kind": "REACTION",
+   "distance": "medium",
+   "lines": [
+    8
+   ],
+   "seconds": 2.86,
+   "motion": "colour-morph",
+   "palette_a": "#FFD90F",
+   "palette_b": "#1F8A4C",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe",
+     "prompt": "Medium shot. VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) holds a big sign with a thumbs-up drawn on it, beaming. The hero fan (round face, oversized white scarf, foam hand) behind him holds an empty sign. Sunny yellow background. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same medium composition as S09a. The hero fan (round face, oversized white scarf, foam hand)'s sign now shows a football-in-net drawing, VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) winks, background shifts to green. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "GAG",
+   "distance": "insert",
+   "lines": [
+    9
+   ],
+   "seconds": 3.24,
+   "motion": "whip",
+   "palette_a": "#D6461C",
+   "palette_b": "#FFD90F",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe",
+     "prompt": "Insert: a giant cartoon stopwatch frozen at 87:00 with a tiny beach hammock folded up inside it like a deckchair, dropping out. A football flies past in the foreground. Orange background with speed lines. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "87:00"
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same insert composition as S10a. The hammock has snapped shut and the stopwatch wears a tiny grin; a net ripples behind. Colour shifts to bright yellow. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "kind": "REACTION",
+   "distance": "wide",
+   "lines": [
+    10
+   ],
+   "seconds": 4.01,
+   "motion": "pan",
+   "palette_a": "#2D6CDF",
+   "palette_b": "#FFD90F",
+   "speech_bubble": "Everyone wants an excuse to just hammer him.",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Wide shot, pitch-side interview area at night. BELLINGHAM (short dark hair, strong jaw, plain white kit, name tag BELLINGHAM) stands arms open and explaining to the camera; VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) stands behind him grinning shyly. Leave empty clear space above Bellingham for a speech bubble that the editor adds. Draw no lettering. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    },
+    {
+     "slot": "S11b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same wide composition as S11a. BELLINGHAM (short dark hair, strong jaw, plain white kit, name tag BELLINGHAM) now has one hand on VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR)'s shoulder, both smiling; stadium lights glow gold. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "kind": "QUESTION",
+   "distance": "extreme-close",
+   "lines": [
+    11
+   ],
+   "seconds": 4.01,
+   "motion": "colour-morph",
+   "palette_a": "#D6461C",
+   "palette_b": "#7B3FE4",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "start keyframe",
+     "prompt": "Full-screen bold red-orange colour field with halftone dots. One huge outlined comic question centred (y 700-1100): VINI OR DIOMANDE? Nothing else. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "VINI OR DIOMANDE?"
+    },
+    {
+     "slot": "S12b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same layout as S12a but the colour field is bold purple, halftone dots larger. Same question, same position. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null,
+     "art_text_orig": "VINI OR DIOMANDE?"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "wide",
+   "lines": [
+    12
+   ],
+   "seconds": 3.46,
+   "motion": "pull-out",
+   "palette_a": "#FFD90F",
+   "palette_b": "#2D6CDF",
+   "speech_bubble": null,
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start keyframe",
+     "prompt": "Wide sunny shot of a cartoon football pitch. VINI JR (short twisted dark hair, thin white headband, big grin, plain white kit with navy trim, small cream name tag VINI JR) and the hero fan (round face, oversized white scarf, foam hand) sit together on a bench looking at a plain blank laptop screen, thumbs up. Yellow-blue gradient sky. No lettering. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    },
+    {
+     "slot": "S13b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same wide composition as S13a. They stand and cheer, arms raised, confetti dots in blue and yellow. Style: original sitcom-yellow cartoon, round eyes, yellow skin, overbite, flat colours, 3px dark outline, no real crests, logos or sponsors, no existing cartoon characters. 1080x1920 portrait, full-bleed, no frame. No lettering in the top 12% (y<230) or bottom 20% (y>1540); key action and any text inside x 60-900.",
+     "art_text": null
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "line": 1,
+   "type": "hit",
+   "why": "lands on the 5 GOALS slam"
+  },
+  {
+   "line": 9,
+   "type": "riser",
+   "why": "builds into the 87th-minute goal; none during quotes"
+  }
+ ],
+ "music_mood": "light cheeky sitcom groove, steady, no vocals",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Vinicius admitted in Singapore (Mon 16 Nov, on Brazil duty, before the Singapore friendly) that he did not prepare well enough for the new season and trained less than in previous summers.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/football/story/_/id/50505359/vinicius-junior-real-madrid-brazil-transfer",
+   "source_date": "2026-11-19",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Vinicius scored five goals in Brazil's two November friendlies (two v Japan, 3-2 defeat, before the admission; hat-trick v Singapore, 7-0, Tuesday 17 Nov, after it).",
+   "type": "stat",
+   "source_url": "https://www.espn.com/football/story/_/id/50505359/vinicius-junior-real-madrid-brazil-transfer",
+   "source_date": "2026-11-19",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "Mourinho said a few weeks ago people talked about Vinicius as if he was 'the gigantic problem' (ESPN 20 Nov); VO paraphrase: 'biggest problem'.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50539637",
+   "source_date": "2026-11-20",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "Yan Diomande, Real Madrid's EUR 125m club-record signing, is in direct competition with Vinicius for the left-wing place (ESPN 19 Nov). ESPN does not say he has taken the place outright.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/football/story/_/id/50505359/vinicius-junior-real-madrid-brazil-transfer",
+   "source_date": "2026-11-19",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "Vinicius has one LaLiga goal this season (still one per ESPN 25 Nov).",
+   "type": "stat",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50539637",
+   "source_date": "2026-11-20",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "Hat-trick in 21 minutes in Brazil's 7-0 win over Singapore.",
+   "type": "stat",
+   "source_url": "https://www.espn.com/football/story/_/id/50505359/vinicius-junior-real-madrid-brazil-transfer",
+   "source_date": "2026-11-19",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "Vinicius Junior (translated): \"I trained less than in previous summers\"",
+   "type": "quote",
+   "source_url": "https://www.espn.com/football/story/_/id/50505359/vinicius-junior-real-madrid-brazil-transfer",
+   "source_date": "2026-11-19",
+   "verbatim": true
+  },
+  {
+   "id": "c8",
+   "text": "Jose Mourinho: \"Maybe he shouldn't have said it, but I don't like to criticise honesty.\"",
+   "type": "quote",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50539637",
+   "source_date": "2026-11-20",
+   "verbatim": true
+  },
+  {
+   "id": "c9",
+   "text": "Real Madrid beat PSV 5-1 on 24 Nov; Vinicius scored in the 87th minute, his first Champions League goal of the season (Bellingham assist).",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50591558/vinicius-junior-jude-bellingham-real-madrid",
+   "source_date": "2026-11-25",
+   "verbatim": false
+  },
+  {
+   "id": "c10",
+   "text": "Jude Bellingham: \"Everyone wants an excuse to just hammer him.\"",
+   "type": "quote",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50591558/vinicius-junior-jude-bellingham-real-madrid",
+   "source_date": "2026-11-25",
+   "verbatim": true
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Vinicius Junior",
+   "exact_words": "I trained less than in previous summers",
+   "translated": true,
+   "outlet": "ESPN (Graham Hunter)",
+   "date": "2026-11-16 (published 2026-11-19)",
+   "url": "https://www.espn.com/football/story/_/id/50505359/vinicius-junior-real-madrid-brazil-transfer",
+   "line": 6
+  },
+  {
+   "speaker": "Jose Mourinho",
+   "exact_words": "Maybe he shouldn't have said it, but I don't like to criticise honesty.",
+   "translated": false,
+   "outlet": "ESPN (Alex Kirkland)",
+   "date": "2026-11-20",
+   "url": "https://www.espn.com/soccer/story/_/id/50539637",
+   "line": 7
+  },
+  {
+   "speaker": "Jude Bellingham",
+   "exact_words": "Everyone wants an excuse to just hammer him.",
+   "translated": false,
+   "outlet": "ESPN (Alex Kirkland), quoting TNT Sports",
+   "date": "2026-11-24 (published 2026-11-25)",
+   "url": "https://www.espn.com/soccer/story/_/id/50591558/vinicius-junior-jude-bellingham-real-madrid",
+   "line": 10
+  }
+ ]
+}

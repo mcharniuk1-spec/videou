@@ -1,0 +1,876 @@
+{
+ "id": "t06",
+ "topic": "GOLDEN BOOT RACE",
+ "title": "Isak 7, Haaland 12: who is second in the Golden Boot table?",
+ "hook": "ISAK HAS 7 LEAGUE GOALS. HAALAND HAS 12.",
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-05",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.08
+ },
+ "music": {
+  "track": "dot-swish-swed",
+  "start_s": 27.975,
+  "level": 0
+ },
+ "style": {
+  "renderer": "dot",
+  "drift": 0.03
+ },
+ "quiz": {
+  "type": "who",
+  "question": "GOLDEN BOOT: WHO IS SECOND?",
+  "question_short": "SECOND AFTER SATURDAY",
+  "options": [
+   {
+    "key": "A",
+    "text": "ISAK"
+   },
+   {
+    "key": "B",
+    "text": "EVANILSON"
+   },
+   {
+    "key": "C",
+    "text": "CALVERT-LEWIN"
+   }
+  ],
+  "correct": "C",
+  "answer_text": "CALVERT-LEWIN · 8",
+  "answer_source": "Yahoo Sports Golden Boot table, after Sat 5 Dec 2026",
+  "trigger_words": {
+   "card": "second",
+   "A": {
+    "at_word": "A",
+    "t_offset": 0.05
+   },
+   "B": {
+    "at_word": "B",
+    "t_offset": 0.35
+   },
+   "C": {
+    "at_word": "C",
+    "t_offset": 0.49
+   }
+  },
+  "think_s": 2.5
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Isak has seven league goals. Haaland has twelve.",
+   "shots": [
+    {
+     "clip": "01",
+     "dur_s": 3.73,
+     "anchor": "celebration",
+     "rate": 0.7
+    }
+   ],
+   "items": [
+    {
+     "type": "stat_row",
+     "at_word": "Haaland",
+     "len": 1.9,
+     "props": {
+      "title": "PREMIER LEAGUE GOALS 2026/27",
+      "items": [
+       {
+        "value": 12,
+        "label": "HAALAND"
+       },
+       {
+        "value": 7,
+        "label": "ISAK"
+       }
+      ],
+      "source": "Yahoo Sports, 5 Dec 2026",
+      "y": 620
+     }
+    }
+   ],
+   "hi": [
+    "seven",
+    "twelve"
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 1,
+   "vo": "Who is second in the Golden Boot table after Saturday? A, Isak. B, Evanilson. C, Calvert-Lewin.",
+   "shots": [
+    {
+     "clip": "02",
+     "dur_s": 3.6
+    },
+    {
+     "clip": "18",
+     "dur_s": 1.9,
+     "rate": 0.72,
+     "into": "dissolve",
+     "into_frames": 6
+    },
+    {
+     "clip": "03",
+     "dur_s": 3.5,
+     "into": "dissolve",
+     "into_frames": 6
+    }
+   ],
+   "gap_s": 0.9
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "Liverpool paid a reported one hundred and twenty-five million.",
+   "shots": [
+    {
+     "clip": "04",
+     "dur_s": 2.2
+    },
+    {
+     "clip": "06",
+     "dur_s": 1.7
+    }
+   ],
+   "transition_in": {
+    "kind": "halftone",
+    "theme": "ink",
+    "anchor": {
+     "x": 540,
+     "y": 900
+    }
+   },
+   "hero": {
+    "kicker": "British record",
+    "word": "£125M",
+    "sub": "Reported fee · Premier League · 1 Sep 2025",
+    "dot": "none",
+    "trigger_word": "hundred",
+    "len": 2.2,
+    "pos": "upper"
+   }
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "By December, a fractured fibula.",
+   "shots": [
+    {
+     "clip": "05",
+     "dur_s": 3.27
+    }
+   ],
+   "items": [
+    {
+     "type": "interlude",
+     "at_word": "fractured",
+     "len": 2.6,
+     "props": {
+      "theme": "ink",
+      "kicker": "At Tottenham",
+      "hero": "FIBULA",
+      "sub": "Liverpool FC statement · 22 Dec 2025",
+      "dot": "none",
+      "rule": true,
+      "enter": "wipe"
+     },
+     "t_offset": -0.45
+    }
+   ],
+   "gap_s": 1.0
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "By November twenty-fifth: ten goals in all competitions.",
+   "shots": [
+    {
+     "clip": "07",
+     "dur_s": 1.5,
+     "anchor": "celebration"
+    },
+    {
+     "clip": "08",
+     "dur_s": 1.4,
+     "into": "dissolve",
+     "into_frames": 6
+    },
+    {
+     "clip": "09",
+     "dur_s": 1.53,
+     "anchor": "strike"
+    }
+   ],
+   "transition_in": {
+    "kind": "streak",
+    "theme": "ink",
+    "label": "BRUGGE · 25 NOV",
+    "frames": 28
+   },
+   "hero": {
+    "kicker": "By Brugge",
+    "word": "10 goals",
+    "sub": "14 games, all competitions · The False 9 · 26 Nov 2026",
+    "dot": "none",
+    "trigger_word": "ten",
+    "len": 2.0,
+    "pos": "upper",
+    "t_offset": 0.18
+   },
+   "gap_s": 0.7
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "At Everton, a clear chance: thirty-sixth minute, wide.",
+   "shots": [
+    {
+     "clip": "11",
+     "dur_s": 2.2
+    },
+    {
+     "clip": "12",
+     "dur_s": 1.47,
+     "into": "dissolve",
+     "into_frames": 6
+    }
+   ],
+   "transition_in": {
+    "kind": "dot_wipe",
+    "theme": "ink",
+    "anchor": {
+     "x": 540,
+     "y": 780
+    },
+    "anchor_out": {
+     "x": 540,
+     "y": 780
+    }
+   },
+   "hero": {
+    "kicker": "Clear chance",
+    "word": "WIDE",
+    "sub": "36th minute · Sky Sports · 29 Nov 2026",
+    "dot": "period",
+    "trigger_word": "Wide",
+    "len": 2.0,
+    "pos": "upper"
+   },
+   "show": "AT EVERTON, A CLEAR CHANCE: THIRTY-SIXTH MINUTE"
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Three league games later, still seven.",
+   "shots": [
+    {
+     "clip": "05",
+     "dur_s": 1.5,
+     "in_s": 0.6
+    },
+    {
+     "clip": "18",
+     "dur_s": 1.27
+    }
+   ],
+   "gap_s": 0.4,
+   "hero": {
+    "kicker": "Since 26 Nov",
+    "word": "STILL 7",
+    "sub": "Yahoo Sports · 5 Dec 2026",
+    "dot": "none",
+    "trigger_word": "seven",
+    "len": 1.6,
+    "pos": "upper"
+   }
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Saturday, Elland Road: a brace and a late winner.",
+   "shots": [
+    {
+     "clip": "06",
+     "dur_s": 3.27
+    }
+   ],
+   "items": [
+    {
+     "type": "interlude",
+     "at_word": "Elland",
+     "len": 2.6,
+     "props": {
+      "theme": "paper",
+      "kicker": "Saturday",
+      "hero": "BRACE",
+      "sub": "Elland Road · beIN SPORTS · 5 Dec 2026",
+      "dot": "none",
+      "rule": true,
+      "enter": "wipe"
+     },
+     "t_offset": 0.75
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "Market snapshot per TNT Sports, December fourth: Haaland seventy-five percent, Isak eight to one.",
+   "shots": [
+    {
+     "clip": "06",
+     "dur_s": 2.4,
+     "in_s": 0.3
+    },
+    {
+     "clip": "08",
+     "dur_s": 2.4
+    },
+    {
+     "clip": "03",
+     "dur_s": 2.53
+    }
+   ],
+   "gap_s": 0.45,
+   "items": [
+    {
+     "type": "prob_bars",
+     "at_word": "Haaland",
+     "len": 3.05,
+     "props": {
+      "title": "TO WIN THE GOLDEN BOOT · IMPLIED",
+      "rows": [
+       {
+        "label": "HAALAND",
+        "value": 75,
+        "display": "75%",
+        "sub": "1/3"
+       },
+       {
+        "label": "ISAK",
+        "value": 11,
+        "display": "11%",
+        "sub": "8/1"
+       }
+      ],
+      "source": "bet365 via TNT Sports",
+      "date": "4 Dec 2026",
+      "disclaimer": "Not betting advice"
+     },
+     "t_offset": 0.49
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "My read: second place could change hands.",
+   "shots": [
+    {
+     "clip": "08",
+     "dur_s": 1.5,
+     "in_s": 0.5
+    },
+    {
+     "clip": "07",
+     "dur_s": 1.3,
+     "in_s": 0.4
+    }
+   ],
+   "transition_in": {
+    "kind": "hourglass",
+    "theme": "ink"
+   },
+   "hi": [
+    "early"
+   ]
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "shots": [
+    {
+     "clip": "16",
+     "in_s": 0.0,
+     "dur_s": 1.53,
+     "rate": 0.93
+    }
+   ]
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "shots": [
+    {
+     "clip": "16",
+     "in_s": 1.5,
+     "dur_s": 2.5
+    }
+   ],
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "It's C: Calvert-Lewin, eight goals. A free transfer from Everton.",
+   "shots": [
+    {
+     "clip": "02",
+     "dur_s": 2.8
+    },
+    {
+     "clip": "01",
+     "dur_s": 2.24,
+     "into": "dissolve",
+     "into_frames": 6
+    }
+   ],
+   "items": [
+    {
+     "type": "interlude",
+     "at_word": "free",
+     "len": 2.6,
+     "props": {
+      "theme": "ink",
+      "kicker": "Calvert-Lewin",
+      "hero": "FREE",
+      "sub": "From Everton · Aug 2025 · ESPN",
+      "dot": "none",
+      "rule": true,
+      "enter": "wipe"
+     },
+     "t_offset": -0.27
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at_word": "Its",
+     "gain": -6
+    }
+   ],
+   "hi": [
+    "C"
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Friday's odds, Saturday's table. Did you pick C?",
+   "shots": [
+    {
+     "clip": "17",
+     "dur_s": 4.7
+    }
+   ],
+   "hi": [
+    "C"
+   ],
+   "items": [
+    {
+     "type": "stat_row",
+     "at_word": "Saturday's",
+     "len": 2.1,
+     "props": {
+      "title": "PL GOALS AFTER SAT 5 DEC",
+      "items": [
+       {
+        "value": 12,
+        "label": "HAALAND"
+       },
+       {
+        "value": 8,
+        "label": "CALVERT-LEWIN"
+       },
+       {
+        "value": 7,
+        "label": "ISAK"
+       }
+      ],
+      "source": "Yahoo Sports, 5 Dec 2026",
+      "y": 600
+     }
+    }
+   ],
+   "gap_s": 0.9
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Golden Boot table after all games of Sat 5 Dec: Haaland 12 (14 matches), Calvert-Lewin 8 (14), Isak 7 (13), six players on 6 (Evanilson 6)",
+   "url": "https://sports.yahoo.com/articles/premier-league-live-golden-boot-151746900.html",
+   "name": "Yahoo Sports",
+   "date": "2026-12-05",
+   "show": true
+  },
+  {
+   "claim": "Leeds 2-1 Ipswich, Sat 5 Dec: Calvert-Lewin scored twice (volley after 3:07, stoppage-time header winner); 8 PL goals, 7 at Elland Road",
+   "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/leeds-united-2-1-ipswich-town-calvert-lewin-the-late-hero-at-elland-road-2026-12-05",
+   "name": "beIN SPORTS",
+   "date": "2026-12-05",
+   "show": true
+  },
+  {
+   "claim": "Haaland's 12th league goal: penalty on 45', Brentford 1-1 Man City",
+   "url": "https://www.skysports.com/football/brentford-vs-manchester-city/report/559576",
+   "name": "Sky Sports",
+   "date": "2026-12-05"
+  },
+  {
+   "claim": "Isak on 26 Nov: 10 goals in 14 appearances (7 PL in 10, 3 UCL in 4), all competitions; fee mentioned as GBP 125m. Secondary stats site: no club/UEFA page fetched",
+   "url": "https://thefalse9.com/2026/11/alexander-isak-goals-this-season-10-brugge-26-november.html",
+   "name": "The False 9",
+   "date": "2026-11-26"
+  },
+  {
+   "claim": "Isak signed from Newcastle for a British record fee on 1 Sep 2025 (figure reported, not official)",
+   "url": "https://www.premierleague.com/en/news/4404995/liverpool-sign-isak-from-newcastle-for-british-record-fee",
+   "name": "Premier League",
+   "date": "2025-09-01"
+  },
+  {
+   "claim": "Isak fractured fibula in the 2-1 win at Tottenham on Sat 20 Dec 2025; Liverpool statement Mon 22 Dec (surgery 22 Dec); article published 23 Dec 2025 09:24 UK",
+   "url": "https://www.skysports.com/football/news/11095/13486859/alexander-isak-injury-liverpool-confirm-sweden-striker-suffered-leg-fracture-after-micky",
+   "name": "Sky Sports",
+   "date": "2025-12-23"
+  },
+  {
+   "claim": "Everton 1-1 Liverpool: Isak missed a clear chance on 36'",
+   "url": "https://www.skysports.com/football/news/13613224/everton-1-1-liverpool-dominik-szoboszlai-scores-stunner-in-merseyside-derby-but-reds-held-to-frustrating-draw",
+   "name": "Sky Sports",
+   "date": "2026-11-29"
+  },
+  {
+   "claim": "Golden Boot outright (top scorer) prices, last updated 4 Dec: bet365 Haaland 1/3 (75.0% implied before margin), Isak 8/1 (11.1%), Calvert-Lewin 25/1. Snapshot before the 5 Dec games",
+   "url": "https://www.tntsports.co.uk/betting/tips/premier-league-golden-boot-odds/",
+   "name": "TNT Sports",
+   "date": "2026-12-04"
+  },
+  {
+   "claim": "Calvert-Lewin joined Leeds on a three-year deal as a free agent after his Everton contract expired",
+   "url": "https://global.espn.com/football/story/_/id/45984414/dominic-calvert-lewin-becomes-leeds-eighth-summer-signing",
+   "name": "ESPN",
+   "date": "2025-08-15"
+  },
+  {
+   "claim": "Haaland won the 2025/26 Golden Boot with 27 goals, his third in four seasons",
+   "url": "https://www.premierleague.com/en/news/4591856/haaland-wins-202526-premier-league-golden-boot-award",
+   "name": "Premier League",
+   "date": "2026-05-24"
+  },
+  {
+   "claim": "Chelsea 3-0 Liverpool on Sat 5 Dec; Isak substituted in the 63rd minute, no goal credited (publish copy only)",
+   "url": "https://liverpoolfc.com/news/match-report-chelsea-liverpool-premier-league-dec-2026",
+   "name": "LiverpoolFC.com",
+   "date": "2026-12-05"
+  }
+ ],
+ "footage_credits": [
+  "Liverpool FC (YouTube), 'Highlights: Club Brugge 0-3 Liverpool | Isak & Wirtz Goals In Champions League Win!', uploaded 2026-11-26, https://www.youtube.com/watch?v=p2GSrlfy3X4 - moments m01, m02, m04",
+  "Liverpool FC (YouTube), 'Highlights: Ipswich 0-2 Liverpool | Alexander Isak scores two quick-fire goals!', uploaded 2026-09-04, https://www.youtube.com/watch?v=P6ZdGvsJ1WM - moments m05, m06, m07",
+  "Liverpool FC (YouTube), 'Highlights: Everton 1-1 Liverpool | Szoboszlai Scores In Merseyside Derby | Premier League', uploaded 2026-11-29, https://www.youtube.com/watch?v=9ER5bjZ4UO0 - moment m10",
+  "Liverpool FC (YouTube), 'Highlights: Bournemouth 0-1 Liverpool | Isak Goal! Premier League', uploaded 2026-09-20, https://www.youtube.com/watch?v=GAvCftCXL0E - moment m08",
+  "Everton Football Club (YouTube), 'EVERTON v LIVERPOOL | Premier League highlights', uploaded 2026-11-29, https://www.youtube.com/watch?v=M9S2NK65UAQ - moment m11",
+  "Rights: uncleared - third-party broadcast footage; needs clearance or counsel decision. Not licensed to us.",
+  "Music: 'Swish Swed' by Arulo, Mixkit Stock Music Free License (no attribution required; courtesy credit)"
+ ],
+ "publish": {
+  "title": "Isak 7, Haaland 12: who is second in the Golden Boot table?",
+  "description": "Isak has 7 league goals, Haaland 12. So who is second in the Golden Boot table? A, B or C: the answer is in the video.\n\nTable after the games of Sat 5 Dec 2026 (Yahoo Sports): Haaland 12 goals in 14 matches, Isak 7 in 13. On 26 Nov Isak had 7 league goals in 10 appearances, and 10 in 14 in all competitions (The False 9). Liverpool signed him on 1 Sep 2025 for a British-record fee, reported as GBP 125m (figure reported, not official). He fractured his fibula at Tottenham on 20 Dec 2025 (Sky Sports, 23 Dec 2025). Liverpool lost 3-0 at Chelsea on 5 Dec; Isak came off in the 63rd minute (LiverpoolFC.com).\nMarket snapshot per TNT Sports, 4 Dec 2026 (before the 5 Dec games): bet365 had Haaland at 1/3 to finish top scorer and Isak at 8/1.\n\nWho do you think finishes second in May?\n\nOdds are bookmaker/market snapshots for information only, with source and date shown in the video. They are not betting advice.\nFootage: Liverpool FC and Everton FC official YouTube highlights, used for commentary/news reporting; narration is AI-generated (synthetic voice). Credits and takedown requests on request.\nMusic: \"Swish Swed\" by Arulo, Mixkit.\n\nMore football news and stories: https://aboutfootball.uk\n#Shorts #Isak #PremierLeague",
+  "tags": [
+   "Alexander Isak",
+   "Erling Haaland",
+   "Golden Boot",
+   "Premier League",
+   "Liverpool",
+   "top scorers",
+   "football quiz",
+   "football shorts"
+  ],
+  "pinned_comment": "Who is second in the Golden Boot table after Saturday? Answer is in the video. Drop your pick (A/B/C) and why.",
+  "category": "Sports"
+ },
+ "clips_plan": [
+  {
+   "clip": "01",
+   "moment": "m04",
+   "in_s": 0.6,
+   "out_s": 3.2,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.28,
+    0.1,
+    0.34,
+    0.88
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.05,
+   "slowmo": null,
+   "blur": 1.0,
+   "why": "Frame 1 hero: Isak close-up, arms out, smiling (Brugge, 25 Nov). Words: 'Isak has seven league goals.' - Isak is on screen on his name. 'Haaland has twelve' is carried by the stat_row card (no Haaland footage exists in the verified set; no name caption on any player). Same crop as clips 16/17 for the loop. CLIPS LANE 2026-12-06: window starts 0.6 (was 0.8) so the 2.6 s slot is real motion; box narrowed to head+torso (arm excluded) so the face stays centred; ellipse blur (person mask blurred the face for ~0.4 s). Sharp first frame for the cover."
+  },
+  {
+   "clip": "02",
+   "moment": "m08",
+   "in_s": 6.2,
+   "out_s": 7.75,
+   "subject_t": 6.9,
+   "subject_box": [
+    0.22,
+    0.11,
+    0.36,
+    0.88
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": "6.2:7.75:0.62",
+   "blur": 1.0,
+   "why": "Isak #9 pointing, front view, Brugge goal 3, no name legible in this window (window moved from 5.6 to 6.4 to drop the back shot with 'ISAK' on the shirt). Under the whole quiz question and again under the reveal (large quiz card covers it). CLIPS LANE 2026-12-06: SWAPPED m02 pointing -> m08 (Liverpool FC, Bournemouth 0-1, 20 Sep 2025/26 season clip, Isak in away kit running to camera). Reason: in m02 the broadcast scorebug/GOAL bar (x 0.03-0.32, y 0.03-0.10) cannot be cropped out of a 9:16 window while Isak stands at x<0.35 and his head is at y 0.07-0.25 (crop top must be below y 0.105 -> head cut at the top edge); the scorebug showed in the first 2.5 s. m08 window 6.2-7.75 has no scorebug (x<0.21 outside crop), no sponsor board, no name. Neutral shot, no fact claimed. Clip is 2.43 s: builder slows it x0.76 under the 3.2 s quiz slot; under the 5.4 s reveal slot (hidden by the large quiz card) it holds the last frame."
+  },
+  {
+   "clip": "03",
+   "moment": "m04",
+   "in_s": 1.6,
+   "out_s": 3.2,
+   "subject_t": 2.0,
+   "subject_box": [
+    0.18,
+    0.05,
+    0.4,
+    0.9
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": "1.6:3.2:0.7",
+   "blur": 1.0,
+   "why": "Tail of the m04 close-up (smiling, no shirt name visible). Replaces the 'ISAK 9' hug (m05) that sat under 'B, Evanilson. C, Calvert-Lewin.'. Neutral picture; no fact claimed. Reused in the odds line as a neutral Isak face. peek.py box still to be confirmed by the clip lane. CLIPS LANE 2026-12-06: window 1.6-3.2 (was 1.9) for length (2.23 s vs 2.3 s slot); head+torso box; ellipse blur. Peek box confirmed."
+  },
+  {
+   "clip": "04",
+   "moment": "m05",
+   "in_s": 4.4,
+   "out_s": 5.72,
+   "subject_t": 4.8,
+   "subject_box": [
+    0.2656,
+    0.4167,
+    0.2943,
+    0.5787
+   ],
+   "event_t": null,
+   "event_kind": "reaction",
+   "zoom_punch": 1.0,
+   "slowmo": "4.4:5.72:0.55",
+   "blur": 1.0,
+   "why": "'ISAK 9' back shot, Liverpool shirt (Ipswich goal, Sept 2026): 'Liverpool paid ... [for him]'. Name and number readable = identity proof. CLIPS LANE 2026-12-06: window 4.4-5.72 (was 4.2-5.6, slowmo 4.3:5.5:0.6): the source is still the wide shot until ~4.35 s (first frame of the first run showed the pitch) and cuts to the front view at 5.75 s. 2.30 s out. ISAK 9 legible. Barclays board in frame is a bank, not a betting brand."
+  },
+  {
+   "clip": "05",
+   "moment": "m05",
+   "in_s": 5.85,
+   "out_s": 7.7,
+   "subject_t": 6.4,
+   "subject_box": [
+    0.3531,
+    0.3278,
+    0.2161,
+    0.5787
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": "5.85:7.7:0.85",
+   "blur": 1.0,
+   "why": "Isak kneeling celebration (Ipswich away goal). Used under 'By December' (mostly hidden by the FIBULA interlude) and under 'Seven league goals in ten games' (goals = celebration). No fact claimed from the picture. CLIPS LANE 2026-12-06: window 5.85-7.7 (was 5.6-7.4): 5.6-5.8 is the ISAK 9 back shot (same as clip 04), the kneeling front shot starts at 5.8 s; ends before the hug at 7.8+ where Isak is hidden behind a teammate. Slow x0.85 for 2.17 s. Seed box on Isak (box 2), not the teammate #23 (box 1)."
+  },
+  {
+   "clip": "06",
+   "moment": "m07",
+   "in_s": 0.0,
+   "out_s": 1.9,
+   "subject_t": 1.2,
+   "subject_box": [
+    0.206,
+    0.189,
+    0.472,
+    0.8
+   ],
+   "event_t": null,
+   "event_kind": "talk",
+   "zoom_punch": 1.0,
+   "slowmo": "0.0:1.9:0.68",
+   "blur": 1.0,
+   "why": "Neutral Isak standing close-up (Ipswich, 'IPS 0-2' scorebug outside the crop). Used ONLY under non-event words: 'a reported ... million', the BRACE interlude (hidden) and the odds intro. It is no longer used under 'a fractured fibula'. CLIPS LANE 2026-12-06: slow x0.68 (real 50 fps frames) so the whole 1.9 s cutaway gives 2.73 s: slots 1.9 / 2.8 (hidden) / 2.3. Isak turns away at the end and ISAK 9 shows on his back (name = identity, fine)."
+  },
+  {
+   "clip": "07",
+   "moment": "m01",
+   "in_s": 3.72,
+   "out_s": 4.65,
+   "subject_t": 4.0,
+   "subject_box": [
+    0.425,
+    0.25,
+    0.2443,
+    0.7454
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": "3.72:4.65:0.5",
+   "blur": 1.0,
+   "why": "Brugge goal celebration, #9 close (25 Nov, scorebug BRU 0-0 LIV outside the crop). 'By November twenty-fifth: ten goals in fourteen games'. CLIPS LANE 2026-12-06: window 3.72-4.65 (was 3.5-5.0): the source is the wide goal shot until ~3.7 s and after ~4.7 s Isak is hidden in the huddle behind #29 (Isak is clearly visible only 3.7-4.6 s). Slow x0.5 (VT) gives 1.70 s; the 1.9 s slot in the My read line is slowed x0.89 by the builder."
+  },
+  {
+   "clip": "08",
+   "moment": "m02",
+   "in_s": 4.2,
+   "out_s": 6.0,
+   "subject_t": 4.8,
+   "subject_box": [
+    0.4344,
+    0.2278,
+    0.2224,
+    0.762
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": "4.2:6.0:0.78",
+   "blur": 1.0,
+   "why": "Isak #9 running along the boards after the second Brugge goal (his 10th of the season). 'ten goals in fourteen games'. Also reused under 'could keep changing hands' and the odds line as a neutral Isak shot. CLIPS LANE 2026-12-06: window 4.2-6.0 (was 3.8-5.4): 3.8-4.15 is the wide goal shot with Isak tiny; 6.1+ is the front close-up. Run along the boards, ISAK 9 on the back. Slow x0.78 -> 2.27 s (slots 1.4 / 2.2 / 1.9)."
+  },
+  {
+   "clip": "09",
+   "moment": "m06",
+   "in_s": 1.55,
+   "out_s": 2.85,
+   "subject_t": 2.2,
+   "subject_box": [
+    0.5125,
+    0.2222,
+    0.1505,
+    0.4565
+   ],
+   "event_t": 2.2,
+   "event_kind": "strike",
+   "zoom_punch": 1.35,
+   "slowmo": "2.0:2.6:0.5",
+   "blur": 1.0,
+   "why": "Best strike shot: Isak #9 shoots past defender #3, keeper beaten (Ipswich away, 50 fps). Tracked punch-in + slow-mo on the strike under 'ten goals in fourteen games' (one of his 10; no claim about which). CLIPS LANE 2026-12-06: window 1.55-2.85 (was 1.4-3.2): after ~2.9 s Isak falls out of frame and the tracker lands on defender #3 (a Everton player sliding); 1.77 s out with the 0.5x slow-mo on the strike (2.0-2.6)."
+  },
+  {
+   "clip": "11",
+   "moment": "m11",
+   "in_s": 0.5,
+   "out_s": 1.9,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.3,
+    0.22,
+    0.46,
+    0.76
+   ],
+   "event_t": null,
+   "event_kind": "reaction",
+   "zoom_punch": 1.0,
+   "slowmo": "0.5:1.9:0.64",
+   "blur": 1.0,
+   "why": "Hands on head by the goal with the Everton broadcast scorebug '1-1 / 36 MINS' (outside the crop): the 36th-minute miss at Everton, 29 Nov (Sky Sports). Frames 0.5-1.9 s viewed; the wide shot at 0.0-0.45 s is excluded. Matches 'a clear chance. Thirty-sixth minute. Wide.' Everton FC feed. CLIPS LANE 2026-12-06: box narrowed to head+torso so the crop (x 0.38-0.70) excludes the Everton \"1-1 / 36 MINS\" bug (x 0.05-0.23); slow x0.64 -> 2.13 s vs 2.2 s slot."
+  },
+  {
+   "clip": "12",
+   "moment": "m11",
+   "in_s": 1.9,
+   "out_s": 2.9,
+   "subject_t": 2.3,
+   "subject_box": [
+    0.4,
+    0.23,
+    0.4,
+    0.76
+   ],
+   "event_t": null,
+   "event_kind": "reaction",
+   "zoom_punch": 1.0,
+   "slowmo": "1.9:3.0:0.7",
+   "blur": 1.0,
+   "why": "Same continuous Everton-feed shot, seconds later: Isak looks down and walks on (scorebug already '1-1' without the minute). Replaces m10 (smile / thumbs-up), whose timing within the match could not be tied to the 36' miss. Under 'Wide.'. CLIPS LANE 2026-12-06: window 1.9-3.0 (was 1.9-2.9) 1.53 s; NOTE an Everton player (blond head, blue kit) crosses in front of Isak at out 0.2-0.5 s; the player stays tracked and visible. m11 2.6-3.0 is clean but the smile starts at 3.0 s and the window would be only 0.4 s."
+  },
+  {
+   "clip": "18",
+   "moment": "m10",
+   "in_s": 0.0,
+   "out_s": 0.65,
+   "subject_t": 0.3,
+   "subject_box": [
+    0.38,
+    0.15,
+    0.5,
+    0.8
+   ],
+   "event_t": null,
+   "event_kind": "reaction",
+   "zoom_punch": 1.0,
+   "slowmo": "0.0:0.65:0.42",
+   "blur": 1.0,
+   "why": "Isak looks down and shrugs (Liverpool feed, 'EVE 1-1 LIV' scorebug outside the crop). Used ONLY under 'Three games later: still seven.' as a neutral reaction; the smile / thumbs-up part (m10 1.2 s onward) is NOT used and no 'wry' claim is made. Time of the moment within the match is unverified, so no fact is claimed from it. CLIPS LANE 2026-12-06: window cut to 0.0-0.65 (was 0.0-1.2): the smile starts at ~0.65 s of m10 and in the first render (slow x0.54) the broad smile showed from out 1.2 s, which the plan forbids under \"still seven\". Isak looks down, no smile. 1.33 s out; the 2.2 s slot is filled by the builder (x0.72 slow + ~0.35 s hold of the last frame, look-down pose)."
+  },
+  {
+   "clip": "16",
+   "moment": "m04",
+   "in_s": 0.6,
+   "out_s": 3.2,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.28,
+    0.1,
+    0.34,
+    0.88
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.05,
+   "slowmo": "0.6:3.2:0.65",
+   "blur": 1.0,
+   "why": "Hero slow push (4.0 s after slow-mo): 'Lock in your answer.' uses in_s 0 for 1.9 s, then the silent 2.5 s think line uses in_s 1.5 (no cut, no new picture). CLIPS LANE 2026-12-06: window 0.6-3.2, slowmo 0.65 (was 0.8-3.2 / 0.6) for 3.93 s (need 4.0: 1.9 + 2.5 from in_s 1.5; 2 frames frozen). Same crop as 01/17. Ellipse blur."
+  },
+  {
+   "clip": "17",
+   "moment": "m04",
+   "in_s": 0.6,
+   "out_s": 3.2,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.28,
+    0.1,
+    0.34,
+    0.88
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 1.05,
+   "slowmo": "0.6:3.2:0.57",
+   "blur": 1.0,
+   "why": "Closer: same hero crop as frame 1 so the Short loops (4.4 s after slow-mo). 'Friday's odds. Saturday's table. Did you pick C?' - neutral Isak picture; Calvert-Lewin has no footage. CLIPS LANE 2026-12-06: window 0.6-3.2, slowmo 0.57 for 4.47 s (slot 4.4). Same crop as 01 so the Short loops. Ellipse blur."
+  }
+ ],
+ "gap_s": 0.1,
+ "lead_s": 0.06,
+ "auto": {
+  "hook_title": true,
+  "source_card": false,
+  "end_card": true
+ }
+}

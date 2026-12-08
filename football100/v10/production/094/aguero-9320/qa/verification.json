@@ -1,0 +1,386 @@
+{
+  "master": "094-aguero-9320.mp4",
+  "sha256": "09eadd5e6ea027e8fa3d00a4a9addb144eb6c55c437d6f74e5cf8ab823760193",
+  "event_key": "2012-05-13-aguero-9320-first-premier-league-city-homecoming",
+  "event_key_sha256": "a6757d3c1d90a469e249b963888bb150edce638966d69ca3e1c3a428966ee291",
+  "decoded_frames": 695,
+  "duration_seconds": 28.958333333333332,
+  "edit_cuts": 20,
+  "subtitles": {
+    "cues": 28,
+    "shortest_ms": 300,
+    "last_cue_seconds": 26.779
+  },
+  "catalogue": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "camera": {
+    "verified_authentic_frames": 695,
+    "frames_with_still_or_illustration": {
+      "art_overlay": 26,
+      "photo_inset": 29
+    },
+    "union_frames_with_static_or_original_illustration": 55,
+    "camera_only_frame_count": 640,
+    "decoded_source_change_matches": 406,
+    "reference_source_change_steps": 406,
+    "source_cadence_repeats_or_low_motion_steps": 268
+  },
+  "per_cut": [
+    {
+      "frames": [
+        0,
+        34
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        14.3,
+        15.7166667
+      ],
+      "per_frame_max_mean_error": 2.7854,
+      "source_change_steps": 13,
+      "recovered_changes": 13,
+      "repeated_or_low_motion_steps": 20
+    },
+    {
+      "frames": [
+        34,
+        66
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        23.2,
+        24.5333333
+      ],
+      "per_frame_max_mean_error": 2.4877,
+      "source_change_steps": 13,
+      "recovered_changes": 13,
+      "repeated_or_low_motion_steps": 18
+    },
+    {
+      "frames": [
+        66,
+        105
+      ],
+      "source": "market",
+      "source_fps": 30,
+      "source_seconds": [
+        3.2,
+        4.825
+      ],
+      "per_frame_max_mean_error": 2.3719,
+      "source_change_steps": 38,
+      "recovered_changes": 38,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        105,
+        143
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        52.15,
+        53.7333333
+      ],
+      "per_frame_max_mean_error": 4.29,
+      "source_change_steps": 15,
+      "recovered_changes": 15,
+      "repeated_or_low_motion_steps": 22
+    },
+    {
+      "frames": [
+        143,
+        176
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        18.5,
+        19.875
+      ],
+      "per_frame_max_mean_error": 2.6981,
+      "source_change_steps": 13,
+      "recovered_changes": 13,
+      "repeated_or_low_motion_steps": 19
+    },
+    {
+      "frames": [
+        176,
+        210
+      ],
+      "source": "market",
+      "source_fps": 30,
+      "source_seconds": [
+        7.7,
+        9.1166667
+      ],
+      "per_frame_max_mean_error": 2.3715,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        210,
+        244
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        83.55,
+        84.9666667
+      ],
+      "per_frame_max_mean_error": 2.1499,
+      "source_change_steps": 13,
+      "recovered_changes": 13,
+      "repeated_or_low_motion_steps": 20
+    },
+    {
+      "frames": [
+        244,
+        281
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        27.1,
+        28.6416667
+      ],
+      "per_frame_max_mean_error": 2.7633,
+      "source_change_steps": 15,
+      "recovered_changes": 15,
+      "repeated_or_low_motion_steps": 21
+    },
+    {
+      "frames": [
+        281,
+        313
+      ],
+      "source": "market",
+      "source_fps": 30,
+      "source_seconds": [
+        14.4,
+        15.7333333
+      ],
+      "per_frame_max_mean_error": 2.4052,
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        313,
+        349
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        45.6,
+        47.1
+      ],
+      "per_frame_max_mean_error": 2.5696,
+      "source_change_steps": 14,
+      "recovered_changes": 14,
+      "repeated_or_low_motion_steps": 21
+    },
+    {
+      "frames": [
+        349,
+        385
+      ],
+      "source": "market",
+      "source_fps": 30,
+      "source_seconds": [
+        18.6,
+        20.1
+      ],
+      "per_frame_max_mean_error": 2.6766,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        385,
+        419
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        48.15,
+        49.5666667
+      ],
+      "per_frame_max_mean_error": 3.4679,
+      "source_change_steps": 13,
+      "recovered_changes": 13,
+      "repeated_or_low_motion_steps": 20
+    },
+    {
+      "frames": [
+        419,
+        450
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        78.9,
+        80.1916667
+      ],
+      "per_frame_max_mean_error": 2.401,
+      "source_change_steps": 12,
+      "recovered_changes": 12,
+      "repeated_or_low_motion_steps": 18
+    },
+    {
+      "frames": [
+        450,
+        484
+      ],
+      "source": "pub",
+      "source_fps": 30,
+      "source_seconds": [
+        0.57,
+        1.9866667
+      ],
+      "per_frame_max_mean_error": 2.6549,
+      "source_change_steps": 23,
+      "recovered_changes": 23,
+      "repeated_or_low_motion_steps": 10
+    },
+    {
+      "frames": [
+        484,
+        520
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        77.05,
+        78.55
+      ],
+      "per_frame_max_mean_error": 2.1595,
+      "source_change_steps": 14,
+      "recovered_changes": 14,
+      "repeated_or_low_motion_steps": 21
+    },
+    {
+      "frames": [
+        520,
+        557
+      ],
+      "source": "tram",
+      "source_fps": 30,
+      "source_seconds": [
+        60.5,
+        62.0416667
+      ],
+      "per_frame_max_mean_error": 2.7236,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        557,
+        594
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        12.2,
+        13.7416667
+      ],
+      "per_frame_max_mean_error": 2.6427,
+      "source_change_steps": 15,
+      "recovered_changes": 15,
+      "repeated_or_low_motion_steps": 21
+    },
+    {
+      "frames": [
+        594,
+        630
+      ],
+      "source": "market",
+      "source_fps": 30,
+      "source_seconds": [
+        24.7,
+        26.2
+      ],
+      "per_frame_max_mean_error": 2.7304,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        630,
+        663
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        86.15,
+        87.525
+      ],
+      "per_frame_max_mean_error": 2.088,
+      "source_change_steps": 13,
+      "recovered_changes": 13,
+      "repeated_or_low_motion_steps": 19
+    },
+    {
+      "frames": [
+        663,
+        677
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        49.75,
+        50.3333333
+      ],
+      "per_frame_max_mean_error": 4.0503,
+      "source_change_steps": 5,
+      "recovered_changes": 5,
+      "repeated_or_low_motion_steps": 8
+    },
+    {
+      "frames": [
+        677,
+        695
+      ],
+      "source": "stott",
+      "source_fps": 10,
+      "source_seconds": [
+        75.15,
+        75.9
+      ],
+      "per_frame_max_mean_error": 2.2285,
+      "source_change_steps": 7,
+      "recovered_changes": 7,
+      "repeated_or_low_motion_steps": 10
+    }
+  ]
+}

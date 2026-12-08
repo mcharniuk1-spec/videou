@@ -1,0 +1,43 @@
+{
+  "_example": true,
+  "id": "_example",
+  "title": "Valdez hat-trick moves Northbridge title odds",
+  "hook": "THREE GOALS. ONE NIGHT.",
+  "status": {"tag": "MARKET", "color": "#C9A24B"},
+  "news_date": "2026-12-05",
+  "voice": {"name": "bm_lewis", "speed": 1.0},
+  "music": {"track": "369", "start_s": 20.0, "level": 0},
+  "style": {"drift": 0.03},
+  "lines": [
+    {
+      "vo": "Three goals in one night. And nobody saw it coming.",
+      "hi": ["Three"],
+      "gap_s": 0.25,
+      "shots": [{"clip": "01"}, {"clip": "02", "into": "dissolve", "into_frames": 6}],
+      "items": [
+        {"type": "scorebug", "t_offset": 0.4, "len": 3.2, "props": {"home": "NORTHBRIDGE", "away": "DEMO UTD", "score": "3-1", "minute": "90+2"}},
+        {"type": "player_tag", "at_word": "goals", "len": 2.0, "props": {"name": "M. VALDEZ", "track": "clip:02"}}
+      ],
+      "sfx": [{"name": "kick", "at_word": "goals", "gain": -6}]
+    },
+    {
+      "vo": "The market now gives Northbridge seventy-five percent to win the title. | That is a bookmaker snapshot, not a prediction.",
+      "show": "75% TITLE ODDS SNAPSHOT",
+      "hi": ["75%"],
+      "shots": [{"clip": "03", "dur_s": 3.4, "hold": "freeze_last_s"}, {"clip": "04", "anchor": "strike"}],
+      "items": [
+        {"type": "prob_bars", "at_word": "percent", "len": 3.0, "props": {"rows": [["NORTHBRIDGE", 75], ["DEMO UTD", 15], ["FIELD", 10]], "caption": "Snapshot per Example Odds, 5 Dec 2026"}}
+      ]
+    },
+    {
+      "vo": "Follow for the next update at aboutfootball.uk.",
+      "gap_s": 1.2,
+      "shots": [{"clip": "02", "into": "dip", "drift": 0}, {"clip": "01", "in_s": 3.0}],
+      "sfx": []
+    }
+  ],
+  "sources": [
+    {"claim": "Illustrative only - fictional numbers", "url": "https://example.com/odds", "name": "Example Odds", "date": "2026-12-05", "show": true}
+  ],
+  "footage_credits": ["Illustrative example: replace with real broadcaster/club attributions and 'uncleared' rights note"]
+}

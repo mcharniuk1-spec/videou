@@ -1,0 +1,30 @@
+{
+  "master": "120-ronaldo-skopje-biggest-cheer.mp4",
+  "sha256": "c2d0d94ef663d8443978c94ad70106000d7c8b5bfc8372d19a17f91da052abcc",
+  "fps": 24,
+  "frames": 774,
+  "real_motion_ranges": [
+    [
+      14,
+      87
+    ],
+    [
+      119,
+      545
+    ],
+    [
+      546,
+      774
+    ]
+  ],
+  "generated_ranges": [
+    [
+      87,
+      119
+    ]
+  ],
+  "real_motion_frames": 727,
+  "generated_frames": 32,
+  "real_motion_pct": 93.9276,
+  "generated_pct": 4.1344
+}

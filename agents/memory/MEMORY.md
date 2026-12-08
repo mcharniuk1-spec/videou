@@ -1,0 +1,8 @@
+- [Video editing style rules](feedback-video-editing-style.md) — narration/fact sync, smoother transitions, varied backgrounds, insert length, pacing (not yet applied)
+- [Football100 plan](football100-plan.md) — 100 videos, 67 Kokoro + 33 ElevenLabs Flash (3 voices x 11), Ballon d'Or focus on recent news, tone
+- [Football100 knowledge DB](football100-knowledge-db.md) — compact SQLite+zstd store and fdb.py query tool for news/corpus/scripts
+- [Football Shorts pipeline](football-shorts-pipeline.md) — where the builders, videos and tools live, open items
+- [Football100 report + first-frame cover](football100-report-pipeline.md) — xlsx analytics workbook, cover_frame.py stage, refresh steps
+- [Football100 YouTube publish + GitHub](football100-youtube-publish.md) — 9/100 public, daily limit, repo pushed, how to continue
+- [Football100 v12 BallBlitz batch](football100-v12-ballblitz.md) — 10 new-style Shorts public 2026-12-05, pipeline, Studio publish lessons
+- [Football100 v13 quiz + playbook](football100-v13-quiz-playbook.md) — broadcast-luxury rules, A/B/C quiz hook, where PLAYBOOK.md lives

@@ -1,0 +1,16 @@
+[2026-11-26 18:09:08.331] [ctranslate2] [thread 52411408] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+010 0.896
+021 0.936
+028 0.89
+035 0.923
+059 0.87
+061 0.957
+067 0.917
+069 0.917
+070 0.944
+072 0.921
+074 0.864
+079 0.855
+091 0.876
+093 0.887
+096 0.887

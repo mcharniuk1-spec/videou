@@ -1,0 +1,22 @@
+{
+  "frames": 721,
+  "duration_seconds": 30.041666666666668,
+  "aac_sample_rate": 44100,
+  "shots": 13,
+  "actual_camera_shots": 11,
+  "actual_camera_frames": 651,
+  "actual_camera_seconds": 27.125,
+  "actual_camera_percent": 90.2913,
+  "still_only_frames": 70,
+  "generated_only_frames": 0,
+  "generated_overlay_frames": 21,
+  "generated_overlay_seconds": 0.875,
+  "generated_overlay_percent": 2.9126,
+  "minimum_source_window_ssim": 0.957159,
+  "caps_cues": 23,
+  "cover_second": 0.35,
+  "lufs": -14.53,
+  "true_peak_dbtp": -3.27,
+  "sha256": "935495213bebdca76617b5a78378db35b2a822a8db04c2cc74b988f2e7352045",
+  "previous_master_sha256_verified": "e9e4aab2afce63da721681a7be6828e8b2a017fdfb4e400562470a2797cc9db6"
+}

@@ -1,0 +1,108 @@
+{
+ "no": 42,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/042_tom_brady_leaves_birmingham_city_own.mp4",
+ "total": 46.766666666666666,
+ "outro_start": 41.24,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.0,
+   "end": 6.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.6,
+   "end": 10.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 12.933333333333334,
+   "end": 14.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 18.6,
+   "end": 20.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 24.566666666666666,
+   "end": 26.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 30.1,
+   "end": 31.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 35.1,
+   "end": 36.86666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/042/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Seven from nine",
+   "a": 10.533333333333333,
+   "b": 12.033333333333333
+  },
+  {
+   "text": "Record fifteen million",
+   "a": 31.733333333333334,
+   "b": 32.8
+  }
+ ],
+ "caption_sprites": 128,
+ "whoosh": [
+  0.0,
+  3.9,
+  8.5,
+  12.833333333333334,
+  18.5,
+  24.466666666666665,
+  30.0,
+  35.0,
+  41.14
+ ],
+ "shots": 15
+}

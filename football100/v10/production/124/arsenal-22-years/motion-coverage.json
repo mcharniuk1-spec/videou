@@ -1,0 +1,30 @@
+{
+  "master": "124-arsenal-22-years.mp4",
+  "sha256": "e91204d08d64d00ba29f49046e4e76204a6dcd2c7ddf840a3d6d001adac742c9",
+  "fps": 24,
+  "frames": 718,
+  "real_motion_ranges": [
+    [
+      14,
+      329
+    ],
+    [
+      357,
+      505
+    ],
+    [
+      523,
+      718
+    ]
+  ],
+  "generated_ranges": [
+    [
+      329,
+      357
+    ]
+  ],
+  "real_motion_frames": 658,
+  "generated_frames": 28,
+  "real_motion_pct": 91.6435,
+  "generated_pct": 3.8997
+}

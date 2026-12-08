@@ -1,0 +1,113 @@
+{
+ "no": 76,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/076_norwich_thump_bristol_city_5_0_and_h.mp4",
+ "total": 48.56666666666667,
+ "outro_start": 41.99,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.7,
+   "end": 6.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 9.9,
+   "end": 11.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 13.933333333333334,
+   "end": 15.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC3",
+   "start": 18.466666666666665,
+   "end": 20.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 27.066666666666666,
+   "end": 28.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 31.6,
+   "end": 33.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 35.9,
+   "end": 37.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/076/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Skubala apologises",
+   "a": 24.266666666666666,
+   "b": 26.466666666666665
+  },
+  {
+   "text": "Fifth home defeat",
+   "a": 29.666666666666668,
+   "b": 31.466666666666665
+  },
+  {
+   "text": "Nine goals, two away wins",
+   "a": 33.733333333333334,
+   "b": 35.733333333333334
+  }
+ ],
+ "caption_sprites": 116,
+ "whoosh": [
+  0.0,
+  4.55,
+  9.75,
+  13.783333333333333,
+  18.316666666666666,
+  26.916666666666668,
+  31.450000000000003,
+  35.75,
+  41.89
+ ],
+ "shots": 16
+}

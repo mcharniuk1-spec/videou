@@ -1,0 +1,64 @@
+{
+  "cuts": 26,
+  "portrait_cuts": 21,
+  "verified_camera_frames": 751,
+  "native_camera_change_steps": 725,
+  "cameras": {
+    "e2sE9lV6ujI": 539,
+    "FYjsbwey3f4": 186,
+    "mU7VsY6XMXk": 26
+  },
+  "maximum_picture_error": 2.0684,
+  "caps_cues": 24,
+  "loudness": "Integrated loudness:\n    I:         -14.4 LUFS\n    Threshold: -25.3 LUFS\n\n  Loudness range:\n    LRA:         2.1 LU\n    Threshold: -35.2 LUFS\n    LRA low:   -16.3 LUFS\n    LRA high:  -14.2 LUFS\n\n  True peak:\n    Peak:       -2.4 dBFS\n[out#0/null @ 0x9cb038300] video:0KiB audio:5476KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:31.79 bitrate=N/A speed= 269x elapsed=0:00:00.11",
+  "digests": {
+    "export/103-romero-two-saves.mp4": "87b9d53387e19d1a4374b911aadc33f19bffade1c96845e7b52da4db42729bcb",
+    "export/103-romero-two-saves.srt": "057ed51b3a2ff258e6259548425a7dfa3375d7affcc3f75eaaad8a07773ca8b5",
+    "export/poster-1080x1920.jpg": "fb4c34f7e1ec622f9e2b518d7745bef2ad3352141229d97548dc7c84c2945f0a",
+    "export/poster-2160x3840.jpg": "38a4619fc73a414795b626989b8c90c25549b0c95548bf77e0b606257116cf58",
+    "media/FYjsbwey3f4.mp4": "a4b4d01deb907da70e46dda39b466c8980b37921a31caf182714287372bbb50b",
+    "media/e2sE9lV6ujI.m4a": "aaaa0d843f600515a425d4d254abdec43327d78c9e9e0458924b70b450ea1f8f",
+    "media/e2sE9lV6ujI.mp4": "d1f53599eacf90c65f2838f6df4279364b5011d42ef878348cbcda464b51e259",
+    "media/mU7VsY6XMXk.mp4": "b2209d22217408ace4b62cc1185eb2b004415f59c6dd093785a61694326a9846"
+  },
+  "master": "103-romero-two-saves.mp4",
+  "sha256": "87b9d53387e19d1a4374b911aadc33f19bffade1c96845e7b52da4db42729bcb",
+  "fps": 24,
+  "frames": 763,
+  "real_motion_ranges": [
+    [
+      12,
+      272
+    ],
+    [
+      287,
+      357
+    ],
+    [
+      373,
+      425
+    ],
+    [
+      441,
+      763
+    ]
+  ],
+  "generated_ranges": [
+    [
+      272,
+      287
+    ],
+    [
+      357,
+      373
+    ],
+    [
+      425,
+      441
+    ]
+  ],
+  "real_motion_frames": 704,
+  "generated_frames": 47,
+  "real_motion_pct": 92.2674,
+  "generated_pct": 6.1599
+}

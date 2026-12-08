@@ -1,0 +1,26 @@
+{
+  "master": "102-messi-back-to-back-mvp.mp4",
+  "sha256": "3c01c75a9e068c73b46717d6b6703b62a6d352a13b83b74f2fac7d35e6f5ed6b",
+  "fps": 24,
+  "frames": 756,
+  "real_motion_ranges": [
+    [
+      0,
+      254
+    ],
+    [
+      280,
+      756
+    ]
+  ],
+  "generated_ranges": [
+    [
+      254,
+      280
+    ]
+  ],
+  "real_motion_frames": 730,
+  "generated_frames": 26,
+  "real_motion_pct": 96.5608,
+  "generated_pct": 3.4392
+}

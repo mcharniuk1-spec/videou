@@ -1,0 +1,172 @@
+{
+  "fps": 24,
+  "frames": 752,
+  "camera_area": [
+    0,
+    444,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 9,
+      "camera": null,
+      "sequence": "Photo hook"
+    },
+    {
+      "first": 9,
+      "end": 48,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 117.3,
+      "source_out": 118.925,
+      "sequence": "First close-up of the actual 2004 trophy"
+    },
+    {
+      "first": 48,
+      "end": 85,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 0.23,
+      "source_out": 1.771667,
+      "sequence": "Queue from the staircase"
+    },
+    {
+      "first": 85,
+      "end": 125,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 16.8,
+      "source_out": 18.466667,
+      "sequence": "Fans in the station concourse"
+    },
+    {
+      "first": 125,
+      "end": 166,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 8.33,
+      "source_out": 10.038333,
+      "sequence": "The trophy inside its illuminated display"
+    },
+    {
+      "first": 166,
+      "end": 208,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 84.1,
+      "source_out": 85.85,
+      "sequence": "Supporters reach the trophy from the stairway"
+    },
+    {
+      "first": 208,
+      "end": 247,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 21.3,
+      "source_out": 22.925,
+      "sequence": "Ternopil participant gives his view"
+    },
+    {
+      "first": 247,
+      "end": 287,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 121.4,
+      "source_out": 123.066667,
+      "sequence": "Gold panel and award inscription"
+    },
+    {
+      "first": 287,
+      "end": 329,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 67.94,
+      "source_out": 69.69,
+      "sequence": "Supporter points their phone camera toward the exhibit"
+    },
+    {
+      "first": 329,
+      "end": 371,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 12.02,
+      "source_out": 13.77,
+      "sequence": "Ternopil queue turns by the stairs"
+    },
+    {
+      "first": 371,
+      "end": 412,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 88.07,
+      "source_out": 89.778333,
+      "sequence": "Crowd from the upper gallery"
+    },
+    {
+      "first": 412,
+      "end": 456,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 14.35,
+      "source_out": 16.183333,
+      "sequence": "Ground-level crowd movement at the station"
+    },
+    {
+      "first": 456,
+      "end": 501,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 112.15,
+      "source_out": 114.025,
+      "sequence": "People enter and leave the display area"
+    },
+    {
+      "first": 501,
+      "end": 543,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 5.75,
+      "source_out": 7.5,
+      "sequence": "Visitors stand next to the exhibit in the station"
+    },
+    {
+      "first": 543,
+      "end": 587,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 51.05,
+      "source_out": 52.883333,
+      "sequence": "Photo opportunity next to the trophy"
+    },
+    {
+      "first": 587,
+      "end": 633,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 124.0,
+      "source_out": 125.916667,
+      "sequence": "Extreme close-up of the genuine trophy"
+    },
+    {
+      "first": 633,
+      "end": 675,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 129.22,
+      "source_out": 130.97,
+      "sequence": "Wide station shot of the queue and exhibit"
+    },
+    {
+      "first": 675,
+      "end": 715,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 126.1,
+      "source_out": 127.766667,
+      "sequence": "Pan across the golden trophy"
+    },
+    {
+      "first": 715,
+      "end": 752,
+      "camera": "suspilne-ternopil-trophy.mp4",
+      "source_in": 119.25,
+      "source_out": 120.791667,
+      "sequence": "Trophy and faces reflected in the glass case"
+    }
+  ],
+  "generated_overlay": {
+    "first": 100,
+    "end": 128,
+    "asset": "media/train-trophy-art.png"
+  },
+  "photo_overlay": {
+    "first": 9,
+    "end": 33,
+    "asset": "media/shevchenko-milan-2004.jpg"
+  }
+}

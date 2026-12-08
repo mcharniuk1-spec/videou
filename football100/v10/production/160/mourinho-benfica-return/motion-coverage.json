@@ -1,0 +1,26 @@
+{
+  "master": "160-mourinho-benfica-25-years.mp4",
+  "sha256": "8abf16035c5f142e0d03427f3397923c3324867fe3061de296cb215dd3c0989a",
+  "fps": 24,
+  "frames": 761,
+  "real_motion_ranges": [
+    [
+      14,
+      405
+    ],
+    [
+      437,
+      761
+    ]
+  ],
+  "generated_ranges": [
+    [
+      405,
+      437
+    ]
+  ],
+  "real_motion_frames": 715,
+  "generated_frames": 32,
+  "real_motion_pct": 93.9553,
+  "generated_pct": 4.205
+}

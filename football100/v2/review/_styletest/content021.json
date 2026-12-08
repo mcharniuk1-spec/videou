@@ -1,0 +1,589 @@
+{
+ "no": 21,
+ "style": "INK-COMIC",
+ "prop": "padlock",
+ "cast": {
+  "nedved": {
+   "role": "boss",
+   "hair": "#f2d16b",
+   "shirt": "#4a6fa5"
+  },
+  "striker1": {
+   "role": "striker",
+   "shirt": "#d94f4f",
+   "number": "9"
+  },
+  "striker2": {
+   "role": "striker",
+   "shirt": "#3fb8af",
+   "number": "11"
+  },
+  "fanA": {
+   "role": "fan",
+   "shirt": "#d94f4f"
+  },
+  "fanB": {
+   "role": "fan",
+   "shirt": "#4f8fd6"
+  },
+  "reporter1": {
+   "role": "reporter"
+  },
+  "reporter2": {
+   "role": "reporter",
+   "hair": "#2b2b3a"
+  }
+ },
+ "sequences": {
+  "s01": {
+   "type": "HOOK",
+   "q": "Zero points and still full confidence?",
+   "prop": "padlock",
+   "emote": "shock",
+   "board": "stamp"
+  },
+  "s02": {
+   "type": "NEWS",
+   "name": "Pavel Nedvěd",
+   "fact": "every defeat lands on his desk",
+   "ticker": "Nedvěd's desk",
+   "icons": [
+    "clipboard",
+    "desk",
+    "chart-down"
+   ],
+   "role": "boss"
+  },
+  "s03": {
+   "type": "COMIC",
+   "bg": "stadium",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 270,
+       "y": 1440,
+       "pose": "present",
+       "emote": "smug",
+       "scale": 1.35,
+       "label": "Pavel Nedvěd"
+      },
+      {
+       "id": "striker1",
+       "x": 860,
+       "y": 1440,
+       "pose": "idle",
+       "emote": "happy",
+       "scale": 1.25,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "scoreboard",
+       "x": 600,
+       "y": 640,
+       "scale": 2.4,
+       "text": "0:14",
+       "face": "sweat"
+      },
+      {
+       "kind": "gift",
+       "x": 450,
+       "y": 1030,
+       "scale": 1.0,
+       "anim": "pop"
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.42,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 290,
+       "y": 1440,
+       "pose": "present",
+       "emote": "happy",
+       "scale": 1.35,
+       "label": "Pavel Nedvěd"
+      },
+      {
+       "id": "striker1",
+       "x": 820,
+       "y": 1440,
+       "pose": "cheer",
+       "emote": "love",
+       "scale": 1.25,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "scoreboard",
+       "x": 600,
+       "y": 640,
+       "scale": 2.4,
+       "text": "0:14",
+       "face": "sweat"
+      },
+      {
+       "kind": "gift",
+       "x": 600,
+       "y": 1000,
+       "scale": 1.3
+      }
+     ],
+     "cam": "push"
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.42,
+     "t1": 0.54,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 290,
+       "y": 1440,
+       "pose": "thumbsup",
+       "emote": "wink",
+       "scale": 1.35,
+       "label": "Pavel Nedvěd"
+      },
+      {
+       "id": "striker1",
+       "x": 820,
+       "y": 1440,
+       "pose": "hold",
+       "emote": "happy",
+       "scale": 1.25,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "scoreboard",
+       "x": 600,
+       "y": 640,
+       "scale": 2.4,
+       "text": "0:14",
+       "face": "sweat"
+      },
+      {
+       "kind": "gift",
+       "x": 820,
+       "y": 1110,
+       "scale": 1.3
+      }
+     ],
+     "sfx": {
+      "text": "POP",
+      "x": 620,
+      "y": 900,
+      "r": 140
+     }
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.54,
+     "t1": 0.64
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 290,
+       "y": 1440,
+       "pose": "shush",
+       "emote": "smug",
+       "scale": 1.35,
+       "label": "Pavel Nedvěd"
+      },
+      {
+       "id": "striker1",
+       "x": 820,
+       "y": 1440,
+       "pose": "shock",
+       "emote": "shock",
+       "scale": 1.25,
+       "flip": true,
+       "talk": false
+      }
+     ],
+     "props": [
+      {
+       "kind": "scoreboard",
+       "x": 600,
+       "y": 640,
+       "scale": 2.4,
+       "text": "0:14",
+       "face": "sad"
+      },
+      {
+       "kind": "gift",
+       "x": 820,
+       "y": 1110,
+       "scale": 1.3
+      },
+      {
+       "kind": "padlock",
+       "x": 820,
+       "y": 1010,
+       "scale": 0.9,
+       "anim": "drop"
+      }
+     ],
+     "bubble": {
+      "who": "striker1",
+      "icon": "cross"
+     },
+     "sfx": {
+      "text": "CLANG",
+      "x": 450,
+      "y": 900,
+      "r": 140
+     }
+    }
+   ]
+  },
+  "s04": {
+   "type": "STATS",
+   "items": [
+    {
+     "icon": "card-red",
+     "value": "3",
+     "label": "Three red cards"
+    },
+    {
+     "icon": "whistle",
+     "value": "6",
+     "label": "six games"
+    }
+   ]
+  },
+  "s05": {
+   "type": "COMIC",
+   "bg": "podium",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "fanA",
+       "x": 300,
+       "y": 1330,
+       "pose": "idle",
+       "emote": "happy",
+       "scale": 1.3
+      },
+      {
+       "id": "fanB",
+       "x": 760,
+       "y": 1440,
+       "pose": "idle",
+       "emote": "neutral",
+       "scale": 1.3
+      }
+     ],
+     "props": [
+      {
+       "kind": "podium-box",
+       "x": 300,
+       "y": 1420,
+       "scale": 2.0
+      },
+      {
+       "kind": "podium-box",
+       "x": 760,
+       "y": 1500,
+       "scale": 2.0,
+       "label": "Fifty-third"
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.52,
+     "actors": [
+      {
+       "id": "fanA",
+       "x": 300,
+       "y": 1330,
+       "pose": "wave",
+       "emote": "happy",
+       "scale": 1.3
+      },
+      {
+       "id": "fanB",
+       "x": 760,
+       "y": 1440,
+       "pose": "headscratch",
+       "emote": "sweat",
+       "scale": 1.3
+      }
+     ],
+     "props": [
+      {
+       "kind": "podium-box",
+       "x": 300,
+       "y": 1420,
+       "scale": 2.0
+      },
+      {
+       "kind": "podium-box",
+       "x": 760,
+       "y": 1500,
+       "scale": 2.0,
+       "label": "Fifty-third"
+      },
+      {
+       "kind": "padlock",
+       "x": 540,
+       "y": 760,
+       "scale": 0.9,
+       "anim": "float"
+      }
+     ],
+     "cam": "pan"
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.52,
+     "t1": 0.64
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "fanA",
+       "x": 300,
+       "y": 1330,
+       "pose": "cheer",
+       "emote": "love",
+       "scale": 1.3
+      },
+      {
+       "id": "fanB",
+       "x": 760,
+       "y": 1440,
+       "pose": "cry",
+       "emote": "cry",
+       "scale": 1.3
+      }
+     ],
+     "props": [
+      {
+       "kind": "podium-box",
+       "x": 300,
+       "y": 1420,
+       "scale": 2.0
+      },
+      {
+       "kind": "podium-box",
+       "x": 760,
+       "y": 1500,
+       "scale": 2.0,
+       "anim": "wobble",
+       "label": "Fifty-third"
+      },
+      {
+       "kind": "padlock",
+       "x": 760,
+       "y": 1090,
+       "scale": 0.9,
+       "anim": "drop"
+      }
+     ],
+     "sfx": {
+      "text": "THUD",
+      "x": 560,
+      "y": 820
+     }
+    }
+   ]
+  },
+  "s06": {
+   "type": "COMIC",
+   "bg": "press-room",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 330,
+       "y": 1440,
+       "pose": "idle",
+       "emote": "smug",
+       "scale": 1.4
+      },
+      {
+       "id": "reporter1",
+       "x": 800,
+       "y": 1440,
+       "pose": "hold",
+       "emote": "neutral",
+       "scale": 1.2,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "microphone",
+       "x": 560,
+       "y": 980,
+       "scale": 1.3
+      },
+      {
+       "kind": "scoreboard",
+       "x": 800,
+       "y": 560,
+       "scale": 1.4,
+       "text": "0:14",
+       "face": "sleepy"
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.52,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 330,
+       "y": 1440,
+       "pose": "shrug",
+       "emote": "angry-cheeky",
+       "scale": 1.4
+      },
+      {
+       "id": "reporter1",
+       "x": 800,
+       "y": 1440,
+       "pose": "point",
+       "emote": "shock",
+       "scale": 1.2,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "microphone",
+       "x": 560,
+       "y": 980,
+       "scale": 1.3
+      },
+      {
+       "kind": "scoreboard",
+       "x": 800,
+       "y": 560,
+       "scale": 1.4,
+       "text": "0:14",
+       "face": "sleepy"
+      }
+     ],
+     "bubble": {
+      "who": "nedved",
+      "text": "not up for discussion"
+     }
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.52,
+     "t1": 0.64
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 330,
+       "y": 1440,
+       "pose": "shush",
+       "emote": "smug",
+       "scale": 1.4
+      },
+      {
+       "id": "reporter1",
+       "x": 800,
+       "y": 1440,
+       "pose": "facepalm",
+       "emote": "sweat",
+       "scale": 1.2,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "microphone",
+       "x": 560,
+       "y": 980,
+       "scale": 1.3
+      },
+      {
+       "kind": "scoreboard",
+       "x": 800,
+       "y": 560,
+       "scale": 1.4,
+       "text": "0:14",
+       "face": "sleepy"
+      },
+      {
+       "kind": "padlock",
+       "x": 360,
+       "y": 640,
+       "scale": 1.1,
+       "anim": "drop"
+      }
+     ],
+     "sfx": {
+      "text": "CLANG",
+      "x": 560,
+      "y": 800,
+      "r": 150
+     }
+    }
+   ]
+  },
+  "s07": {
+   "type": "INTERVIEW",
+   "label": "REPORTER ASKS",
+   "bubble": "not up for discussion",
+   "answer": {
+    "icon": "padlock",
+    "gesture": "shush"
+   },
+   "subject": "Pavel Nedvěd"
+  },
+  "s08": {
+   "type": "PROVOC",
+   "q": "Behind Peru: fair or harsh?",
+   "a": "Fair",
+   "b": "Harsh",
+   "split": [
+    58,
+    42
+   ],
+   "mood": "cheeky"
+  }
+ }
+}

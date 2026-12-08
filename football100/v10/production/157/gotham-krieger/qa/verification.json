@@ -1,0 +1,205 @@
+{
+  "master_sha256": "667fb67995f7f9fa0e1ed810dd743abf3b290ef9c619cb2d85d62c0f44c94333",
+  "source_sha256": "44d72cd4c4a645457298e2a44a51de1cdb3d9bed51aa53bb9d422fc1e96474e5",
+  "duration": 33.5,
+  "frames_at_24fps": 804,
+  "native_motion_frames": 804,
+  "full_decoded": true,
+  "fast_start": true,
+  "caps_caption_count": 27,
+  "camera_windows_verified": [
+    {
+      "window": [
+        0,
+        49
+      ],
+      "source_start_seconds": 581.15,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5578,
+        0.2083,
+        0.6542
+      ],
+      "visibly_different_internal_step_count": 46
+    },
+    {
+      "window": [
+        49,
+        96
+      ],
+      "source_start_seconds": 586.95,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5066,
+        0.3611,
+        0.6288
+      ],
+      "visibly_different_internal_step_count": 44
+    },
+    {
+      "window": [
+        96,
+        166
+      ],
+      "source_start_seconds": 417.15,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5101,
+        0.2986,
+        0.4157
+      ],
+      "visibly_different_internal_step_count": 69
+    },
+    {
+      "window": [
+        166,
+        230
+      ],
+      "source_start_seconds": 625.6,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.6408,
+        0.3553,
+        0.5034
+      ],
+      "visibly_different_internal_step_count": 63
+    },
+    {
+      "window": [
+        230,
+        291
+      ],
+      "source_start_seconds": 706.78,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.6651,
+        0.2894,
+        0.4727
+      ],
+      "visibly_different_internal_step_count": 60
+    },
+    {
+      "window": [
+        291,
+        367
+      ],
+      "source_start_seconds": 667.85,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5768,
+        0.3912,
+        0.5948
+      ],
+      "visibly_different_internal_step_count": 75
+    },
+    {
+      "window": [
+        367,
+        448
+      ],
+      "source_start_seconds": 435.15,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.6097,
+        0.3206,
+        0.5982
+      ],
+      "visibly_different_internal_step_count": 72
+    },
+    {
+      "window": [
+        448,
+        528
+      ],
+      "source_start_seconds": 589.4,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5466,
+        0.3553,
+        0.6561
+      ],
+      "visibly_different_internal_step_count": 79
+    },
+    {
+      "window": [
+        528,
+        594
+      ],
+      "source_start_seconds": 661.45,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.6561,
+        0.191,
+        0.602
+      ],
+      "visibly_different_internal_step_count": 65
+    },
+    {
+      "window": [
+        594,
+        644
+      ],
+      "source_start_seconds": 475.43,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5088,
+        0.2801,
+        0.6169
+      ],
+      "visibly_different_internal_step_count": 45
+    },
+    {
+      "window": [
+        644,
+        781
+      ],
+      "source_start_seconds": 468.26,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5602,
+        0.2153,
+        0.7083
+      ],
+      "visibly_different_internal_step_count": 130
+    },
+    {
+      "window": [
+        781,
+        804
+      ],
+      "source_start_seconds": 714.8,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5798,
+        0.3299,
+        0.5254
+      ],
+      "visibly_different_internal_step_count": 22
+    }
+  ],
+  "source_audio_correlation": {
+    "verbatim_quote": 0.9924
+  },
+  "dedupe": {
+    "queue": {
+      "examined": 104,
+      "matching_rows": []
+    },
+    "legacy": {
+      "examined": 100,
+      "matching_rows": []
+    },
+    "public channel snapshot": {
+      "examined": 50,
+      "matching_rows": []
+    },
+    "release ledger": {
+      "examined": 10,
+      "matching_rows": []
+    }
+  },
+  "clean_native_motion_frames": 781,
+  "clean_native_motion_percent": 97.1393,
+  "native_motion_seconds_without_illustration": 32.541666666666664,
+  "photo_overlay_frames": 0,
+  "illustration_overlay_frames": 23,
+  "illustration_percent": 2.8607,
+  "poster_sizes": [
+    [
+      1080,
+      1920
+    ],
+    [
+      2160,
+      3840
+    ]
+  ]
+}

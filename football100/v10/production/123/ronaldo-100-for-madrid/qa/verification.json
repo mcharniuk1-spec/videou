@@ -1,0 +1,34 @@
+{
+  "duration_seconds": 30.375,
+  "frames": 729,
+  "fps": 24,
+  "camera_windows": 25,
+  "any_actual_moving_frames": 719,
+  "strict_release_moving_frames": 699,
+  "strict_release_moving_pct": 95.8848,
+  "generated_frames": 20,
+  "generated_pct": 2.7435,
+  "photographic_cover_frames": 10,
+  "overlay_photo_frames": 0,
+  "cover_seconds": 0.35,
+  "caption_cues": 32,
+  "loudness": {
+    "input_i": "-14.58",
+    "input_tp": "-3.27",
+    "input_lra": "1.50",
+    "input_thresh": "-24.90",
+    "output_i": "-14.54",
+    "output_tp": "-3.21",
+    "output_lra": "1.20",
+    "output_thresh": "-24.84",
+    "normalization_type": "dynamic",
+    "target_offset": "0.04"
+  },
+  "sha256": {
+    "123-ronaldo-100-for-madrid.mp4": "acd2244c00eade766f6a0d36ea2be9e0af758128b8c6a34865ff1ed7a3b57946",
+    "123-ronaldo-100-for-madrid.srt": "367d15e060de1a1ce227f4911a9c5923052c139fc91b9b637ff5c1b55f879f0c",
+    "poster-1080x1920.jpg": "fd995f3dfd34a603e4c5cdbcbffd14e8e9b7aa23db64844678ec822bf58ed8aa",
+    "poster-2160x3840.jpg": "9578a33aa99025c23b986492a34b9b2d46ba22e33153d5ae3774dce8af829a96",
+    "motion-coverage.json": "83879dc0f8efd846a7cb8b1ec932f38bb5db5c9929f7dc91c657f2f44ec67ca7"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "fps": 24,
+  "duration": 32.875,
+  "quote_offset": 22.5,
+  "quote_source": 459.12,
+  "shots": [
+    {
+      "kind": "opening",
+      "first": 0,
+      "end": 14,
+      "date": "",
+      "photo": "lloyd-action-2015.jpg",
+      "fixed_text": ""
+    },
+    {
+      "kind": "archive",
+      "first": 14,
+      "end": 76,
+      "date": "WHITE HOUSE  /  27 OCT 2015",
+      "photo": "",
+      "fixed_text": "",
+      "source_start": 449.62,
+      "source_end": 452.203333
+    },
+    {
+      "kind": "photo",
+      "first": 76,
+      "end": 121,
+      "date": "WORLD CUP FINAL  /  5 JUL 2015",
+      "photo": "lloyd-vancouver-2015.jpg",
+      "fixed_text": ""
+    },
+    {
+      "kind": "corner",
+      "first": 121,
+      "end": 154,
+      "date": "",
+      "photo": "",
+      "fixed_text": "3′"
+    },
+    {
+      "kind": "freekick",
+      "first": 154,
+      "end": 181,
+      "date": "",
+      "photo": "",
+      "fixed_text": "5′"
+    },
+    {
+      "kind": "photo",
+      "first": 181,
+      "end": 230,
+      "date": "",
+      "photo": "lloyd-action-2015.jpg",
+      "fixed_text": ""
+    },
+    {
+      "kind": "photo",
+      "first": 230,
+      "end": 257,
+      "date": "",
+      "photo": "lloyd-vancouver-2015.jpg",
+      "fixed_text": ""
+    },
+    {
+      "kind": "halfway",
+      "first": 257,
+      "end": 321,
+      "date": "",
+      "photo": "",
+      "fixed_text": "16′"
+    },
+    {
+      "kind": "photo",
+      "first": 321,
+      "end": 397,
+      "date": "",
+      "photo": "uswnt-cup-2015.jpg",
+      "fixed_text": "5–2"
+    },
+    {
+      "kind": "archive",
+      "first": 397,
+      "end": 472,
+      "date": "WHITE HOUSE  /  27 OCT 2015",
+      "photo": "",
+      "fixed_text": "",
+      "source_start": 666.45,
+      "source_end": 669.575
+    },
+    {
+      "kind": "archive",
+      "first": 472,
+      "end": 540,
+      "date": "",
+      "photo": "",
+      "fixed_text": "",
+      "source_start": 445.9,
+      "source_end": 448.733333
+    },
+    {
+      "kind": "quote",
+      "first": 540,
+      "end": 789,
+      "date": "",
+      "photo": "",
+      "fixed_text": "",
+      "source_start": 459.12,
+      "source_end": 469.495
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "fps": 24,
+  "total_frames": 695,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 34,
+      "source_id": "stott",
+      "source_start_seconds": 14.3,
+      "source_end_seconds": 15.7166667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "Blue City open-top bus, squad waving on arrival"
+    },
+    {
+      "start_frame": 34,
+      "end_frame": 66,
+      "source_id": "stott",
+      "source_start_seconds": 23.2,
+      "source_end_seconds": 24.5333333,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "The approaching front deck and a swinging sky-blue scarf"
+    },
+    {
+      "start_frame": 66,
+      "end_frame": 105,
+      "source_id": "market",
+      "source_start_seconds": 3.2,
+      "source_end_seconds": 4.825,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 30,
+      "content": "Fists and flags above Market Street spectators"
+    },
+    {
+      "start_frame": 105,
+      "end_frame": 143,
+      "source_id": "stott",
+      "source_start_seconds": 52.15,
+      "source_end_seconds": 53.7333333,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "Close passing team faces and sky-blue sleeves"
+    },
+    {
+      "start_frame": 143,
+      "end_frame": 176,
+      "source_id": "stott",
+      "source_start_seconds": 18.5,
+      "source_end_seconds": 19.875,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "The bus emerges with the Together marking visible"
+    },
+    {
+      "start_frame": 176,
+      "end_frame": 210,
+      "source_id": "market",
+      "source_start_seconds": 7.7,
+      "source_end_seconds": 9.1166667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 30,
+      "content": "Supporters sing together on the bus stop roof"
+    },
+    {
+      "start_frame": 210,
+      "end_frame": 244,
+      "source_id": "stott",
+      "source_start_seconds": 83.55,
+      "source_end_seconds": 84.9666667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "Squad by the back rail turn towards the public"
+    },
+    {
+      "start_frame": 244,
+      "end_frame": 281,
+      "source_id": "stott",
+      "source_start_seconds": 27.1,
+      "source_end_seconds": 28.6416667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "Players at the front corner look down as the bus rolls on"
+    },
+    {
+      "start_frame": 281,
+      "end_frame": 313,
+      "source_id": "market",
+      "source_start_seconds": 14.4,
+      "source_end_seconds": 15.7333333,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 30,
+      "content": "Flag rises from the shoulder alongside the crowd"
+    },
+    {
+      "start_frame": 313,
+      "end_frame": 349,
+      "source_id": "stott",
+      "source_start_seconds": 45.6,
+      "source_end_seconds": 47.1,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "The bus passes close with arms already raised"
+    },
+    {
+      "start_frame": 349,
+      "end_frame": 385,
+      "source_id": "market",
+      "source_start_seconds": 18.6,
+      "source_end_seconds": 20.1,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 30,
+      "content": "The fans throw their hands high in the air"
+    },
+    {
+      "start_frame": 385,
+      "end_frame": 419,
+      "source_id": "stott",
+      "source_start_seconds": 48.15,
+      "source_end_seconds": 49.5666667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "A low-angle close-up of squad celebrations from street level"
+    },
+    {
+      "start_frame": 419,
+      "end_frame": 450,
+      "source_id": "stott",
+      "source_start_seconds": 78.9,
+      "source_end_seconds": 80.1916667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "Looking back along the upper deck at the players"
+    },
+    {
+      "start_frame": 450,
+      "end_frame": 484,
+      "source_id": "pub",
+      "source_start_seconds": 0.57,
+      "source_end_seconds": 1.9866667,
+      "source_rectangle": [
+        0,
+        615,
+        1080,
+        648
+      ],
+      "native_fps": 30,
+      "content": "Friendship Inn reaction minutes after the match ended, no TV in frame"
+    },
+    {
+      "start_frame": 484,
+      "end_frame": 520,
+      "source_id": "stott",
+      "source_start_seconds": 77.05,
+      "source_end_seconds": 78.55,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "A moving street-level view of the upper deck"
+    },
+    {
+      "start_frame": 520,
+      "end_frame": 557,
+      "source_id": "tram",
+      "source_start_seconds": 60.5,
+      "source_end_seconds": 62.0416667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 30,
+      "content": "City supporter smiles as the homecoming crowd takes the tram"
+    },
+    {
+      "start_frame": 557,
+      "end_frame": 594,
+      "source_id": "stott",
+      "source_start_seconds": 12.2,
+      "source_end_seconds": 13.7416667,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "The first group of players clear a foreground signal"
+    },
+    {
+      "start_frame": 594,
+      "end_frame": 630,
+      "source_id": "market",
+      "source_start_seconds": 24.7,
+      "source_end_seconds": 26.2,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 30,
+      "content": "Dewsnup catches a final blue flag and the lads laughing"
+    },
+    {
+      "start_frame": 630,
+      "end_frame": 663,
+      "source_id": "stott",
+      "source_start_seconds": 86.15,
+      "source_end_seconds": 87.525,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "As the back of the parade bus moves off, supporters clap"
+    },
+    {
+      "start_frame": 663,
+      "end_frame": 677,
+      "source_id": "stott",
+      "source_start_seconds": 49.75,
+      "source_end_seconds": 50.3333333,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "The squad look down on crowd as the city celebrates"
+    },
+    {
+      "start_frame": 677,
+      "end_frame": 695,
+      "source_id": "stott",
+      "source_start_seconds": 75.15,
+      "source_end_seconds": 75.9,
+      "source_rectangle": [
+        0,
+        534,
+        1080,
+        810
+      ],
+      "native_fps": 10,
+      "content": "Clean final blue bus close-up after the spoken ending"
+    }
+  ],
+  "clean_thumbnail_time": 28.458333333333332,
+  "photo_inset": {
+    "start_frame": 76,
+    "end_frame": 105,
+    "licence": "CC BY 2.0"
+  },
+  "art_overlay": {
+    "start_frame": 403,
+    "end_frame": 429,
+    "box": [
+      70,
+      1480,
+      1020,
+      1820
+    ],
+    "description": "Two illustrated fan poses and separate stopwatch and crown-cup props."
+  }
+}

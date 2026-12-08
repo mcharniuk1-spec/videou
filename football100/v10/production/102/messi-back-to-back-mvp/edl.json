@@ -1,0 +1,412 @@
+{
+  "fps": 24,
+  "total_frames": 756,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 28,
+      "source_id": "ceremony",
+      "source_start_seconds": 140.98,
+      "source_end_seconds": 142.1466667,
+      "source_crop": [
+        310,
+        52,
+        489
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Messi\u2019s genuine smile and the actual December MVP trophy"
+    },
+    {
+      "start_frame": 28,
+      "end_frame": 59,
+      "source_id": "ceremony",
+      "source_start_seconds": 2.45,
+      "source_end_seconds": 3.7416667,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Exact real camera as the player walks onto the pitch"
+    },
+    {
+      "start_frame": 59,
+      "end_frame": 93,
+      "source_id": "ceremony",
+      "source_start_seconds": 6.37,
+      "source_end_seconds": 7.7866667,
+      "source_crop": [
+        279,
+        65,
+        486
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Messi walking out among the assembled group, profile view"
+    },
+    {
+      "start_frame": 93,
+      "end_frame": 126,
+      "source_id": "ceremony",
+      "source_start_seconds": 10.63,
+      "source_end_seconds": 12.005,
+      "source_crop": [
+        312,
+        68,
+        495
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Moving view of Messi crossing the grass towards the press stage"
+    },
+    {
+      "start_frame": 126,
+      "end_frame": 157,
+      "source_id": "ceremony",
+      "source_start_seconds": 14.25,
+      "source_end_seconds": 15.5416667,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Messi greets league commissioner Don Garber on the grass"
+    },
+    {
+      "start_frame": 157,
+      "end_frame": 187,
+      "source_id": "ceremony",
+      "source_start_seconds": 21.77,
+      "source_end_seconds": 23.02,
+      "source_crop": [
+        340,
+        70,
+        493
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Dated award event, real Messi walks towards the stage stair"
+    },
+    {
+      "start_frame": 187,
+      "end_frame": 219,
+      "source_id": "ceremony",
+      "source_start_seconds": 25.37,
+      "source_end_seconds": 26.7033333,
+      "source_crop": [
+        249,
+        62,
+        468
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Different side angle of Messi walking onto the platform"
+    },
+    {
+      "start_frame": 219,
+      "end_frame": 250,
+      "source_id": "ceremony",
+      "source_start_seconds": 29.65,
+      "source_end_seconds": 30.9416667,
+      "source_crop": [
+        527,
+        60,
+        502
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Genuine Messi with the presenter in front of MLS shield marks"
+    },
+    {
+      "start_frame": 250,
+      "end_frame": 288,
+      "source_id": "ceremony",
+      "source_start_seconds": 37.22,
+      "source_end_seconds": 38.8033333,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Garber speaks to the team with Messi to his left"
+    },
+    {
+      "start_frame": 288,
+      "end_frame": 323,
+      "source_id": "ceremony",
+      "source_start_seconds": 66.64,
+      "source_end_seconds": 68.0983333,
+      "source_crop": [
+        260,
+        70,
+        479
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Actual league commissioner gestures from the award stage"
+    },
+    {
+      "start_frame": 323,
+      "end_frame": 357,
+      "source_id": "ceremony",
+      "source_start_seconds": 46.71,
+      "source_end_seconds": 48.1266667,
+      "source_crop": [
+        352,
+        57,
+        502
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Separate long-lens picture of the commissioner and Messi"
+    },
+    {
+      "start_frame": 357,
+      "end_frame": 390,
+      "source_id": "ceremony",
+      "source_start_seconds": 88.91,
+      "source_end_seconds": 90.285,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Intact camera reveals the stage and spectators seated in front"
+    },
+    {
+      "start_frame": 390,
+      "end_frame": 424,
+      "source_id": "ceremony",
+      "source_start_seconds": 111.36,
+      "source_end_seconds": 112.7766667,
+      "source_crop": [
+        385,
+        82,
+        473
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Authentic Messi and Garber anticipation before the handoff"
+    },
+    {
+      "start_frame": 424,
+      "end_frame": 458,
+      "source_id": "ceremony",
+      "source_start_seconds": 94.24,
+      "source_end_seconds": 95.6566667,
+      "source_crop": [
+        315,
+        68,
+        490
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Natural close view of Messi turning to the audience"
+    },
+    {
+      "start_frame": 458,
+      "end_frame": 492,
+      "source_id": "ceremony",
+      "source_start_seconds": 123.15,
+      "source_end_seconds": 124.5666667,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "The presentation approaches from the left of the original camera"
+    },
+    {
+      "start_frame": 492,
+      "end_frame": 526,
+      "source_id": "ceremony",
+      "source_start_seconds": 136.45,
+      "source_end_seconds": 137.8666667,
+      "source_crop": [
+        327,
+        65,
+        482
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Messi accepts the microphone and the actual MVP prize is visible"
+    },
+    {
+      "start_frame": 526,
+      "end_frame": 560,
+      "source_id": "garber",
+      "source_start_seconds": 119.25,
+      "source_end_seconds": 120.6666667,
+      "source_crop": [
+        282,
+        48,
+        491
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "The league commissioner speaks in the official award press scrum"
+    },
+    {
+      "start_frame": 560,
+      "end_frame": 594,
+      "source_id": "ceremony",
+      "source_start_seconds": 127.12,
+      "source_end_seconds": 128.5366667,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Exact handoff of the league trophy under the original MLS backdrop"
+    },
+    {
+      "start_frame": 594,
+      "end_frame": 632,
+      "source_id": "ceremony",
+      "source_start_seconds": 156.89,
+      "source_end_seconds": 158.4733333,
+      "source_crop": [
+        234,
+        58,
+        512
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Clear Messi in profile, visibly holding the trophy while speaking"
+    },
+    {
+      "start_frame": 632,
+      "end_frame": 670,
+      "source_id": "ceremony",
+      "source_start_seconds": 178.71,
+      "source_end_seconds": 180.2933333,
+      "source_crop": [
+        281,
+        59,
+        506
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Alternative front camera confirms Messi and the award"
+    },
+    {
+      "start_frame": 670,
+      "end_frame": 712,
+      "source_id": "ceremony",
+      "source_start_seconds": 197.03,
+      "source_end_seconds": 198.78,
+      "source_crop": [
+        340,
+        54,
+        505
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Garber and Messi smile together at the presentation"
+    },
+    {
+      "start_frame": 712,
+      "end_frame": 756,
+      "source_id": "ceremony",
+      "source_start_seconds": 208.15,
+      "source_end_seconds": 209.9833333,
+      "source_crop": [
+        298,
+        49,
+        492
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Messi holds the genuine regular-season award for the clean final frame"
+    }
+  ],
+  "clean_thumbnail_time": 31.0,
+  "art_overlay": {
+    "start_frame": 254,
+    "end_frame": 280,
+    "box": [
+      60,
+      1455,
+      1020,
+      1870
+    ],
+    "description": "A symbolic football boot, ball flight and laurel below the real December 2025 camera."
+  }
+}

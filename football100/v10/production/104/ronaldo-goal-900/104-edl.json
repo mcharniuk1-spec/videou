@@ -1,0 +1,503 @@
+{
+  "fps": 24,
+  "frames": 683,
+  "cuts": [
+    {
+      "first": 10,
+      "end": 36,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 2.4,
+      "source_out": 3.483333333,
+      "crop": [
+        502,
+        10,
+        992,
+        566
+      ],
+      "area": [
+        67,
+        285,
+        946,
+        1072
+      ]
+    },
+    {
+      "first": 36,
+      "end": 64,
+      "camera": "luz-true-moments",
+      "source_in": 0.36,
+      "source_out": 1.526666667,
+      "crop": [
+        77,
+        46,
+        977,
+        703
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        788
+      ]
+    },
+    {
+      "first": 64,
+      "end": 94,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 5.15,
+      "source_out": 6.4,
+      "crop": [
+        468,
+        8,
+        965,
+        659
+      ],
+      "area": [
+        130,
+        285,
+        820,
+        1074
+      ]
+    },
+    {
+      "first": 94,
+      "end": 122,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 8.43,
+      "source_out": 9.596666667,
+      "crop": [
+        370,
+        12,
+        1000,
+        716
+      ],
+      "area": [
+        60,
+        285,
+        960,
+        1072
+      ]
+    },
+    {
+      "first": 122,
+      "end": 150,
+      "camera": "luz-true-moments",
+      "source_in": 2.1,
+      "source_out": 3.266666667,
+      "crop": [
+        294,
+        111,
+        1184,
+        704
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        720
+      ]
+    },
+    {
+      "first": 150,
+      "end": 177,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 11.0,
+      "source_out": 12.125,
+      "crop": [
+        514,
+        14,
+        1000,
+        668
+      ],
+      "area": [
+        141,
+        285,
+        798,
+        1074
+      ]
+    },
+    {
+      "first": 177,
+      "end": 209,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 15.35,
+      "source_out": 16.683333333,
+      "crop": [
+        408,
+        12,
+        1035,
+        715
+      ],
+      "area": [
+        61,
+        285,
+        958,
+        1074
+      ]
+    },
+    {
+      "first": 209,
+      "end": 235,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 45.22,
+      "source_out": 46.303333333,
+      "crop": [
+        442,
+        4,
+        963,
+        566
+      ],
+      "area": [
+        42,
+        285,
+        996,
+        1074
+      ]
+    },
+    {
+      "first": 235,
+      "end": 264,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 46.303333333,
+      "source_out": 47.511666667,
+      "crop": [
+        511,
+        7,
+        928,
+        565
+      ],
+      "area": [
+        139,
+        285,
+        802,
+        1072
+      ]
+    },
+    {
+      "first": 264,
+      "end": 288,
+      "camera": "luz-true-moments",
+      "source_in": 3.8,
+      "source_out": 4.8,
+      "crop": [
+        26,
+        95,
+        856,
+        712
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        802
+      ]
+    },
+    {
+      "first": 288,
+      "end": 315,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 18.55,
+      "source_out": 19.675,
+      "crop": [
+        376,
+        7,
+        998,
+        712
+      ],
+      "area": [
+        66,
+        285,
+        948,
+        1074
+      ]
+    },
+    {
+      "first": 315,
+      "end": 340,
+      "camera": "luz-true-moments",
+      "source_in": 5.15,
+      "source_out": 6.191666667,
+      "crop": [
+        410,
+        106,
+        1273,
+        715
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        762
+      ]
+    },
+    {
+      "first": 340,
+      "end": 368,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 21.05,
+      "source_out": 22.216666667,
+      "crop": [
+        439,
+        8,
+        986,
+        692
+      ],
+      "area": [
+        111,
+        285,
+        858,
+        1072
+      ]
+    },
+    {
+      "first": 368,
+      "end": 394,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 23.5,
+      "source_out": 24.583333333,
+      "crop": [
+        484,
+        5,
+        985,
+        678
+      ],
+      "area": [
+        140,
+        285,
+        800,
+        1074
+      ]
+    },
+    {
+      "first": 394,
+      "end": 422,
+      "camera": "luz-true-moments",
+      "source_in": 6.6,
+      "source_out": 7.766666667,
+      "crop": [
+        62,
+        94,
+        948,
+        702
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        740
+      ]
+    },
+    {
+      "first": 422,
+      "end": 449,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 26.45,
+      "source_out": 27.575,
+      "crop": [
+        388,
+        11,
+        1018,
+        707
+      ],
+      "area": [
+        54,
+        285,
+        972,
+        1074
+      ]
+    },
+    {
+      "first": 449,
+      "end": 475,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 31.25,
+      "source_out": 32.333333333,
+      "crop": [
+        498,
+        11,
+        975,
+        674
+      ],
+      "area": [
+        154,
+        285,
+        772,
+        1072
+      ]
+    },
+    {
+      "first": 475,
+      "end": 505,
+      "camera": "luz-true-moments",
+      "source_in": 8.22,
+      "source_out": 9.47,
+      "crop": [
+        290,
+        101,
+        1186,
+        710
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        734
+      ]
+    },
+    {
+      "first": 505,
+      "end": 532,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 35.65,
+      "source_out": 36.775,
+      "crop": [
+        445,
+        8,
+        1020,
+        716
+      ],
+      "area": [
+        104,
+        285,
+        872,
+        1074
+      ]
+    },
+    {
+      "first": 532,
+      "end": 556,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 38.2,
+      "source_out": 39.2,
+      "crop": [
+        486,
+        7,
+        977,
+        670
+      ],
+      "area": [
+        143,
+        285,
+        794,
+        1072
+      ]
+    },
+    {
+      "first": 556,
+      "end": 582,
+      "camera": "luz-true-moments",
+      "source_in": 10.05,
+      "source_out": 11.133333333,
+      "crop": [
+        359,
+        85,
+        1256,
+        712
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        754
+      ]
+    },
+    {
+      "first": 582,
+      "end": 606,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 42.15,
+      "source_out": 43.15,
+      "crop": [
+        438,
+        9,
+        995,
+        716
+      ],
+      "area": [
+        117,
+        285,
+        846,
+        1074
+      ]
+    },
+    {
+      "first": 606,
+      "end": 635,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 48.32,
+      "source_out": 49.528333333,
+      "crop": [
+        542,
+        4,
+        995,
+        568
+      ],
+      "area": [
+        109,
+        285,
+        862,
+        1072
+      ]
+    },
+    {
+      "first": 635,
+      "end": 659,
+      "camera": "luz-true-moments",
+      "source_in": 11.85,
+      "source_out": 12.85,
+      "crop": [
+        79,
+        64,
+        938,
+        700
+      ],
+      "area": [
+        0,
+        285,
+        1080,
+        800
+      ]
+    },
+    {
+      "first": 659,
+      "end": 683,
+      "camera": "_ydQ7fvj5us",
+      "source_in": 16.9,
+      "source_out": 17.9,
+      "crop": [
+        412,
+        10,
+        973,
+        707
+      ],
+      "area": [
+        108,
+        285,
+        864,
+        1072
+      ]
+    }
+  ],
+  "cover": [
+    [
+      0,
+      10
+    ]
+  ],
+  "generated": [
+    [
+      313,
+      332
+    ],
+    [
+      340,
+      362
+    ]
+  ],
+  "original_quote": {
+    "first": 209,
+    "end": 264,
+    "source": "_ydQ7fvj5us",
+    "source_in": 45.22
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "fps": 30,
+ "duration": 4,
+ "style": "dot",
+ "captions": [],
+ "subject_tracks": [],
+ "items": [
+  {
+   "type": "transition",
+   "t": 1.65,
+   "len": 0.7,
+   "props": {
+    "kind": "dot_wipe",
+    "anchor": {
+     "x": 640,
+     "y": 820
+    },
+    "anchor_out": {
+     "x": 420,
+     "y": 1010
+    },
+    "theme": "ink"
+   }
+  }
+ ]
+}

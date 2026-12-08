@@ -1,0 +1,332 @@
+{
+  "sha256": "623b2e60c90be1683a1f347ececfbddeb3130cefffd423b2b1f4076022fbc40e",
+  "event_key": "2026-06-11-raul-jimenez-first-world-cup-goal-south-africa",
+  "event_key_sha256": "b7b6c6ef140b067940b91521fd4820ed405116be67b35112b24d355457af4154",
+  "frames": 697,
+  "seconds": 29.041666666666668,
+  "source_readback": [
+    {
+      "frames": [
+        0,
+        36
+      ],
+      "source": "interview",
+      "source_seconds": [
+        36.0,
+        37.5
+      ],
+      "reference_maximum_mean_error": 2.18676,
+      "varying_source_steps": 28,
+      "varying_master_steps": 29,
+      "adjacent_steps": 35
+    },
+    {
+      "frames": [
+        36,
+        68
+      ],
+      "source": "stadium",
+      "source_seconds": [
+        0.35,
+        1.6833333
+      ],
+      "reference_maximum_mean_error": 2.00975,
+      "varying_source_steps": 31,
+      "varying_master_steps": 31,
+      "adjacent_steps": 31
+    },
+    {
+      "frames": [
+        68,
+        94
+      ],
+      "source": "interview",
+      "source_seconds": [
+        18.28,
+        19.3633333
+      ],
+      "reference_maximum_mean_error": 2.26576,
+      "varying_source_steps": 25,
+      "varying_master_steps": 25,
+      "adjacent_steps": 25
+    },
+    {
+      "frames": [
+        94,
+        109
+      ],
+      "source": "dressing_room",
+      "source_seconds": [
+        5.67,
+        6.295
+      ],
+      "reference_maximum_mean_error": 4.71095,
+      "varying_source_steps": 13,
+      "varying_master_steps": 13,
+      "adjacent_steps": 14
+    },
+    {
+      "frames": [
+        109,
+        167
+      ],
+      "source": "interview",
+      "source_seconds": [
+        15.44,
+        17.8566667
+      ],
+      "reference_maximum_mean_error": 2.28465,
+      "varying_source_steps": 56,
+      "varying_master_steps": 56,
+      "adjacent_steps": 57
+    },
+    {
+      "frames": [
+        167,
+        202
+      ],
+      "source": "stadium",
+      "source_seconds": [
+        3.55,
+        5.0083333
+      ],
+      "reference_maximum_mean_error": 2.06396,
+      "varying_source_steps": 34,
+      "varying_master_steps": 34,
+      "adjacent_steps": 34
+    },
+    {
+      "frames": [
+        202,
+        251
+      ],
+      "source": "stadium",
+      "source_seconds": [
+        43.0,
+        45.0416667
+      ],
+      "reference_maximum_mean_error": 2.11056,
+      "varying_source_steps": 48,
+      "varying_master_steps": 48,
+      "adjacent_steps": 48
+    },
+    {
+      "frames": [
+        251,
+        265
+      ],
+      "source": "interview",
+      "source_seconds": [
+        54.1,
+        54.6833333
+      ],
+      "reference_maximum_mean_error": 2.26551,
+      "varying_source_steps": 9,
+      "varying_master_steps": 10,
+      "adjacent_steps": 13
+    },
+    {
+      "frames": [
+        265,
+        280
+      ],
+      "source": "dressing_room",
+      "source_seconds": [
+        14.54,
+        15.165
+      ],
+      "reference_maximum_mean_error": 4.20373,
+      "varying_source_steps": 13,
+      "varying_master_steps": 13,
+      "adjacent_steps": 14
+    },
+    {
+      "frames": [
+        280,
+        295
+      ],
+      "source": "interview",
+      "source_seconds": [
+        55.26,
+        55.885
+      ],
+      "reference_maximum_mean_error": 2.25563,
+      "varying_source_steps": 10,
+      "varying_master_steps": 12,
+      "adjacent_steps": 14
+    },
+    {
+      "frames": [
+        295,
+        328
+      ],
+      "source": "dressing_room",
+      "source_seconds": [
+        1.08,
+        2.455
+      ],
+      "reference_maximum_mean_error": 4.6912,
+      "varying_source_steps": 32,
+      "varying_master_steps": 32,
+      "adjacent_steps": 32
+    },
+    {
+      "frames": [
+        328,
+        372
+      ],
+      "source": "stadium",
+      "source_seconds": [
+        50.55,
+        52.3833333
+      ],
+      "reference_maximum_mean_error": 2.21859,
+      "varying_source_steps": 43,
+      "varying_master_steps": 43,
+      "adjacent_steps": 43
+    },
+    {
+      "frames": [
+        372,
+        421
+      ],
+      "source": "fans",
+      "source_seconds": [
+        0.15,
+        2.1916667
+      ],
+      "reference_maximum_mean_error": 2.74549,
+      "varying_source_steps": 48,
+      "varying_master_steps": 48,
+      "adjacent_steps": 48
+    },
+    {
+      "frames": [
+        421,
+        464
+      ],
+      "source": "fans",
+      "source_seconds": [
+        11.03,
+        12.8216667
+      ],
+      "reference_maximum_mean_error": 3.50604,
+      "varying_source_steps": 42,
+      "varying_master_steps": 42,
+      "adjacent_steps": 42
+    },
+    {
+      "frames": [
+        464,
+        521
+      ],
+      "source": "fans",
+      "source_seconds": [
+        24.62,
+        26.995
+      ],
+      "reference_maximum_mean_error": 2.72019,
+      "varying_source_steps": 56,
+      "varying_master_steps": 56,
+      "adjacent_steps": 56
+    },
+    {
+      "frames": [
+        521,
+        568
+      ],
+      "source": "interview",
+      "source_seconds": [
+        37.58,
+        39.5383333
+      ],
+      "reference_maximum_mean_error": 2.21312,
+      "varying_source_steps": 35,
+      "varying_master_steps": 39,
+      "adjacent_steps": 46
+    },
+    {
+      "frames": [
+        568,
+        611
+      ],
+      "source": "interview",
+      "source_seconds": [
+        40.12,
+        41.9116667
+      ],
+      "reference_maximum_mean_error": 2.21688,
+      "varying_source_steps": 31,
+      "varying_master_steps": 37,
+      "adjacent_steps": 42
+    },
+    {
+      "frames": [
+        611,
+        645
+      ],
+      "source": "stadium",
+      "source_seconds": [
+        46.55,
+        47.9666667
+      ],
+      "reference_maximum_mean_error": 2.11238,
+      "varying_source_steps": 33,
+      "varying_master_steps": 33,
+      "adjacent_steps": 33
+    },
+    {
+      "frames": [
+        645,
+        697
+      ],
+      "source": "interview",
+      "source_seconds": [
+        33.29,
+        35.4566667
+      ],
+      "reference_maximum_mean_error": 2.19201,
+      "varying_source_steps": 51,
+      "varying_master_steps": 51,
+      "adjacent_steps": 51
+    }
+  ],
+  "normalized_moving_steps": 652,
+  "normalized_adjacent_steps": 678,
+  "normalized_camera_motion_pct": 96.16519,
+  "original_frames": 697,
+  "original_without_generated": 672,
+  "original_without_generated_percent": 96.4132,
+  "generated_overlay_frames": 25,
+  "still_only_frames": 0,
+  "clean_thumbnail_time": 28.541666666666668,
+  "captions": {
+    "count": 31,
+    "min_milliseconds": 320,
+    "last_cue_seconds": 27.673
+  },
+  "duplicates": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "integrated_lufs": "-14.5",
+  "peak_dbfs": "-1.5"
+}

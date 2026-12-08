@@ -1,0 +1,103 @@
+{
+ "no": 98,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/098_southampton_s_long_road_back_from_sp.mp4",
+ "total": 37.0,
+ "outro_start": 30.41,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/098/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.3,
+   "end": 6.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/098/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 9.033333333333333,
+   "end": 11.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/098/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "PROVOC",
+   "start": 14.5,
+   "end": 16.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/098/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 18.5,
+   "end": 20.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/098/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "NEWS",
+   "start": 22.8,
+   "end": 24.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/098/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 27.333333333333332,
+   "end": 28.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/098/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "One analyst",
+   "a": 6.466666666666667,
+   "b": 7.533333333333333
+  },
+  {
+   "text": "Fined, kept job",
+   "a": 20.4,
+   "b": 21.7
+  },
+  {
+   "text": "4-1 vs QPR",
+   "a": 24.733333333333334,
+   "b": 26.6
+  }
+ ],
+ "caption_sprites": 90,
+ "whoosh": [
+  0.0,
+  4.1499999999999995,
+  8.883333333333333,
+  14.35,
+  18.35,
+  22.650000000000002,
+  27.183333333333334,
+  30.310000000000002
+ ],
+ "shots": 13
+}

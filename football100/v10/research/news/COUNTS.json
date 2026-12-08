@@ -1,0 +1,89 @@
+{
+  "collected_at_utc": "2026-12-01T10:37:33+00:00",
+  "start": "2026-11-02",
+  "end": "2026-12-01",
+  "historical_event_count": 800,
+  "historical_spot_window_count": 628,
+  "source_record_count": 4181,
+  "source_outcomes": {
+    "ok": 130,
+    "http error": 5
+  },
+  "exclusions_by_reason": {
+    "alternate language, multimedia, or non-article route": 629,
+    "outside publication window or undated": 869,
+    "repeat URL within run": 418,
+    "known URL in V9": 117,
+    "excluded topic in headline": 22
+  },
+  "historical_fuzzy_overlap_articles": 8,
+  "distinct_articles": 2118,
+  "heuristically_distinct_event_clusters": 2042,
+  "outlets": {
+    "BBC Sport": {
+      "source_rows": 1159,
+      "accepted_articles": 502,
+      "fresh_since_2026_11_21": 298
+    },
+    "Bundesliga": {
+      "source_rows": 59,
+      "accepted_articles": 59,
+      "fresh_since_2026_11_21": 59
+    },
+    "ESPN": {
+      "source_rows": 1206,
+      "accepted_articles": 319,
+      "fresh_since_2026_11_21": 222
+    },
+    "FC Barcelona": {
+      "source_rows": 12,
+      "accepted_articles": 5,
+      "fresh_since_2026_11_21": 5
+    },
+    "FIFA": {
+      "source_rows": 75,
+      "accepted_articles": 17,
+      "fresh_since_2026_11_21": 17
+    },
+    "Football Italia": {
+      "source_rows": 100,
+      "accepted_articles": 80,
+      "fresh_since_2026_11_21": 80
+    },
+    "FourFourTwo": {
+      "source_rows": 50,
+      "accepted_articles": 33,
+      "fresh_since_2026_11_21": 33
+    },
+    "GOAL": {
+      "source_rows": 889,
+      "accepted_articles": 551,
+      "fresh_since_2026_11_21": 548
+    },
+    "Le Monde": {
+      "source_rows": 20,
+      "accepted_articles": 17,
+      "fresh_since_2026_11_21": 6
+    },
+    "Sky Sports": {
+      "source_rows": 30,
+      "accepted_articles": 16,
+      "fresh_since_2026_11_21": 16
+    },
+    "The Guardian": {
+      "source_rows": 581,
+      "accepted_articles": 519,
+      "fresh_since_2026_11_21": 185
+    }
+  },
+  "since_2026_11_21_articles": 1469,
+  "since_2026_11_21_events": 1413,
+  "cross_outlet_review_candidates": 19,
+  "entities_event_counts": {
+    "Lionel Messi": 18,
+    "Cristiano Ronaldo": 17,
+    "Lamine Yamal": 16,
+    "Kylian Mbappé": 10,
+    "Jude Bellingham": 27
+  }
+}

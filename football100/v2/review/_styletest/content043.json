@@ -1,0 +1,13 @@
+{
+  "no": 43, "style": "CUTOUT-PAPER", "prop": "ball", "cast": {},
+  "sequences": {
+    "s01": { "type": "HOOK", "q": "Who really owns the trophy?", "prop": "trophy", "emote": "smug", "board": "typed" },
+    "s02": { "type": "STATS", "items": [ { "icon": "stopwatch", "value": "90", "label": "Full match" }, { "icon": "ball", "value": "3", "label": "Goals scored" } ] },
+    "s03": { "type": "COMIC", "todo": true },
+    "s04": { "type": "NEWS", "name": "Test Player", "fact": "A short fact for the style test", "ticker": "Style test ticker", "icons": ["ball", "boot", "flag"], "role": "striker" },
+    "s05": { "type": "COMIC", "todo": true },
+    "s06": { "type": "PROVOC", "q": "Paper or plastic ball?", "a": "Paper", "b": "Plastic", "split": [58, 42], "mood": "fun" },
+    "s07": { "type": "COMIC", "todo": true },
+    "s08": { "type": "INTERVIEW", "label": "REPORTER ASKS", "bubble": "Is this a proper test?", "answer": { "icon": "check", "gesture": "thumbsup" }, "subject": "Test Player" }
+  }
+}

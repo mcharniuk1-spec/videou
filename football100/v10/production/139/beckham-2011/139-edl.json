@@ -1,0 +1,152 @@
+{
+  "fps": 24,
+  "frames": 768,
+  "shots": [
+    {
+      "first": 0,
+      "end": 57,
+      "camera": "ceremony",
+      "source_in": 142.54,
+      "source_out": 144.915,
+      "scene": "David Beckham and Landon Donovan side close-up"
+    },
+    {
+      "first": 57,
+      "end": 115,
+      "camera": "clinic",
+      "source_in": 32.82,
+      "source_out": 35.236667,
+      "scene": "David Beckham appears and starts introducing himself"
+    },
+    {
+      "first": 115,
+      "end": 181,
+      "camera": "ceremony",
+      "source_in": 3.8,
+      "source_out": 6.55,
+      "scene": "Wide shot with the actual MLS Cup in the foreground"
+    },
+    {
+      "first": 181,
+      "end": 227,
+      "camera": "ceremony",
+      "source_in": 96.9,
+      "source_out": 98.816667,
+      "scene": "Robbie Keane beside Barack Obama"
+    },
+    {
+      "first": 227,
+      "end": 282,
+      "camera": "ceremony",
+      "source_in": 192.11,
+      "source_out": 194.401667,
+      "scene": "Beckham and Donovan listening to the ceremony"
+    },
+    {
+      "first": 282,
+      "end": 324,
+      "camera": "clinic",
+      "source_in": 42.12,
+      "source_out": 43.87,
+      "scene": "Beckham gestures while speaking to invited students"
+    },
+    {
+      "first": 324,
+      "end": 368,
+      "camera": "ceremony",
+      "source_in": 110.52,
+      "source_out": 112.353333,
+      "scene": "Keane to the left of the podium"
+    },
+    {
+      "first": 368,
+      "end": 420,
+      "camera": "clinic",
+      "source_in": 7.8,
+      "source_out": 9.966667,
+      "scene": "Donovan addresses the group"
+    },
+    {
+      "first": 420,
+      "end": 464,
+      "camera": "ceremony",
+      "source_in": 330.88,
+      "source_out": 332.713333,
+      "scene": "The players move forward for the presentation"
+    },
+    {
+      "first": 464,
+      "end": 512,
+      "camera": "ceremony",
+      "source_in": 333.9,
+      "source_out": 335.9,
+      "scene": "Donovan and the jersey, with Beckham beside him"
+    },
+    {
+      "first": 512,
+      "end": 544,
+      "camera": "ceremony",
+      "source_in": 345.6,
+      "source_out": 346.933333,
+      "scene": "The original MLS Cup and the champions"
+    },
+    {
+      "first": 544,
+      "end": 593,
+      "camera": "ceremony",
+      "source_in": 350.8,
+      "source_out": 352.841667,
+      "scene": "Presentation participants gather for the group portrait"
+    },
+    {
+      "first": 593,
+      "end": 641,
+      "camera": "ceremony",
+      "source_in": 22.8,
+      "source_out": 24.8,
+      "scene": "Keane, Donovan and Beckham visible in the East Room"
+    },
+    {
+      "first": 641,
+      "end": 688,
+      "camera": "ceremony",
+      "source_in": 359.2,
+      "source_out": 361.158333,
+      "scene": "The Galaxy pose with their third MLS Cup"
+    },
+    {
+      "first": 688,
+      "end": 727,
+      "camera": "clinic",
+      "source_in": 57.42,
+      "source_out": 59.045,
+      "scene": "Beckham talks to football fans at the team visit"
+    },
+    {
+      "first": 727,
+      "end": 768,
+      "camera": "ceremony",
+      "source_in": 366.25,
+      "source_out": 367.958333,
+      "scene": "Final group portrait with the cup and shirt"
+    }
+  ],
+  "clinic_source_section": "Requested original 565–630 seconds, local remux time in EDL",
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "reception context",
+      "first": 14,
+      "end": 29
+    },
+    {
+      "layer": "comic accent",
+      "first": 284,
+      "end": 324
+    }
+  ]
+}

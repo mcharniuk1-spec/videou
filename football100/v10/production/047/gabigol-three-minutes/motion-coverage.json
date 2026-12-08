@@ -1,0 +1,26 @@
+{
+  "master": "047-gabigol-three-minutes.mp4",
+  "sha256": "cf99d396d41baf2d7dadf6efbf0748582137a16f0e85fee54a505dbe9485a9c8",
+  "fps": 24,
+  "frames": 706,
+  "real_motion_ranges": [
+    [
+      30,
+      418
+    ],
+    [
+      444,
+      706
+    ]
+  ],
+  "generated_ranges": [
+    [
+      418,
+      444
+    ]
+  ],
+  "real_motion_frames": 650,
+  "generated_frames": 26,
+  "real_motion_pct": 92.068,
+  "generated_pct": 3.6827
+}

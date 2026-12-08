@@ -1,0 +1,59 @@
+{
+ "bm_george": {
+  "dur_s": 10.53,
+  "chars_per_s": 15.0,
+  "f0_median_hz": 138.7,
+  "centroid_hz": 2316.0,
+  "low400_db": -0.7,
+  "presence_db": -13.8,
+  "presence_minus_low_db": -13.1,
+  "sibilant_hf_db": -19.2,
+  "loudness_std_db": 4.13,
+  "wer": 0.0,
+  "asr_mean_prob": 0.971,
+  "lufs": -15.9,
+  "sample_peak": 0.83,
+  "score": -2.307
+ },
+ "bm_lewis": {
+  "dur_s": 10.31,
+  "chars_per_s": 15.3,
+  "f0_median_hz": 115.7,
+  "centroid_hz": 2391.0,
+  "low400_db": -2.2,
+  "presence_db": -12.1,
+  "presence_minus_low_db": -9.9,
+  "sibilant_hf_db": -20.4,
+  "loudness_std_db": 4.85,
+  "wer": 0.0,
+  "asr_mean_prob": 0.991,
+  "lufs": -16.3,
+  "sample_peak": 0.842,
+  "score": -1.202
+ },
+ "am_michael": {
+  "skipped": "voice pack not in the local HF cache; offline mode, not downloaded"
+ },
+ "bm_fable": {
+  "dur_s": 10.1,
+  "chars_per_s": 15.6,
+  "f0_median_hz": 127.0,
+  "centroid_hz": 3706.0,
+  "low400_db": -2.6,
+  "presence_db": -10.7,
+  "presence_minus_low_db": -8.2,
+  "sibilant_hf_db": -10.4,
+  "loudness_std_db": 3.93,
+  "wer": 0.0,
+  "asr_mean_prob": 0.969,
+  "lufs": -16.1,
+  "sample_peak": 0.841,
+  "score": -1.828
+ },
+ "_choice": {
+  "best_by_metric": "bm_lewis",
+  "note": "Chosen from spectral/level/ASR metrics only; nobody could listen. Metrics are proxies (warmth, balance, steadiness, intelligibility) - a human ear check is still recommended.",
+  "weights": "see score() in voice13.py",
+  "test_sentence": "Last night he scored twice, then walked out of the stadium without a word. The bookmakers shortened him within the hour, and nobody at the club would say why."
+ }
+}

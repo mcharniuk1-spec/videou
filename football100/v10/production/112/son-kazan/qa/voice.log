@@ -1,0 +1,11 @@
+W1202 00:15:45.702000 51886 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-02 00:15:50.428] [ctranslate2] [thread 15723021] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+75 timed words 27 captions 87% exact ASR token alignment
+Sun Hung -Min scored into an empty net. Mexico went through. In Cursan, the defending champions still needed a goal, when Kim Young -Gwon struck after 90 plus three. At 90 plus six, Manuel Inoyer had gone forward. Korea sent it long. Sun had an open goal. In the other game, Mexico lost 3 -0 to Sweden. Meanwhile, Mexico's fans celebrated. South Korea won the game and went home. Mexico got the ticket to the last 16.
+32.177s

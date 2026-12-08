@@ -1,0 +1,143 @@
+{
+  "master": "125-modric-ballon.mp4",
+  "sha256": "2843560d7d62fbd7deb9320df2b8bc6420a1482f2730f851aeb0ff71b7a762f9",
+  "fps": 24,
+  "frames": 720,
+  "real_motion_ranges": [
+    [
+      0,
+      55
+    ],
+    [
+      55,
+      119
+    ],
+    [
+      119,
+      174
+    ],
+    [
+      174,
+      235
+    ],
+    [
+      235,
+      296
+    ],
+    [
+      296,
+      358
+    ],
+    [
+      358,
+      424
+    ],
+    [
+      424,
+      495
+    ],
+    [
+      495,
+      556
+    ],
+    [
+      556,
+      607
+    ],
+    [
+      607,
+      667
+    ],
+    [
+      667,
+      720
+    ]
+  ],
+  "generated_ranges": [
+    [
+      12,
+      49
+    ]
+  ],
+  "real_motion_frames": 720,
+  "generated_frames": 37,
+  "real_motion_pct": 100.0,
+  "generated_pct": 5.1389,
+  "picture_comparisons": [
+    {
+      "first": 0,
+      "end": 55,
+      "source_in": 177.4,
+      "maximum_pixel_mean_difference": 2.43109
+    },
+    {
+      "first": 55,
+      "end": 119,
+      "source_in": 86.72,
+      "maximum_pixel_mean_difference": 1.89308
+    },
+    {
+      "first": 119,
+      "end": 174,
+      "source_in": 4.32,
+      "maximum_pixel_mean_difference": 2.11316
+    },
+    {
+      "first": 174,
+      "end": 235,
+      "source_in": 7.72,
+      "maximum_pixel_mean_difference": 1.12242
+    },
+    {
+      "first": 235,
+      "end": 296,
+      "source_in": 29.18,
+      "maximum_pixel_mean_difference": 2.11306
+    },
+    {
+      "first": 296,
+      "end": 358,
+      "source_in": 44.8,
+      "maximum_pixel_mean_difference": 1.6806
+    },
+    {
+      "first": 358,
+      "end": 424,
+      "source_in": 74.7,
+      "maximum_pixel_mean_difference": 2.06131
+    },
+    {
+      "first": 424,
+      "end": 495,
+      "source_in": 90.18,
+      "maximum_pixel_mean_difference": 1.79834
+    },
+    {
+      "first": 495,
+      "end": 556,
+      "source_in": 110.55,
+      "maximum_pixel_mean_difference": 1.81657
+    },
+    {
+      "first": 556,
+      "end": 607,
+      "source_in": 122.02,
+      "maximum_pixel_mean_difference": 2.14571
+    },
+    {
+      "first": 607,
+      "end": 667,
+      "source_in": 152.82,
+      "maximum_pixel_mean_difference": 2.00224
+    },
+    {
+      "first": 667,
+      "end": 720,
+      "source_in": 113.3,
+      "maximum_pixel_mean_difference": 1.76072
+    }
+  ],
+  "highest_camera_difference": 2.43109,
+  "adjacent_near_identical_source_pairs": 0,
+  "source_sha256": "02f1af8bde6abdb6cff7864de520b54218d1c0a275b99696ef16dc1b3d752d21"
+}

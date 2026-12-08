@@ -1,0 +1,5 @@
+# 173 · Beijing motion-first Short
+
+**Final local master.** 804 frames at 24 fps and 33.500 seconds. Authentic moving footage outside the Workers’ Stadium on 15 June 2023 remains visible in all 804 frames. The original drawing of the shot's curve is a 40-frame inset, 1.667 seconds or 4.975%, over the uncropped documentary camera. Messi’s dated archive photo remains visible over the crowd in the opening. The same-event source does not show the actual goal. [Master](173-beijing-motion.mp4) · [Encoded contact](qa/encoded-contact.jpg) · [Source and facts](../SOURCES.md)
+
+All 13 cut windows passed encoded picture comparison. Total frame count, complete A/V decode, 1080 × 1920 H.264 and 44.1 kHz AAC were checked. The “50,000+” timing and the existing uppercase English (UK) captions were carried forward without changing the final narration. Use the existing authentic Messi and Ryan 1080 and 4K covers. Local review located two alternate airport reports from CCTV and EFE, both with no public open licence field. [Coverage record](motion-coverage.json) · [Captions](173-en-GB.srt) · [1080 cover](../export/poster-1080x1920.png) · [4K cover](../export/poster-2160x3840.jpg)

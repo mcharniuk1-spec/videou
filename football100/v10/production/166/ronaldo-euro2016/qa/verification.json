@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 28.791666666666668,
+  "frames": 691,
+  "fps": 24,
+  "actual_moving_frames": 681,
+  "actual_moving_ratio": 0.9855282199710564,
+  "generated_frames": 24,
+  "generated_ratio": 0.03473227206946455,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.03473227206946455,
+  "cover_seconds": 0.35,
+  "caption_cues": 30,
+  "loudness": {
+    "input_i": "-14.58",
+    "input_tp": "-2.84",
+    "input_lra": "1.10",
+    "input_thresh": "-24.81",
+    "output_i": "-14.53",
+    "output_tp": "-2.76",
+    "output_lra": "1.10",
+    "output_thresh": "-24.74",
+    "normalization_type": "dynamic",
+    "target_offset": "0.03"
+  },
+  "sha256": {
+    "166-ronaldo-eder.mp4": "809914bdceae97d151514ac8a6312456fb272588ffa574a9403e1aec20e89e99",
+    "166-ronaldo-eder.srt": "c5c7aa30ce143393e525ffc62ec659d7a9a42a35b51491d19443fec8490857fe",
+    "poster-1080x1920.jpg": "20b894db01a976eb3865ff486e997c85cc8c67ed52644ff941f2223f44be466e",
+    "poster-2160x3840.jpg": "7e6d78938c649fcba7158d820052fbcfc993e7f485597b7907d1d3260a1975a5"
+  }
+}

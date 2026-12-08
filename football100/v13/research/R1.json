@@ -1,0 +1,717 @@
+{
+  "slice": "ON THE PITCH",
+  "stories": [
+    {
+      "id": "p01",
+      "working_title": "19th in the league, 39% to go down: Bruno Fernandes scores twice in 2 minutes and Man United still cannot win",
+      "personalities": [
+        "Bruno Fernandes",
+        "Mauricio Pochettino",
+        "Manchester United"
+      ],
+      "angle": "Captain scores a brace against his old club, yet United are 19th in the Premier League and Opta's supercomputer gives them about a 39% chance of relegation. Provable hot take: the best player on the pitch cannot save a team in the bottom three.",
+      "status": "MARKET",
+      "news_date": "2026-12-03",
+      "summary": "On 25 Nov Bruno Fernandes scored twice within about three minutes after half-time on his first return to Sporting CP, but United still drew 2-2 after a late Lammens error, and Pochettino is still waiting for his first win. On 2 Dec United lost 2-1 at Newcastle and now sit 19th with 8 points from 13 games. Opta's supercomputer put the relegation chance at 39.4% on 3 Dec (38.06% on 29 Nov). Next: Man United v RB Leipzig, Tue 8 Dec, 21:00 CET, in the Champions League.",
+      "facts": [
+        {
+          "claim": "Fernandes scored both United goals in the 2-2 draw at Sporting CP (Lisbon, Wed 25 Nov 2026): first a penalty, then a long-range shot, both within three minutes after the break. It was his first match against his former club since United signed him in January 2020.",
+          "source_url": "https://www.timeslive.co.za/sport/soccer/2026-11-26-fernandes-shines-on-sporting-return-as-man-united-held-lille-stun-bayern/",
+          "source_name": "Reuters via TimesLive",
+          "date": "2026-11-26"
+        },
+        {
+          "claim": "Flashscore report: Fernandes equalised from the spot in the 48th minute and scored again two minutes later (second goal set up by Diallo per the search snippet; the Reuters text does not give minutes, so treat 48'/50' as one-source until the footage is checked).",
+          "source_url": "https://www.flashscore.co.uk/news/football-champions-league-fernandes-stars-as-man-utd-fight-back-to-draw-against-sporting-in-champions-league/GzyiVb8E/",
+          "source_name": "Flashscore",
+          "date": "2026-11-25"
+        },
+        {
+          "claim": "Sporting equalised in the 80th minute through Luis Suarez after a goalkeeper error by Senne Lammens; Tielemans was sent off late; Pochettino was denied a first win as United boss (second match in charge).",
+          "source_url": "https://www.irishnews.com/sport/soccer/serge-lammens-howler-denies-mauricio-pochettino-a-first-win-as-man-utd-boss-KIVZ5WIX7ROPJOU5KSZ7BDXU5I/",
+          "source_name": "Irish News",
+          "date": "2026-11-25"
+        },
+        {
+          "claim": "Newcastle 2-1 Man United at St James' Park on Wed 2 Dec 2026 (Harvey Barnes scored both, Luke Shaw a late consolation). United are 19th in the Premier League with 8 points from 13 games and a goal difference of -14.",
+          "source_url": "https://m.dongqiudi.com/en/news/314442",
+          "source_name": "Dongqiudi (All Football newsroom)",
+          "date": "2026-12-03"
+        },
+        {
+          "claim": "Opta's supercomputer gives Man United a 39.4% relegation probability (3,940 of 10,000 simulations), cited via Opta Analyst, after the Newcastle defeat.",
+          "source_url": "https://m.dongqiudi.com/en/news/315945",
+          "source_name": "Dongqiudi / All Football, citing Opta Analyst",
+          "date": "2026-12-03"
+        },
+        {
+          "claim": "Earlier Opta snapshot: 38.06% relegation probability, projected finish 16th (last updated 29 Nov 2026, 5:29 PM ET).",
+          "source_url": "https://www.yardbarker.com/soccer/articles/opta_supercomputer_predicts_manchester_united_relegation_chances/s1_17737_44637553",
+          "source_name": "Yardbarker",
+          "date": "2026-11-29"
+        },
+        {
+          "claim": "Fernandes has 4 goals and 1 assist in 5 Champions League appearances this season (team's most goals); United are 19th in the league-phase table after five games (7 points).",
+          "source_url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/man-united-vs-rb-leipzig/",
+          "source_name": "KickOff.co.uk match page",
+          "date": "2026-12-05"
+        },
+        {
+          "claim": "Liverpool beat 10-man United 4-0 at Anfield on Sun 22 Nov 2026 in Pochettino's first game in charge (Yoro sent off in the 8th minute).",
+          "source_url": "https://aljazeera.com/sports/2026/11/22/liverpool-thrash-10-man-man-united-in-nightmare-start-for-pochettino",
+          "source_name": "Al Jazeera",
+          "date": "2026-11-22"
+        },
+        {
+          "claim": "UEFA fixture list: Man United v Leipzig, Tue 8 Dec 2026, 21:00 CET (matchday 6).",
+          "source_url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/",
+          "source_name": "UEFA.com",
+          "date": "2026-12-05"
+        }
+      ],
+      "odds": [
+        {
+          "market": "Premier League relegation probability, Man United (Opta supercomputer)",
+          "value": "39.4%",
+          "source": "Opta Analyst via Dongqiudi/All Football",
+          "date": "2026-12-03",
+          "url": "https://m.dongqiudi.com/en/news/315945"
+        },
+        {
+          "market": "Premier League relegation probability, Man United (Opta supercomputer, earlier snapshot)",
+          "value": "38.06%",
+          "source": "Opta via Yardbarker",
+          "date": "2026-11-29",
+          "url": "https://www.yardbarker.com/soccer/articles/opta_supercomputer_predicts_manchester_united_relegation_chances/s1_17737_44637553"
+        },
+        {
+          "market": "UCL Man United v Leipzig 1X2 (Bet365 prices shown on KickOff.co.uk)",
+          "value": "Man Utd 1.95 (19/20) / Draw 4.33 (10/3) / Leipzig 3.10 (21/10); KickOff model 48% / 21% / 31%",
+          "source": "KickOff.co.uk (Bet365 prices), retrieved 5 Dec",
+          "date": "2026-12-05",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/man-united-vs-rb-leipzig/"
+        },
+        {
+          "market": "UCL Man United v Leipzig, 3-model statistical win probability",
+          "value": "Man Utd 36% / Draw 19% / Leipzig 45%",
+          "source": "Dongqiudi preview (models unnamed, no date on page)",
+          "date": "2026-12-05",
+          "url": "https://m.dongqiudi.com/en/preview/54577339"
+        }
+      ],
+      "outcome_or_rumour": "Outcome pending: Man United v Leipzig is Tue 8 Dec (after the scheduled production window starts; check the final score before locking the script). Gap: a Table Predictor figure of 27.9% (updated 3 Dec) was reported in one search snippet but the page was not opened, so the 39.4% vs 27.9% spread must be shown as 'one Opta-cited model run' and dated, not as 'Opta says'. Contradicted claim to avoid: one aggregator said Bruno clashed with Pochettino; two sources that were opened say only that he argued with the fourth official after a 63rd-minute dissent yellow and the FA took no action.",
+      "moments_needed": [
+        {
+          "what": "Fernandes penalty then long-range goal that wrong-footed the keeper, both right after half-time",
+          "player": "Bruno Fernandes",
+          "match": "Sporting CP 2-2 Manchester United",
+          "date": "2026-11-25",
+          "competition": "UEFA Champions League league phase MD5",
+          "minute_hint": "48' (pen) and about 50' (long-range)"
+        },
+        {
+          "what": "Lammens mistake leading to Suarez 2-2 goal (shows why the brace was wasted)",
+          "player": "Senne Lammens / Luis Suarez",
+          "match": "Sporting CP 2-2 Manchester United",
+          "date": "2026-11-25",
+          "competition": "UEFA Champions League",
+          "minute_hint": "80'"
+        },
+        {
+          "what": "Harvey Barnes goals and Luke Shaw late goal; Fernandes lost duels / 63' yellow card for dissent",
+          "player": "Bruno Fernandes",
+          "match": "Newcastle 2-1 Manchester United",
+          "date": "2026-12-02",
+          "competition": "Premier League MW13",
+          "minute_hint": "63' (yellow), Shaw goal late"
+        },
+        {
+          "what": "Pochettino debut: Yoro red card and Liverpool goals",
+          "player": "Mauricio Pochettino",
+          "match": "Liverpool 4-0 Manchester United",
+          "date": "2026-11-22",
+          "competition": "Premier League",
+          "minute_hint": "8' red card"
+        }
+      ],
+      "hook_ideas": [
+        "Two goals in two minutes in Lisbon, and Manchester United still left with one point. Here is the number that should scare every United fan.",
+        "Opta ran ten thousand seasons. In nearly four thousand of them, Manchester United go down.",
+        "Bruno Fernandes just scored against his old club, and he is still the captain of the 19th best team in England."
+      ],
+      "score": 9.0
+    },
+    {
+      "id": "p02",
+      "working_title": "Salah left Liverpool 'finished'. He now has 9 league goals and Trabzonspor are one win from the top of Turkey",
+      "personalities": [
+        "Mohamed Salah",
+        "Trabzonspor",
+        "Liverpool",
+        "Arne Slot",
+        "Florian Wirtz",
+        "Alexander Isak"
+      ],
+      "angle": "The Salah v Slot saga ended in the summer: Salah left Liverpool on a free after a 7-league-goal season and joined Trabzonspor, where he scored a hat-trick against Galatasaray and is 9 goals and 4 assists deep in the Süper Lig. Who won the divorce? Liverpool (3rd, Wirtz and Isak firing) or Salah (Trabzonspor 2nd, one point behind the champions)?",
+      "status": "REPORTED",
+      "news_date": "2026-11-30",
+      "summary": "Salah announced in March 2026 he would leave Liverpool, then signed a two-year deal with Trabzonspor on 6 Aug 2026 as a free agent. He scored a hat-trick (4', 44', 80') in a 4-0 win over Galatasaray in September and on Mon 30 Nov set up the only goal (Muci, 47') at Goztepe to keep Trabzonspor 2nd on 31 points, one behind Galatasaray after 13 games each. Trabzonspor's next listed fixture is Corum FK at Papara Park on Sun 6 Dec (league vs cup status and result not confirmed; one source calls Corum a 1. Lig side). A statistical model (StatsUltra, 5 Dec) gives Trabzonspor an 11.3% title chance and Galatasaray 75.8%.",
+      "facts": [
+        {
+          "claim": "Salah signed a two-year deal with Trabzonspor on a free transfer (announced 6 Aug 2026) after leaving Liverpool at the end of last season, one year before his contract ended; the season included a public falling out with then-coach Arne Slot.",
+          "source_url": "https://www.aljazeera.com/sports/2026/8/6/mohamed-salah-signs-two-year-deal-with-trabzonspor-after-liverpool-exit",
+          "source_name": "Al Jazeera",
+          "date": "2026-08-06"
+        },
+        {
+          "claim": "Salah left Liverpool as the club's third-highest scorer with 257 goals in 442 games; his last season was weaker with 7 league goals in 27 appearances.",
+          "source_url": "https://www.nst.com.my/amp/sports/football/2026/08/1505664/salah-completes-move-turkiyes-trabzonspor",
+          "source_name": "New Straits Times",
+          "date": "2026-08"
+        },
+        {
+          "claim": "Salah has 9 goals and 4 assists in the 2026-27 Süper Lig as of 5 Dec 2026, with a hat-trick at 4', 44' and 80' in Trabzonspor 4-0 Galatasaray (19 September 2026; one search result says 20 September).",
+          "source_url": "https://www.topscorersfootball.com/super-lig/season-2026/2027",
+          "source_name": "TopScorersFootball (as of Sat 5 Dec 14:48 CET)",
+          "date": "2026-12-05"
+        },
+        {
+          "claim": "Second source for the 9-goal count: Salah tied 3rd in the Süper Lig scorer table with 9 as of 5 Dec 2026. (Goal.com quoted 12 goals and 7 assists in 19 matches; that probably includes other competitions and was NOT used.)",
+          "source_url": "https://m.dongqiudi.com/en/top-scorers/27719",
+          "source_name": "Dongqiudi top scorers",
+          "date": "2026-12-05"
+        },
+        {
+          "claim": "Trabzonspor 1-0 Goztepe, Round 13, Monday 30 Nov 2026: Ernest Muci scored in the 47th minute from a Salah cross; Salah started. Trabzonspor on 31 points.",
+          "source_url": "https://www.goal.com/en/news/mohamed-salah-leads-trabzonspor-to-the-summit-the-egyptian-king-makes-the-difference-again-against-goztepe/blt673c9209aa75166a",
+          "source_name": "Goal.com",
+          "date": "2026-11-30"
+        },
+        {
+          "claim": "Second source for Goztepe: 30 November, Turkish league round 13, Trabzonspor won 1-0 away, 0-0 at half-time, Salah set up the only goal after the break.",
+          "source_url": "https://sportnewsafrica.com/en/alerts/salah-sets-up-winner-as-trabzonspor-edge-goztepe/",
+          "source_name": "Sport News Africa",
+          "date": "2026-11-30"
+        },
+        {
+          "claim": "Süper Lig table: Galatasaray 1st on 35 points after 14 games, Trabzonspor 2nd on 31 after 13 (goal difference +20), Besiktas 3rd on 26.",
+          "source_url": "https://www.espn.com/soccer/table/_/league/TUR.1",
+          "source_name": "ESPN Turkish Super Lig table",
+          "date": "2026-12-05"
+        },
+        {
+          "claim": "Liverpool are 3rd in the Premier League with 25 points after 13 games; Isak has 7 league goals (2nd in the scoring chart behind Haaland's 11).",
+          "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
+          "source_name": "Wikipedia 2026-27 Premier League (as of 3 Dec 2026)",
+          "date": "2026-12-03"
+        },
+        {
+          "claim": "Goal.com and an Oddslot listing show Trabzonspor v Corum FK on 6 Dec 2026 at Papara Park (kick-off listed as 16:00 or 18:00). Competition not confirmed: one search source calls Corum a 1. Lig (second-tier) club, so this may be a Turkish Cup tie.",
+          "source_url": "https://oddslot.com/football/match/s%C3%BCper-lig/trabzonspor/%C3%A7orum-fk/6-dec-2026/",
+          "source_name": "Oddslot fixture listing",
+          "date": "2026-12-05"
+        }
+      ],
+      "odds": [
+        {
+          "market": "Süper Lig title probability, 15,000-simulation statistical model (not bookmaker, not Opta)",
+          "value": "Galatasaray 75.8% / Trabzonspor 11.3% / Besiktas 8.4% / Fenerbahce about 4%",
+          "source": "StatsUltra Super Lig forecast, last updated 5 Dec 2026 01:34 UTC",
+          "date": "2026-12-05",
+          "url": "https://statsultra.com/forecasts/super-lig/"
+        }
+      ],
+      "outcome_or_rumour": "Outcome pending or not found: Trabzonspor v Corum FK on 6 Dec (competition unconfirmed; no result found on 6 Dec). No bookmaker or Opta title price for Trabzonspor was retrievable (OddsPortal/Soccerway pages returned no prices; one Polymarket page was undated). Obsolete premise: the 'Salah v Slot saga' is from Dec 2025; do not use any 2025 quote as news.",
+      "moments_needed": [
+        {
+          "what": "Salah hat-trick, all three goals",
+          "player": "Mohamed Salah",
+          "match": "Trabzonspor 4-0 Galatasaray",
+          "date": "2026-09-19",
+          "competition": "Turkish Süper Lig",
+          "minute_hint": "4', 44', 80'"
+        },
+        {
+          "what": "Salah right-wing cross for Muci's 1-0 winner",
+          "player": "Mohamed Salah / Ernest Muci",
+          "match": "Goztepe 0-1 Trabzonspor",
+          "date": "2026-11-30",
+          "competition": "Turkish Süper Lig round 13",
+          "minute_hint": "47'"
+        },
+        {
+          "what": "Salah first Trabzonspor goal (debut-goal moment, beIN clip exists)",
+          "player": "Mohamed Salah",
+          "match": "Trabzonspor v Istanbul Basaksehir",
+          "date": "2026-08-23",
+          "competition": "Turkish Süper Lig",
+          "minute_hint": "unknown"
+        },
+        {
+          "what": "Salah goal that sank Besiktas",
+          "player": "Mohamed Salah",
+          "match": "Trabzonspor 2-0 Besiktas",
+          "date": "2026-10-19",
+          "competition": "Turkish Süper Lig",
+          "minute_hint": "unknown"
+        },
+        {
+          "what": "Counter-cut: Wirtz chip against Sunderland and Isak double at Club Brugge to show the club he left (see p04)",
+          "player": "Florian Wirtz / Alexander Isak",
+          "match": "Liverpool 2-1 Sunderland; Club Brugge 0-3 Liverpool",
+          "date": "2026-12-02 and 2026-11-25",
+          "competition": "Premier League; UEFA Champions League",
+          "minute_hint": "9'; Isak 13' and 82'"
+        }
+      ],
+      "hook_ideas": [
+        "Liverpool let him go for free. Four months later Mohamed Salah is chasing the Turkish title. Who actually won this breakup?",
+        "Seven league goals in his last Liverpool season. Nine in Turkey already. Same man, same age, different verdict.",
+        "One point. That is all that separates Salah's Trabzonspor from the champions of Turkey."
+      ],
+      "score": 8.8
+    },
+    {
+      "id": "p03",
+      "working_title": "Yamal is back in form just in time: Barcelona v Manchester City, odds and one fearless winger",
+      "personalities": [
+        "Lamine Yamal",
+        "Raphinha",
+        "Barcelona",
+        "Manchester City"
+      ],
+      "angle": "Yamal won a penalty and scored in the 2-1 over title rival Atletico on 2 Dec, after opening the scoring and creating two Raphinha goals in the 5-1 at Deportivo on 29 Nov. Now Barcelona host Manchester City on Tue 8 Dec, bookmakers and models make Barcelona the favourite, and Opta's pre-match outright model gives Barcelona 12.58% to win the whole Champions League.",
+      "status": "MARKET",
+      "news_date": "2026-12-03",
+      "summary": "Barcelona lead La Liga by six points (42, then Real Madrid 36, Atletico 34) after beating Atletico 2-1 at Camp Nou on Wed 2 Dec. Yamal won the 27' penalty (Raphinha scored) and scored the second at 50' with a left-foot curler. Bet365 prices on KickOff.co.uk make Barcelona 1.80 to beat Man City, with three models averaging 59% / 20% / 21%. Man City have won only one of six Champions League meetings with Barcelona.",
+      "facts": [
+        {
+          "claim": "Barcelona 2-1 Atletico Madrid at Camp Nou on Wed 2 Dec 2026: Raphinha penalty 27' after Yamal was fouled by Koke following a run past several defenders; Yamal scored the second about 50' (cut inside Grimaldo, left-foot curler into the far corner after an Olmo pass); Jonathan David pulled one back 88'. Barcelona 42 points, six clear of Real Madrid.",
+          "source_url": "https://www.anews.com.tr/football/2026/12/03/barcelona-defeat-atletico-madrid-2-1-to-extend-la-liga-lead-to-6-points",
+          "source_name": "Anews",
+          "date": "2026-12-03"
+        },
+        {
+          "claim": "Second source for the Atletico result and Yamal's role: 'Lamine Yamal inspires victory over title rivals at Nou Camp'.",
+          "source_url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-atletico-madrid_mtc21891369/live-commentary.shtml",
+          "source_name": "TNT Sports live commentary",
+          "date": "2026-12-02"
+        },
+        {
+          "claim": "Deportivo 1-5 Barcelona (Riazor, Sun 29 Nov 2026): Yamal opened the scoring within the first two minutes (a deflection off Olmo after a Pedri pass per Record), Aubameyang equalised 9', Olmo scored before the break, Raphinha hat-trick (his first from a Yamal cross).",
+          "source_url": "https://www.flashscore.com/news/soccer-laliga-deportivo-a-coruna-barcelona-report-2026-11-29/j1Zuq6zn/",
+          "source_name": "Flashscore",
+          "date": "2026-11-29"
+        },
+        {
+          "claim": "Yamal assisted Raphinha's 50th-minute goal with a cross and set up the late Raphinha goal after feints inside the area (Record Mexico).",
+          "source_url": "https://www.record.com.mx/historia/lamine-yamal-reaparece-con-barcelona-y-le-roba-los-reflectores-a-raphinha-en-la-goleada-contra-deportivo-la-coruna-2026112917383779914",
+          "source_name": "Record (Mexico)",
+          "date": "2026-11-29"
+        },
+        {
+          "claim": "Yamal's Champions League form in the data used by previews: 3 goals, 4 assists, 13 chances created in 360 minutes (4 appearances).",
+          "source_url": "https://www.squawka.com/us/news/champions-league/match-preview-barcelona-vs-manchester-city-08-12-26-champions-league/",
+          "source_name": "Squawka (via search summary; page itself returned 403)",
+          "date": "2026-12-05"
+        },
+        {
+          "claim": "Match: Barcelona v Man City, Tue 8 Dec 2026, 21:00 CET, Camp Nou. Man City have won only one of six Champions League meetings with Barcelona and sit 7th in Opta's projected final league-phase table (14.87 expected points); Barcelona 4th (17.44).",
+          "source_url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-champions-league-table-matchday-5",
+          "source_name": "Sports Illustrated (Opta supercomputer)",
+          "date": "2026-11-26"
+        }
+      ],
+      "odds": [
+        {
+          "market": "UCL Barcelona v Man City 1X2 (Bet365 prices on KickOff.co.uk)",
+          "value": "Barcelona 1.80 (4/5) / Draw 4.75 (15/4) / Man City 3.50 (5/2); KickOff model 53% / 19% / 28%",
+          "source": "KickOff.co.uk, retrieved 5 Dec",
+          "date": "2026-12-05",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/barcelona-vs-man-city/"
+        },
+        {
+          "market": "UCL Barcelona v Man City, 3-model statistical win probability",
+          "value": "Barcelona 59% / Draw 20% / Man City 21%",
+          "source": "Dongqiudi preview (models unnamed, no date on page)",
+          "date": "2026-12-05",
+          "url": "https://m.dongqiudi.com/en/preview/54577213"
+        },
+        {
+          "market": "Win the 2026-27 Champions League, Opta supercomputer after matchday 5",
+          "value": "Barcelona 12.58% (Arsenal 18.60%, Bayern 16.29%, PSG 12.37%, Real Madrid 10.69%)",
+          "source": "Opta supercomputer via Sports Illustrated",
+          "date": "2026-11-26",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-champions-league-table-matchday-5"
+        }
+      ],
+      "outcome_or_rumour": "Outcome pending: Barcelona v Man City is Tue 8 Dec. An Opta match-level win probability for this fixture was not found (only outright and table projections), so the video must not call any figure 'Opta's match prediction'. Already published: Raphinha hat-trick v Deportivo, so lead with Yamal's actions in the same match and the Atletico game, not Raphinha's goals.",
+      "moments_needed": [
+        {
+          "what": "Yamal run past several defenders, fouled by Koke for the penalty",
+          "player": "Lamine Yamal",
+          "match": "Barcelona 2-1 Atletico Madrid",
+          "date": "2026-12-02",
+          "competition": "La Liga",
+          "minute_hint": "about 26-27'"
+        },
+        {
+          "what": "Yamal cut inside Grimaldo and curl into the far corner (best moment for tracking, strike zoom and slow-motion)",
+          "player": "Lamine Yamal",
+          "match": "Barcelona 2-1 Atletico Madrid",
+          "date": "2026-12-02",
+          "competition": "La Liga",
+          "minute_hint": "50'"
+        },
+        {
+          "what": "Yamal opening goal after Pedri pass, Olmo lets it through",
+          "player": "Lamine Yamal",
+          "match": "Deportivo 1-5 Barcelona",
+          "date": "2026-11-29",
+          "competition": "La Liga",
+          "minute_hint": "1'-2'"
+        },
+        {
+          "what": "Yamal cross for Raphinha header",
+          "player": "Lamine Yamal",
+          "match": "Deportivo 1-5 Barcelona",
+          "date": "2026-11-29",
+          "competition": "La Liga",
+          "minute_hint": "50'"
+        }
+      ],
+      "hook_ideas": [
+        "Tuesday night, Camp Nou. Bookmakers say Barcelona. But one winger has been the reason for five goals in four days.",
+        "Manchester City have beaten Barcelona once in six tries. Now they walk into a Camp Nou with Lamine Yamal in this form.",
+        "Opta gives Barcelona a 12 percent chance of winning the whole Champions League. This one 19-year-old is the reason."
+      ],
+      "score": 8.3
+    },
+    {
+      "id": "p04",
+      "working_title": "Seven goals in seven games, then Chelsea 3-0: the Wirtz run meets a wall (Liverpool were the 2.00 favourites)",
+      "personalities": [
+        "Florian Wirtz",
+        "Alexander Isak",
+        "Cole Palmer",
+        "Andoni Iraola",
+        "Jamie Carragher"
+      ],
+      "angle": "Last season's 'flop' had 7 goals and 3 assists in 7 games for club and country, 10 chances created against Man United (most in a Premier League game since David Silva in 2015). Then Liverpool, priced 2.00 to win at Chelsea, lost 3-0 after Barcola's red card: a clean outcome-v-odds twist.",
+      "status": "CONFIRMED",
+      "news_date": "2026-12-05",
+      "summary": "Wirtz scored in the 13th minute and created 10 chances in the 4-0 at home to Man United (22 Nov), scored the 79th-minute goal at Club Brugge (25 Nov, 3-0), and chipped Sunderland's keeper after 9 minutes on 2 Dec (2-1, Barcola 90+5). On Sat 5 Dec Chelsea beat Liverpool 3-0 at Stamford Bridge (Caicedo 17', then late Emegha and Estevao); Barcola was sent off for a second yellow in the 60th minute and Liverpool's unbeaten away run ended. Pre-match Liverpool were 3rd and priced about 2.00 to win. Wirtz did not score (no source found saying he did).",
+      "facts": [
+        {
+          "claim": "Liverpool 2-1 Sunderland, Anfield, Wed 2 Dec 2026: Wirtz chipped goalkeeper Roefs in the 9th minute after a pass from Victor Munoz; Isidor equalised 33'; Barcola scored in the 90+5 minute. Wirtz has scored or assisted in each of his last seven games for club and country: 7 goals and 3 assists.",
+          "source_url": "https://www.sportsmole.co.uk/football/liverpool/news/wirtz-silences-carragher-watch-as-german-scores-yet-again-for-reds-at-anfield_610360.html",
+          "source_name": "Sports Mole",
+          "date": "2026-12-02"
+        },
+        {
+          "claim": "Liverpool's own site: Wirtz opened the scoring after nine minutes with a chip, was Carlsberg Player of the Match, and has 7 goal contributions in the past five games (4 goals, 3 assists); he credits Andoni Iraola.",
+          "source_url": "https://liverpoolfc.com/news/florian-wirtz-on-his-chip-against-sunderland-confidence-level-and-liverpool-joy",
+          "source_name": "Liverpool FC",
+          "date": "2026-12-03"
+        },
+        {
+          "claim": "Single-source stat (Yardbarker citing statistician Michael Reid): Wirtz is the first Liverpool midfielder since Steven Gerrard in December 2007 to score or assist a non-penalty goal in five consecutive appearances.",
+          "source_url": "https://www.yardbarker.com/soccer/articles/florian_wirtz_achieves_remarkable_liverpool_feat_not_seen_since_steven_gerrard_19_years_ago/s1_15953_44654362",
+          "source_name": "Yardbarker",
+          "date": "2026-12-03"
+        },
+        {
+          "claim": "Liverpool 4-0 Man United, Sun 22 Nov 2026: Szoboszlai 10', Wirtz 13' (assist Ngumoha), Ngumoha 66', Victor Munoz 82' (assist Wirtz); Wirtz created 10 chances in open play, the most in a Premier League game since David Silva v West Brom in March 2015.",
+          "source_url": "https://www.soccernews.com/matches/liverpool-fc-vs-manchester-united-fc-premier-league-2026-27-560645/",
+          "source_name": "SoccerNews match log (via search summary; chance stat from Sports Mole/SoccerNews)",
+          "date": "2026-11-22"
+        },
+        {
+          "claim": "Club Brugge 0-3 Liverpool, Wed 25 Nov 2026: Isak 13', Wirtz 79', Isak 82'.",
+          "source_url": "https://www.soccernews.com/matches/club-brugge-kv-vs-liverpool-fc-uefa-champions-league-2026-27-575409/",
+          "source_name": "SoccerNews match listing",
+          "date": "2026-11-25"
+        },
+        {
+          "claim": "Chelsea v Liverpool kicked off Sat 5 Dec 2026, 12:30 UK, Stamford Bridge. Pre-match: Liverpool 3rd on 25 points and unbeaten away (4 wins, 2 draws); Chelsea 9th on 19 points.",
+          "source_url": "https://www.tntsports.co.uk/betting/tips/chelsea-vs-liverpool-prediction-tips-and-odds-premier-league-05-12-26/",
+          "source_name": "TNT Sports betting preview (last updated 4 Dec 2026)",
+          "date": "2026-12-04"
+        },
+        {
+          "claim": "Chelsea 3-0 Liverpool, Stamford Bridge, Sat 5 Dec 2026: Caicedo headed in from a Pedro Neto corner (17'); Barcola was sent off for a second yellow (60'); substitutes Emmanuel Emegha and Estevao scored late; Liverpool's unbeaten away run ended; Chelsea moved to 6th on 22 points; Liverpool miss Barcola and Mac Allister at Leeds on 12 Dec.",
+          "source_url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds",
+          "source_name": "Al Jazeera (second source: Sky Sports https://www.skysports.com/football/news/13618809/chelsea-3-0-liverpool-moises-caicedo-emmanuel-emegha-and-estevao-on-target-as-blues-beat-10-man-visitors)",
+          "date": "2026-12-05"
+        }
+      ],
+      "odds": [
+        {
+          "market": "Chelsea v Liverpool: Liverpool to win",
+          "value": "2.00 (also Wirtz to score or assist 2.30; Isak to score first 5.00)",
+          "source": "TNT Sports betting preview, prices as of 4 Dec 2026 5:15pm GMT (bookmaker not named)",
+          "date": "2026-12-04",
+          "url": "https://www.tntsports.co.uk/betting/tips/chelsea-vs-liverpool-prediction-tips-and-odds-premier-league-05-12-26/"
+        },
+        {
+          "market": "Chelsea v Liverpool 1X2 (tips.gg, via search summary; page returned 403)",
+          "value": "Liverpool 2.00 / Draw 3.90 / Chelsea 3.40",
+          "source": "tips.gg odds page",
+          "date": "2026-12-05",
+          "url": "https://tips.gg/article/chelsea-vs-liverpool-2026-12-05-event-odds/"
+        }
+      ],
+      "outcome_or_rumour": "OUTCOME KNOWN: Chelsea 3-0 Liverpool (5 Dec), against Liverpool's pre-match price of about 2.00 (TNT, 4 Dec). Wirtz's scoring run therefore ended at seven games (club and country) as far as sources show; exact Wirtz involvement in the Chelsea game not verified, so check match footage before saying he 'didn't score or assist'. Sports Mole's 'silences Carragher' framing is that outlet's interpretation, not a verified quote.",
+      "moments_needed": [
+        {
+          "what": "Wirtz chip over Roefs for the opener",
+          "player": "Florian Wirtz",
+          "match": "Liverpool 2-1 Sunderland",
+          "date": "2026-12-02",
+          "competition": "Premier League MW13",
+          "minute_hint": "9'"
+        },
+        {
+          "what": "Wirtz opener v Man United and the 82' assist for Munoz",
+          "player": "Florian Wirtz",
+          "match": "Liverpool 4-0 Manchester United",
+          "date": "2026-11-22",
+          "competition": "Premier League",
+          "minute_hint": "13' goal, 82' assist"
+        },
+        {
+          "what": "Wirtz goal at Club Brugge",
+          "player": "Florian Wirtz",
+          "match": "Club Brugge 0-3 Liverpool",
+          "date": "2026-11-25",
+          "competition": "UEFA Champions League",
+          "minute_hint": "79'"
+        },
+        {
+          "what": "Chelsea game: Caicedo header, Barcola second yellow, Emegha and Estevao goals, final-score graphic (outcome-v-odds payoff); look for any Wirtz chance",
+          "player": "Florian Wirtz / Moises Caicedo / Bradley Barcola",
+          "match": "Chelsea 3-0 Liverpool",
+          "date": "2026-12-05",
+          "competition": "Premier League MW14",
+          "minute_hint": "17' Caicedo, 60' Barcola red, late goals"
+        }
+      ],
+      "hook_ideas": [
+        "Last year they called him the most expensive flop. This week Florian Wirtz matched something Steven Gerrard did in 2007. Then Chelsea happened.",
+        "Seven goals. Three assists. Seven games. Bookmakers made Liverpool favourites at Chelsea. The score was 3-0 the other way.",
+        "Ten chances created in one Premier League game. Nobody had done it since David Silva in 2015."
+      ],
+      "score": 7.9
+    },
+    {
+      "id": "p05",
+      "working_title": "90 days, 11 games, then two goals in a week: Vinicius Junior is back, and Mourinho's Real Madrid need him",
+      "personalities": [
+        "Vinicius Junior",
+        "Jose Mourinho",
+        "Real Madrid",
+        "Arda Guler"
+      ],
+      "angle": "After 11 games without a goal (7 La Liga, 4 Champions League) Vinicius scored the 87th-minute fifth against PSV on 24 Nov (his 35th Champions League goal for Madrid, level with Puskas), then a deflected strike in the 4-0 at Real Sociedad on 2 Dec, his first La Liga goal since August. Next: Athletic Club away on Sun 6 Dec, then Arsenal on 9 Dec.",
+      "status": "CONFIRMED",
+      "news_date": "2026-12-02",
+      "summary": "Madrid beat PSV 5-1 on 24 Nov (Valverde 50', Bellingham 60', Mbappe 64' and 84', Vinicius 87'; Perisic penalty for PSV). Vinicius' previous club goal was in August v Real Sociedad. After the 1-2 home loss to Alaves on 28 Nov, Madrid won 4-0 at Sociedad on 2 Dec with Vinicius scoring at 76'. Madrid trail Barcelona by six points. Opta projects Madrid first in the league phase (20.57 expected points).",
+      "facts": [
+        {
+          "claim": "Real Madrid 5-1 PSV, Santiago Bernabeu, Tue 24 Nov 2026: Perisic (pen) for PSV, then Valverde, Bellingham (volley), Mbappe (two) and Vinicius; Vinicius scored after a Bellingham lob in behind the defence; it was his first goal for Madrid since August.",
+          "source_url": "https://www.aljazeera.com/sports/2026/11/24/bellingham-stunner-mbappe-brace-help-real-madrid-rout-psv",
+          "source_name": "Al Jazeera",
+          "date": "2026-11-24"
+        },
+        {
+          "claim": "Goal minutes: Valverde 50', Bellingham 60', Mbappe 64' and 84', Vinicius 87'; Perisic 32' (pen).",
+          "source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=583198",
+          "source_name": "Ahram Online (via search summary; page returned 403 on direct fetch)",
+          "date": "2026-11-25"
+        },
+        {
+          "claim": "Vinicius ended an 11-game club goal drought (7 La Liga, 4 Champions League; 90 days; previous goal in August in a 4-1 home win over Real Sociedad). It was his 35th Champions League goal for Real Madrid, tying Ferenc Puskas for fifth on the club's list (Ronaldo 105, Benzema 78, Raul 66, Di Stefano 49).",
+          "source_url": "https://m.allfootballapp.com/news/La-Liga/Vinicius-ends-11-game-club-goal-drought-and-his-35-UCL-goals-move-him-into-Reals-all-time-top-five/6069719",
+          "source_name": "AllFootballApp",
+          "date": "2026-11-25"
+        },
+        {
+          "claim": "Real Sociedad 0-4 Real Madrid, Anoeta, Wed 2 Dec 2026: Camavinga 51', Ruediger 65', Guler free-kick 71', Vinicius 76' on the counter (deflected strike beats Remiro); first La Liga goal since August; Mbappe on from 83' without scoring; Bellingham suspended.",
+          "source_url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/real-sociedad-real-madrid_mtc21891450/live-commentary.shtml",
+          "source_name": "TNT Sports live commentary",
+          "date": "2026-12-02"
+        },
+        {
+          "claim": "Second source for the 4-0 and Vinicius being 'second goal in three games'; Madrid 2nd, six points behind Barcelona.",
+          "source_url": "https://sports.yahoo.com/soccer/articles/real-sociedad-0-4-real-080000372.html",
+          "source_name": "Yahoo Sports match review",
+          "date": "2026-12-03"
+        },
+        {
+          "claim": "Real Madrid's next fixtures: Athletic Club away Sun 6 Dec (16:15 local); Arsenal away in the Champions League Wed 9 Dec, 21:00 CET.",
+          "source_url": "https://www.laliga.com/en-GB/clubs/real-madrid/next-matches",
+          "source_name": "LaLiga club calendar (via search summary)",
+          "date": "2026-12-05"
+        }
+      ],
+      "odds": [
+        {
+          "market": "Real Madrid projected to finish 1st in the UCL league phase (Opta expected points)",
+          "value": "20.57 expected points, rank 1; Madrid win-the-trophy probability 10.69%",
+          "source": "Opta supercomputer via Sports Illustrated",
+          "date": "2026-11-26",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-champions-league-table-matchday-5"
+        },
+        {
+          "market": "Pre-match model for Real Madrid v PSV (outcome: 5-1)",
+          "value": "Real Madrid 56% / Draw 20% / PSV 23%",
+          "source": "BetMines model (not Opta; Opta figure not retrievable)",
+          "date": "2026-11-24",
+          "url": "https://betmines.com/matches/predictions-real-madrid-psv_19872597"
+        }
+      ],
+      "outcome_or_rumour": "Outcome of the next test (Athletic Club on 6 Dec) is pending. Overlap warning: the 9 Dec Arsenal v Real Madrid game was already published (Opta vs Kalshi), so keep this story on Vinicius' drought and the Puskas record, not on Madrid-Arsenal odds. Mourinho compared Bellingham's one-match ban to wrongful imprisonment (Yahoo/BBC citation); Bellingham's red card story is already published, so avoid it.",
+      "moments_needed": [
+        {
+          "what": "Vinicius finishes after Bellingham's lobbed pass in behind PSV's defence",
+          "player": "Vinicius Junior",
+          "match": "Real Madrid 5-1 PSV Eindhoven",
+          "date": "2026-11-24",
+          "competition": "UEFA Champions League MD5",
+          "minute_hint": "87'"
+        },
+        {
+          "what": "Vinicius counter-attack and deflected strike past Remiro",
+          "player": "Vinicius Junior",
+          "match": "Real Sociedad 0-4 Real Madrid",
+          "date": "2026-12-02",
+          "competition": "La Liga",
+          "minute_hint": "76'"
+        },
+        {
+          "what": "Vinicius one-on-one denied earlier in the PSV game (drought visual)",
+          "player": "Vinicius Junior",
+          "match": "Real Madrid 5-1 PSV Eindhoven",
+          "date": "2026-11-24",
+          "competition": "UEFA Champions League MD5",
+          "minute_hint": "before 64' (one report says denied before Mbappe's 3rd)"
+        },
+        {
+          "what": "Last goal before the drought: Vinicius goal v Real Sociedad",
+          "player": "Vinicius Junior",
+          "match": "Real Madrid 4-1 Real Sociedad",
+          "date": "2026-08-26",
+          "competition": "La Liga",
+          "minute_hint": "68'"
+        }
+      ],
+      "hook_ideas": [
+        "Ninety days. Eleven games. Not one goal. Then Vinicius Junior scored twice in eight days.",
+        "Vinicius just tied a Real Madrid legend. Puskas had to score for years to get to 35. Vinicius needed one goal to remind everyone.",
+        "Real Madrid were six points behind Barcelona and then the man they had written off scored again."
+      ],
+      "score": 7.4
+    },
+    {
+      "id": "p06",
+      "working_title": "Ballon d'Or winner back from injury: Dembele scores within three minutes of coming on, and PSG's winning run still ends",
+      "personalities": [
+        "Ousmane Dembele",
+        "Luis Enrique",
+        "Paris Saint-Germain"
+      ],
+      "angle": "PSG's 12-match winning run ended in a 2-2 with Roma, but Dembele came off the bench (59') and scored a penalty (62') while PSG lost Doue and Kvaratskhelia to serious knee injuries. Next: Aston Villa away on Tue 8 Dec.",
+      "status": "REPORTED",
+      "news_date": "2026-11-25",
+      "summary": "Roma led after 5 minutes (Hermoso), Zabarnyi equalised for PSG (31'), Dembele converted a penalty won by Hakimi (62'), and Malen scored a penalty for Roma (78') after a VAR check. PSG's perfect league-phase record and 12-match winning streak ended, and they now sit two points behind Real Madrid. Doue has ruptured his ACL and Kvaratskhelia has the same injury. Aston Villa v PSG: Bet365 1.85 for PSG per KickOff.co.uk.",
+      "facts": [
+        {
+          "claim": "PSG 2-2 Roma, Parc des Princes, Wed 25 Nov 2026: Hermoso 5', Zabarnyi 31' (header from Mayulu corner), Dembele 62' (penalty), Malen 78' (penalty).",
+          "source_url": "https://www.psg.fr/en/content/paris-held-2-2-by-roma-match-report-paris-saint-germain-as-roma-uefa-champions-league-2026-2027",
+          "source_name": "PSG official match report",
+          "date": "2026-11-25"
+        },
+        {
+          "claim": "Dembele came on for Ferran Torres in the 59th minute and scored the penalty (won by Hakimi) three minutes later; PSG's run of 12 straight wins in all competitions ended and the 100% league-phase record went.",
+          "source_url": "https://www.aljazeera.com/sports/2026/11/25/malen-and-roma-deny-injury-hit-psg-in-champions-league-draw",
+          "source_name": "Al Jazeera",
+          "date": "2026-11-25"
+        },
+        {
+          "claim": "Doue ruptured his right ACL the previous weekend and Kvaratskhelia has the same injury; Luis Enrique called Roma PSG's toughest match of the season so far.",
+          "source_url": "https://www.soccernews.com/luis-enrique-roma-were-psgs-toughest-match-of-the-season-so-far/408934/",
+          "source_name": "SoccerNews",
+          "date": "2026-11-26"
+        },
+        {
+          "claim": "Real Madrid lead the table with 15 points; PSG are two points behind.",
+          "source_url": "https://www.timeslive.co.za/sport/soccer/2026-11-26-fernandes-shines-on-sporting-return-as-man-united-held-lille-stun-bayern/",
+          "source_name": "Reuters via TimesLive",
+          "date": "2026-11-26"
+        },
+        {
+          "claim": "Dembele's Champions League numbers in KickOff's squad table: 4 appearances, 4 goals, 3 assists (page lists him tied for PSG's most goals). Al Jazeera counts the penalty as his 5th goal of the campaign (all competitions, not verified).",
+          "source_url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/aston-villa-vs-psg/",
+          "source_name": "KickOff.co.uk match page",
+          "date": "2026-12-05"
+        },
+        {
+          "claim": "Match: Aston Villa v PSG, Tue 8 Dec 2026, Villa Park, 21:00 CET.",
+          "source_url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-a/",
+          "source_name": "UEFA.com",
+          "date": "2026-12-05"
+        }
+      ],
+      "odds": [
+        {
+          "market": "UCL Aston Villa v PSG 1X2 (Bet365 prices on KickOff.co.uk)",
+          "value": "Aston Villa 3.60 (13/5) / Draw 4.10 (31/10) / PSG 1.85 (17/20); KickOff model 26% / 21% / 53%",
+          "source": "KickOff.co.uk, retrieved 5 Dec",
+          "date": "2026-12-05",
+          "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/aston-villa-vs-psg/"
+        },
+        {
+          "market": "Win the 2026-27 Champions League, Opta supercomputer after matchday 5",
+          "value": "PSG 12.37%",
+          "source": "Opta supercomputer via Sports Illustrated",
+          "date": "2026-11-26",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-champions-league-table-matchday-5"
+        }
+      ],
+      "outcome_or_rumour": "Outcome pending: Aston Villa v PSG on Tue 8 Dec. The weakest of the six: no hot take beyond the injury crisis, and Dembele's season totals conflict between sources, so do not state a total. A Squawka page (403) reportedly shows a very different model for this match (Villa 73%); that number looks like a different market and was not used.",
+      "moments_needed": [
+        {
+          "what": "Hakimi fouled for the penalty and Dembele's spot kick",
+          "player": "Ousmane Dembele",
+          "match": "PSG 2-2 Roma",
+          "date": "2026-11-25",
+          "competition": "UEFA Champions League MD5",
+          "minute_hint": "62'"
+        },
+        {
+          "what": "Dembele solo chance saved by Svilar just after coming on",
+          "player": "Ousmane Dembele",
+          "match": "PSG 2-2 Roma",
+          "date": "2026-11-25",
+          "competition": "UEFA Champions League MD5",
+          "minute_hint": "59'-62'"
+        },
+        {
+          "what": "Malen penalty after VAR check (the equaliser)",
+          "player": "Donyell Malen",
+          "match": "PSG 2-2 Roma",
+          "date": "2026-11-25",
+          "competition": "UEFA Champions League MD5",
+          "minute_hint": "78'"
+        }
+      ],
+      "hook_ideas": [
+        "Three minutes. That is how long it took the Ballon d'Or winner to change this game.",
+        "PSG had won twelve in a row. Then Roma came to Paris and the injuries finally showed.",
+        "Two of PSG's best attackers are out for the season. Dembele just told us how they plan to survive."
+      ],
+      "score": 6.6
+    }
+  ],
+  "notes": "Checked on 2026-12-05 and 2026-12-06 (Chelsea-Liverpool result added on 6 Dec) with WebSearch/WebFetch only. Key corrections to the brief: (1) The 'Salah v Slot saga' is obsolete: Salah left Liverpool and has played for Trabzonspor since Aug 2026, Liverpool are managed by Andoni Iraola, Man United by Mauricio Pochettino, Tottenham by De Zerbi. (2) UCL matchday 5 was 24-25 Nov 2026 and matchday 6 is 8-9 Dec (UEFA fixture page). Skipped as already published: Arsenal v Real Madrid (9 Dec), Raphinha hat-trick, Bellingham red, Mbappe streak; Haaland/Kane/Mbappe/Bellingham skipped by brief. Runner-up stories not written up: Arsenal 2-2 Man City (Emirates, Sun 29 Nov: Haaland 34', Havertz 40', Fernandez 48', Timber 83'; VAR no-penalty row over Gyokeres' arm block, but Arsenal and Haaland overlap with already-published items); Isak double at Club Brugge (13', 82'); Lille 2-1 Bayern (25 Nov; Kane injured); Tottenham v Arsenal Sun 6 Dec with Opta 50.2% / 23.6% / 26.2% per VAVEL and beIN (Spurs Web gave 49.2% / 22.8% for the same match, snapshots differ). MLS Cup final is on 18 Dec (outside the window; Messi story already published). No usable Neymar, Saudi Pro League, Serie A or Ligue 1 star story with a sourced weekend moment was found; Serie A/Ligue 1 weekend results (28-30 Nov) could not be confirmed from major outlets. No Polymarket/Kalshi price for any of these matches could be retrieved (a Squawka page that reportedly cites Polymarket returned 403), so all 'odds' are Bet365 prices as displayed on KickOff.co.uk (retrieved 5 Dec; the page does not time-stamp them, so the voice-over must say 'snapshot per KickOff.co.uk, 5 Dec'), model percentages, or Opta-cited projections. Source quality caveats: several pages returned 403 (Squawka, Oddschecker, Ahram, Daily Star, tips.gg) and were used only through search summaries, which is flagged inside the relevant fact. Conflicts noted: Wirtz's Sunderland goal minute 9' (Sports Mole, Liverpool FC) vs 11' (Yardbarker); Salah hat-trick date 19 vs 20 Sept; Salah season totals 9 goals / 4 assists (TopScorersFootball, Dongqiudi) vs 12 / 7 (Goal.com, likely all competitions, not used). One fetched page (Sky Sports live blog) contained embedded formatting instructions aimed at the reader; they were ignored. Footage is third-party broadcast material; no licence checked. Nothing was published or sent."
+}

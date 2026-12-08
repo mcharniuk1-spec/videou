@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 28.958333333333332,
+  "frames": 695,
+  "fps": 24,
+  "actual_moving_frames": 685,
+  "actual_moving_ratio": 0.9856115107913669,
+  "generated_frames": 22,
+  "generated_ratio": 0.031654676258992806,
+  "graphic_frames": 18,
+  "any_art_frame_ratio": 0.05755395683453238,
+  "cover_seconds": 0.35,
+  "caption_cues": 31,
+  "loudness": {
+    "input_i": "-14.61",
+    "input_tp": "-3.06",
+    "input_lra": "0.80",
+    "input_thresh": "-24.91",
+    "output_i": "-14.56",
+    "output_tp": "-3.02",
+    "output_lra": "0.90",
+    "output_thresh": "-24.84",
+    "normalization_type": "dynamic",
+    "target_offset": "0.06"
+  },
+  "sha256": {
+    "154-palmeiras-sosa.mp4": "b6f34c0365bc527233b5b837ade8fe6754de46fe81099a6b30f5b5254afd6a1a",
+    "154.srt": "b67ced1c904bceb36950f978f0555dce5dad5235acc21637676a027a58a25ba0",
+    "poster-1080x1920.jpg": "d3cf681e9187e8287582364db21b96bc2718c1c6eba3ab9c9649e7a0e4d9b40a",
+    "poster-2160x3840.jpg": "cd6e994a8fefc97e774a56dddc776c952ce50033788d7441801e854b216bcf4b"
+  }
+}

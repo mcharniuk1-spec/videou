@@ -1,0 +1,30 @@
+{
+  "master": "161-naples-called-him-ciro.mp4",
+  "sha256": "3804245791097ec36684e63052afbe0550319834bf4117574abdbc3b136b3a1a",
+  "fps": 24,
+  "frames": 717,
+  "real_motion_ranges": [
+    [
+      14,
+      103
+    ],
+    [
+      120,
+      200
+    ],
+    [
+      233,
+      717
+    ]
+  ],
+  "generated_ranges": [
+    [
+      200,
+      233
+    ]
+  ],
+  "real_motion_frames": 653,
+  "generated_frames": 33,
+  "real_motion_pct": 91.0739,
+  "generated_pct": 4.6025
+}

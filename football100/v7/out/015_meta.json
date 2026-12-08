@@ -1,0 +1,113 @@
+{
+ "no": 15,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/015_luka_modric.mp4",
+ "total": 49.4,
+ "outro_start": 43.88,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.566666666666666,
+   "end": 6.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 9.4,
+   "end": 11.166666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 14.933333333333334,
+   "end": 16.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 24.1,
+   "end": 26.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 30.466666666666665,
+   "end": 32.46666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 34.86666666666667,
+   "end": 36.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 39.13333333333333,
+   "end": 40.9,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/015/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Losing run ends",
+   "a": 11.333333333333334,
+   "b": 12.333333333333334
+  },
+  {
+   "text": "Full 90 as captain",
+   "a": 16.566666666666666,
+   "b": 17.9
+  },
+  {
+   "text": "227th opponent",
+   "a": 36.63333333333333,
+   "b": 38.833333333333336
+  }
+ ],
+ "caption_sprites": 123,
+ "whoosh": [
+  0.0,
+  4.416666666666666,
+  9.25,
+  14.783333333333333,
+  23.950000000000003,
+  30.316666666666666,
+  34.71666666666667,
+  38.983333333333334,
+  43.78
+ ],
+ "shots": 16
+}

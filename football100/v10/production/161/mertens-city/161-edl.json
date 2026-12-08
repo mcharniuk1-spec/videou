@@ -1,0 +1,158 @@
+{
+  "fps": 24,
+  "frames": 717,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 59,
+      "camera": "napoli-webtv",
+      "source_in": 125.06,
+      "source_out": 127.518333,
+      "scene": "Mertens signs the citizenship book beside mayor Manfredi and smiles"
+    },
+    {
+      "first": 59,
+      "end": 103,
+      "camera": "napoli-webtv",
+      "source_in": 278.68,
+      "source_out": 280.513333,
+      "scene": "The actual striker turns towards Manfredi on the public dais"
+    },
+    {
+      "first": 103,
+      "end": 147,
+      "camera": "napoli-webtv",
+      "source_in": 10.05,
+      "source_out": 11.883333,
+      "scene": "Mertens speaks at the lectern with his real name in the source"
+    },
+    {
+      "first": 147,
+      "end": 190,
+      "camera": "napoli-webtv",
+      "source_in": 84.13,
+      "source_out": 85.921667,
+      "scene": "He walks towards the front of the Sala dei Baroni"
+    },
+    {
+      "first": 190,
+      "end": 236,
+      "camera": "napoli-webtv",
+      "source_in": 117.81,
+      "source_out": 119.726667,
+      "scene": "Mertens answers the press outside the ceremony"
+    },
+    {
+      "first": 236,
+      "end": 289,
+      "camera": "napoli-webtv",
+      "source_in": 63.9,
+      "source_out": 66.108333,
+      "scene": "Handheld pan of the applauding crowd"
+    },
+    {
+      "first": 289,
+      "end": 333,
+      "camera": "napoli-webtv",
+      "source_in": 21.64,
+      "source_out": 23.473333,
+      "scene": "Mertens lifts his gaze during his own speech"
+    },
+    {
+      "first": 333,
+      "end": 380,
+      "camera": "napoli-webtv",
+      "source_in": 151.18,
+      "source_out": 153.138333,
+      "scene": "Overhead view of the packed press across the Castel Nuovo doorway"
+    },
+    {
+      "first": 380,
+      "end": 427,
+      "camera": "napoli-webtv",
+      "source_in": 213.26,
+      "source_out": 215.218333,
+      "scene": "Original close view of Mertens answering the press"
+    },
+    {
+      "first": 427,
+      "end": 473,
+      "camera": "napoli-webtv",
+      "source_in": 282.13,
+      "source_out": 284.046667,
+      "scene": "Mertens grins at Manfredi in the original close-up"
+    },
+    {
+      "first": 473,
+      "end": 519,
+      "camera": "napoli-webtv",
+      "source_in": 36.57,
+      "source_out": 38.486667,
+      "scene": "Mertens speaks into the municipal lectern microphone"
+    },
+    {
+      "first": 519,
+      "end": 563,
+      "camera": "napoli-webtv",
+      "source_in": 79.18,
+      "source_out": 81.013333,
+      "scene": "Manfredi holds the certificate beside Mertens and the original Riccardo Limongi byline"
+    },
+    {
+      "first": 563,
+      "end": 607,
+      "camera": "napoli-webtv",
+      "source_in": 51.25,
+      "source_out": 53.083333,
+      "scene": "Authentic applause for the civic honour"
+    },
+    {
+      "first": 607,
+      "end": 645,
+      "camera": "napoli-webtv",
+      "source_in": 130.44,
+      "source_out": 132.023333,
+      "scene": "Mertens finishes signing the book as the mayor applauds"
+    },
+    {
+      "first": 645,
+      "end": 678,
+      "camera": "napoli-webtv",
+      "source_in": 298.02,
+      "source_out": 299.395,
+      "scene": "Original camera pulls back across the engraved civic award"
+    },
+    {
+      "first": 678,
+      "end": 717,
+      "camera": "napoli-webtv",
+      "source_in": 25.29,
+      "source_out": 26.915,
+      "scene": "The real Mertens at the lectern closes the story"
+    }
+  ],
+  "archive": "6 June 2025 honorary citizenship ceremony, WebTV Comune di Napoli",
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "Belgium flag",
+      "first": 103,
+      "end": 120
+    },
+    {
+      "layer": "neo-synthwave accent",
+      "first": 200,
+      "end": 233
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+ "no": 44,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/044_thomas_frank_named_palace_manager_on.mp4",
+ "total": 36.8,
+ "outro_start": 31.28,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 2.1,
+   "end": 3.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s02.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 5.133333333333334,
+   "end": 6.633333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC1",
+   "start": 9.4,
+   "end": 11.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 13.433333333333334,
+   "end": 15.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 17.8,
+   "end": 19.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 22.3,
+   "end": 23.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 25.066666666666666,
+   "end": 26.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/044/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Arsenal cup",
+   "a": 11.533333333333333,
+   "b": 13.266666666666667
+  },
+  {
+   "text": "Absolutely stupid",
+   "a": 15.933333333333334,
+   "b": 17.666666666666668
+  },
+  {
+   "text": "Cups last longer",
+   "a": 20.833333333333332,
+   "b": 22.166666666666668
+  },
+  {
+   "text": "Plain bottle only",
+   "a": 26.966666666666665,
+   "b": 28.3
+  }
+ ],
+ "caption_sprites": 96,
+ "whoosh": [
+  0.0,
+  1.9500000000000002,
+  4.983333333333333,
+  9.25,
+  13.283333333333333,
+  17.650000000000002,
+  22.150000000000002,
+  24.916666666666668,
+  31.18
+ ],
+ "shots": 12
+}

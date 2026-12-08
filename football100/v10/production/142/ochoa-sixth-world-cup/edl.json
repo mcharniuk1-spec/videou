@@ -1,0 +1,252 @@
+{
+  "fps": 24,
+  "total_frames": 774,
+  "source_rectangle": [
+    0,
+    0,
+    1080,
+    1920
+  ],
+  "clean_thumbnail_time": 0.416667,
+  "source": "media/mexico-ceremony-1080.mp4",
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 43,
+      "source_start_seconds": 2.533333,
+      "source_end_seconds": 4.324999666666667,
+      "content": "Memo Ochoa salutes inside the training centre"
+    },
+    {
+      "start_frame": 43,
+      "end_frame": 70,
+      "source_start_seconds": 6.466667,
+      "source_end_seconds": 7.591667,
+      "content": "Ochoa in profile outside the team building"
+    },
+    {
+      "start_frame": 70,
+      "end_frame": 108,
+      "source_start_seconds": 4.6,
+      "source_end_seconds": 6.183333333333333,
+      "content": "Wide shot of the Mexico delegation in the training centre"
+    },
+    {
+      "start_frame": 108,
+      "end_frame": 149,
+      "source_start_seconds": 20.966667,
+      "source_end_seconds": 22.675000333333333,
+      "content": "Claudia Sheinbaum holds the flag"
+    },
+    {
+      "start_frame": 149,
+      "end_frame": 274,
+      "source_start_seconds": 53.866667,
+      "source_end_seconds": 59.075000333333335,
+      "content": "Ochoa receives the flag and lifts the pole"
+    },
+    {
+      "start_frame": 274,
+      "end_frame": 330,
+      "source_start_seconds": 60.8,
+      "source_end_seconds": 63.13333333333333,
+      "content": "Ochoa turns and carries the flag away"
+    },
+    {
+      "start_frame": 330,
+      "end_frame": 355,
+      "source_start_seconds": 10.2,
+      "source_end_seconds": 11.241666666666665,
+      "content": "Gilberto Mora walks out of the team building"
+    },
+    {
+      "start_frame": 355,
+      "end_frame": 434,
+      "source_start_seconds": 12.7,
+      "source_end_seconds": 15.991666666666665,
+      "content": "El Tri players line up before the flag ceremony"
+    },
+    {
+      "start_frame": 434,
+      "end_frame": 501,
+      "source_start_seconds": 44.2,
+      "source_end_seconds": 46.99166666666667,
+      "content": "The named squad stand together in the ceremonial line"
+    },
+    {
+      "start_frame": 501,
+      "end_frame": 563,
+      "source_start_seconds": 78.566667,
+      "source_end_seconds": 81.15000033333332,
+      "content": "The president greets the squad after handing over the flag"
+    },
+    {
+      "start_frame": 563,
+      "end_frame": 586,
+      "source_start_seconds": 87.733333,
+      "source_end_seconds": 88.69166633333333,
+      "content": "The president continues greeting players"
+    },
+    {
+      "start_frame": 586,
+      "end_frame": 658,
+      "source_start_seconds": 72.533333,
+      "source_end_seconds": 75.533333,
+      "content": "Ochoa salutes the ceremonial guard"
+    },
+    {
+      "start_frame": 658,
+      "end_frame": 713,
+      "source_start_seconds": 65.433333,
+      "source_end_seconds": 67.72499966666668,
+      "content": "Ochoa is in front of the players as the ceremony continues"
+    },
+    {
+      "start_frame": 713,
+      "end_frame": 774,
+      "source_start_seconds": 89.4,
+      "source_end_seconds": 91.94166666666668,
+      "content": "Ochoa and the team applaud in the final ceremony shot"
+    }
+  ],
+  "photo_overlays": [],
+  "illustration_overlay": [
+    407,
+    431
+  ],
+  "illustration_box": [
+    70,
+    1270,
+    580,
+    1690
+  ],
+  "caption_zone_centre_y": 1020,
+  "caption_overlays": [
+    [
+      0.2,
+      0.79,
+      "OCHOA"
+    ],
+    [
+      1.0,
+      1.83,
+      "WORLD CUP"
+    ],
+    [
+      2.16,
+      2.95,
+      "THIS TEAMMATE"
+    ],
+    [
+      3.45,
+      4.29,
+      "BORN"
+    ],
+    [
+      4.82,
+      5.37,
+      "MEXICO"
+    ],
+    [
+      5.75,
+      6.66,
+      "MEMO OCHOA"
+    ],
+    [
+      6.81,
+      7.48,
+      "THE FLAG"
+    ],
+    [
+      7.98,
+      8.33,
+      "SIXTH",
+      true
+    ],
+    [
+      8.35,
+      9.35,
+      "WORLD CUP SQUAD"
+    ],
+    [
+      9.67,
+      10.55,
+      "THE FIELD"
+    ],
+    [
+      11.43,
+      12.02,
+      "GERMANY"
+    ],
+    [
+      12.18,
+      13.74,
+      "2006",
+      true
+    ],
+    [
+      13.82,
+      14.77,
+      "GILBERTO MORA"
+    ],
+    [
+      14.95,
+      16.37,
+      "2008",
+      true
+    ],
+    [
+      17.35,
+      18.24,
+      "17",
+      true
+    ],
+    [
+      18.86,
+      20.19,
+      "WORLD CUP DEBUT"
+    ],
+    [
+      20.7,
+      21.35,
+      "CZECHIA"
+    ],
+    [
+      21.75,
+      22.11,
+      "SET UP"
+    ],
+    [
+      22.72,
+      23.88,
+      "SECOND GOAL"
+    ],
+    [
+      24.58,
+      25.02,
+      "OCHOA"
+    ],
+    [
+      25.36,
+      25.97,
+      "HIS TURN"
+    ],
+    [
+      26.39,
+      27.53,
+      "78′",
+      true
+    ],
+    [
+      27.68,
+      28.24,
+      "MEXICO"
+    ],
+    [
+      28.54,
+      30.23,
+      "3–0",
+      true
+    ]
+  ]
+}

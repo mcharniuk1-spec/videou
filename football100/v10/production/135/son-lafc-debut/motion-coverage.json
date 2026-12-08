@@ -1,0 +1,50 @@
+{
+  "master": "135-son-lafc-debut.mp4",
+  "sha256": "fb76906cc6259cb794a0c763b6b14f4bed332fd011cbe4e7e930a59806b54296",
+  "fps": 24,
+  "frames": 702,
+  "real_motion_ranges": [
+    [
+      14,
+      91
+    ],
+    [
+      92,
+      183
+    ],
+    [
+      184,
+      202
+    ],
+    [
+      203,
+      204
+    ],
+    [
+      205,
+      403
+    ],
+    [
+      404,
+      418
+    ],
+    [
+      450,
+      544
+    ],
+    [
+      545,
+      702
+    ]
+  ],
+  "generated_ranges": [
+    [
+      418,
+      450
+    ]
+  ],
+  "real_motion_frames": 650,
+  "generated_frames": 32,
+  "real_motion_pct": 92.5926,
+  "generated_pct": 4.5584
+}

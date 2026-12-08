@@ -1,0 +1,532 @@
+{
+ "no": 72,
+ "title": "Billy Sharp's three-week retirement",
+ "logline": "Billy Sharp hangs up his boots after a farewell hat-trick, takes them off the peg about three weeks later to cover for a suspended player, and plays in the FA Cup tie, which Rushden lose four-nil, leaving him one goal short of three hundred, and hangs them up again.",
+ "recurring_prop": "a brass boot peg and the boots with orange laces that will not stay on it",
+ "cast": [
+  {
+   "id": "sharp",
+   "name": "Billy Sharp",
+   "real_person": true,
+   "role": "the striker who retires and returns",
+   "look": "short dark brown hair cropped close at the sides, squarish face, heavy brow, short dark stubble, compact sturdy build, warm yellow skin with a slightly deeper ochre shadow",
+   "outfit": "Scenes 1, 2, 4, 5 and the hallway shot of scene 3: navy hoodie and grey joggers (in scene 5 the white Rushden shirt goes on over the hoodie). Inside the photo frame in scene 3: plain red-and-white hooped shirt, black shorts. Scenes 6 and 7: plain white shirt, blue shorts, no number.",
+   "signature_prop": "pair of black boots with bright orange laces"
+  },
+  {
+   "id": "wilder",
+   "name": "Chris Wilder",
+   "real_person": true,
+   "role": "former Sheffield United manager who vouches for his fitness (seen only on a kit-room TV)",
+   "look": "very closely cropped greying fair hair, broad face, light stubble, solid build, warm yellow skin",
+   "outfit": "dark zip-up training coat, no badge",
+   "signature_prop": "steaming paper cup of tea"
+  },
+  {
+   "id": "bev",
+   "name": "Bev the kit woman",
+   "real_person": false,
+   "role": "Rushden kit woman who has a space to fill",
+   "look": "short curly ginger hair, round glasses, small and brisk, yellow skin",
+   "outfit": "royal blue tracksuit top, tape measure round the neck",
+   "signature_prop": "laundry basket and an empty coat hanger"
+  },
+  {
+   "id": "norm",
+   "name": "Norm the neighbour fan",
+   "real_person": false,
+   "role": "supporter who thinks it is all over, then is not so sure",
+   "look": "tall and thin, flat cap, big grey moustache, yellow skin",
+   "outfit": "bottle-green cardigan and a plain red-and-white scarf",
+   "signature_prop": "folding farewell banner made of a bedsheet"
+  }
+ ],
+ "locations": [
+  {
+   "id": "hallway",
+   "desc": "Sharp's hallway: striped wallpaper, a single brass peg by the front door, framed unbranded photos of his goal celebrations, a paper wall calendar"
+  },
+  {
+   "id": "front_step",
+   "desc": "Front step and short garden path just outside that door, low hedge, neighbour's fence"
+  },
+  {
+   "id": "flashback",
+   "desc": "Inside a big photo frame on the hallway wall that opens into a bright stadium goalmouth against Peterborough"
+  },
+  {
+   "id": "kit_room",
+   "desc": "Small non-league kit room: wooden pegs, washing machine, shirts on hangers, a small portable TV on a shelf, a window onto the pitch"
+  },
+  {
+   "id": "tunnel",
+   "desc": "Short brick players' tunnel from the kit room to the pitch, daylight at the far end"
+  },
+  {
+   "id": "pitch",
+   "desc": "Tidy small-ground pitch edge: dugout, rail, floodlights, big blue sky"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Billy Sharp hung up his boots in October. By November, he was lacing them again.",
+   "card": "Back already",
+   "link_from_previous": "opening image",
+   "scene": {
+    "location": "hallway",
+    "summary": "Sharp hangs the boots on the peg; the calendar flips; he takes them straight back.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "low-angle",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "Sharp swings the orange-laced boots high over his head toward the brass peg",
+      "action_mid": "He slams them onto the peg with a flourish and dusts his palms",
+      "action_end": "The boots swing twice and settle in front of his relieved face",
+      "expression": "done, finished, big relieved grin",
+      "camera": "fast tilt following the boots to the peg",
+      "on_screen_text": "October"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "Sharp stands back, dusting his palms",
+      "action_mid": "a calendar page marked October tears off and flutters past his face",
+      "action_end": "the November page shows; his eyes slide sideways to the boots",
+      "expression": "contented, then itchy and tempted",
+      "camera": "slow push in",
+      "on_screen_text": "November"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "The boots hang still",
+      "action_mid": "his fingers creep into frame and hook one orange lace",
+      "action_end": "he yanks them off the peg, leaving it rocking",
+      "expression": "guilty grin",
+      "camera": "whip pan from peg to his face",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 2,
+   "role": "who/context",
+   "vo": "A Sheffield United legend, now forty, he had scored two hundred and ninety-nine career goals.",
+   "card": "299 career goals",
+   "link_from_previous": "Holding the boots from the peg, he looks at the memorabilia on the same wall.",
+   "scene": {
+    "location": "hallway",
+    "summary": "The wall shows who he is: a goal counter stuck one short of a round number.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "Sharp, boots tucked under his arm, faces a wall of framed pictures of goal celebrations",
+      "action_mid": "the camera reveals frame after frame of him celebrating",
+      "action_end": "a wooden tally counter at the end rolls up and clunks on 299",
+      "expression": "proud, chin up",
+      "camera": "lateral track along the wall",
+      "on_screen_text": "Sheffield United"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "The tally wheels spin",
+      "action_mid": "they slow on two, nine, nine",
+      "action_end": "the last wheel twitches toward the next number and stops short",
+      "expression": "none",
+      "camera": "push in",
+      "on_screen_text": "299"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "He polishes the glass over the counter with his sleeve",
+      "action_mid": "he notices the number and pauses",
+      "action_end": "he looks from 299 down to the boots",
+      "expression": "thoughtful, one eyebrow raised",
+      "camera": "rack focus counter to face",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "And what a goodbye: a hat-trick against Peterborough in his last game. Curtain down, surely.",
+   "card": "Hat-trick, goodbye",
+   "link_from_previous": "He stares into the last frame on that wall and the picture comes alive.",
+   "scene": {
+    "location": "flashback",
+    "summary": "Memory of the farewell hat-trick, ending with Norm dropping a curtain-like banner over it.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "Inside the frame, Sharp in his farewell kit strikes a ball with the orange-laced boot",
+      "action_mid": "a second and third ball follow in quick succession into the same net",
+      "action_end": "three balls nestle in the net and he wheels away, arm up",
+      "expression": "pure joy",
+      "camera": "push through the frame into the goalmouth",
+      "on_screen_text": "Peterborough"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "He jogs toward the stand holding the match ball",
+      "action_mid": "he raises three fingers",
+      "action_end": "he gives a long farewell wave",
+      "expression": "emotional smile",
+      "camera": "low tilt up",
+      "on_screen_text": "Hat-trick"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "norm",
+       "sharp"
+      ],
+      "action_start": "Back in the hallway doorway, Norm hoists his bedsheet farewell banner",
+      "action_mid": "he lets it drop like a theatre curtain across the photo frame",
+      "action_end": "Sharp peeks round the sheet, still clutching the boots",
+      "expression": "Norm tearful; Sharp sheepish",
+      "camera": "static",
+      "on_screen_text": "Goodbye"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 1
+     },
+     {
+      "name": "applause",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "But James Clifton was suspended, and AFC Rushden and Diamonds needed someone to cover.",
+   "card": "Cover for Clifton",
+   "link_from_previous": "The banner is still falling when a phone buzzes in his hoodie and he steps out of the front door.",
+   "scene": {
+    "location": "front_step",
+    "summary": "The call for cover arrives: Bev appears with an empty hanger.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "over-shoulder",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "Over Sharp's shoulder, the phone buzzes on top of the boots",
+      "action_mid": "he opens the front door",
+      "action_end": "Bev stands on the step holding up an empty coat hanger",
+      "expression": "surprised",
+      "camera": "handheld follow to the door",
+      "on_screen_text": "Cover"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "bev",
+       "sharp"
+      ],
+      "action_start": "Bev taps the empty hanger",
+      "action_mid": "she shows a small card reading Clifton, suspended, clipped to it",
+      "action_end": "she points at Sharp, then at the hanger",
+      "expression": "Bev urgent; Sharp interested",
+      "camera": "two-shot, slow push",
+      "on_screen_text": "Clifton suspended"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "bev",
+       "sharp",
+       "norm"
+      ],
+      "action_start": "Sharp looks back at the peg indoors",
+      "action_mid": "he slings the boots over his shoulder and strides down the path after Bev",
+      "action_end": "Norm, half rolling up his banner, freezes at the fence",
+      "expression": "Sharp eager; Norm baffled",
+      "camera": "pull back",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "So Sharp signed, about three weeks after retiring. Former Sheffield United manager Chris Wilder said he's still very fit.",
+   "card": "Sharp signs",
+   "link_from_previous": "The path leads straight to the Rushden kit room, with Bev carrying the hanger.",
+   "scene": {
+    "location": "kit_room",
+    "summary": "Sharp signs and puts on the shirt while a TV clip of Wilder vouches for him.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "A pen hovers over a blank form on the washing machine lid",
+      "action_mid": "he signs with one flourish",
+      "action_end": "he caps the pen and grins",
+      "expression": "decided",
+      "camera": "top-down, then tilt to face",
+      "on_screen_text": "Signed"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "bev",
+       "sharp"
+      ],
+      "action_start": "Bev holds the empty hanger, now with a plain white shirt",
+      "action_mid": "Sharp pulls the shirt over his hoodie head-first",
+      "action_end": "the shirt settles and the hanger swings bare",
+      "expression": "Bev satisfied; Sharp beaming",
+      "camera": "static",
+      "on_screen_text": "Three weeks"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "wilder",
+       "sharp"
+      ],
+      "action_start": "Wilder appears on the small kit-room TV with his tea",
+      "action_mid": "below the screen Sharp does brisk high-knee sprints on the spot",
+      "action_end": "on screen Wilder nods and raises the cup while Sharp has not even puffed",
+      "expression": "Wilder knowing; Sharp breezy",
+      "camera": "slow zoom on the TV",
+      "on_screen_text": "Very fit"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "The tie: Burton Albion, in Rushden's first ever FA Cup first round. Sharp played, but Rushden lost four-nil.",
+   "card": "Rushden lost four-nil",
+   "link_from_previous": "Still doing high knees, he runs out of the kit room into the tunnel.",
+   "scene": {
+    "location": "tunnel",
+    "summary": "Boots laced, Sharp goes out, plays the tie and walks back to a four-nil scoreboard, beaten but still smiling.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "sharp"
+      ],
+      "action_start": "On the tunnel bench the orange laces lie loose",
+      "action_mid": "his hands pull them tight into a double knot",
+      "action_end": "the laced boots stride off the bench toward the daylight",
+      "expression": "hands and feet only",
+      "camera": "macro static, then follow the boots",
+      "on_screen_text": "Burton Albion"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "sharp",
+       "bev"
+      ],
+      "action_start": "Sharp runs on the pitch in the white shirt while Bev watches from the rail beside a large plain clock",
+      "action_mid": "the clock hand sweeps all the way round as he keeps running past again and again",
+      "action_end": "the hand stops and he slows to a halt, hands on hips, puffing his cheeks",
+      "expression": "Sharp determined; Bev impressed",
+      "camera": "static wide, clock in foreground",
+      "on_screen_text": "First round"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "sharp",
+       "norm",
+       "bev"
+      ],
+      "action_start": "A plain wooden scoreboard flips its last number to show four and nil",
+      "action_mid": "Norm slowly raises the same bedsheet with its painted word Goodbye, then peeps over it at the board",
+      "action_end": "Sharp gives a what-can-you-do shrug and applauds the stand; Bev pats the empty hanger and smiles",
+      "expression": "rueful, good-humoured grins all round",
+      "camera": "crane down from scoreboard to the three of them",
+      "on_screen_text": "4-0"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "boot_steps_tunnel",
+      "shot": 1
+     },
+     {
+      "name": "whistle_full_time",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "So that one-off ends one goal short of three hundred. Back to the peg, boots.",
+   "card": "Still on 299",
+   "link_from_previous": "After the final whistle Norm meets him at the touchline holding the brass peg from the hallway.",
+   "scene": {
+    "location": "pitch",
+    "summary": "After the defeat Sharp hangs the boots back on the peg; the counter stays on 299.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "norm",
+       "sharp"
+      ],
+      "action_start": "Sharp sits on the dugout bench and unties the orange laces as Norm holds up the empty brass peg on its little board",
+      "action_mid": "Sharp lifts the boots and looks from them to the peg",
+      "action_end": "he holds the boots up towards the peg and gives Norm a contented nod",
+      "expression": "Norm curious; Sharp tired but cheerful",
+      "camera": "two-shot static",
+      "on_screen_text": "Back they go"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "bev"
+      ],
+      "action_start": "Bev holds up the wooden tally counter reading 299",
+      "action_mid": "her thumb nudges the last wheel",
+      "action_end": "the wheel wobbles and stays on nine",
+      "expression": "hands only",
+      "camera": "slow push in",
+      "on_screen_text": "299"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "sharp",
+       "norm",
+       "bev"
+      ],
+      "action_start": "Sharp stands up at the touchline holding the boots while Norm offers the empty brass peg",
+      "action_mid": "he hangs the boots on the peg by their orange laces and pats them",
+      "action_end": "this time the boots stay put; Sharp, Norm and Bev look at them and share a laugh",
+      "expression": "Sharp content; Norm and Bev fond",
+      "camera": "slow pull back under a big sky",
+      "on_screen_text": "One goal short"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Announced retirement in October; signed for AFC Rushden & Diamonds about three weeks later",
+   "source": "news 91"
+  },
+  {
+   "claim": "Forty; Sheffield United legend",
+   "source": "news 91 facts and background"
+  },
+  {
+   "claim": "299 career goals; hat-trick against Peterborough in last game before retiring",
+   "source": "news 91 (ESPN reports)"
+  },
+  {
+   "claim": "Cover for suspended James Clifton",
+   "source": "news 91"
+  },
+  {
+   "claim": "Former Sheffield United manager Chris Wilder says he still keeps himself very fit",
+   "source": "news 91"
+  },
+  {
+   "claim": "Rushden's first-ever FA Cup first round, against Burton Albion",
+   "source": "news 91"
+  },
+  {
+   "claim": "Burton Albion beat AFC Rushden & Diamonds 4-0; Sharp did not get his 300th career goal",
+   "source": "https://www.gazette-news.co.uk/sport/national/26708956.rough-diamonds-burton-ease-fa-cup/ (checked 2026-11-27)"
+  },
+  {
+   "claim": "Sharp played the full 90 minutes",
+   "source": "web search summary quoting The Star, https://www.thestar.co.uk/sport/football/sheffield-united/sheffield-united-billy-sharp-fa-cup-9338351 (page itself returned 403); Sky Sports commentary https://www.skysports.com/football/burton-albion-vs-afc-rushden-and-diamonds/578912 lists no substitution of him (checked 2026-11-27)"
+  },
+  {
+   "claim": "One more goal makes three hundred",
+   "source": "arithmetic on 299; no goal in the Burton tie (Gazette link above)"
+  }
+ ],
+ "dropped_or_changed": [
+  "Boy-band and rest-day jokes cut for length and flow.",
+  "Updated 2026-11-27 after the tie: beats 6 and 7 now state the four-nil defeat; no goal, goalscorer or match incident is drawn.",
+  "James Clifton is not drawn (no verified likeness); shown only as a name card on a hanger.",
+  "Likenesses, kit colours, boots and peg are illustrative, not sourced.",
+  "Beat 5 'says' changed to 'said'; the pre-match 'prize' framing and the unseen-shot ending (ball, backswing, '300?') were removed.",
+  "Wilder is shown only on a TV screen: the source does not place him at Rushden.",
+  "Flashback kit follows Doncaster hoops (ESPN page and news lane file say his career ended there); Doncaster is not named.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing.",
+  "Beat 4 'needed someone to cover for him' shortened to 'needed someone to cover' to keep beats 1-7 within the 115-word limit.",
+  "Resolved 2026-11-27: press reports say he hung the boots up again, so beat 7 returns them to the peg. Minutes played are not stated (not confirmed first-hand)."
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "duration_seconds": 31.708333333333332,
+  "frames": 761,
+  "fps": 24,
+  "actual_moving_frames": 751,
+  "actual_moving_ratio": 0.9868593955321945,
+  "strict_real_motion_frames": 730,
+  "strict_real_motion_pct": 95.9264,
+  "generated_frames": 21,
+  "generated_ratio": 0.02759526938239159,
+  "cover_seconds": 0.35,
+  "caption_cues": 29,
+  "loudness": {
+    "input_i": "-14.60",
+    "input_tp": "-2.80",
+    "input_lra": "1.40",
+    "input_thresh": "-24.82",
+    "output_i": "-14.54",
+    "output_tp": "-2.74",
+    "output_lra": "1.00",
+    "output_thresh": "-24.73",
+    "normalization_type": "dynamic",
+    "target_offset": "0.04"
+  },
+  "sha256": {
+    "174-ovalle-two-tickets.mp4": "01e95be24cd1e414080c4e56b9be47c36cc134014312c71e46e9bdc2659534e9",
+    "174-ovalle-two-tickets.srt": "25d12ab110c54a358908d5b6a982fb02db686a9afe921e4de00b4870392a7967",
+    "poster-1080x1920.jpg": "feb4bb417514c9b72576b96c563ebb6fd56ea79895758d98534abd3be6b11744",
+    "poster-2160x3840.jpg": "3d92f89074d770039febb19bf26c5cf14108eb9d649a3fc99711634ad0321379",
+    "motion-coverage.json": "5eb35720b31bb328e4b1520b0e866e97455abc0e0a462aa770dc0c2909f15481"
+  }
+}

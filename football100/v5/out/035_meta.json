@@ -1,0 +1,97 @@
+{
+ "no": 35,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/035_drone_films_12_minutes_of_pochettino.mp4",
+ "total": 38.36666666666667,
+ "outro_start": 32.84,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "PROVOC",
+   "start": 4.5,
+   "end": 6.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 9.133333333333333,
+   "end": 11.133333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 12.133333333333333,
+   "end": 13.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 15.533333333333333,
+   "end": 17.533333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 20.7,
+   "end": 22.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 26.9,
+   "end": 28.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 29.9,
+   "end": 31.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 95,
+ "whoosh": [
+  0.0,
+  4.35,
+  8.983333333333333,
+  11.983333333333333,
+  15.383333333333333,
+  20.55,
+  26.75,
+  29.75,
+  32.74
+ ],
+ "shots": 12
+}

@@ -1,0 +1,65 @@
+{
+  "event_key": "1966-07-30-geoff-hurst-world-cup-final-hat-trick",
+  "event_sha256": "275d3e264d2af55aa8c09ca2ba2e11523ce8f14d2890df4b10fc5eb5501d8cb8",
+  "duration_seconds": 30.958333,
+  "audio_duration_seconds": 30.958005,
+  "video_frame_count": 743,
+  "camera_windows": 22,
+  "picture_readback": {
+    "native_frames_matched": 743,
+    "max_patch_mean_absolute_rgb_error": 2.9948,
+    "median_patch_mean_absolute_rgb_error": 2.1266,
+    "observed_frame_motion_adjacent_within_shot": [
+      709,
+      721
+    ],
+    "conservative_low_motion_frame_exclusions": [
+      1
+    ],
+    "worst_rgb_error_each_camera_window": [
+      2.0745,
+      2.0746,
+      2.3476,
+      2.1427,
+      2.6819,
+      2.0881,
+      2.1812,
+      2.0164,
+      2.2279,
+      2.3247,
+      2.1002,
+      2.1429,
+      2.3999,
+      2.269,
+      2.3542,
+      2.2366,
+      2.9252,
+      2.3022,
+      2.1391,
+      2.9948,
+      2.5042,
+      2.4162
+    ]
+  },
+  "captions": {
+    "cues": 31,
+    "shortest_seconds": 0.3,
+    "last_cue_ends_seconds": 29.009
+  },
+  "image_assets": {
+    "unique_animation_frames": 26,
+    "cels": 6,
+    "portrait_sources": 2
+  },
+  "photo_inset_ranges": [
+    [
+      628,
+      654
+    ]
+  ],
+  "source_sha256": "121f729dab92ce22e4cd900a785c265b23242892be612ab03460c2118a214e34",
+  "loudness_lufs_i": -15.5,
+  "true_peak_dbtp": -1.5,
+  "thumbnail_seconds": 30.458333333333332,
+  "master_sha256": "edcb4e2140c15b0046cb821fb132383063a8f36e06d88c324e953eecaaad9f15"
+}

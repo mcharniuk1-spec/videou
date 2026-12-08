@@ -1,0 +1,66 @@
+{
+  "master": "150-newcastle-70-years.mp4",
+  "sha256": "cf1116533fe53ed5f0367c9ed7fe663c8d288d0330c48a834fd31b43f2cdcd9a",
+  "fps": 24,
+  "frames": 695,
+  "real_motion_ranges": [
+    [
+      10,
+      83
+    ],
+    [
+      83,
+      149
+    ],
+    [
+      149,
+      204
+    ],
+    [
+      204,
+      261
+    ],
+    [
+      261,
+      316
+    ],
+    [
+      316,
+      382
+    ],
+    [
+      382,
+      446
+    ],
+    [
+      446,
+      485
+    ],
+    [
+      485,
+      550
+    ],
+    [
+      550,
+      611
+    ],
+    [
+      611,
+      671
+    ],
+    [
+      671,
+      695
+    ]
+  ],
+  "generated_ranges": [
+    [
+      30,
+      53
+    ]
+  ],
+  "real_motion_frames": 685,
+  "generated_frames": 23,
+  "real_motion_pct": 98.5612,
+  "generated_pct": 3.3094
+}

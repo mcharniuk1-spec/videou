@@ -1,0 +1,169 @@
+{
+  "fps": 24,
+  "frames": 761,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 50,
+      "camera": "benfica-press",
+      "source_in": 2717.23,
+      "source_out": 2719.313333,
+      "scene": "Rui Costa and Mourinho smile and embrace holding the real scarf"
+    },
+    {
+      "first": 50,
+      "end": 99,
+      "camera": "benfica-press",
+      "source_in": 2754.45,
+      "source_out": 2756.491667,
+      "scene": "Close post-unveiling exchange between Mourinho and Costa"
+    },
+    {
+      "first": 99,
+      "end": 146,
+      "camera": "benfica-training",
+      "source_in": 3.04,
+      "source_out": 4.998333,
+      "scene": "Mourinho enters the training complex in white Benfica kit"
+    },
+    {
+      "first": 146,
+      "end": 190,
+      "camera": "benfica-press",
+      "source_in": 150.16,
+      "source_out": 151.993333,
+      "scene": "Mourinho listening to questions at the 2025 unveiling"
+    },
+    {
+      "first": 190,
+      "end": 232,
+      "camera": "benfica-training",
+      "source_in": 6.85,
+      "source_out": 8.6,
+      "scene": "Mourinho walks past the Benfica Campus wall with Mário Branco"
+    },
+    {
+      "first": 232,
+      "end": 270,
+      "camera": "benfica-press",
+      "source_in": 900.1,
+      "source_out": 901.683333,
+      "scene": "2025 Mourinho answers questions and recalls returning 25 years later"
+    },
+    {
+      "first": 270,
+      "end": 307,
+      "camera": "benfica-press",
+      "source_in": 36.03,
+      "source_out": 37.571667,
+      "scene": "2025 wide press angle with both Mourinho and Costa during the 2000 retrospective"
+    },
+    {
+      "first": 307,
+      "end": 350,
+      "camera": "benfica-press",
+      "source_in": 1150.62,
+      "source_out": 1152.411667,
+      "scene": "Mourinho responds at the 2025 press desk"
+    },
+    {
+      "first": 350,
+      "end": 397,
+      "camera": "benfica-training",
+      "source_in": 22.94,
+      "source_out": 24.898333,
+      "scene": "Players emerge from the campus towards the training ground"
+    },
+    {
+      "first": 397,
+      "end": 439,
+      "camera": "benfica-training",
+      "source_in": 127.1,
+      "source_out": 128.85,
+      "scene": "Mourinho turns toward the original first-session players"
+    },
+    {
+      "first": 439,
+      "end": 487,
+      "camera": "benfica-training",
+      "source_in": 140.28,
+      "source_out": 142.28,
+      "scene": "Benfica players work with the ball and Mourinho watches behind them"
+    },
+    {
+      "first": 487,
+      "end": 541,
+      "camera": "benfica-training",
+      "source_in": 8.88,
+      "source_out": 11.13,
+      "scene": "The returning coach walks down the club training access route"
+    },
+    {
+      "first": 541,
+      "end": 582,
+      "camera": "benfica-press",
+      "source_in": 2713.4,
+      "source_out": 2715.108333,
+      "scene": "Rui Costa opens the personalised red scarf"
+    },
+    {
+      "first": 582,
+      "end": 630,
+      "camera": "benfica-press",
+      "source_in": 2720.45,
+      "source_out": 2722.45,
+      "scene": "Mourinho takes his side of the scarf; its question becomes visible"
+    },
+    {
+      "first": 630,
+      "end": 663,
+      "camera": "benfica-press",
+      "source_in": 2725.1,
+      "source_out": 2726.475,
+      "scene": "Both men turn to each other holding the actual printed quote"
+    },
+    {
+      "first": 663,
+      "end": 697,
+      "camera": "benfica-training",
+      "source_in": 16.25,
+      "source_out": 17.666667,
+      "scene": "Mourinho directs the first session in front of the club crest"
+    },
+    {
+      "first": 697,
+      "end": 728,
+      "camera": "benfica-training",
+      "source_in": 53.42,
+      "source_out": 54.711667,
+      "scene": "Benfica players run drills at the same first session"
+    },
+    {
+      "first": 728,
+      "end": 761,
+      "camera": "benfica-training",
+      "source_in": 128.95,
+      "source_out": 130.325,
+      "scene": "Mourinho gestures to his coaching staff on the pitch"
+    }
+  ],
+  "archive": "18 September 2025 official SL Benfica presentation and first training",
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 405,
+      "end": 437
+    }
+  ]
+}

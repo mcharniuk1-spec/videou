@@ -1,0 +1,573 @@
+{
+ "no": 10,
+ "title": "Benzema: from Formula One to the pit lane",
+ "logline": "Benzema called himself Formula One, backed it up with goals, then reportedly had a very expensive reason to stay behind a line.",
+ "recurring_prop": "A detachable black steering wheel with a gold centre cap",
+ "cast": [
+  {
+   "id": "benzema",
+   "name": "Karim Benzema",
+   "real_person": true,
+   "role": "French striker, self-declared Formula One car",
+   "look": "Yellow-sitcom skin with warm tan shading; very short cropped black hair with a sharp hairline; full, dense, neatly trimmed black beard; thick straight brows; strong jaw; broad athletic build",
+   "outfit": "Scenes 1-3: plain white racing overall with a navy collar; scene 4: yellow-and-black striped football shirt, black shorts; scene 5: blue football shirt, white shorts; scenes 6-7: navy tracksuit with a plain gold ambassador sash",
+   "signature_prop": "a black steering wheel with a gold centre cap, detached from any car"
+  },
+  {
+   "id": "giroud",
+   "name": "Olivier Giroud",
+   "real_person": true,
+   "role": "The go-kart in Benzema's comparison",
+   "look": "Yellow-sitcom skin with light shading; thick dark hair swept up and back in a tidy quiff; short groomed dark beard; long face, square chin; tall, lean",
+   "outfit": "plain blue football shirt, white shorts, open-face white kart helmet pushed back to show the quiff",
+   "signature_prop": "a tiny red go-kart with no markings"
+  },
+  {
+   "id": "mo",
+   "name": "Mo the mechanic",
+   "real_person": false,
+   "role": "Original pit mechanic who reacts to every move",
+   "look": "Round yellow face, grey walrus moustache, bald crown with tufts over the ears, short and stocky",
+   "outfit": "orange overall, grey flat cap",
+   "signature_prop": "a giant wooden-handled grease-free spanner he scratches his head with"
+  }
+ ],
+ "locations": [
+  {
+   "id": "pit_lane",
+   "desc": "A sunny, clean motor-racing pit lane beside a football pitch: striped red-white kerbs, a painted pit-exit line, plain tyre stacks, a garage with a roller door, goalposts visible past the fence. No logos."
+  },
+  {
+   "id": "studio_stage",
+   "desc": "The garage interior dressed as an awards stage: roller door behind, gold confetti, spotlight, a tall plinth with a golden ball trophy."
+  },
+  {
+   "id": "amber_pitch",
+   "desc": "Floodlit Saudi evening pitch reached straight through the garage back door; sand-coloured stands, palm silhouettes, plain boards."
+  },
+  {
+   "id": "blue_pitch",
+   "desc": "A second floodlit pitch through a connecting tunnel, blue seats, plain boards, a large flip calendar on the touchline."
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Karim Benzema once rated himself Formula One. So why the pit lane?",
+   "card": "Formula One, parked",
+   "link_from_previous": "Opening image.",
+   "scene": {
+    "location": "pit_lane",
+    "summary": "Benzema sits proudly in a sleek white single-seater in the pit lane, holding the steering wheel, and the car is going nowhere.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Hands grip the black wheel with the gold cap, knuckles tight",
+      "action_mid": "He yanks it left and right as if cornering",
+      "action_end": "The wheel pops off the column and stays in his hands",
+      "expression": "Race-face concentration turning to one raised eyebrow",
+      "camera": "Snap push-in on the wheel as it pops",
+      "on_screen_text": "Formula One"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "benzema",
+       "mo"
+      ],
+      "action_start": "The white car sits still, heat haze ahead, Benzema upright in the cockpit",
+      "action_mid": "Mo walks into frame and slides a yellow wheel clamp onto the front wheel",
+      "action_end": "The clamp clicks shut; the car rocks once and settles",
+      "expression": "Benzema stares down; Mo gives an apologetic shrug",
+      "camera": "Locked wide, slight side drift",
+      "on_screen_text": "pit lane"
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Benzema stands up in the cockpit, wheel at his hip",
+      "action_mid": "He lifts the wheel high against the sky",
+      "action_end": "He holds it like a trophy while a calendar-style flash wipes the sky backwards",
+      "expression": "Chin up, confident half smile",
+      "camera": "Tilt up fast, ending in a white flash into the past",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_groan",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "In twenty twenty, the French striker compared Olivier Giroud to karting, and himself to Formula One.",
+   "card": "Kart vs Formula One",
+   "link_from_previous": "The flash rewinds the same pit lane to twenty twenty; the car is unclamped and the wheel is back in Benzema's hand.",
+   "scene": {
+    "location": "pit_lane",
+    "summary": "On a phone livestream in the pit lane, Benzema makes his comparison while Giroud putters up in a tiny go-kart.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Benzema leans toward a phone on a tripod, wheel under one arm",
+      "action_mid": "He points the wheel at his own chest, then at the gleaming car",
+      "action_end": "He slaps the car's nose and poses beside it",
+      "expression": "Relaxed grin, one eyebrow cocked",
+      "camera": "Handheld phone-frame framing that settles",
+      "on_screen_text": "2020"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "benzema",
+       "giroud"
+      ],
+      "action_start": "A tiny red go-kart rattles into frame, Giroud's knees up by his ears",
+      "action_mid": "Benzema aims the wheel down at the kart",
+      "action_end": "Giroud brakes with a hop beside the huge white car, size difference obvious",
+      "expression": "Giroud deadpan, side-eye; Benzema pleased",
+      "camera": "Pan with the kart, stop on the contrast",
+      "on_screen_text": "Karting"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "Two toy-sized silhouettes on the phone screen: a kart and a single-seater",
+      "action_mid": "The single-seater silhouette swells to fill the screen",
+      "action_end": "The kart silhouette is squeezed to a corner",
+      "expression": "No faces",
+      "camera": "Straight-on screen insert",
+      "on_screen_text": "Kart vs Formula One"
+     },
+     {
+      "k": 4,
+      "framing": "close-up",
+      "chars": [
+       "giroud",
+       "benzema"
+      ],
+      "action_start": "Giroud looks up at Benzema from the kart",
+      "action_mid": "He flicks his helmet visor down",
+      "action_end": "He drives off with a little puff, leaving Benzema holding the wheel and grinning at the lens",
+      "expression": "Giroud unbothered; Benzema smug",
+      "camera": "Rack focus from Giroud to Benzema",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "In twenty twenty-two he backed it up, winning football's top individual prize by three hundred and fifty-six points.",
+   "card": "Ballon d'Or: 356 points",
+   "link_from_previous": "Benzema drives his words into the garage: the roller door rises on an awards stage two years later.",
+   "scene": {
+    "location": "studio_stage",
+    "summary": "The claim looks justified: Benzema wins the golden ball trophy by a huge margin, with the wheel still under his arm.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "benzema",
+       "mo"
+      ],
+      "action_start": "The roller door lifts, light spilling over Benzema in silhouette, wheel in hand",
+      "action_mid": "He strides to the plinth as gold confetti drops",
+      "action_end": "He plants a hand on the golden ball trophy",
+      "expression": "Calm certainty; Mo in the corner with mouth open",
+      "camera": "Crane down and push in",
+      "on_screen_text": "2022"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Trophy on the plinth, Benzema beside it",
+      "action_mid": "He lifts the golden ball with one hand and the wheel with the other",
+      "action_end": "He holds both overhead, the wheel framing the trophy like a halo",
+      "expression": "Wide proud smile, eyes closed",
+      "camera": "Half orbit left to right",
+      "on_screen_text": "Ballon d'Or"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "mo"
+      ],
+      "action_start": "A plain two-bar scoreboard, both bars short",
+      "action_mid": "One bar rockets upward past the top of the board, Mo climbing a ladder to chase it",
+      "action_end": "Mo clings to the top of the tall bar, far above the other",
+      "expression": "Mo dizzy and impressed",
+      "camera": "Tilt up with the bar",
+      "on_screen_text": "356 points"
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Benzema steps into the white car on stage, trophy in the passenger side",
+      "action_mid": "He fixes the wheel back on the column with a twist",
+      "action_end": "He drives a slow circle of honour, waving, toward the garage back door",
+      "expression": "Royal wave, closed-lip smile",
+      "camera": "Tracking alongside",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "Then in Saudi Arabia, one season brought twenty-one league goals in twenty-eight games and an Al-Ittihad double.",
+   "card": "21 goals, 28 games",
+   "link_from_previous": "The lap of honour carries him out of the back door onto a Saudi evening pitch.",
+   "scene": {
+    "location": "amber_pitch",
+    "summary": "The car is still flying: goals pile up for Al-Ittihad and two trophies end up on the bonnet.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "The white car skids to a stop at the edge of the pitch",
+      "action_mid": "Benzema vaults out in a yellow-and-black striped shirt, tucking the wheel into the car seat",
+      "action_end": "He sprints toward a rolling ball",
+      "expression": "Hungry, focused",
+      "camera": "Fast side track",
+      "on_screen_text": "Al-Ittihad"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Benzema plants his left foot beside the ball",
+      "action_mid": "He strikes it cleanly",
+      "action_end": "The net bulges and the ball counter on the boards flips upward",
+      "expression": "Eyes locked, then a shout",
+      "camera": "Behind-the-ball follow into the net",
+      "on_screen_text": "21 goals"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "mo"
+      ],
+      "action_start": "Mo stands beside a row of footballs lined up on the touchline",
+      "action_mid": "He drops balls into a net bag one per beat, faster and faster",
+      "action_end": "The bag bursts and balls roll everywhere",
+      "expression": "Mo delighted then overwhelmed",
+      "camera": "Overhead",
+      "on_screen_text": "28 games"
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "benzema",
+       "mo"
+      ],
+      "action_start": "Benzema returns to the car carrying two plain silver cups",
+      "action_mid": "He sets one on each side of the bonnet",
+      "action_end": "He pops the wheel back on and revs toward a tunnel marked by blue light",
+      "expression": "Satisfied grin; Mo salutes with the spanner",
+      "camera": "Push-in then follow into the tunnel",
+      "on_screen_text": "double"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_chant",
+      "shot": 4
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "Next, Al-Hilal: a debut hat-trick in a six-nil win. But six months later, he was gone.",
+   "card": "Gone after six months",
+   "link_from_previous": "He drives through the tunnel and out onto a blue-seated pitch, the next club.",
+   "scene": {
+    "location": "blue_pitch",
+    "summary": "A flying start at Al-Hilal, then the calendar pages race by and the car stalls out of the club.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "In a blue shirt, Benzema steps from the car as three balls roll to him",
+      "action_mid": "He strikes all three in quick succession",
+      "action_end": "Three balls sit in the net; he raises three fingers",
+      "expression": "Roaring delight",
+      "camera": "Whip pan ball to ball",
+      "on_screen_text": "Al-Hilal"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "A scoreboard shows a blank home and away panel",
+      "action_mid": "The digits spin",
+      "action_end": "They stop at six and nil as Benzema leans into frame holding the match ball",
+      "expression": "Cheeky wink",
+      "camera": "Slight zoom out",
+      "on_screen_text": "6-0"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "mo"
+      ],
+      "action_start": "Mo stands at the big flip calendar with a full stack of pages",
+      "action_mid": "A gust from the car flips pages in a blur",
+      "action_end": "Six pages litter the grass and Mo clutches the last one",
+      "expression": "Mo's eyebrows climbing in alarm",
+      "camera": "Static, pages fly past lens",
+      "on_screen_text": "Six months"
+     },
+     {
+      "k": 4,
+      "framing": "wide",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Benzema in the car turns the wheel, engine coughing",
+      "action_mid": "The car rolls back out of the stadium gate in reverse",
+      "action_end": "It coasts back into the original pit lane and stops; the gate shutter drops behind",
+      "expression": "Puzzled, looking over his shoulder",
+      "camera": "Pull back and keep the car centred",
+      "on_screen_text": "gone"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 1
+     },
+     {
+      "name": "crowd_groan",
+      "shot": 4
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "The catch: his reported twenty-three million dollar yearly ambassador deal is cancelled if he plays for non-Saudi clubs.",
+   "card": "Paid, but there's a catch",
+   "link_from_previous": "The reversing car arrives back in the pit lane where a contract-shaped welcome is waiting.",
+   "scene": {
+    "location": "pit_lane",
+    "summary": "A very comfortable arrangement with one painted line he may not cross.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "benzema",
+       "mo"
+      ],
+      "action_start": "Benzema climbs out; Mo waits with a gold sash and a plush armchair",
+      "action_mid": "Mo drapes the sash on him and Benzema sinks into the armchair",
+      "action_end": "A footrest swings up; the wheel rests on his lap",
+      "expression": "Surprised, then thoroughly cosy",
+      "camera": "Slow push-in",
+      "on_screen_text": "ambassador"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "A fat plain contract lies on the armrest",
+      "action_mid": "Gold coins stack themselves beside it in tidy towers",
+      "action_end": "A red stamp hovers over the page without touching",
+      "expression": "Only his hand, drumming",
+      "camera": "Top-down",
+      "on_screen_text": "reported twenty-three million"
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "He spots a football pitch beyond the painted pit-exit line, stands and walks toward it",
+      "action_mid": "One boot rises over the line",
+      "action_end": "The red stamp swoops in toward the contract and he freezes mid-step",
+      "expression": "Hopeful, then wide-eyed",
+      "camera": "Low on the painted line",
+      "on_screen_text": "cancelled"
+     },
+     {
+      "k": 4,
+      "framing": "wide",
+      "chars": [
+       "benzema",
+       "mo"
+      ],
+      "action_start": "Frozen on one leg at the line",
+      "action_mid": "He draws the foot back inch by inch; the stamp retreats",
+      "action_end": "He drops back into the armchair behind the line",
+      "expression": "Sheepish; Mo nods slowly",
+      "camera": "Locked wide",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "So that's the pit lane: very comfy, and driving abroad would be very expensive.",
+   "card": "Very comfy pit lane",
+   "link_from_previous": "Same armchair, same line, moments later: the opening picture rebuilds around him.",
+   "scene": {
+    "location": "pit_lane",
+    "summary": "Back to the hook: the clamped single-seater and Benzema holding the loose wheel in comfort, while the mechanic's little go-kart sails past the line he would pay to cross.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "benzema",
+       "mo"
+      ],
+      "action_start": "Mo pushes the clamped white car up behind the armchair",
+      "action_mid": "Benzema carries a cushion into the cockpit and settles in",
+      "action_end": "The scene matches the opening shot, now with slippers and a footrest",
+      "expression": "Resigned comfort",
+      "camera": "Match framing of beat 1 shot 2",
+      "on_screen_text": "Formula One"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "mo"
+      ],
+      "action_start": "Mo squeezes into the tiny red go-kart left in the garage",
+      "action_mid": "He putts across frame, waving his cap",
+      "action_end": "He rolls clean over the painted line and off down the open road",
+      "expression": "Mo blissfully happy",
+      "camera": "Pan with the kart",
+      "on_screen_text": "kart"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "benzema"
+      ],
+      "action_start": "Benzema watches the kart go, wheel in hands",
+      "action_mid": "He turns the loose wheel toward the exit as if steering after it",
+      "action_end": "Nothing moves; he lets the wheel drop into his lap and leans back",
+      "expression": "Longing, then a dry look straight to camera",
+      "camera": "Slow push-in to the gold cap on the wheel",
+      "on_screen_text": "very comfy pit lane"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_groan",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "March 2020 Instagram live: Giroud compared to karting, himself to Formula 1",
+   "source": "src 010 facts_used"
+  },
+  {
+   "claim": "Won the 2022 Ballon d'Or, 356 points ahead of second place",
+   "source": "src 010 facts_used"
+  },
+  {
+   "claim": "2024-25 Al-Ittihad: 21 league goals in 28 games, league and King's Cup double",
+   "source": "src 010 facts_used"
+  },
+  {
+   "claim": "Al-Hilal: debut hat-trick in a 6-0 win; left after six months",
+   "source": "src 010 facts_used"
+  },
+  {
+   "claim": "Reported Saudi promotional deal about 23m dollars a year, cancelled if he plays outside Saudi Arabia",
+   "source": "src 010 facts_used"
+  }
+ ],
+ "dropped_or_changed": [
+  "France retirement and the 'when they call me, I come' quote left out: it is a separate thread.",
+  "'Lap of honour' line replaced by a visual lap of honour.",
+  "'Modest as ever' and 'Fast car, short race' dropped to keep one joke per beat.",
+  "Deal described as reported and approximate; the end year 2030 is omitted.",
+  "'Football's top individual prize' is a plain-language gloss of the Ballon d'Or, added for new viewers.",
+  "The kart that leaves in scene 7 is driven by the original mechanic; no claim about Giroud's career, and the narration no longer says 'any old kart can leave'.",
+  "Al-Ittihad figures are framed as one season (2024-25 per facts_used), not the whole Saudi spell.",
+  "Deal condition narrowed to playing for non-Saudi clubs, as reported; 'proved it' softened to 'backed it up'."
+ ]
+}

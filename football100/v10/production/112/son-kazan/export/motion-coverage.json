@@ -1,0 +1,34 @@
+{
+  "master": "112-son-kazan.mp4",
+  "sha256": "0856ffce34dde4c343920e7e74b5b41e806ad4ca4cf22cd13841db5fb02c09ef",
+  "fps": 24,
+  "frames": 773,
+  "real_motion_ranges": [
+    [
+      10,
+      251
+    ],
+    [
+      272,
+      328
+    ],
+    [
+      350,
+      432
+    ],
+    [
+      454,
+      773
+    ]
+  ],
+  "generated_ranges": [
+    [
+      432,
+      454
+    ]
+  ],
+  "real_motion_frames": 698,
+  "generated_frames": 22,
+  "real_motion_pct": 90.2975,
+  "generated_pct": 2.8461
+}

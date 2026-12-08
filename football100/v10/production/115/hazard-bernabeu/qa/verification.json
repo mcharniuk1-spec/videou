@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 31.75,
+  "frames": 762,
+  "fps": 24,
+  "actual_moving_frames": 752,
+  "actual_moving_ratio": 0.9868766404199475,
+  "generated_frames": 21,
+  "generated_ratio": 0.027559055118110236,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.027559055118110236,
+  "cover_seconds": 0.35,
+  "caption_cues": 31,
+  "loudness": {
+    "input_i": "-14.53",
+    "input_tp": "-2.71",
+    "input_lra": "0.70",
+    "input_thresh": "-24.81",
+    "output_i": "-14.57",
+    "output_tp": "-2.55",
+    "output_lra": "0.80",
+    "output_thresh": "-24.84",
+    "normalization_type": "dynamic",
+    "target_offset": "0.07"
+  },
+  "sha256": {
+    "115-hazard-bernabeu.mp4": "36346ad6f478b1d05f418e14cc8e7593055ea1e42b996d9bc4b92be950609330",
+    "115-hazard-bernabeu.srt": "19797fa222b56c481a5c9a24b7cd5efeb0de9bf2eddfa3999bd492e9d4d09179",
+    "poster-1080x1920.jpg": "1b2d89365b1fd439c3e83f25e15e7d7d571aec91dba6e445bb92b93ba161fa1e",
+    "poster-2160x3840.jpg": "1b7533b94275879d990a130268ae120800fa8f7be2083eaf81bd65252ac72f30"
+  }
+}

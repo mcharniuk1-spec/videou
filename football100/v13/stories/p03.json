@@ -1,0 +1,1167 @@
+{
+  "id": "p03",
+  "title": "YAMAL IS OUT. HOW MANY UCL WINS HAS CITY OVER BARCA?",
+  "hook": {
+    "text": "YAMAL IS OUT UNTIL JANUARY.",
+    "source": "ESPN",
+    "date": "2026-12-03"
+  },
+  "topic": "BARCELONA V CITY",
+  "status": {
+    "tag": "CONFIRMED",
+    "color": "#2ECC71"
+  },
+  "news_date": "2026-12-05",
+  "voice": {
+    "name": "bm_george",
+    "speed": 1.15
+  },
+  "music": {
+    "track": "dot-electro-dreams",
+    "start_s": 4.745,
+    "level": 0
+  },
+  "style": {
+    "renderer": "dot",
+    "drift": 0.03
+  },
+  "quiz": {
+    "type": "count",
+    "question": "CITY'S UCL WINS V BARCELONA?",
+    "question_short": "CITY UCL WINS V BARCA?",
+    "options": [
+      {
+        "key": "A",
+        "text": "3 WINS"
+      },
+      {
+        "key": "B",
+        "text": "1 WIN"
+      },
+      {
+        "key": "C",
+        "text": "0 WINS"
+      }
+    ],
+    "correct": "B",
+    "answer_text": "1 WIN",
+    "answer_source": "UEFA.com head-to-head, 7 Dec 2026",
+    "trigger_words": {
+      "card": "How",
+      "A": "A",
+      "B": {
+        "at_word": "B",
+        "t_offset": 0.16
+      },
+      "C": {
+        "at_word": "C",
+        "t_offset": 0.12
+      }
+    },
+    "think_s": 2.5,
+    "answer_sub": "City 3-1 Barça · 1 Nov 2016",
+    "reveal_large_s": 2.8,
+    "kicker": "City UCL wins v Barça?",
+    "question_display": "City's UCL wins v Barcelona?",
+    "question_short_display": "City UCL wins v Barça?"
+  },
+  "lines": [
+    {
+      "role": "claim",
+      "beat": 1,
+      "vo": "Yamal is out until January. Fifteen goals, fifteen assists this season.",
+      "hi": [
+        "Fifteen",
+        "January"
+      ],
+      "items": [
+        {
+          "type": "stat_row",
+          "len": 2.4,
+          "props": {
+            "title": "YAMAL · 2026/27 · ALL COMPETITIONS",
+            "items": [
+              {
+                "value": 15,
+                "label": "GOALS"
+              },
+              {
+                "value": 15,
+                "label": "ASSISTS"
+              }
+            ],
+            "source": "Reuters, 3 Dec 2026 (19 games)"
+          },
+          "at_word": "Fifteen"
+        }
+      ],
+      "shots": [
+        {
+          "clip": "01",
+          "dur_s": 3.05,
+          "in_s": 0.14
+        },
+        {
+          "clip": "02"
+        }
+      ]
+    },
+    {
+      "role": "quiz_q",
+      "beat": 1,
+      "vo": "City visit Tuesday. How many Champions League games have they won against Barcelona? A, three. B, one. C, none.",
+      "items": [
+        {
+          "type": "lower_third",
+          "at_word": "Tuesday",
+          "len": 2.6,
+          "props": {
+            "name": "BARCELONA v MAN CITY",
+            "role": "Champions League · Tue 8 Dec 2026 · Camp Nou",
+            "y": 1250
+          },
+          "t_offset": 0.7
+        }
+      ],
+      "shots": [
+        {
+          "clip": "25",
+          "dur_s": 2.5
+        },
+        {
+          "clip": "04"
+        },
+        {
+          "clip": "05"
+        }
+      ],
+      "gap_s": 0.85
+    },
+    {
+      "role": "story",
+      "beat": 2,
+      "vo": "Yamal is nineteen. Debuted aged fifteen, Ballon d'Or runner-up, twenty twenty-five.",
+      "transition_in": {
+        "kind": "dot_wipe",
+        "anchor": {
+          "track": "clip:06"
+        },
+        "theme": "ink"
+      },
+      "hero": {
+        "kicker": "Debuted aged",
+        "word": "15",
+        "sub": "First-team debut, 2023 · Wikipedia",
+        "dot": "none",
+        "trigger_word": "fifteen",
+        "len": 2.4,
+        "pos": "upper"
+      },
+      "items": [
+        {
+          "type": "ball_marker",
+          "at_word": "nineteen",
+          "t_offset": 0.09,
+          "len": 1.1,
+          "props": {
+            "track": "clip:06",
+            "label": "LAMINE YAMAL",
+            "sublabel": "BARCELONA · NO. 10"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "clip": "06"
+        },
+        {
+          "clip": "07",
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 2,
+      "vo": "When they last met, he was nine. Barcelona knocked City out twice.",
+      "hero": {
+        "kicker": "Last met, aged",
+        "word": "9",
+        "sub": "Born 13 Jul 2007 · Wikipedia",
+        "dot": "none",
+        "trigger_word": "nine",
+        "len": 2.4,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "08",
+          "dur_s": 3.0
+        },
+        {
+          "clip": "22"
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 3,
+      "vo": "Opta's supercomputer had Barcelona fourth in the league phase, City seventh.",
+      "transition_in": {
+        "kind": "streak",
+        "label": "OPTA",
+        "theme": "ink",
+        "seed": 3,
+        "frames": 28
+      },
+      "items": [
+        {
+          "type": "lower_third",
+          "at_word": "fourth",
+          "len": 2.6,
+          "props": {
+            "name": "Opta supercomputer",
+            "role": "League phase: Barcelona 4th, City 7th · 26 Nov 2026"
+          }
+        }
+      ],
+      "shots": [
+        {
+          "clip": "09",
+          "dur_s": 2.27
+        },
+        {
+          "clip": "23",
+          "dur_s": 1.45
+        },
+        {
+          "clip": "26"
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 4,
+      "vo": "He won a penalty, then scored the second goal.",
+      "transition_in": {
+        "kind": "dot_wipe",
+        "anchor": {
+          "track": "clip:11"
+        },
+        "theme": "ink"
+      },
+      "hero": {
+        "kicker": "He won a",
+        "word": "PENALTY",
+        "sub": "Barcelona 2-1 Atlético · SI · 2 Dec 2026",
+        "dot": "none",
+        "trigger_word": "penalty",
+        "len": 2.2,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "11",
+          "dur_s": 1.2
+        },
+        {
+          "clip": "12"
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 4,
+      "vo": "He came off after sixty-two minutes.",
+      "hero": {
+        "kicker": "Came off at",
+        "word": "62'",
+        "sub": "Substituted · SI · 2 Dec 2026",
+        "dot": "none",
+        "trigger_word": "sixty-two",
+        "len": 2.4,
+        "pos": "upper",
+        "t_offset": -0.1
+      },
+      "shots": [
+        {
+          "clip": "13",
+          "rate": 0.55,
+          "dur_s": 0.33
+        },
+        {
+          "clip": "14",
+          "rate": 0.55
+        }
+      ],
+      "gap_s": 0.2
+    },
+    {
+      "role": "story",
+      "beat": 5,
+      "vo": "The club says: mild hamstring injury.",
+      "hero": {
+        "kicker": "The club says",
+        "word": "MILD",
+        "sub": "Right hamstring · ESPN · 3 Dec 2026",
+        "dot": "period",
+        "trigger_word": "mild",
+        "len": 2.4,
+        "pos": "upper",
+        "t_offset": 0.13
+      },
+      "shots": [
+        {
+          "clip": "15",
+          "rate": 0.55,
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 6,
+      "vo": "Without him, Barcelona beat Celta four-one.",
+      "shots": [
+        {
+          "clip": "16"
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 7,
+      "vo": "KickOff's model gives Barcelona forty-eight percent, City thirty-two.",
+      "hero": {
+        "kicker": "KickOff prediction",
+        "word": "48 %",
+        "sub": "City 32 % · draw 20 % · 7 Dec 2026",
+        "dot": "none",
+        "trigger_word": "forty-eight",
+        "len": 2.4,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "17",
+          "rate": 0.62,
+          "dur_s": 2.75
+        },
+        {
+          "clip": "27"
+        }
+      ]
+    },
+    {
+      "role": "lock_in",
+      "beat": 8,
+      "vo": "Lock in your answer.",
+      "shots": [
+        {
+          "clip": "24",
+          "rate": 0.5,
+          "hold": "freeze_last_s"
+        }
+      ]
+    },
+    {
+      "role": "think",
+      "beat": 8,
+      "vo": "",
+      "hold_s": 2.5,
+      "shots": [
+        {
+          "clip": "19",
+          "dur_s": 2.5,
+          "hold": "freeze_last_s"
+        }
+      ]
+    },
+    {
+      "role": "reveal",
+      "beat": 8,
+      "vo": "It's B. One win: three-one, in twenty sixteen.",
+      "sfx": [
+        {
+          "name": "ding",
+          "at_word": "It's",
+          "gain": -16
+        }
+      ],
+      "shots": [
+        {
+          "clip": "30",
+          "rate": 0.7
+        }
+      ]
+    },
+    {
+      "role": "closer",
+      "beat": 8,
+      "vo": "Barcelona won the other five. Did you pick B?",
+      "shots": [
+        {
+          "clip": "29",
+          "dur_s": 1.6
+        },
+        {
+          "clip": "01",
+          "in_s": 0.14
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Yamal 15 goals and 15 assists in 19 appearances, all competitions, 2026/27",
+      "url": "https://www.thestar.com.my/sport/football/2026/12/03/soccer-lamine-yamal-turns-dazzling-talent-into-decisive-output-for-barcelona",
+      "name": "Reuters (via The Star)",
+      "date": "2026-12-03",
+      "show": false
+    },
+    {
+      "claim": "Barcelona say tests found a mild right hamstring injury; Yamal out until January (misses Celta, Man City, Malaga, Real Sociedad); 15 goals + 15 assists in 19 appearances; re-read 7 Dec 2026: unchanged, return to training before the Espanyol derby in early January",
+      "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+      "name": "ESPN",
+      "date": "2026-12-03",
+      "show": true,
+      "hook": true
+    },
+    {
+      "claim": "Barcelona 2-1 Atletico, 2 Dec 2026: Yamal won a penalty and scored the second goal; substituted at 62'",
+      "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-atletico-madrid-12-2-26",
+      "name": "Sports Illustrated",
+      "date": "2026-12-02",
+      "show": false
+    },
+    {
+      "claim": "Barcelona 4-1 Celta Vigo, 5 Dec 2026, Yamal absent with a hamstring injury; re-read 7 Dec 2026: unchanged",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401882783",
+      "name": "ESPN",
+      "date": "2026-12-05",
+      "show": false
+    },
+    {
+      "claim": "Opta supercomputer projection of the final league-phase table: Barcelona 4th (17.44 xPts), Man City 7th (14.87 xPts); made before the injury",
+      "url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-champions-league-table-matchday-5",
+      "name": "Sports Illustrated (Opta)",
+      "date": "2026-11-26",
+      "show": false
+    },
+    {
+      "claim": "KickOff 'predictive algorithm' for Barcelona v Man City: Barcelona 48 %, draw 20 %, Man City 32 % (read 6 Dec 2026 19:08 UTC; page has no update stamp and changed between reads: 52/19/29 earlier on 6 Dec; archived copy work/p03/archive/kickoff_20261206T190846Z.html). Re-read 7 Dec 2026 ~05:10 UTC: still 48/20/32, kick-off 'Tuesday 8 December, 20:00' at Camp Nou. Prediction snapshot, not advice",
+      "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/barcelona-vs-man-city/",
+      "name": "KickOff.co.uk",
+      "date": "2026-12-07",
+      "show": true
+    },
+    {
+      "claim": "Champions League head-to-head: 6 completed games, Barcelona 5 wins, 0 draws, Man City 1 win; fixture list gives Man City 3-1 Barcelona on 01/11/2016; 2026/27 matchday 6 Barcelona v Man City upcoming; re-read 7 Dec 2026: unchanged (Barcelona 5, Man City 1, 0 draws)",
+      "url": "https://www.uefa.com/uefachampionsleague/history/h2h/50080/52919",
+      "name": "UEFA.com",
+      "date": "2026-12-07",
+      "show": false
+    },
+    {
+      "claim": "2013/14 last 16: Man City 0-2 Barcelona (18 Feb 2014), Barcelona 2-1 Man City at Camp Nou (12 Mar 2014); aggregate 4-1",
+      "url": "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_knockout_phase",
+      "name": "Wikipedia",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "2014/15 last 16: Man City 1-2 Barcelona (24 Feb 2015), Barcelona 1-0 Man City at Camp Nou (18 Mar 2015); aggregate 3-1",
+      "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Champions_League_knockout_phase",
+      "name": "Wikipedia",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "2016/17 group C: Barcelona 4-0 Man City at Camp Nou (19 Oct 2016); Man City 3-1 Barcelona (1 Nov 2016)",
+      "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_UEFA_Champions_League_group_stage",
+      "name": "Wikipedia",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "Yamal born 13 Jul 2007; Barcelona debut 29 Apr 2023",
+      "url": "https://en.wikipedia.org/wiki/Lamine_Yamal",
+      "name": "Wikipedia",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "2025 Ballon d'Or: Dembele 1st (1,380 pts), Yamal 2nd (1,059 pts), 22 Sep 2025. Single outlet (two Wikipedia pages); no independent second source fetched",
+      "url": "https://en.wikipedia.org/wiki/2025_Ballon_d%27Or",
+      "name": "Wikipedia",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "Barcelona v Man City, UEFA Champions League matchday 6, Tue 8 Dec, 21:00 CET, Spotify Camp Nou (club match page, read 7 Dec 2026)",
+      "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027",
+      "name": "FC Barcelona",
+      "date": "2026-12-07",
+      "show": false
+    }
+  ],
+  "footage_credits": [
+    "FC Barcelona official YouTube channel, upload 2026-12-02: FC BARCELONA 2 vs 1 ATLETICO MADRID (lajmOdxotDQ), moments m02, m03, m09, m11, m13, m15, m16, m17, m18, m19. FC Barcelona official YouTube channel, upload 2026-11-29: Deportivo v Barcelona (Oc5YPaVODYU), moments m05, m12.",
+    "LaLiga official YouTube channel, uploads 2026-12-02 (PdN0apYhzys, moment m01) and 2026-11-29 (vs2MdiqjJkM, moment m07).",
+    "Man City official YouTube channel, upload 2026-12-03: HIGHLIGHTS Man City 2-0 Leeds (xOC1zR6wsB4), t05 pool moment m04 (clips 25-27, Haaland, used as City stand-in footage for the fixture lines) and m05 (clip 30, ball in the net from the goal-line camera, generic stand-in under the reveal; no team or score visible).",
+    "Rights: uncleared third-party broadcast footage; needs clearance or counsel decision. Not licensed. No claim of a licence is made anywhere."
+  ],
+  "publish": {
+    "title": "YAMAL IS OUT. HOW MANY UCL WINS HAS CITY OVER BARCA?",
+    "description": "Yamal is out until January and Man City visit Tuesday. How many Champions League games have City won v Barcelona? A, B or C.\n\nYamal has 15 goals and 15 assists in 19 games this season (Reuters, 3 Dec 2026). Barcelona say tests found a mild right hamstring injury (ESPN, 3 Dec 2026). Opta's supercomputer projected the league phase on 26 Nov 2026: Barcelona 4th, City 7th (Sports Illustrated). KickOff's prediction algorithm, read 7 Dec 2026: Barcelona 48 %, draw 20 %, City 32 %.\nNext: Barcelona v Man City, Camp Nou, Tue 8 Dec 2026.\n\nWhich letter did you lock in?\n\nModel figures and statistics are third-party numbers for information only, with the source and date shown in the video; not betting advice.\nFootage: FC Barcelona, LaLiga and Man City official YouTube channels (uncleared third-party broadcast footage, used for commentary; credits and takedown on request). Narration is AI-generated (synthetic voice).\nMusic: \"Electro Dreams\" by Arulo, Mixkit.\n\nMore football stories: https://aboutfootball.uk\n#Shorts #Yamal #Barcelona",
+    "tags": [
+      "Yamal",
+      "Lamine Yamal",
+      "Barcelona",
+      "Manchester City",
+      "Champions League",
+      "Yamal injury",
+      "Barcelona v Man City",
+      "football quiz"
+    ],
+    "pinned_comment": "Which letter did you lock in: A, B or C? And who wins on Tuesday at Camp Nou? Sources are in the description.  [Use only before kick-off on 8 Dec 2026; delete the Tuesday question after.]",
+    "category": "Sports",
+    "standins": "Stand-in footage: no Celta, 2014-2016 or Barcelona-v-City match footage is used. Pictures under those lines are recent Barcelona (2 Dec and 29 Nov 2026) and Man City (2 Dec 2026) clips."
+  },
+  "clips_plan": [
+    {
+      "clip": "01",
+      "moment": "dl:atm_fcb",
+      "in_s": 90.05,
+      "out_s": 92.4,
+      "subject_t": 91.3,
+      "subject_box": [
+        0.45,
+        0.14,
+        0.29,
+        0.85
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Yamal close-up jogging, same take as 02 (FC Barcelona Atletico reel, dl 90.05-92.4). Under 'fifteen goals, fifteen assists'. Loop echo clip at the end.",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "02",
+      "moment": "dl:atm_fcb",
+      "in_s": 92.4,
+      "out_s": 94.1,
+      "subject_t": 93.4,
+      "subject_box": [
+        0.4469,
+        0.0333,
+        0.2411,
+        0.9565
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Continuation of 01 (dl 92.4-94.1), zoom_base 1.25. Under 'Yamal is out until January': Yamal only, no injury shown.",
+      "zoom_base": 1.25,
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "03",
+      "moment": "dl:atm_fcb",
+      "in_s": 2.75,
+      "out_s": 5.1,
+      "subject_t": 3.5,
+      "subject_box": [
+        0.22,
+        0.03,
+        0.52,
+        0.67
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Referee with the match ball, then the empty Camp Nou tunnel pillar with Spotify board (FC Barcelona Atletico reel dl 2.75-5.1, 2.35 s). Atmosphere under the quiz question. Not City footage. Stops before Atletico jackets enter at about dl 5.5.",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "04",
+      "moment": "dl:atm_fcb",
+      "in_s": 8.4,
+      "out_s": 10.4,
+      "subject_t": 8.9,
+      "subject_box": [
+        0.62,
+        0.1,
+        0.3,
+        0.88
+      ],
+      "event_t": 10.15,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Raphinha walks on and takes a corner (dl 8.4-10.4). Tracker slipped, so waypoints 9.6:0.3625,0.3333,0.2943,0.662 ; 10.15:0.0344,0.3056,0.4693,0.6843. Event 10.15 = corner strike.",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "05",
+      "moment": "dl:atm_fcb",
+      "in_s": 177.35,
+      "out_s": 179.6,
+      "subject_t": 178.0,
+      "subject_box": [
+        0.45,
+        0.0667,
+        0.313,
+        0.9231
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "KOUNDE 200 huddle (dl 177.35-179.6). Atmosphere under 'A, three. B, one. C, none.'",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "06",
+      "moment": "dl:dep_fcb",
+      "in_s": 19.6,
+      "out_s": 22.3,
+      "subject_t": 20.1,
+      "subject_box": [
+        0.375,
+        0.1,
+        0.2536,
+        0.862
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Yamal celebrating, LAMINE YAMAL 10 legible (dl 19.6-22.3, Deportivo 29 Nov).",
+      "src_url": "https://www.youtube.com/watch?v=Oc5YPaVODYU",
+      "src_unit": "seconds in the full source reel work/p03/dl/dep_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "07",
+      "moment": "dl:dep_laliga",
+      "in_s": 88.0,
+      "out_s": 90.45,
+      "subject_t": 88.5,
+      "subject_box": [
+        0.6312,
+        0.2278,
+        0.2411,
+        0.4843
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Yamal dribbling on the right (LaLiga Deportivo reel dl 88.0-90.45). OCASO board and LaLiga logo faintly visible at the edge (residual, not betting).",
+      "src_url": "https://www.youtube.com/watch?v=vs2MdiqjJkM",
+      "src_unit": "seconds in the full source reel work/p03/dl/dep_laliga.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "08",
+      "moment": "dl:atm_fcb",
+      "in_s": 29.68,
+      "out_s": 31.83,
+      "subject_t": 29.8,
+      "subject_box": [
+        0.0344,
+        0.1889,
+        0.1943,
+        0.712
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Yamal run before the foul (dl 29.68-31.83), stops before contact. Tracker locked on the wrong player at first: re-seeded at t=29.8 on Yamal, waypoints 30.4:0.03,0.10,0.26,0.72 ; 31.0:0.1938,0.1,0.2224,0.7343 ; 31.6:0.2031,0.1667,0.1943,0.6176. Blurred score-bug sliver top-left (residual).",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "09",
+      "moment": "dl:dep_fcb",
+      "in_s": 103.6,
+      "out_s": 105.6,
+      "subject_t": 104.6,
+      "subject_box": [
+        0.2031,
+        0.0944,
+        0.5474,
+        0.9009
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "RAPHINHA 11 back close-up (FC Barcelona Deportivo reel dl 103.6-105.6). Replaces m16, whose window was only 1.15 s and showed the captain without a clear name.",
+      "src_url": "https://www.youtube.com/watch?v=Oc5YPaVODYU",
+      "src_unit": "seconds in the full source reel work/p03/dl/dep_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "10",
+      "moment": "m19",
+      "in_s": 2.6,
+      "out_s": 5.0,
+      "subject_t": 3.4,
+      "subject_box": [
+        0.0781,
+        0.4389,
+        0.3005,
+        0.5509
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Opta line: Barcelona squad huddle (2 Dec), second window of m19. Atmosphere; no individual claim. Dissolve in."
+    },
+    {
+      "clip": "11",
+      "moment": "m01",
+      "in_s": 2.6,
+      "out_s": 4.2,
+      "subject_t": 2.7,
+      "subject_box": [
+        0.5219,
+        0.1611,
+        0.2474,
+        0.562
+      ],
+      "event_t": 4.1,
+      "event_kind": "foul",
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "'He won a penalty': Yamal #10 fouled, clock 25:4x BAR 0 ATM 0, foul at about 4.1 s of the raw file (about 1.5 s into this clip, i.e. on 'won a penalty'). Raphinha's penalty clip is NOT used here any more."
+    },
+    {
+      "clip": "12",
+      "moment": "m03",
+      "in_s": 3.0,
+      "out_s": 5.6,
+      "subject_t": 3.0,
+      "subject_box": [
+        0.4875,
+        0.0056,
+        0.2161,
+        0.8898
+      ],
+      "event_t": 5.5,
+      "event_kind": "goal",
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "'then scored the second goal': goal replay from the FC Barcelona angle. #10 dribbling at 3.0-3.9 s (verified in peek m03_3.0), scramble, ball in net at 5.5 s. Starts on 'then scored'; net frame should land on 'goal' (check with whisper times; set ev_at / dur_s after voice13 runs). Not narrated as a curler. Score bug already 2-0 (replay)."
+    },
+    {
+      "clip": "13",
+      "moment": "m09",
+      "in_s": 2.0,
+      "out_s": 2.35,
+      "subject_t": 2.2,
+      "subject_box": [
+        0.3,
+        0.1333,
+        0.3255,
+        0.8509
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "'in the sixty-second minute, he came off': Yamal beside the staff, clock 61:37 BAR 2 ATM 0. ONLY 2.0-2.35 s is clean: a LaLiga wipe graphic is burned into m09 from about 2.5 s, so do not extend. Plays at 0.55x (explicit rate)."
+    },
+    {
+      "clip": "14",
+      "moment": "dl:atm_fcb",
+      "in_s": 116.9,
+      "out_s": 118.5,
+      "subject_t": 117.2,
+      "subject_box": [
+        0.4,
+        0.15,
+        0.3,
+        0.8
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Substitution hug (dl 116.9-118.5). Coach's back first, Yamal at the end. SALE LAMINE / ENTRA ADEYEMI graphic mostly outside the crop. Plays at 0.55x.",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "15",
+      "moment": "m13",
+      "in_s": 4.2,
+      "out_s": 5.9,
+      "subject_t": 4.6,
+      "subject_box": [
+        0.3906,
+        0.0611,
+        0.3224,
+        0.9287
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "'The club says: mild hamstring injury. Out until January.': Yamal walks away along the touchline, profile then back of shirt. Picture does NOT claim a limp or an injury; the voice attributes it to the club. Plays at 0.55x. Graphic at lower-left is outside the crop here."
+    },
+    {
+      "clip": "16",
+      "moment": "dl:dep_fcb",
+      "in_s": 86.45,
+      "out_s": 88.25,
+      "subject_t": 87.4,
+      "subject_box": [
+        0.33,
+        0.1056,
+        0.4,
+        0.8843
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Raphinha back close-up applauding (FC Barcelona Deportivo reel dl 86.45-88.25). Clean, no score bug.",
+      "src_url": "https://www.youtube.com/watch?v=Oc5YPaVODYU",
+      "src_unit": "seconds in the full source reel work/p03/dl/dep_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "17",
+      "moment": "dl:atm_fcb",
+      "in_s": 44.1,
+      "out_s": 47.6,
+      "subject_t": 45.2,
+      "subject_box": [
+        0.2719,
+        0.2833,
+        0.3943,
+        0.6898
+      ],
+      "event_t": 45.3,
+      "event_kind": "strike",
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Raphinha penalty run-up, strike and goal (dl 44.1-47.6, event 45.3). Plays at 0.62x. Disjoint from clip 21.",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "18",
+      "moment": "m19",
+      "in_s": 5.0,
+      "out_s": 5.6,
+      "subject_t": 5.3,
+      "subject_box": [
+        0.45,
+        0.0667,
+        0.313,
+        0.9231
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "'Lock in your answer.': last 0.6 s of the huddle, slowed 0.5x then frozen (freeze under 1 s). Atmosphere. Re-run peek.py at 5.3 s before prep (box copied from clip 05)."
+    },
+    {
+      "clip": "19",
+      "moment": "m09",
+      "in_s": 0.9,
+      "out_s": 1.45,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.2031,
+        0.1667,
+        0.3911,
+        0.8287
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "THINK hold: back of shirt LAMINE YAMAL 10 (clock 53:14), then freeze with slow push-in, seen through the hourglass window. Window stops at 1.45 s: the hard cut to the substitution (61:37) happens between 1.5 and 2.0 s, so never extend past 1.5 s."
+    },
+    {
+      "clip": "20",
+      "moment": "m01",
+      "in_s": 0.0,
+      "out_s": 2.6,
+      "subject_t": 1.5,
+      "subject_box": [
+        0.4156,
+        0.2278,
+        0.163,
+        0.4676
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Reveal: Yamal's dribble before the foul (2 Dec), neutral hero picture behind the large answer card, slowed about 1.4x. Window disjoint from clip 11. No 2016 or City footage exists: the 'three-one, November twenty sixteen' words run on non-matching footage."
+    },
+    {
+      "clip": "21",
+      "moment": "m18",
+      "in_s": 0.0,
+      "out_s": 0.9,
+      "subject_t": 0.4,
+      "subject_box": [
+        0.2719,
+        0.2833,
+        0.3943,
+        0.6898
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Closer 'Barcelona won the other five': Raphinha at the spot before the penalty (2 Dec), plays at 0.6x. Disjoint from clip 17. Then clip 01 repeats as the loop echo of frame 1."
+    },
+    {
+      "clip": "22",
+      "moment": "dl:dep_fcb",
+      "in_s": 76.4,
+      "out_s": 78.3,
+      "subject_t": 77.0,
+      "subject_box": [
+        0.1844,
+        0.0167,
+        0.5099,
+        0.9731
+      ],
+      "event_t": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "NEW. Yamal back, LAMINE YAMAL 10 (FC Barcelona Deportivo reel dl 76.4-78.3). Second shot of line 4 so 08 does not freeze.",
+      "src_url": "https://www.youtube.com/watch?v=Oc5YPaVODYU",
+      "src_unit": "seconds in the full source reel work/p03/dl/dep_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "23",
+      "moment": "dl:atm_fcb",
+      "in_s": 162.4,
+      "out_s": 163.45,
+      "subject_t": 162.8,
+      "subject_box": [
+        0.1313,
+        0.1111,
+        0.4661,
+        0.8787
+      ],
+      "event_t": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "NEW. Raphinha close-up, face (dl 162.4-163.45). Second shot of line 10 so clip 17 does not carry the whole line.",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "24",
+      "moment": "dl:atm_fcb",
+      "in_s": 172.0,
+      "out_s": 173.35,
+      "subject_t": 172.9,
+      "subject_box": [
+        0.2344,
+        0.0056,
+        0.4443,
+        0.9731
+      ],
+      "event_t": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "NEW. Backs of Eric 24, Cubarsi 5 and Christensen 15 walking (dl 172.0-173.35). Third shot of line 10.",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ",
+      "src_unit": "seconds in the full source reel work/p03/dl/atm_fcb.mp4 (not a raw moment window)"
+    },
+    {
+      "clip": "25",
+      "moment": "t05:m04",
+      "in_s": 0.3,
+      "out_s": 2.25,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.1859,
+        0.1778,
+        0.5721,
+        0.8116
+      ],
+      "event_t": 1.2,
+      "event_kind": "celebration",
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "FIX R1. Haaland back HAALAND 9 fist pump, Man City 2-0 Leeds 2 Dec 2026 (Man City official upload 3 Dec 2026, t05 pool m04). Picture = 'City visit Tuesday'. No scorebug/betting board in crop.",
+      "src_url": "https://www.youtube.com/watch?v=xOC1zR6wsB4",
+      "src_file": "<VIDEO_OPS>/research/football100/v13/work/t05/raw/m04.mp4"
+    },
+    {
+      "clip": "26",
+      "moment": "t05:m04",
+      "in_s": 2.7,
+      "out_s": 3.8,
+      "subject_t": 3.0,
+      "subject_box": [
+        0.4219,
+        0.2306,
+        0.3831,
+        0.7644
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "FIX R1. Haaland face (turn), same take. Under 'City seventh' (Opta line).",
+      "src_url": "https://www.youtube.com/watch?v=xOC1zR6wsB4",
+      "src_file": "<VIDEO_OPS>/research/football100/v13/work/t05/raw/m04.mp4"
+    },
+    {
+      "clip": "27",
+      "moment": "t05:m04",
+      "in_s": 3.8,
+      "out_s": 4.75,
+      "subject_t": 4.0,
+      "subject_box": [
+        0.4219,
+        0.2306,
+        0.3831,
+        0.7644
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "FIX R1. Haaland face, same take, stops before Leeds #30 enters. Under 'City thirty-two' (KickOff line).",
+      "src_url": "https://www.youtube.com/watch?v=xOC1zR6wsB4",
+      "src_file": "<VIDEO_OPS>/research/football100/v13/work/t05/raw/m04.mp4"
+    },
+    {
+      "clip": "29",
+      "moment": "dl:atm_fcb",
+      "in_s": 97.9,
+      "out_s": 99.1,
+      "subject_t": 98.5,
+      "subject_box": [
+        0.425,
+        0.0667,
+        0.2661,
+        0.9176
+      ],
+      "event_t": 98.5,
+      "event_kind": "celebration",
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "FIX R1. Barcelona players celebrating (Yamal front), Barcelona 2-1 Atletico 2 Dec 2026, FC Barcelona reel dl 97.9-99.1 (camera zoom-in, no cut until 99.16). Generic Barcelona stand-in under 'Barcelona won the other five' (replaces clip 21 with the Atletico keeper).",
+      "src_url": "https://www.youtube.com/watch?v=lajmOdxotDQ"
+    },
+    {
+      "clip": "30",
+      "moment": "t05:m05",
+      "in_s": 0.7,
+      "out_s": 3.6,
+      "subject_t": 1.5,
+      "subject_box": [
+        0.22,
+        0.47,
+        0.2,
+        0.3
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 0,
+      "slowmo": null,
+      "blur": 0,
+      "zoom_base": 1.3,
+      "why": "FIX R1b. Generic ball-in-net (goal-line camera), Man City 2-0 Leeds 2 Dec 2026 (Man City official upload 3 Dec 2026, t05 pool m05). Fixed crop (track-json hold, cx 0.32 cy 0.62, zoom 1.3) keeps the 2-0 scorebug out of frame. Replaces clip 03 (LaLiga match ball on the plinth) under the reveal 'One win: three-one, in twenty sixteen'. No team, player or score identifiable; no 2016 footage exists.",
+      "src_url": "https://www.youtube.com/watch?v=xOC1zR6wsB4",
+      "src_file": "<VIDEO_OPS>/research/football100/v13/work/t05/raw/m05.mp4"
+    }
+  ],
+  "publish_by": "2026-12-08T18:00:00+02:00 (Europe/Sofia). Kick-off Tue 8 Dec 2026, 20:00 UK. After that the time words, the forecast and the pinned comment are stale: rewrite or drop.",
+  "clips_lane_log": [
+    "CLIPS lane p03 (2026-12-07): clips_plan windows for 01-09,14,16,17 replaced by longer windows cut from the full club reels in work/p03/dl/ (moment 'dl:<reel>', times in reel seconds); old raw-moment windows were too short for the shot slots. Clips 10-13,15,18-21 unchanged. New clips 22-24.",
+    "09: moment m16 -> dl:dep_fcb 103.6-105.6 (RAPHINHA 11 back). 08: window now stops before the foul (old window included contact, mismatched line 4).",
+    "No yt-dlp downloads in this lane. Old clips kept in work/p03/clips/_prev_run/. Story backup: stories/_bak/p03.pre_clips_lane.json",
+    "L1 shots: [{\"clip\": \"01\"}, {\"clip\": \"02\"}] -> [{\"clip\": \"01\", \"dur_s\": 3.2}, {\"clip\": \"02\"}]  (01 window now 2.37 s, 02 1.70 s; 01 held to 3.2 s so 02 gets the remainder, no long freeze)",
+    "L4 shots: [{\"clip\": \"08\"}] -> [{\"clip\": \"08\", \"dur_s\": 3.0}, {\"clip\": \"22\"}] (08 now stops before the foul; 22 added as second picture, Yamal back LAMINE YAMAL 10)",
+    "L10 shots: [{\"clip\": \"17\", \"rate\": 0.62}] -> [{\"clip\": \"17\", \"rate\": 0.62, \"dur_s\": 4.2}, {\"clip\": \"23\", \"rate\": 0.62, \"dur_s\": 1.7}, {\"clip\": \"24\", \"rate\": 0.62}] (23 and 24 added so the forecast line has three pictures instead of one 8 s clip; all Barcelona only)",
+    "L1 edit correction: 01 dur_s set to 3.2 (not 3.4) so rate stays above the 0.72 auto slow-mo floor (2.37/3.2=0.74).",
+    "03: window extended 2.75-4.45 -> 2.75-5.1 (still before Atletico jackets enter the tunnel) to cut the freeze under the quiz question."
+  ],
+  "lead_s": 0.05,
+  "gap_s": 0.08,
+  "build_log": [
+    "2026-12-07 build lane: voice.speed 1.04->1.15 and story lead_s 0.05 / gap_s 0.08 because first voice run gave 70.0 s (cap 58).",
+    "2026-12-07 build lane: trimmed words to meet 58 s cap (speech 59.4 s at speed 1.15 incl. 2.5 s think): L8 dropped 'Out until January.' (already said in L1, in sources/ESPN sub), L10 dropped 'My read: Barcelona, even without Yamal.' (opinion line, no fact lost; answer not touched).",
+    "quiz.trigger_words B/C: t_offset +0.64 / +0.50 s because Whisper stretches the word onsets over the 0.3 s pauses; measured speech onsets in voice/p03_2.wav (energy): A 5.93, B 7.04, C 8.18 s, ASR said 5.90, 6.40, 7.68.",
+    "L2 (quiz_q) gap_s 0.08->0.45 so the complete A/B/C card stays readable before the pill morph (rows complete only 0.8 s before line end otherwise).",
+    "L5 transition_in streak frames 18->28 (len 0.93 s, validator wants >=0.8); lower_third 'Opta supercomputer' shifted +0.2 s via t_offset so it starts after the streak.",
+    "L7 hero 62' t_offset -0.34 s: hero (min 2.4 s) must end before the L8 dot_wipe cover (cut at line start); it now enters ~0.3 s before 'sixty-second' ('Then, in the' is on the voice).",
+    "L10 transition_in hourglass REMOVED (was {\"kind\": \"hourglass\", \"theme\": \"ink\", \"frames\": 24}): hero 4-1 (min 2.4 s from 'four-one') would span the cover cut at L10 start, and a second hourglass 6 s before the quiz think-time hourglass is repetitive. L10 is now a hard cut; hero 4-1 kept.",
+    "L3 ball_marker t_offset 0.5->0.11, len 1.5->1.17: tracked head y < 300 px outside 14.98-16.19 s of the line (pill clamp warning).",
+    "L3 ball_marker final: t_offset 0.09, len 1.1 (after L2 gap change the head-dip samples moved to ~15.3 and 16.5-16.6 s).",
+    "L10 shot dur_s: 17 4.2->2.2, 23 1.7->1.2, 24 free (line is 4.4 s since the 'My read' sentence was cut; the builder scaled them by 0.7 and left clip 24 only 0.4 s).",
+    "L11 shot 18: dur_s removed (line is 1.4 s, was 1.6).",
+    "L1 shot clip 01: in_s 0.14, dur_s 3.2->3.05; L14 closing shot clip 01: in_s 0.14. Frames 0-1 of clips/01.mp4 are a wide pitch shot (source cut 2 frames before the close-up); it showed as the cover frame.",
+    "L7 shot clip 13 dur_s 0.65->0.33: a burned-in dark-red board starts to grow at the bottom of clip 13 from ~0.35 s into the shot.",
+    "L8 dot_wipe anchor track:clip:15 -> fixed x=430,y=560: the track box of clip 15 is >1 frame high, so the dot popped at the very top edge (y~45).",
+    "quiz.answer_source shortened from 'UEFA.com Champions League head-to-head, read 6 Dec 2026 (6 games: Barcelona 5, City 1)' to 'UEFA.com head-to-head, 6 Dec 2026': the long text overflowed the reveal card on both sides (clipped, block pushed left). Still named and dated; 'Barcelona 5, City 1' stays in facts.md and publish.json sources.",
+    "2026-12-07 fix r1: re-voiced (respell map: Yamahl/Op-ta/Kick-off/Selta; reveal 'The answer is B'). Energy onsets in voice/p03_2.wav: A 5.92, B 7.03, C 8.17 s; Whisper 5.90/6.82/8.06 -> B t_offset 0.21, C 0.11.",
+    "2026-12-07 fix r1: 58.6 s after re-voice (reveal wording + reordered claim). Trimmed: L4 'had', L7 'Then,', L10 'algorithm'->'model' (KickOff calls it a predictive algorithm/model), reveal 'November twenty sixteen'->'in twenty sixteen' (exact date 1 Nov 2016 stays on the reveal card answer_sub). L7 hero 62' len 2.0 (DOT_STYLE hold >= 2 s) + gap_s 0.25 so it ends before the L8 dot_wipe cover; reveal shot clip 03 rate 0.53.",
+    "2026-12-07 fix r1: L8 transition_in dot_wipe REMOVED (was {\"kind\": \"dot_wipe\", \"anchor\": {\"x\": 430, \"y\": 560}, \"theme\": \"ink\"}): build13 forces hero len >= 2.4 s, so hero 62' on its word always ran 0.3 s into the cover; also clears the 'cuts < 6 s apart' warnings (25.3/30.1/35.4). L8 enters with a 6-frame dissolve; L7 gap_s back to default.",
+    "2026-12-07 fix r1: L2 quiz_q gap_s 0.45->0.85 so the full A/B/C set holds longer before the pill (QA med).",
+    "2026-12-07 fix r1: shot durations pinned so the Haaland (City) shots start on the spoken 'City' (L5 09 2.27 + 23 1.45, L10 17 2.75) and the foul shot 11 cuts on 'then' (dur 1.2); L2 25 dur 2.5."
+  ],
+  "fix_log": [
+    "2026-12-07 fix lane r1: see facts.md 'Fix round 1' note. Claim line reordered (hook first), hook {ESPN, 3 Dec 2026}, answer_sub, reveal_large_s 2.8, 4-1 hero dropped, debut hero sub neutral, streak label OPTA, Opta lower_third on 'fourth', 62' hero on the word, lower_third y 1040, City shots 25-27 (Haaland), closer 29, reveal shot 03, lock_in shot 24; clips 10, 18, 20, 21, 23 no longer used.",
+    "2026-12-07 fix lane r1b (07:00-): freshness re-check 7 Dec (ESPN 3 Dec injury, ESPN 5 Dec 4-1 Celta, KickOff 48/20/32, UEFA h2h 5-1, FC Barcelona match page 8 Dec 21:00 CET Camp Nou): all unchanged; KickOff/UEFA dates -> 7 Dec. L4 vo reordered 'When they last met, he was nine.' and L7 'He came off after sixty-two minutes.' so the hero-token caption drop no longer leaves 'HE WAS WHEN' / 'IN THE'. quiz.kicker/question_display/question_short_display pre-cased (builder printed 'City UCL WINS v barca?'). L2 lower_third y 1040->1250 (sat directly under row C). Reveal shot clip 03 (LaLiga ball) -> new clip 30 (generic ball in net). Pinned comment no longer states the answer.",
+    "r1b re-voice: energy onsets voice/p03_2.wav A 5.93, B 7.04, C 8.18 s; Whisper 5.90/6.88/8.06 -> B t_offset 0.16, C 0.12.",
+    "r1b: L7 gap_s 0.2, hero 62' t_offset -0.1, hero MILD t_offset +0.13 (MILD still inside the spoken word 'mild', energy onset 0.93 s, Whisper 0.88-1.16 s) so hero starts are >= 2.5 s apart after the L7 rewording.",
+    "r1b: L2 lower_third t_offset +0.7 s (starts ~6.53 s, after the caption 'CITY VISIT TUESDAY' ends at 6.48 s): at y 1250 it collided with that caption from 5.83 s (frames 5.9-6.45 checked).",
+    "r1b: publish.description disclaimer/footage lines rewritten so build13.fix_description makes no edits (it had replaced two lines with the same disclaimer = duplicate line)."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+ "no": 39,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/039_newcastle_booed_at_home_as_everton_w.mp4",
+ "total": 44.63333333333333,
+ "outro_start": 39.11,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/039/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.6,
+   "end": 6.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/039/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 10.666666666666666,
+   "end": 12.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/039/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 16.933333333333334,
+   "end": 18.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/039/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 24.666666666666668,
+   "end": 26.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/039/s05.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 29.3,
+   "end": 30.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/039/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 33.6,
+   "end": 35.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/039/s07.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Ugly away win",
+   "a": 12.6,
+   "b": 14.2
+  },
+  {
+   "text": "86 seconds",
+   "a": 18.6,
+   "b": 19.9
+  }
+ ],
+ "caption_sprites": 122,
+ "whoosh": [
+  0.0,
+  4.449999999999999,
+  10.516666666666666,
+  16.783333333333335,
+  24.51666666666667,
+  29.150000000000002,
+  33.45,
+  39.01
+ ],
+ "shots": 14
+}

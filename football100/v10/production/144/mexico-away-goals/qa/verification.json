@@ -1,0 +1,58 @@
+{
+  "frames": 679,
+  "duration_seconds": 28.291666666666668,
+  "aac_sample_rate": 44100,
+  "shots": 13,
+  "actual_camera_files": [
+    "mexico-post.mp4",
+    "mexico-pre.mp4",
+    "mexico-stadium.mp4"
+  ],
+  "actual_camera_shots": 12,
+  "actual_camera_frames": 669,
+  "actual_camera_seconds": 27.875,
+  "actual_camera_percent": 98.5272,
+  "still_only_frames": 10,
+  "generated_only_frames": 0,
+  "generated_overlay_frames": 19,
+  "generated_overlay_seconds": 0.7916666666666666,
+  "generated_overlay_percent": 2.7982,
+  "generated_overlay_range": [
+    428,
+    447
+  ],
+  "maximum_source_window_greyscale_mae_0_to_255": 2.080349002849003,
+  "source_window_mae": [
+    1.896306216931217,
+    2.080349002849003,
+    1.8983191680486458,
+    1.9398654513888889,
+    1.902235725308642,
+    1.9097010030864197,
+    1.8662128894767784,
+    2.0510023148148147,
+    2.029385045422781,
+    1.900324577294686,
+    2.026936431623932,
+    1.923012566137566
+  ],
+  "scorecard_and_generated_union_frames": 58,
+  "scorecard_and_generated_union_percent": 8.542,
+  "caps_cues": 24,
+  "synchronised_original_quotes": [
+    {
+      "first_frame": 546,
+      "end_seconds": 24.47,
+      "camera": "mexico-post.mp4",
+      "actor": "Rafael M\u00e1rquez",
+      "source_in": 836.45,
+      "source_out": 838.17,
+      "normalised_waveform_similarity": 0.6218,
+      "offset_ms": -0.083
+    }
+  ],
+  "cover_second": 0.35,
+  "lufs": -14.55,
+  "true_peak_dbtp": -2.75,
+  "sha256": "9b5c7a2c049433e68ba77485675ce2a92de409d4b43932ef8a52441462b4c24e"
+}

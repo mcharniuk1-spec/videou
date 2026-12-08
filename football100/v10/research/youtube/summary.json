@@ -1,0 +1,79 @@
+{
+  "historical_count_by_kind": {
+    "short": 1000,
+    "long": 1227
+  },
+  "historical_unique_ids": 2227,
+  "new_id_overlap_with_historical": 0,
+  "new_count_by_kind": {
+    "long": 1321,
+    "short": 1306
+  },
+  "qualified_count_by_kind": {
+    "long": 1190,
+    "short": 1145
+  },
+  "excluded_count_by_kind": {
+    "long": 131,
+    "short": 161
+  },
+  "watch_count_by_kind": {
+    "long": 44,
+    "short": 129
+  },
+  "feed_count_by_kind": {
+    "long": 368,
+    "short": 154
+  },
+  "popular_count": 319,
+  "popular_channels": 11,
+  "popular_new_vs_finalized_history": 319,
+  "popular_also_in_latest": 5,
+  "coverage": {
+    "title": {
+      "long": 1190,
+      "short": 1145
+    },
+    "views": {
+      "long": 1190,
+      "short": 1145
+    },
+    "subscribers": {
+      "short": 1145,
+      "long": 1126
+    },
+    "upload_date": {
+      "long": 44,
+      "short": 129
+    },
+    "publish_date": {
+      "long": 401,
+      "short": 272
+    },
+    "duration_seconds": {
+      "long": 1190,
+      "short": 129
+    },
+    "views_per_day": {
+      "long": 401,
+      "short": 272
+    },
+    "views_per_subscriber": {
+      "short": 1145,
+      "long": 1126
+    },
+    "description_excerpt": {
+      "long": 398,
+      "short": 227
+    },
+    "first_sentence_hook": {},
+    "heatmap_peak": {}
+  },
+  "browser_opening_samples": {
+    "short": 3
+  },
+  "browser_full_viewings": {
+    "short": 0,
+    "long": 0
+  }
+}

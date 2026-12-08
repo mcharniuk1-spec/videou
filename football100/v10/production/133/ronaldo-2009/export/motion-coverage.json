@@ -1,0 +1,66 @@
+{
+  "master": "133-ronaldo-number-nine.mp4",
+  "sha256": "ec292a74536f4da2f58adf36d0703288d639e9e251edc330d937a597660b3f40",
+  "fps": 24,
+  "frames": 495,
+  "real_motion_ranges": [
+    [
+      10,
+      42
+    ],
+    [
+      42,
+      93
+    ],
+    [
+      93,
+      117
+    ],
+    [
+      117,
+      154
+    ],
+    [
+      154,
+      199
+    ],
+    [
+      199,
+      245
+    ],
+    [
+      245,
+      277
+    ],
+    [
+      277,
+      338
+    ],
+    [
+      338,
+      365
+    ],
+    [
+      365,
+      411
+    ],
+    [
+      411,
+      450
+    ],
+    [
+      450,
+      495
+    ]
+  ],
+  "generated_ranges": [
+    [
+      430,
+      450
+    ]
+  ],
+  "real_motion_frames": 485,
+  "generated_frames": 20,
+  "real_motion_pct": 97.9798,
+  "generated_pct": 4.0404
+}

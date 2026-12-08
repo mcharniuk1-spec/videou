@@ -1,0 +1,38 @@
+{
+  "bpm": 119,
+  "copyright": "Original procedural About Football arrangement, no third-party samples",
+  "cues": [
+    {
+      "time": 0.14,
+      "label": "opening scoreboard ident"
+    },
+    {
+      "time": 5.858,
+      "label": "golden ball reveal"
+    },
+    {
+      "time": 14.793,
+      "label": "medal detail transition"
+    },
+    {
+      "time": 27.983,
+      "label": "football boot contact illustration"
+    },
+    {
+      "time": 29.283,
+      "label": "synthetic crowd after the illustrated strike"
+    },
+    {
+      "time": 33.493,
+      "label": "table row change"
+    },
+    {
+      "time": 36.773,
+      "label": "opening defeat whistle"
+    },
+    {
+      "time": 47.296,
+      "label": "site ident"
+    }
+  ]
+}

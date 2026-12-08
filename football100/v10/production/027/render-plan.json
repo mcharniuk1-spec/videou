@@ -1,0 +1,272 @@
+{
+  "id": "027",
+  "title": "INTER DE LIMEIRA LOST 2–0 AND STILL WENT UP",
+  "style": "neo-synthwave",
+  "poster": "poster.jpg",
+  "poster_4k": "poster-4k.jpg",
+  "fps": 24,
+  "release_status": "local archive proof until exact moving match content is cleared",
+  "beats": [
+    {
+      "narration": "They lost. They went up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/fonte-luminosa-2016.jpg",
+          "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+          "overlay": "LOST 2–0. STILL WENT UP.",
+          "weight": 1,
+          "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026?documento=Tabela+Detalhada",
+        "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/10/11/agora-saf-com-ronaldo-e-roberto-carlos-inter-de-limeira-volta-a-serie-b-depois-de-35-anos.ghtml"
+      ]
+    },
+    {
+      "narration": "Ferroviária beat Inter de Limeira two nil on eleven October, in the last round of Brazil’s Série C group.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/fonte-luminosa-2016.jpg",
+          "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+          "overlay": "11 OCT 2026 · GROUP C",
+          "weight": 1,
+          "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+        },
+        {
+          "kind": "animation",
+          "asset": "art/s01.mp4",
+          "label": "AI STADIUM ILLUSTRATION",
+          "overlay": "FERROVIÁRIA 2–0 INTER",
+          "start": 0,
+          "end": 3,
+          "weight": 1,
+          "source": "About Football original ImageGen-assisted illustration with typeset CBF facts."
+        },
+        {
+          "kind": "photo",
+          "asset": "media/limeirao-2010.jpg",
+          "label": "LIMEIRÃO ARCHIVE · 2010",
+          "overlay": "BRAZIL · SÉRIE C",
+          "weight": 1,
+          "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026?documento=Tabela+Detalhada",
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais"
+      ]
+    },
+    {
+      "narration": "Brusque drew one all with Paysandu. That left Inter and Brusque level in the table.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/brusque-2010.jpg",
+          "label": "BRUSQUE CITY ARCHIVE · 14 MAR 2010",
+          "overlay": "BRUSQUE 1–1 PAYSANDU",
+          "weight": 1,
+          "source": "Jezreel Grimm · CC BY 3.0 · BRUSQUE CITY ARCHIVE · 14 MAR 2010 · https://commons.wikimedia.org/wiki/File:Panoramabrusque.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/limeira-2011.jpg",
+          "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+          "overlay": "SECOND PLACE TIED ON POINTS",
+          "weight": 1,
+          "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026?documento=Tabela+Detalhada",
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais"
+      ]
+    },
+    {
+      "narration": "Seven points each. One win each. Goal difference? Zero for both.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/limeirao-2010.jpg",
+          "label": "LIMEIRÃO ARCHIVE · 2010",
+          "overlay": "7 POINTS EACH · 1 WIN EACH",
+          "weight": 1,
+          "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/fonte-luminosa-2016.jpg",
+          "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+          "overlay": "GOAL DIFFERENCE · BOTH 0",
+          "weight": 1,
+          "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais"
+      ]
+    },
+    {
+      "narration": "Article twenty takes the next step. Count all the goals scored in the group.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/limeira-2011.jpg",
+          "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+          "overlay": "ARTICLE 20 · GOALS SCORED",
+          "weight": 1,
+          "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/limeirao-2010.jpg",
+          "label": "LIMEIRÃO ARCHIVE · 2010",
+          "overlay": "WINS → GOAL DIFFERENCE → GOALS",
+          "weight": 1,
+          "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+        }
+      ],
+      "sources": [
+        "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_C_2026_f894bdfed3.pdf#page=9"
+      ]
+    },
+    {
+      "narration": "Inter had eleven. Brusque had ten. One extra goal across six games decided second place.",
+      "shots": [
+        {
+          "kind": "animation",
+          "asset": "art/s02.mp4",
+          "label": "AI STADIUM ILLUSTRATION",
+          "overlay": "11–10 · GOALS SCORED",
+          "start": 0,
+          "end": 3,
+          "weight": 1,
+          "source": "About Football original ImageGen-assisted illustration with typeset CBF facts."
+        },
+        {
+          "kind": "photo",
+          "asset": "media/limeira-2011.jpg",
+          "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+          "overlay": "INTER · 11 GOALS",
+          "weight": 1,
+          "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/brusque-2010.jpg",
+          "label": "BRUSQUE CITY ARCHIVE · 14 MAR 2010",
+          "overlay": "BRUSQUE · 10 GOALS",
+          "weight": 1,
+          "source": "Jezreel Grimm · CC BY 3.0 · BRUSQUE CITY ARCHIVE · 14 MAR 2010 · https://commons.wikimedia.org/wiki/File:Panoramabrusque.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais",
+        "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_C_2026_f894bdfed3.pdf#page=9"
+      ]
+    },
+    {
+      "narration": "Ferroviária topped the group. Inter went up in second.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/fonte-luminosa-2016.jpg",
+          "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+          "overlay": "1ST · FERROVIÁRIA",
+          "weight": 1,
+          "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/limeirao-2010.jpg",
+          "label": "LIMEIRÃO ARCHIVE · 2010",
+          "overlay": "2ND · INTER DE LIMEIRA",
+          "weight": 1,
+          "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais",
+        "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/10/11/agora-saf-com-ronaldo-e-roberto-carlos-inter-de-limeira-volta-a-serie-b-depois-de-35-anos.ghtml"
+      ]
+    },
+    {
+      "narration": "For Inter, it secured a return to Série B after thirty-five years.",
+      "shots": [
+        {
+          "kind": "animation",
+          "asset": "art/s03.mp4",
+          "label": "AI STADIUM ILLUSTRATION",
+          "overlay": "35 YEARS · BACK TO SÉRIE B",
+          "start": 0,
+          "end": 3,
+          "weight": 1,
+          "source": "About Football original ImageGen-assisted illustration with typeset CBF facts."
+        },
+        {
+          "kind": "photo",
+          "asset": "media/limeira-2011.jpg",
+          "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+          "overlay": "SÉRIE B · PROMOTION CONFIRMED",
+          "weight": 1,
+          "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais",
+        "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/10/11/agora-saf-com-ronaldo-e-roberto-carlos-inter-de-limeira-volta-a-serie-b-depois-de-35-anos.ghtml"
+      ]
+    },
+    {
+      "narration": "Eight days later, the investment deal was signed. Ronaldo and Roberto Carlos were among the investors.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/ronaldo-2019.jpg",
+          "label": "WEB SUMMIT ARCHIVE · 5 NOV 2019",
+          "overlay": "19 OCT · AGREEMENT SIGNED",
+          "weight": 1,
+          "source": "Stephen McCarthy / Web Summit via Sportsfile · CC BY 2.0 · WEB SUMMIT ARCHIVE · 5 NOV 2019 · https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/roberto-carlos-2023.jpg",
+          "label": "WEB SUMMIT ARCHIVE · 14 NOV 2023",
+          "overlay": "AFTER PROMOTION · INVESTORS",
+          "weight": 1,
+          "source": "Lukas Schulze / Web Summit via Sportsfile · CC BY 2.0 · WEB SUMMIT ARCHIVE · 14 NOV 2023 · https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg"
+        }
+      ],
+      "sources": [
+        "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/10/19/saf-da-inter-de-limeira-com-ronaldo-e-roberto-carlos-entre-os-investidores-e-assinada.ghtml"
+      ]
+    },
+    {
+      "narration": "Which number would you have checked first? See the full table at aboutfootball dot UK.",
+      "shots": [
+        {
+          "kind": "photo",
+          "asset": "media/limeirao-2010.jpg",
+          "label": "LIMEIRÃO ARCHIVE · 2010",
+          "overlay": "WHICH COLUMN FIRST?",
+          "weight": 1,
+          "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+        },
+        {
+          "kind": "photo",
+          "asset": "media/limeira-2011.jpg",
+          "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+          "overlay": "ABOUTFOOTBALL.UK",
+          "weight": 1,
+          "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+        }
+      ],
+      "sources": [
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais",
+        "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_C_2026_f894bdfed3.pdf#page=9"
+      ]
+    }
+  ]
+}

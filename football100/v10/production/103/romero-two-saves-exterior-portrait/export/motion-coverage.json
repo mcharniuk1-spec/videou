@@ -1,0 +1,42 @@
+{
+  "master": "103-romero-two-saves-portrait.mp4",
+  "sha256": "60648b8d89bfb30c29f5391504bc4e8c567d745d1e55882a9ae393d18306ec57",
+  "fps": 24,
+  "frames": 763,
+  "real_motion_ranges": [
+    [
+      12,
+      272
+    ],
+    [
+      287,
+      357
+    ],
+    [
+      373,
+      425
+    ],
+    [
+      441,
+      763
+    ]
+  ],
+  "generated_ranges": [
+    [
+      272,
+      287
+    ],
+    [
+      357,
+      373
+    ],
+    [
+      425,
+      441
+    ]
+  ],
+  "real_motion_frames": 704,
+  "generated_frames": 47,
+  "real_motion_pct": 92.2674,
+  "generated_pct": 6.1599
+}

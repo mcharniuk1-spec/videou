@@ -1,0 +1,113 @@
+{
+ "no": 52,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/052_klopp_s_germany_smash_netherlands_5.mp4",
+ "total": 47.833333333333336,
+ "outro_start": 42.3,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.633333333333334,
+   "end": 6.633333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 11.833333333333334,
+   "end": 13.833333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 17.7,
+   "end": 19.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC3",
+   "start": 24.033333333333335,
+   "end": 26.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 28.3,
+   "end": 29.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 32.6,
+   "end": 34.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s07.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 40.13333333333333,
+   "end": 41.63333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/052/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Three in eleven minutes",
+   "a": 19.6,
+   "b": 20.633333333333333
+  },
+  {
+   "text": "Three or four months",
+   "a": 30.466666666666665,
+   "b": 32.46666666666667
+  },
+  {
+   "text": "Last Adidas game",
+   "a": 36.96666666666667,
+   "b": 39.166666666666664
+  }
+ ],
+ "caption_sprites": 129,
+ "whoosh": [
+  0.0,
+  4.483333333333333,
+  11.683333333333334,
+  17.55,
+  23.883333333333336,
+  28.150000000000002,
+  32.45,
+  39.983333333333334,
+  42.2
+ ],
+ "shots": 15
+}

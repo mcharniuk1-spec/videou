@@ -1,0 +1,791 @@
+[
+ {
+  "run_id": "wf_09e8598d-ec9",
+  "name": "v9-gradual-comic-stories",
+  "description": "Rewrite 14 Shorts as gradual comic stories, fact-check them adversarially, then unify",
+  "started": 1795777726349,
+  "status": "completed",
+  "agents": 9,
+  "duration_min": 10.0,
+  "tokens": 1791021,
+  "tool_calls": 104,
+  "phases": [
+   "Write",
+   "Verify",
+   "Unify"
+  ],
+  "summary": "Rewrite 14 Shorts as gradual comic stories, fact-check them adversarially, then unify"
+ },
+ {
+  "run_id": "wf_0f4fce2e-6b0",
+  "name": "v9-art-text-qa",
+  "description": "Review every shot of the 14 football videos for broken text and glaring visual defects",
+  "started": 1795813947755,
+  "status": "completed",
+  "agents": 7,
+  "duration_min": 1.6,
+  "tokens": 1223268,
+  "tool_calls": 212,
+  "phases": [
+   "Review"
+  ],
+  "summary": "Review every shot of the 14 football videos for broken text and glaring visual defects"
+ },
+ {
+  "run_id": "wf_1a83cbd5-f86",
+  "name": "v10-prep-batch5",
+  "description": "Prepare v10 Shorts 169, 133, 159, 144, 057 in Studio up to Visibility (Public selected); recheck news facts for 159/144; stop on daily upload limit",
+  "started": 1796640516538,
+  "status": "killed",
+  "agents": 2,
+  "duration_min": 0.1,
+  "tokens": 125215,
+  "tool_calls": 0,
+  "phases": [
+   "Facts",
+   "v10 prep"
+  ],
+  "summary": "Prepare v10 Shorts 169, 133, 159, 144, 057 in Studio up to Visibility (Public selected); recheck news facts for 159/144; stop on daily upload limit"
+ },
+ {
+  "run_id": "wf_21c74691-7cc",
+  "name": "v13-dot-fix-round",
+  "description": "Fix systemic DOT/builder defects, verify them on one full build, then fix + independently QA each of the 10 v13 quiz Shorts",
+  "started": 1796607318569,
+  "status": "completed",
+  "agents": 33,
+  "duration_min": 286.6,
+  "tokens": 12127349,
+  "tool_calls": 3050,
+  "phases": [
+   "Core",
+   "Integrate",
+   "Stories",
+   "QA"
+  ],
+  "summary": "Fix systemic DOT/builder defects, verify them on one full build, then fix + independently QA each of the 10 v13 quiz Shorts"
+ },
+ {
+  "run_id": "wf_23b75fc1-27d",
+  "name": "v9-fix-blocker-shots",
+  "description": "Repair the blocker shots in the 9 affected shorts into a separate fix folder, then verify each repair",
+  "started": 1795814165830,
+  "status": "completed",
+  "agents": 10,
+  "duration_min": 5.8,
+  "tokens": 1365772,
+  "tool_calls": 236,
+  "phases": [
+   "Fix",
+   "Verify"
+  ],
+  "summary": "Repair the blocker shots in the 9 affected shorts into a separate fix folder, then verify each repair"
+ },
+ {
+  "run_id": "wf_280c7605-5ef",
+  "name": "v9-youtube-texts",
+  "description": "Write YouTube Shorts titles, descriptions and overlay hooks for 14 videos, then fact-check them adversarially",
+  "started": 1795783176374,
+  "status": "completed",
+  "agents": 4,
+  "duration_min": 2.2,
+  "tokens": 644147,
+  "tool_calls": 27,
+  "phases": [
+   "Write",
+   "Check"
+  ],
+  "summary": "Write YouTube Shorts titles, descriptions and overlay hooks for 14 videos, then fact-check them adversarially"
+ },
+ {
+  "run_id": "wf_333c6563-c8a",
+  "name": "football-writing-research",
+  "description": "Public + local research on sports-writing, journalism, short-video retention, narrative psychology and rights; 100-150 scored sources, 20+ figures, playbook",
+  "started": 1795686046675,
+  "status": "completed",
+  "agents": 8,
+  "duration_min": 15.2,
+  "tokens": 1739983,
+  "tool_calls": 417,
+  "phases": [
+   "Local",
+   "Public",
+   "Synthesis"
+  ],
+  "summary": "Public + local research on sports-writing, journalism, short-video retention, narrative psychology and rights; 100-150 scored sources, 20+ figures, playbook"
+ },
+ {
+  "run_id": "wf_341fb842-fdb",
+  "name": "v9-fix-round-2",
+  "description": "Second repair pass for the three shots that failed verification",
+  "started": 1795814762523,
+  "status": "completed",
+  "agents": 6,
+  "duration_min": 6.1,
+  "tokens": 846823,
+  "tool_calls": 148,
+  "phases": [
+   "Fix",
+   "Verify"
+  ],
+  "summary": "Second repair pass for the three shots that failed verification"
+ },
+ {
+  "run_id": "wf_34b0d5d0-de3",
+  "name": "v7-publish-metadata",
+  "description": "Write and fact-check YouTube metadata (title, description, hashtags, tags) for 15 selected Shorts",
+  "started": 1795713492296,
+  "status": "completed",
+  "agents": 4,
+  "duration_min": 0.4,
+  "tokens": 573832,
+  "tool_calls": 10,
+  "phases": [
+   "Write",
+   "Check"
+  ],
+  "summary": "Write and fact-check YouTube metadata (title, description, hashtags, tags) for 15 selected Shorts"
+ },
+ {
+  "run_id": "wf_3e34b69e-e16",
+  "name": "football-shorts-analysis",
+  "description": "Analyse 293 collected football Shorts (metadata) + visually sample ~12 top ones in Chrome; extract title/hook/cut/overlay/font patterns",
+  "started": 1795686146116,
+  "status": "completed",
+  "agents": 8,
+  "duration_min": 4.2,
+  "tokens": 1309116,
+  "tool_calls": 74,
+  "phases": [
+   "Slices",
+   "Visual",
+   "Synthesis"
+  ],
+  "summary": "Analyse 293 collected football Shorts (metadata) + visually sample ~12 top ones in Chrome; extract title/hook/cut/overlay/font patterns"
+ },
+ {
+  "run_id": "wf_4350185a-807",
+  "name": "v13-dot-scripts",
+  "description": "Write + fact-check + validate 10 DOT-style quiz scripts (story JSON, facts.md, clip plan) for the v13 pack",
+  "started": 1796562844054,
+  "status": "completed",
+  "agents": 30,
+  "duration_min": 408.0,
+  "tokens": 9671033,
+  "tool_calls": 2493,
+  "phases": [
+   "Write",
+   "Review",
+   "Fix"
+  ],
+  "summary": "Write + fact-check + validate 10 DOT-style quiz scripts (story JSON, facts.md, clip plan) for the v13 pack"
+ },
+ {
+  "run_id": "wf_44168734-1e7",
+  "name": "football-flagship-packs",
+  "description": "Write 10 flagship Shorts packs (script, banners, scene slots, Codex prompts, publish metadata) then independently fact-check and fix each",
+  "started": 1795686660670,
+  "status": "completed",
+  "agents": 20,
+  "duration_min": 12.4,
+  "tokens": 3862868,
+  "tool_calls": 257,
+  "phases": [
+   "Write",
+   "Verify"
+  ],
+  "summary": "Write 10 flagship Shorts packs (script, banners, scene slots, Codex prompts, publish metadata) then independently fact-check and fix each"
+ },
+ {
+  "run_id": "wf_473d28c5-0e4",
+  "name": "full-versions-qa",
+  "description": "Haiku skeptics check every real-footage insert against its narration line",
+  "started": 1795865732422,
+  "status": "completed",
+  "agents": 5,
+  "duration_min": 2.4,
+  "tokens": 732656,
+  "tool_calls": 39,
+  "phases": [
+   "QA"
+  ],
+  "summary": "Haiku skeptics check every real-footage insert against its narration line"
+ },
+ {
+  "run_id": "wf_6c52545b-e2f",
+  "name": "v3-visual-qa",
+  "description": "Visually review contact sheets of the 11 re-assembled Shorts (Codex comic frames integrated)",
+  "started": 1795452205877,
+  "status": "completed",
+  "agents": 4,
+  "duration_min": 2.5,
+  "tokens": 709591,
+  "tool_calls": 76,
+  "phases": [
+   "Review"
+  ],
+  "summary": "Visually review contact sheets of the 11 re-assembled Shorts (Codex comic frames integrated)"
+ },
+ {
+  "run_id": "wf_7f42b567-9bd",
+  "name": "v13-pins-v10-prep",
+  "description": "Post pinned comments on 7 published v13 Shorts; prepare top-ranked v10 Shorts in Studio up to Visibility (no Publish click) until the daily upload limit",
+  "started": 1796638166771,
+  "status": "completed",
+  "agents": 2,
+  "duration_min": 8.4,
+  "tokens": 512106,
+  "tool_calls": 112,
+  "phases": [
+   "Pins",
+   "v10 prep"
+  ],
+  "summary": "Post pinned comments on 7 published v13 Shorts; prepare top-ranked v10 Shorts in Studio up to Visibility (no Publish click) until the daily upload limit"
+ },
+ {
+  "run_id": "wf_83ec65a3-2a1",
+  "name": "v7-visual-audit",
+  "description": "Independent visual audit of 100 Football Shorts contact sheets, with adversarial verification of each finding",
+  "started": 1795702440064,
+  "status": "completed",
+  "agents": 131,
+  "duration_min": 2.3,
+  "tokens": 18741037,
+  "tool_calls": 454,
+  "phases": [
+   "Review",
+   "Verify"
+  ],
+  "summary": "Independent visual audit of 100 Football Shorts contact sheets, with adversarial verification of each finding"
+ },
+ {
+  "run_id": "wf_897e9835-7cf",
+  "name": "v10-prep-batch5",
+  "description": "Prepare v10 Shorts 169, 133, 159, 144, 057 in Studio up to Visibility (Public selected); recheck news facts for 159/144; stop on daily upload limit",
+  "started": 1796639655424,
+  "status": "completed",
+  "agents": 3,
+  "duration_min": 12.2,
+  "tokens": 585679,
+  "tool_calls": 140,
+  "phases": [
+   "Facts",
+   "v10 prep"
+  ],
+  "summary": "Prepare v10 Shorts 169, 133, 159, 144, 057 in Studio up to Visibility (Public selected); recheck news facts for 159/144; stop on daily upload limit"
+ },
+ {
+  "run_id": "wf_8a9f5f04-2b5",
+  "name": "v10-prep-batch",
+  "description": "Prepare a given list of v10 Shorts in Studio up to Visibility (Public selected); stop on daily upload limit. Stories come from args.stories",
+  "started": 1796640551134,
+  "status": "completed",
+  "agents": 1,
+  "duration_min": 12.9,
+  "tokens": 254631,
+  "tool_calls": 72,
+  "phases": [
+   "v10 prep"
+  ],
+  "summary": "Prepare a given list of v10 Shorts in Studio up to Visibility (Public selected); stop on daily upload limit. Stories come from args.stories"
+ },
+ {
+  "run_id": "wf_8bb931f8-a48",
+  "name": "v9-full-versions-prep",
+  "description": "Find freely licensed real media (metadata only) and repair 14 defective cartoon shots",
+  "started": 1795831373636,
+  "status": "completed",
+  "agents": 9,
+  "duration_min": 16.2,
+  "tokens": 2378167,
+  "tool_calls": 341,
+  "phases": [
+   "Real media",
+   "Repair",
+   "Verify"
+  ],
+  "summary": "Find freely licensed real media (metadata only) and repair 14 defective cartoon shots"
+ },
+ {
+  "run_id": "wf_8d563a58-c14",
+  "name": "v9-fix-outdated-facts",
+  "description": "Update four video stories and publish texts whose facts went out of date",
+  "started": 1795783580708,
+  "status": "completed",
+  "agents": 4,
+  "duration_min": 3.1,
+  "tokens": 666186,
+  "tool_calls": 43,
+  "phases": [
+   "Fix"
+  ],
+  "summary": "Update four video stories and publish texts whose facts went out of date"
+ },
+ {
+  "run_id": "wf_95ed1266-aa3",
+  "name": "football100-v12-factcheck",
+  "description": "Independently fact-check each of 10 v12 Shorts scripts against current web sources before publishing",
+  "started": 1796476918192,
+  "status": "completed",
+  "agents": 18,
+  "duration_min": 5.4,
+  "tokens": 2894291,
+  "tool_calls": 397,
+  "phases": [
+   "Check",
+   "Recheck"
+  ],
+  "summary": "Independently fact-check each of 10 v12 Shorts scripts against current web sources before publishing"
+ },
+ {
+  "run_id": "wf_96044b89-e9d",
+  "name": "v13-infra-research-footage",
+  "description": "Build v13 tooling (tracking/blur, Remotion HUD, music, Palmier recipe, assembler) in parallel with news research and exact-moment footage hunting for 12 candidate stories",
+  "started": 1796479191008,
+  "status": "completed",
+  "agents": 19,
+  "duration_min": 1389.3,
+  "tokens": 5634163,
+  "tool_calls": 1688,
+  "phases": [
+   "Tooling",
+   "Research",
+   "Footage"
+  ],
+  "summary": "Build v13 tooling (tracking/blur, Remotion HUD, music, Palmier recipe, assembler) in parallel with news research and exact-moment footage hunting for 12 candidate stories"
+ },
+ {
+  "run_id": "wf_a310ca49-43f",
+  "name": "v13-publish-prep",
+  "description": "Prepare 7 v13 Shorts in Studio up to the Visibility step (Public selected, no Publish click) and finish post-publish steps (SRT, pinned comment, metadata check) for p03 and t06",
+  "started": 1796625168328,
+  "status": "completed",
+  "agents": 9,
+  "duration_min": 214.3,
+  "tokens": 3499129,
+  "tool_calls": 566,
+  "phases": [
+   "Prep",
+   "Post"
+  ],
+  "summary": "Prepare 7 v13 Shorts in Studio up to the Visibility step (Public selected, no Publish click) and finish post-publish steps (SRT, pinned comment, metadata check) for p03 and t06"
+ },
+ {
+  "run_id": "wf_b14d0ea8-aa3",
+  "name": "inventory-remaining-edited",
+  "description": "Read-only inventory of finished-but-unpublished edited Shorts (v10/v11/v12 etc.) with publish-readiness verdicts",
+  "started": 1796584044064,
+  "status": "completed",
+  "agents": 2,
+  "duration_min": 28.6,
+  "tokens": 362622,
+  "tool_calls": 172,
+  "phases": [
+   "Inventory",
+   "Verify"
+  ],
+  "summary": "Read-only inventory of finished-but-unpublished edited Shorts (v10/v11/v12 etc.) with publish-readiness verdicts"
+ },
+ {
+  "run_id": "wf_b28e83e2-3b0",
+  "name": "football100-youtube-copy",
+  "description": "Write provocative titles and human-sounding, audience-engaging YouTube descriptions for all 100 Shorts",
+  "started": 1795425753528,
+  "status": "completed",
+  "agents": 11,
+  "duration_min": 4.9,
+  "tokens": 1917316,
+  "tool_calls": 98,
+  "phases": [
+   "Write copy",
+   "Audit"
+  ],
+  "summary": "Write provocative titles and human-sounding, audience-engaging YouTube descriptions for all 100 Shorts"
+ },
+ {
+  "run_id": "wf_b8265b95-6ec",
+  "name": "v10-prep-batch4",
+  "description": "Prepare the next 5 ranked v10 Shorts (165, 123, 180, 075, 176) in Studio up to Visibility with Public selected; stop on daily upload limit",
+  "started": 1796638900113,
+  "status": "completed",
+  "agents": 1,
+  "duration_min": 9.6,
+  "tokens": 336521,
+  "tool_calls": 88,
+  "phases": [
+   "v10 prep"
+  ],
+  "summary": "Prepare the next 5 ranked v10 Shorts (165, 123, 180, 075, 176) in Studio up to Visibility with Public selected; stop on daily upload limit"
+ },
+ {
+  "run_id": "wf_b9a5ccbc-248",
+  "name": "v10-prep-batch",
+  "description": "Prepare a given list of v10 Shorts in Studio up to Visibility (Public selected); stop on daily upload limit. Stories come from args.stories",
+  "started": 1796642159905,
+  "status": "killed",
+  "agents": 1,
+  "duration_min": 0.9,
+  "tokens": 161921,
+  "tool_calls": 10,
+  "phases": [
+   "v10 prep"
+  ],
+  "summary": "Prepare a given list of v10 Shorts in Studio up to Visibility (Public selected); stop on daily upload limit. Stories come from args.stories"
+ },
+ {
+  "run_id": "wf_be5a2f45-585",
+  "name": "v3-youtube-copy",
+  "description": "Rewrite YouTube titles/descriptions/tags for videos 011-020 using Shorts stats, then audit facts",
+  "started": 1795455288713,
+  "status": "completed",
+  "agents": 10,
+  "duration_min": 1.1,
+  "tokens": 1470692,
+  "tool_calls": 31,
+  "phases": [
+   "Write",
+   "Audit"
+  ],
+  "summary": "Rewrite YouTube titles/descriptions/tags for videos 011-020 using Shorts stats, then audit facts"
+ },
+ {
+  "run_id": "wf_c221e289-439",
+  "name": "v13-publish-youtube",
+  "description": "Publish the 10 QA-passed v13 DOT quiz Shorts to YouTube Studio in priority order (2 lanes, own tabs), verify metadata, add SRT and pinned comment",
+  "started": 1796624669494,
+  "status": "completed",
+  "agents": 3,
+  "duration_min": 6.4,
+  "tokens": 637040,
+  "tool_calls": 182,
+  "phases": [
+   "Publish",
+   "Verify"
+  ],
+  "summary": "Publish the 10 QA-passed v13 DOT quiz Shorts to YouTube Studio in priority order (2 lanes, own tabs), verify metadata, add SRT and pinned comment"
+ },
+ {
+  "run_id": "wf_c2815af7-dc3",
+  "name": "v7-footage-log",
+  "description": "Haiku agents log the existing local clips and match segments to script lines",
+  "started": 1795864289297,
+  "status": "completed",
+  "agents": 7,
+  "duration_min": 2.8,
+  "tokens": 1312347,
+  "tool_calls": 123,
+  "phases": [
+   "Log"
+  ],
+  "summary": "Haiku agents log the existing local clips and match segments to script lines"
+ },
+ {
+  "run_id": "wf_c607ad73-eec",
+  "name": "v7-publish-metadata",
+  "description": "Write and fact-check YouTube metadata (title, description, hashtags, tags) for 15 selected Shorts",
+  "started": 1795711572261,
+  "status": "completed",
+  "agents": 30,
+  "duration_min": 1.0,
+  "tokens": 4310089,
+  "tool_calls": 74,
+  "phases": [
+   "Write",
+   "Check"
+  ],
+  "summary": "Write and fact-check YouTube metadata (title, description, hashtags, tags) for 15 selected Shorts"
+ },
+ {
+  "run_id": "wf_c8179ed0-141",
+  "name": "v13-dot-style-kit",
+  "description": "Build the DOT-style Remotion overlay kit (transitions, typography, HUD, quiz card), music pool, integrate, adversarially review and fix",
+  "started": 1796561033812,
+  "status": "completed",
+  "agents": 14,
+  "duration_min": 455.9,
+  "tokens": 3693633,
+  "tool_calls": 943,
+  "phases": [
+   "Skeleton",
+   "Components",
+   "Integrate",
+   "Review"
+  ],
+  "summary": "Build the DOT-style Remotion overlay kit (transitions, typography, HUD, quiz card), music pool, integrate, adversarially review and fix"
+ },
+ {
+  "run_id": "wf_cbebe90e-847",
+  "name": "v7-visual-audit",
+  "description": "Independent visual audit of 100 Football Shorts contact sheets, with adversarial verification of each finding",
+  "started": 1795709416154,
+  "status": "completed",
+  "agents": 16,
+  "duration_min": 0.9,
+  "tokens": 2409743,
+  "tool_calls": 129,
+  "phases": [
+   "Review",
+   "Verify"
+  ],
+  "summary": "Independent visual audit of 100 Football Shorts contact sheets, with adversarial verification of each finding"
+ },
+ {
+  "run_id": "wf_cc5b61d0-86a",
+  "name": "full-version-captions",
+  "description": "Fact-check each story and write a new upload caption in the same hook style",
+  "started": 1795866582876,
+  "status": "completed",
+  "agents": 10,
+  "duration_min": 2.8,
+  "tokens": 1605680,
+  "tool_calls": 154,
+  "phases": [
+   "Write",
+   "Check"
+  ],
+  "summary": "Fact-check each story and write a new upload caption in the same hook style"
+ },
+ {
+  "run_id": "wf_e2b7e02b-88e",
+  "name": "release-fact-check",
+  "description": "Independent fact and copy check of ten Shorts before publishing",
+  "started": 1796237673329,
+  "status": "completed",
+  "agents": 3,
+  "duration_min": 1.8,
+  "tokens": 557105,
+  "tool_calls": 47,
+  "phases": [
+   "Check"
+  ],
+  "summary": "Independent fact and copy check of ten Shorts before publishing"
+ },
+ {
+  "run_id": "wf_e32ce70e-03a",
+  "name": "v10-prep-batch",
+  "description": "Prepare a given list of v10 Shorts in Studio up to Visibility (Public selected); stop on daily upload limit. Stories come from args.stories",
+  "started": 1796641382611,
+  "status": "completed",
+  "agents": 1,
+  "duration_min": 10.9,
+  "tokens": 259762,
+  "tool_calls": 106,
+  "phases": [
+   "v10 prep"
+  ],
+  "summary": "Prepare a given list of v10 Shorts in Studio up to Visibility (Public selected); stop on daily upload limit. Stories come from args.stories"
+ },
+ {
+  "run_id": "wf_e79bb465-54d",
+  "name": "full-versions-qa2",
+  "description": "Re-check real-footage inserts against the actual V9 narration",
+  "started": 1795866325382,
+  "status": "completed",
+  "agents": 5,
+  "duration_min": 1.6,
+  "tokens": 701873,
+  "tool_calls": 45,
+  "phases": [
+   "QA"
+  ],
+  "summary": "Re-check real-footage inserts against the actual V9 narration"
+ },
+ {
+  "run_id": "wf_eb64d452-7e8",
+  "name": "v13-dot-production",
+  "description": "Produce the 10 DOT-style quiz Shorts: clips -> voice -> overlay -> audio -> master/upload copy -> independent QA -> fix rounds",
+  "started": 1796587405649,
+  "status": "completed",
+  "agents": 30,
+  "duration_min": 327.9,
+  "tokens": 11146319,
+  "tool_calls": 2998,
+  "phases": [
+   "Clips",
+   "Build",
+   "QA",
+   "Fix"
+  ],
+  "summary": "Produce the 10 DOT-style quiz Shorts: clips -> voice -> overlay -> audio -> master/upload copy -> independent QA -> fix rounds"
+ },
+ {
+  "run_id": "wf_fb72a5b1-b57",
+  "name": "football-candidate-research",
+  "description": "Per-candidate fresh-news check, verified direct quotes, footage rights, psychology profile for 21 existing videos + 5 fresh star stories; then ranking",
+  "started": 1795686070661,
+  "status": "completed",
+  "agents": 27,
+  "duration_min": 8.8,
+  "tokens": 4462370,
+  "tool_calls": 533,
+  "phases": [
+   "Candidates",
+   "Rank"
+  ],
+  "summary": "Per-candidate fresh-news check, verified direct quotes, footage rights, psychology profile for 21 existing videos + 5 fresh star stories; then ranking"
+ },
+ {
+  "run_id": "wf_fdd0ec6b-b00",
+  "name": "codex-brief-research",
+  "description": "Research tools, YouTube rules and existing production method for a Codex production brief",
+  "started": 1796118862928,
+  "status": "completed",
+  "agents": 4,
+  "duration_min": 3.5,
+  "tokens": 744797,
+  "tool_calls": 118,
+  "phases": [
+   "Research",
+   "Verify"
+  ],
+  "summary": "Research tools, YouTube rules and existing production method for a Codex production brief"
+ },
+ {
+  "run_id": "wf_31377ad2-6c3",
+  "name": "football100-research",
+  "description": "Collect ~1000 deduplicated football news items and verified fact packs for every 21st-century Ballon d\\",
+  "started": 1795189618733,
+  "status": "killed",
+  "agents": 54,
+  "duration_min": 3.1,
+  "tokens": 2274299,
+  "tool_calls": 484,
+  "phases": [
+   "News sweep",
+   "Ballon d'Or packs",
+   "Dedupe and rank"
+  ],
+  "summary": "Collect ~1000 deduplicated football news items and verified fact packs for every 21st-century Ballon d'Or winner"
+ },
+ {
+  "run_id": "wf_3dce9e7c-91a",
+  "name": "football100-research2",
+  "description": "Fill news gaps (6 empty lanes plus 12 new lanes) and add Harry Kane (Ballon d\\",
+  "started": 1795192522210,
+  "status": "killed",
+  "agents": 19,
+  "duration_min": 0.2,
+  "tokens": 1704696,
+  "tool_calls": 105,
+  "phases": [
+   "News gap fill",
+   "Kane pack"
+  ],
+  "summary": "Fill news gaps (6 empty lanes plus 12 new lanes) and add Harry Kane (Ballon d'Or 2026) fact pack with verification"
+ },
+ {
+  "run_id": "wf_467b371d-3d5",
+  "name": "football100-scripts",
+  "description": "Write 100 football Short scripts in batches of 10 (Haiku draft, Sonnet comedy punch-up)",
+  "started": 1795207798654,
+  "status": "completed",
+  "agents": 2,
+  "duration_min": 10.5,
+  "tokens": 531663,
+  "tool_calls": 41,
+  "phases": [
+   "Draft",
+   "Punch-up"
+  ],
+  "summary": "Write 100 football Short scripts in batches of 10 (Haiku draft, Sonnet comedy punch-up)"
+ },
+ {
+  "run_id": "wf_47dc68ff-51d",
+  "name": "classify-football100-videos",
+  "description": "Two independent annotators classify 104 football Shorts scripts; adjudicate disagreements; cross-corpus QA",
+  "started": 1795272810897,
+  "status": "completed",
+  "agents": 34,
+  "duration_min": 10.4,
+  "tokens": 5934787,
+  "tool_calls": 223,
+  "phases": [
+   "Annotate",
+   "Adjudicate",
+   "QA"
+  ],
+  "summary": "Two independent annotators classify 104 football Shorts scripts; adjudicate disagreements; cross-corpus QA"
+ },
+ {
+  "run_id": "wf_78251030-59d",
+  "name": "football100-scripts",
+  "description": "Write 100 football Short scripts in batches of 10 (Haiku draft, Sonnet comedy punch-up)",
+  "started": 1795207685850,
+  "status": "completed",
+  "agents": 18,
+  "duration_min": 13.9,
+  "tokens": 3965648,
+  "tool_calls": 375,
+  "phases": [
+   "Draft",
+   "Punch-up"
+  ],
+  "summary": "Write 100 football Short scripts in batches of 10 (Haiku draft, Sonnet comedy punch-up)"
+ },
+ {
+  "run_id": "wf_a2d82b69-8c5",
+  "name": "football100-interlude-library",
+  "description": "Build the Remotion interlude library (themes, rig, templates, comic engine, validator, renderer) and QA it on video 016",
+  "started": 1795362960173,
+  "status": "completed",
+  "agents": 4,
+  "duration_min": 69.5,
+  "tokens": 1697463,
+  "tool_calls": 326,
+  "phases": [
+   "Core library",
+   "Comic engine",
+   "QA",
+   "Fix"
+  ],
+  "summary": "Build the Remotion interlude library (themes, rig, templates, comic engine, validator, renderer) and QA it on video 016"
+ },
+ {
+  "run_id": "wf_d7930cc3-914",
+  "name": "football100-interlude-qa",
+  "description": "Independent visual QA of the rendered interludes for videos 016-100, then fix blockers",
+  "started": 1795369109814,
+  "status": "completed",
+  "agents": 26,
+  "duration_min": 22.0,
+  "tokens": 7824635,
+  "tool_calls": 1517,
+  "phases": [
+   "Review",
+   "Fix"
+  ],
+  "summary": "Independent visual QA of the rendered interludes for videos 016-100, then fix blockers"
+ },
+ {
+  "run_id": "wf_dbbd1747-557",
+  "name": "football100-research",
+  "description": "Collect ~1000 deduplicated football news items and verified fact packs for every 21st-century Ballon d\\",
+  "started": 1795189823966,
+  "status": "completed",
+  "agents": 69,
+  "duration_min": 44.1,
+  "tokens": 14597535,
+  "tool_calls": 4507,
+  "phases": [
+   "News sweep",
+   "Ballon d'Or packs",
+   "Dedupe and rank"
+  ],
+  "summary": "Collect ~1000 deduplicated football news items and verified fact packs for every 21st-century Ballon d'Or winner"
+ },
+ {
+  "run_id": "wf_e7502845-efb",
+  "name": "football100-author-render-017-100",
+  "description": "Author Remotion content JSON for videos 017-100 from the plan briefs, validate, render all interludes, self-review contact sheets",
+  "started": 1795367161606,
+  "status": "completed",
+  "agents": 21,
+  "duration_min": 31.1,
+  "tokens": 7176034,
+  "tool_calls": 1264,
+  "phases": [
+   "Author + render"
+  ],
+  "summary": "Author Remotion content JSON for videos 017-100 from the plan briefs, validate, render all interludes, self-review contact sheets"
+ }
+]

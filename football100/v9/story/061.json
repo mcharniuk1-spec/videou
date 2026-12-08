@@ -1,0 +1,552 @@
+{
+ "no": 61,
+ "title": "Reportedly on United's list, Hurzeler is staying",
+ "logline": "Reports put Hurzeler on Manchester United's list, United pick Pochettino, and Brighton's coach stays with a club that sat second on 20 November.",
+ "recurring_prop": "a long red paper shortlist scroll on a wooden roller, carrying a ringed sketch of Hurzeler",
+ "cast": [
+  {
+   "id": "hurzeler",
+   "name": "Fabian Hurzeler",
+   "real_person": true,
+   "role": "Brighton head coach, the man on the list",
+   "look": "yellow-sitcom skin with warm ochre shading; short neat brown hair swept slightly up and to one side; oval youthful face; light brown stubble; slim athletic build",
+   "outfit": "dark navy quarter-zip, black training trousers, white trainers",
+   "signature_prop": "silver stopwatch on a cord"
+  },
+  {
+   "id": "bloom",
+   "name": "Tony Bloom",
+   "real_person": true,
+   "role": "Brighton chairman",
+   "look": "yellow-sitcom skin with light peach shading; short neat dark hair side-parted; clean-shaven oval face, straight brows; medium build, upright posture",
+   "outfit": "blue-and-white striped scarf over a charcoal suit, no crest",
+   "signature_prop": "the striped scarf"
+  },
+  {
+   "id": "pochettino",
+   "name": "Mauricio Pochettino",
+   "real_person": true,
+   "role": "the coach United appointed",
+   "look": "yellow-sitcom skin with tan shading; thick dark brown hair brushed back with grey flecks; broad square face; heavy dark eyebrows; short greying stubble; sturdy build",
+   "outfit": "dark suit, white open-collar shirt",
+   "signature_prop": "a plain red-and-white scarf held up"
+  },
+  {
+   "id": "recruiter",
+   "name": "Mr Pemberton",
+   "real_person": false,
+   "role": "original character: United's list keeper",
+   "look": "tall, thin, long nose, thinning ginger side parting, small round glasses",
+   "outfit": "grey suit, plain red tie, no badge",
+   "signature_prop": "long red shortlist scroll on a wooden roller"
+  },
+  {
+   "id": "dot",
+   "name": "Dot",
+   "real_person": false,
+   "role": "original character: Brighton kit woman who guards her coach",
+   "look": "yellow skin; short, stout, grey curly bun with a pencil through it, big expressive eyes, round cheeks",
+   "outfit": "blue tracksuit top, dark tracksuit trousers, white towel over one shoulder",
+   "signature_prop": "armful of folded blue bibs"
+  }
+ ],
+ "locations": [
+  {
+   "id": "office",
+   "desc": "wood-panelled Manchester football office with red curtains, a long desk, a framed blank team photo and a side door to a small unveiling stage"
+  },
+  {
+   "id": "brighton_ground",
+   "desc": "sunny Brighton training ground, mown stripes, clear pale-blue sky, cones, a low clubhouse"
+  },
+  {
+   "id": "press_room",
+   "desc": "small Brighton press room with a plain blue backdrop, a table, microphones and rows of folding chairs"
+  },
+  {
+   "id": "tunnel_pitch",
+   "desc": "players' tunnel opening onto a bright stadium pitch where a wheeled chalk line-marker stands on the mown grass"
+  },
+  {
+   "id": "pitchside",
+   "desc": "touchline of the same stadium, home stand in blue and white, dugout and advertising-free boards"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Reports say Manchester United considered Fabian Hurzeler to replace the sacked Michael Carrick.",
+   "card": "On United's list?",
+   "link_from_previous": "Opening image: the shortlist scroll fills the frame.",
+   "scene": {
+    "location": "office",
+    "summary": "The list keeper unrolls his red shortlist scroll and circles a drawing of Hurzeler.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "low-angle",
+      "chars": [
+       "recruiter"
+      ],
+      "action_start": "Pemberton holds a rolled red scroll marked SHORTLIST above his head",
+      "action_mid": "He flicks it and the paper ribbon unrolls straight at the lens",
+      "action_end": "He slaps a sketch of Hurzeler's face on it and circles it twice in red",
+      "expression": "eager, glasses flashing",
+      "camera": "fast push-in onto the circled sketch",
+      "on_screen_text": "On United's list?"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "recruiter"
+      ],
+      "action_start": "Pemberton leans over the desk, glasses on his nose",
+      "action_mid": "He lifts the scroll and compares the sketch with a window view",
+      "action_end": "He hugs the roller to his chest and gives a slow nod",
+      "expression": "eyebrows raised, hopeful",
+      "camera": "slow dolly right",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "recruiter"
+      ],
+      "action_start": "His glasses reflect the plain office light",
+      "action_mid": "The reflection changes to the ringed sketch",
+      "action_end": "His mouth curls into a small smile",
+      "expression": "scheming interest",
+      "camera": "push into the lens of the glasses",
+      "on_screen_text": "Reports say"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "Hurzeler took over Brighton in twenty twenty-four, one of the youngest managers in Premier League history.",
+   "card": "Brighton since 2024",
+   "link_from_previous": "The reflection of the sketch in the glasses opens into a memory of 2024.",
+   "scene": {
+    "location": "brighton_ground",
+    "summary": "Flashback: Hurzeler arrives for work and takes charge of the training ground.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "hurzeler",
+       "dot"
+      ],
+      "action_start": "Hurzeler stands at the gate holding a kit bag; a wall calendar board reads 2024",
+      "action_mid": "He strides across the stripes as Dot hurries beside him with bibs",
+      "action_end": "He plants the bag and claps once; cones ring him in a neat circle",
+      "expression": "Hurzeler focused; Dot sizing him up",
+      "camera": "tracking shot alongside",
+      "on_screen_text": "2024"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "hurzeler",
+       "dot"
+      ],
+      "action_start": "Dot holds out a stopwatch on a cord",
+      "action_mid": "He bows his head and she loops it round his neck",
+      "action_end": "He clicks it and she jumps at the speed of it",
+      "expression": "Dot impressed, Hurzeler brisk",
+      "camera": "half orbit",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "hurzeler"
+      ],
+      "action_start": "He looks at a ball at his feet",
+      "action_mid": "He flicks it up, catches it under his arm and points to the pitch",
+      "action_end": "He stands tall against the sky, in charge",
+      "expression": "calm confidence",
+      "camera": "tilt up from boots",
+      "on_screen_text": ""
+     },
+     {
+      "k": 4,
+      "framing": "insert",
+      "chars": [
+       "recruiter",
+       "hurzeler"
+      ],
+      "action_start": "The same scene shrinks into a flat picture",
+      "action_mid": "The picture becomes the sketch on the red scroll",
+      "action_end": "Pemberton's thumb taps the sketch",
+      "expression": "only thumb visible",
+      "camera": "pull back out of the memory",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "ball_kick",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "In the end, United appointed Mauricio Pochettino. Hurzeler, meanwhile, faced the rumours at a press conference.",
+   "card": "Pochettino appointed",
+   "link_from_previous": "Back in the office, the scroll that held the sketch gets a new picture.",
+   "scene": {
+    "location": "office",
+    "summary": "Pochettino takes the stage; the scroll is filed away, and Hurzeler faces reporters at Brighton.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "recruiter",
+       "pochettino"
+      ],
+      "action_start": "The side door is shut; Pemberton holds the ringed sketch",
+      "action_mid": "The door swings open and Pochettino walks onto the small stage",
+      "action_end": "Pemberton pins Pochettino's sketch on top of Hurzeler's",
+      "expression": "Pochettino beaming, Pemberton relieved",
+      "camera": "whip pan from desk to stage",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "pochettino",
+       "recruiter"
+      ],
+      "action_start": "Pochettino stands with a rolled scarf",
+      "action_mid": "He raises the scarf above his head as camera flashes pop",
+      "action_end": "He holds the pose while Pemberton applauds with the scroll under his arm",
+      "expression": "proud grin",
+      "camera": "steady push-in",
+      "on_screen_text": "Pochettino appointed"
+     },
+     {
+      "k": 3,
+      "framing": "over-shoulder",
+      "chars": [
+       "hurzeler",
+       "dot"
+      ],
+      "action_start": "At the Brighton press room table, reporters' microphones wait while Dot straightens a chair",
+      "action_mid": "Hurzeler walks to the table and nods to the room",
+      "action_end": "Hurzeler sits and pulls the microphone towards him",
+      "expression": "Pemberton curious, Hurzeler unbothered",
+      "camera": "rack focus from sketch to Hurzeler",
+      "on_screen_text": "",
+      "location": "press_room"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "He called the outside interest speculation, and said he is fully committed to Brighton. Fairly clear.",
+   "card": "Fully committed",
+   "link_from_previous": "Same press room: Hurzeler has just pulled the microphone closer.",
+   "scene": {
+    "location": "press_room",
+    "summary": "Hurzeler answers plainly while Dot and Pemberton react.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "hurzeler"
+      ],
+      "action_start": "Hurzeler sits with hands apart on the table",
+      "action_mid": "He makes a small brushing-away gesture and a paper gossip bubble floats off",
+      "action_end": "The bubble pops above the empty front row",
+      "expression": "relaxed, dry half smile",
+      "camera": "locked front view",
+      "on_screen_text": "speculation"
+     },
+     {
+      "k": 2,
+      "framing": "close-up",
+      "chars": [
+       "hurzeler"
+      ],
+      "action_start": "He leans towards the microphones",
+      "action_mid": "He lays his palm flat on the table",
+      "action_end": "He holds a steady look into the lens",
+      "expression": "sincere and certain",
+      "camera": "slow push-in",
+      "on_screen_text": "Fully committed"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "hurzeler",
+       "dot",
+       "recruiter"
+      ],
+      "action_start": "Dot stands by the door hugging her bibs; Pemberton sits at the back",
+      "action_mid": "Dot drops a blue bib over Hurzeler's shoulders like a medal",
+      "action_end": "Pemberton lets the scroll sag to his knees",
+      "expression": "Dot delighted, Pemberton deflating",
+      "camera": "slow pan from Dot to Pemberton",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "Look at the club he is staying with. On the twentieth of November, Brighton sat second in the Premier League.",
+   "card": "Second on 20 November",
+   "link_from_previous": "Hurzeler stands up, bib still on his shoulder, and walks out of the press room into the tunnel.",
+   "scene": {
+    "location": "tunnel_pitch",
+    "summary": "The reveal: Dot chalks a giant numeral two on the grass to show where Brighton sat on 20 November: second.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "hurzeler",
+       "dot"
+      ],
+      "action_start": "Hurzeler walks down the dim tunnel with Dot behind him",
+      "action_mid": "Daylight grows and he pulls the bib off his shoulder",
+      "action_end": "He steps into the bright opening and stops",
+      "expression": "quiet satisfaction",
+      "camera": "follow from behind",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "dot"
+      ],
+      "action_start": "Dot grabs the chalk line-marker at the edge of the sunlit pitch",
+      "action_mid": "She races it across the grass in one huge curving line, wobbling",
+      "action_end": "She steps back from a giant white numeral two, seen from above",
+      "expression": "tongue out in concentration, then triumph",
+      "camera": "crane straight up to reveal the numeral",
+      "on_screen_text": "Second on 20 November"
+     },
+     {
+      "k": 3,
+      "framing": "over-shoulder",
+      "chars": [
+       "recruiter",
+       "hurzeler"
+      ],
+      "action_start": "Pemberton trails out of the tunnel reading his scroll",
+      "action_mid": "He looks up, sees the giant two on the grass and his glasses slide down",
+      "action_end": "He measures the chalk numeral against the little sketch",
+      "expression": "startled",
+      "camera": "rise over his shoulder",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "boot_steps_tunnel",
+      "shot": 1
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "Chairman Tony Bloom, for his part, says he will fight very hard to keep him.",
+   "card": "Bloom will fight",
+   "link_from_previous": "Beside the chalked two, the chairman arrives at pitchside.",
+   "scene": {
+    "location": "pitchside",
+    "summary": "Chairman Bloom stands by his coach, politely and stubbornly, scarf stretched like a barrier.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "bloom",
+       "hurzeler"
+      ],
+      "action_start": "Hurzeler coaches on the touchline",
+      "action_mid": "Bloom strides in from the side and plants himself beside his coach",
+      "action_end": "Bloom unwinds his scarf and stretches it in front of them both like a barrier rope",
+      "expression": "Bloom determined, Pemberton caught",
+      "camera": "side-on lateral track",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "close-up",
+      "chars": [
+       "bloom"
+      ],
+      "action_start": "Bloom grips both ends of the scarf",
+      "action_mid": "He snaps it taut",
+      "action_end": "He gives one firm shake of the head",
+      "expression": "polite iron will",
+      "camera": "quick push-in",
+      "on_screen_text": "fight very hard"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "bloom",
+       "dot",
+       "hurzeler"
+      ],
+      "action_start": "Bloom looks left and right with the scarf held out",
+      "action_mid": "Dot joins him, holding up a bib as a second barrier",
+      "action_end": "Hurzeler calmly clicks his stopwatch between them",
+      "expression": "comic stalemate",
+      "camera": "handheld sway following the leans",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_chant",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "United reportedly considered him, then hired another man. Brighton kept theirs. Somebody's shortlist just got shorter.",
+   "card": "Shortlist, shorter",
+   "link_from_previous": "Back in United's office, the list keeper looks down at the scroll.",
+   "scene": {
+    "location": "pitchside",
+    "summary": "Callback: Pemberton strikes the sketch off while Brighton carry on training.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "recruiter"
+      ],
+      "action_start": "The red scroll hangs open showing two sketches: Pochettino on top, Hurzeler beneath",
+      "action_mid": "A red pen draws a line through the Hurzeler sketch",
+      "action_end": "The lower half of the scroll tears away, leaving a visibly shorter list",
+      "expression": "only hands visible",
+      "camera": "tight overhead",
+      "on_screen_text": "SHORTLIST"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "recruiter"
+      ],
+      "action_start": "In the United office Pemberton holds the torn strip",
+      "action_mid": "he drops it into a plain wire tray and looks at what is left",
+      "action_end": "he stares at his half-length scroll",
+      "expression": "Dot smug, Pemberton forlorn",
+      "camera": "pan with the strip",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "hurzeler",
+       "bloom",
+       "dot"
+      ],
+      "action_start": "At Brighton, Hurzeler stands by the dugout, Bloom beside him",
+      "action_mid": "a ball rolls to him; he traps it and blows a whistle",
+      "action_end": "he passes it back into play while Bloom drapes the scarf round his own neck again and Dot gathers her bibs",
+      "expression": "Hurzeler content",
+      "camera": "slow pull back to the whole ground",
+      "on_screen_text": "Brighton kept theirs"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 3
+     },
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Reports said United considered Hurzeler to replace the sacked Michael Carrick",
+   "source": "news id 12"
+  },
+  {
+   "claim": "Hurzeler took over Brighton in 2024 as one of the youngest managers in Premier League history",
+   "source": "news id 12 background"
+  },
+  {
+   "claim": "United appointed Mauricio Pochettino",
+   "source": "news id 12"
+  },
+  {
+   "claim": "Hurzeler called outside interest speculation and said he is fully committed, at a press conference",
+   "source": "news id 12"
+  },
+  {
+   "claim": "On 20 November 2026 Brighton sat second in the Premier League",
+   "source": "news id 12 (as of 2026-11-20)"
+  },
+  {
+   "claim": "Chairman Tony Bloom said he would fight very hard to keep him",
+   "source": "news id 12 (paraphrased)"
+  }
+ ],
+ "dropped_or_changed": [
+  "Dropped 'That is polite for no thanks': the source does not say United offered him the job.",
+  "Dropped the 'next story before it breaks' CTA for the fixed CTA.",
+  "Left out the Hull fixture and the Mitoma/Tzimas injury note (time-bound, injury).",
+  "League position changes weekly: it is stated in the past tense and dated to 20 November 2026, the date of news id 12.",
+  "Fact check: removed causal 'So' before the Bloom line and the 'consolation prize' wording; neither is in the source.",
+  "Attribution added to the title, hook card and payoff: United's interest is reported, not confirmed.",
+  "Series pass: clipboard changed to a red scroll (059 owns the clipboard) and the league board to a chalked numeral; the hook now opens on the scroll unrolling at the lens.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

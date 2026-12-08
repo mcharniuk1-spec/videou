@@ -1,0 +1,640 @@
+{
+  "duration_s": 28.25,
+  "total_frames": 678,
+  "cuts": 21,
+  "closer_native_windows": 13,
+  "source_matched_frames": 678,
+  "still_only_frames": 0,
+  "all_overlay_frames": 51,
+  "clean_moving_frames": 627,
+  "clean_moving_percent": 92.47787610619469,
+  "generated_overlay_frames": 37,
+  "generated_overlay_percent": 5.457227138643068,
+  "near_identical_clean_frames": [],
+  "srt_cues": 35,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.1,
+  "true_peak_dbfs": -1.5,
+  "media_sha256": {
+    "IiHpvwkvNxM.mp4": "86e9c15cb82789024a0470477472ae3f11efec5a45afac855aaefc0ba0ee82fd",
+    "dLdW5SOkao4.mp4": "09aefb9897638b5ca8da7baf24bf129f116c3de9900f3cdad3dc3a2a23494cb8",
+    "umVCWCt2_oc.mp4": "2a0927aa90abb0862c7bd10ee2fa224a9f224f499f7a4fc631ccd14231cf2d79"
+  },
+  "master_sha256": "05c715b34dcfd31f04b06fa573b8d1b952bc2118681534cbb3ca3677ad16186b",
+  "camera_checks": [
+    {
+      "first": 0,
+      "end": 38,
+      "camera": "farewell",
+      "source_in": 1.8,
+      "source_out": 3.383333,
+      "scene": "Zidane waves in native stage sequence from the farewell tribute",
+      "native_crop": [
+        306,
+        0,
+        792,
+        576
+      ],
+      "picture_window": [
+        0,
+        248,
+        1080,
+        1280
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 38,
+      "max_mae_rgb": 1.73978,
+      "max_original_mark_mae_luma": 1.68186
+    },
+    {
+      "first": 38,
+      "end": 67,
+      "camera": "training",
+      "source_in": 32.6,
+      "source_out": 33.808333,
+      "scene": "Zidane overlooks the preparation drills at Valdebebas",
+      "native_crop": [
+        113,
+        0,
+        573,
+        555
+      ],
+      "picture_window": [
+        0,
+        244,
+        1080,
+        1304
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 1.7269,
+      "max_original_mark_mae_luma": 1.52487
+    },
+    {
+      "first": 67,
+      "end": 92,
+      "camera": "training",
+      "source_in": 94.76,
+      "source_out": 95.801667,
+      "scene": "A player turns towards the training camera",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 25,
+      "max_mae_rgb": 2.69551,
+      "max_original_mark_mae_luma": 1.3974
+    },
+    {
+      "first": 92,
+      "end": 126,
+      "camera": "farewell",
+      "source_in": 54.08,
+      "source_out": 55.496667,
+      "scene": "The tribute shows Zidane passing through the stage-light haze",
+      "native_crop": [
+        363,
+        0,
+        795,
+        529
+      ],
+      "picture_window": [
+        0,
+        244,
+        1080,
+        1324
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 34,
+      "max_mae_rgb": 1.59809,
+      "max_original_mark_mae_luma": 1.68844
+    },
+    {
+      "first": 126,
+      "end": 157,
+      "camera": "training",
+      "source_in": 14.58,
+      "source_out": 15.871667,
+      "scene": "The squad moves together at the training ground",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 2.64697,
+      "max_original_mark_mae_luma": 1.53556
+    },
+    {
+      "first": 157,
+      "end": 187,
+      "camera": "training",
+      "source_in": 160.52,
+      "source_out": 161.77,
+      "scene": "Photographers and players beside the Valdebebas training goal",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 2.56504,
+      "max_original_mark_mae_luma": 1.40133
+    },
+    {
+      "first": 187,
+      "end": 217,
+      "camera": "training",
+      "source_in": 44.59,
+      "source_out": 45.84,
+      "scene": "Tight angle on a small-sided drill",
+      "native_crop": [
+        168,
+        55,
+        854,
+        601
+      ],
+      "picture_window": [
+        0,
+        280,
+        1080,
+        860
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 3.34001,
+      "max_original_mark_mae_luma": 1.63893
+    },
+    {
+      "first": 217,
+      "end": 246,
+      "camera": "training",
+      "source_in": 143.92,
+      "source_out": 145.128333,
+      "scene": "Marcelo strides along the Valdebebas touchline",
+      "native_crop": [
+        145,
+        0,
+        686,
+        604
+      ],
+      "picture_window": [
+        0,
+        224,
+        1080,
+        1204
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 2.14022,
+      "max_original_mark_mae_luma": 1.55171
+    },
+    {
+      "first": 246,
+      "end": 281,
+      "camera": "training",
+      "source_in": 182.55,
+      "source_out": 184.008333,
+      "scene": "Cristiano Ronaldo calls to the players after a drill",
+      "native_crop": [
+        428,
+        8,
+        939,
+        560
+      ],
+      "picture_window": [
+        0,
+        260,
+        1080,
+        1168
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 35,
+      "max_mae_rgb": 2.94812,
+      "max_original_mark_mae_luma": 1.36354
+    },
+    {
+      "first": 281,
+      "end": 314,
+      "camera": "training",
+      "source_in": 73.79,
+      "source_out": 75.165,
+      "scene": "Close goalkeeper diving drill on the training pitch",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 33,
+      "max_mae_rgb": 1.87547,
+      "max_original_mark_mae_luma": 1.40323
+    },
+    {
+      "first": 314,
+      "end": 346,
+      "camera": "farewell",
+      "source_in": 3.43,
+      "source_out": 4.763333,
+      "scene": "Zidane raises his hand at a Madrid event in the farewell archive",
+      "native_crop": [
+        313,
+        0,
+        840,
+        600
+      ],
+      "picture_window": [
+        0,
+        224,
+        1080,
+        1228
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 2.22696,
+      "max_original_mark_mae_luma": 1.65089
+    },
+    {
+      "first": 346,
+      "end": 379,
+      "camera": "training",
+      "source_in": 85.73,
+      "source_out": 87.105,
+      "scene": "Training camera behind the drill with a coach watching",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 33,
+      "max_mae_rgb": 1.98751,
+      "max_original_mark_mae_luma": 1.5588
+    },
+    {
+      "first": 379,
+      "end": 414,
+      "camera": "welcome",
+      "source_in": 37.26,
+      "source_out": 38.718333,
+      "scene": "The official January 2016 presentation party",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 35,
+      "max_mae_rgb": 2.0189,
+      "max_original_mark_mae_luma": 1.22432
+    },
+    {
+      "first": 414,
+      "end": 445,
+      "camera": "welcome",
+      "source_in": 35.65,
+      "source_out": 36.941667,
+      "scene": "Zidane and Pérez during the January 2016 appointment",
+      "native_crop": [
+        245,
+        65,
+        880,
+        516
+      ],
+      "picture_window": [
+        0,
+        276,
+        1080,
+        768
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 2.07238,
+      "max_original_mark_mae_luma": 1.2166
+    },
+    {
+      "first": 445,
+      "end": 479,
+      "camera": "training",
+      "source_in": 34.02,
+      "source_out": 35.436667,
+      "scene": "Native training camera pans across the coaching group",
+      "native_crop": [
+        72,
+        15,
+        557,
+        600
+      ],
+      "picture_window": [
+        0,
+        240,
+        1080,
+        1304
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 34,
+      "max_mae_rgb": 3.14156,
+      "max_original_mark_mae_luma": 1.69562
+    },
+    {
+      "first": 479,
+      "end": 513,
+      "camera": "training",
+      "source_in": 63.02,
+      "source_out": 64.436667,
+      "scene": "The coach gestures as the players move on the pitch",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 34,
+      "max_mae_rgb": 2.85063,
+      "max_original_mark_mae_luma": 1.48825
+    },
+    {
+      "first": 513,
+      "end": 545,
+      "camera": "farewell",
+      "source_in": 55.58,
+      "source_out": 56.913333,
+      "scene": "Zidane’s silhouette walks away in the official club tribute",
+      "native_crop": [
+        476,
+        9,
+        942,
+        582
+      ],
+      "picture_window": [
+        0,
+        248,
+        1080,
+        1328
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 1.63028,
+      "max_original_mark_mae_luma": 1.43697
+    },
+    {
+      "first": 545,
+      "end": 575,
+      "camera": "farewell",
+      "source_in": 57.09,
+      "source_out": 58.34,
+      "scene": "Club tribute camera tilts through the blue stage light",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 1.56778,
+      "max_original_mark_mae_luma": 1.48269
+    },
+    {
+      "first": 575,
+      "end": 607,
+      "camera": "welcome",
+      "source_in": 3.48,
+      "source_out": 4.813333,
+      "scene": "Official March 2019 welcome montage uses a portrait detail",
+      "native_crop": [
+        376,
+        65,
+        864,
+        554
+      ],
+      "picture_window": [
+        0,
+        248,
+        1080,
+        1084
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 1.63134,
+      "max_original_mark_mae_luma": 1.23197
+    },
+    {
+      "first": 607,
+      "end": 638,
+      "camera": "welcome",
+      "source_in": 7.46,
+      "source_out": 8.751667,
+      "scene": "Close detail from the club welcome montage portrait",
+      "native_crop": [
+        483,
+        56,
+        925,
+        520
+      ],
+      "picture_window": [
+        0,
+        260,
+        1080,
+        1132
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 1.55475,
+      "max_original_mark_mae_luma": 1.39878
+    },
+    {
+      "first": 638,
+      "end": 678,
+      "camera": "welcome",
+      "source_in": 0.14,
+      "source_out": 1.806667,
+      "scene": "Close-up of Zidane in the club’s studio portrait",
+      "native_crop": [
+        500,
+        61,
+        949,
+        518
+      ],
+      "picture_window": [
+        0,
+        232,
+        1080,
+        1100
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 40,
+      "max_mae_rgb": 1.5639,
+      "max_original_mark_mae_luma": 1.41289
+    }
+  ]
+}

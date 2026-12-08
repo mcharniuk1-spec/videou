@@ -1,0 +1,26 @@
+[
+  {
+    "source": [
+      114.53,
+      116.3
+    ],
+    "delivery": [
+      0.0,
+      1.77
+    ],
+    "correlation_with_clean_speech_stem": 0.995086,
+    "spoken_readback": "Seconds to go. I'm tired."
+  },
+  {
+    "source": [
+      126.96,
+      131.04
+    ],
+    "delivery": [
+      8.416666666666666,
+      12.496667
+    ],
+    "correlation_with_clean_speech_stem": 0.985861,
+    "spoken_readback": "If it goes beyond the bar, beyond the sand, into the crowd..."
+  }
+]

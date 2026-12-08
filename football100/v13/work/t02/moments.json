@@ -1,0 +1,745 @@
+[
+ {
+  "id": "m01",
+  "desc": "Colwill equaliser (Chelsea 1-1 Palace, 90+4'): live wide shot of the scramble at the near post, Palmer #10 raises arms at ~5.3s. Scorer not individually readable at this distance - use m02/m03 for Colwill.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.4,
+  "t_event": 5.0,
+  "events": [
+   {
+    "t": 5.0,
+    "kind": "goal"
+   }
+  ],
+  "in": 0,
+  "out": 7.4,
+  "subject_hint": {
+   "t": 5.0,
+   "bbox": [
+    0.66,
+    0.36,
+    0.14,
+    0.2
+   ],
+   "how_identified": "goalmouth scrum read from frames; ball crosses line ~4.9-5.2s (+-0.3s); Colwill not separable at this range"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Far wide angle; punch-in needs ~2.5x upscale. Use as context, then cut to m03 close replay. Small PL scorebug top-left (x<0.28,y<0.1) and Chelsea crest top-right (x>0.92,y<0.1) on wide/medium shots; a centre 9:16 crop (x 0.33-0.67) excludes both.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Colwill #6 (name+number on shirt) runs to celebrate after the 90+4' equaliser, arms out, then team-mates (Chalobah/Rogers-side) join. Close broadcast cutaway.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 4.8,
+  "t_event": 0.3,
+  "events": [
+   {
+    "t": 0.3,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0,
+  "out": 4.8,
+  "subject_hint": {
+   "t": 0.3,
+   "bbox": [
+    0.3156,
+    0.1722,
+    0.4755,
+    0.8176
+   ],
+   "how_identified": "Apple Vision person box id2 on frame; shirt reads COLWILL 6"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Best Colwill reaction shot; subject large, shallow-DoF look already; strong for hero nameplate. Crest top-right only.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Replay of Colwill equaliser from the touchline angle: Palmer ball carrier -> scramble -> Colwill #6 pokes in at near post; ball hits net ~5.3s. Colwill's shirt number 6 clearly readable 4.3-4.6s.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.12,
+  "t_event": 4.45,
+  "events": [
+   {
+    "t": 4.45,
+    "kind": "strike"
+   },
+   {
+    "t": 5.3,
+    "kind": "goal"
+   }
+  ],
+  "in": 0,
+  "out": 6.12,
+  "subject_hint": {
+   "t": 4.45,
+   "bbox": [
+    0.07,
+    0.28,
+    0.2,
+    0.55
+   ],
+   "how_identified": "shirt number 6 visible in frames 4.30-4.56s (coarse bbox, run tracker)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Slow-mo friendly (25 fps source). First 1.2s is Palmer (#10?) on the ball with Kamada #18 behind (identity of ball-carrier not verified by name). Strike ~4.45s, in net ~5.3s +-0.15.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "Second replay angle of the Colwill goal, from behind the goal line (floodlights, GK Henderson beaten). Scramble 3.3-4.4s.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 8.16,
+  "t_event": null,
+  "events": [],
+  "in": 0,
+  "out": 8.16,
+  "subject_hint": {
+   "t": 3.4,
+   "bbox": [
+    0.55,
+    0.55,
+    0.25,
+    0.15
+   ],
+   "how_identified": "no single subject; goalmouth scramble, coarse"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Atmospheric night angle; good as a second look/slow-mo. Slight wide-angle softness.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Estevao winner (90+6'): live wide shot, Estevao #41 (shirt number visible 3.7-3.9s) on the right wing strikes at ~4.2s, GK beaten, Estevao slides. Palace defenders sprawled.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.12,
+  "t_event": 4.2,
+  "events": [
+   {
+    "t": 4.2,
+    "kind": "strike"
+   },
+   {
+    "t": 4.4,
+    "kind": "goal"
+   }
+  ],
+  "in": 0,
+  "out": 7.12,
+  "subject_hint": {
+   "t": 4.1,
+   "bbox": [
+    0.78,
+    0.45,
+    0.05,
+    0.14
+   ],
+   "how_identified": "shirt 41 on right edge of frames 3.6-4.2s; very small subject, needs tracker"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Subject small (~60px tall). Use m09 for the close-up strike; use this for 'in real time' context and the crowd/ball-in-net moment.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Estevao runs along the hoardings and slides to his knees at the corner flag after the winner, team-mates (Colwill 6, 34, 4) pile on; fans erupt.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 5.0,
+  "t_event": 1.9,
+  "events": [
+   {
+    "t": 1.9,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0,
+  "out": 5.0,
+  "subject_hint": {
+   "t": 0.3,
+   "bbox": [
+    0.25,
+    0.3,
+    0.45,
+    0.7
+   ],
+   "how_identified": "close-up running player; shirt 41/ESTEVAO seen at 3.0s of this clip (peek id2); coarse bbox"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Excellent celebration sequence: run (0-1.0s), slide (1.9s), pile-on with fans (3-5s). Stamford Bridge reaction.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Alonso embraces a Chelsea player (shirt 7) on the pitch right after the winner, then walks back smiling/clapping.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 4.8,
+  "t_event": 2.4,
+  "events": [
+   {
+    "t": 2.4,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0,
+  "out": 4.8,
+  "subject_hint": {
+   "t": 2.4,
+   "bbox": [
+    0.25,
+    0.1944,
+    0.2943,
+    0.7954
+   ],
+   "how_identified": "Apple Vision id1 = manager in black coat (Alonso), identified by face in later close-ups m13"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Alonso relief/celebration. Pairs with 'two goals between Alonso and the sack'. Medium shot, no sound needed.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Close-up pile-on: Colwill #6, Rogers #17, Estevao (ESTEVAO on shirt) hugging and laughing.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 2.6,
+  "t_event": 1.5,
+  "events": [
+   {
+    "t": 1.5,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0,
+  "out": 2.6,
+  "subject_hint": {
+   "t": 1.5,
+   "bbox": [
+    0.35,
+    0.3,
+    0.5,
+    0.7
+   ],
+   "how_identified": "shirts COLWILL 6 / ROGERS 17 / ESTEVAO read from frames; cluster bbox, coarse"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Short (2.6s) but very strong emotional close-up.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Replay of Estevao's winner: ball carrier on left, Estevao #41 takes it on, dribbles in past Palace defenders, strikes at ~4.7s, GK 1 beaten, ball in net by ~6.0s. Tracking-friendly: single clear subject, shirt 41 readable.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.2,
+  "t_event": 4.7,
+  "events": [
+   {
+    "t": 4.7,
+    "kind": "strike"
+   },
+   {
+    "t": 5.9,
+    "kind": "goal"
+   }
+  ],
+  "in": 0,
+  "out": 7.2,
+  "subject_hint": {
+   "t": 2.8,
+   "bbox": [
+    0.45,
+    0.161,
+    0.116,
+    0.522
+   ],
+   "how_identified": "Apple Vision id2 + shirt 41 and USDC sponsor readable at 2.8s; scorebug in frame reads 2-1"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "HERO CLIP. Medium/tight tracking-camera replay, ideal for subject-track + background blur + slow-mo on the strike (4.5-5.2s). First 0.5s shows the assist-man (Barco per reports; shirt not verified).",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m10",
+  "desc": "Alonso crouching on the touchline, hands clasped, intense reaction; coaching staff celebrating behind him.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 4.72,
+  "t_event": 0.3,
+  "events": [],
+  "in": 0,
+  "out": 4.72,
+  "subject_hint": {
+   "t": 0.3,
+   "bbox": [
+    0.02,
+    0.1,
+    0.5,
+    0.9
+   ],
+   "how_identified": "Apple Vision box on manager in black; same man as close-ups in m13"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Alonso under pressure, before/after the winner (broadcast cutaway). Strong for the 'sack race' beat.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m11",
+  "desc": "Stamford Bridge stand erupting around the corner flag; Chelsea players sliding/piling at bottom of frame, stewards in orange.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 5.4,
+  "t_event": 0.8,
+  "events": [],
+  "in": 0,
+  "out": 4.7,
+  "subject_hint": {
+   "t": 0.8,
+   "bbox": [
+    0.33,
+    0.55,
+    0.12,
+    0.25
+   ],
+   "how_identified": "players #4/#41 at corner flag, coarse"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Crowd-reaction wide; last 0.6s cuts to game wide - trim to 0-4.5s.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m12",
+  "desc": "Estevao (ESTEVAO 41 on shirt) points to the sky, close-up, post-match.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.68,
+  "t_event": 3.0,
+  "events": [
+   {
+    "t": 3.0,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0,
+  "out": 6.5,
+  "subject_hint": {
+   "t": 3.0,
+   "bbox": [
+    0.2406,
+    0.0833,
+    0.3818,
+    0.9065
+   ],
+   "how_identified": "Apple Vision id1; shirt ESTEVAO 41"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Beautiful hero portrait with natural shallow depth of field. Usable 0-6.5s; after 6.5s the GK enters frame at the right edge.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m13",
+  "desc": "Alonso close-up on the pitch side after the win, calm, eyes closed then forward - press-conference-style cutaway (silent).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m13.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.12,
+  "t_event": 2.4,
+  "events": [
+   {
+    "t": 2.4,
+    "kind": "talk"
+   }
+  ],
+  "in": 0,
+  "out": 6.12,
+  "subject_hint": {
+   "t": 2.4,
+   "bbox": [
+    0.1719,
+    0.3,
+    0.288,
+    0.6954
+   ],
+   "how_identified": "Apple Vision id1; face matches Alonso, manager's black coat"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Face-to-camera quality. An older man in white coat enters at left in first 1.5s.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m15",
+  "desc": "Mateta goal (Palace 1-0 at 49'): live wide, Martinez fumbles, Mateta slides in and scores, Palace player down in the net area.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m15.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.92,
+  "t_event": 4.5,
+  "events": [
+   {
+    "t": 4.5,
+    "kind": "goal"
+   }
+  ],
+  "in": 0,
+  "out": 6.92,
+  "subject_hint": {
+   "t": 4.5,
+   "bbox": [
+    0.38,
+    0.4,
+    0.05,
+    0.14
+   ],
+   "how_identified": "white-shirt slider next to GK in frames 4.3-4.8s; small, coarse"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Context shot; for the spill itself use m17 replay.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m16",
+  "desc": "Mateta (#14 shirt visible) runs to celebrate in front of the Palace fans, team-mates join.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m16.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.32,
+  "t_event": 3.0,
+  "events": [
+   {
+    "t": 3.0,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0,
+  "out": 7.32,
+  "subject_hint": {
+   "t": 3.0,
+   "bbox": [
+    0.3063,
+    0.1278,
+    0.2661,
+    0.862
+   ],
+   "how_identified": "Apple Vision id2; shirt 14 / MATETA seen in frames"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Tight celebration, motion blur at the start (first 0.5s).",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m17",
+  "desc": "Replay of the Mateta goal: Chelsea keeper Martinez (dark kit) fumbles the shot and drops it at 5.0-5.6s, ball spills loose, Mateta pokes it in at ~7.7s. The 'greasy palms' error.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m17.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 9.8,
+  "t_event": 7.7,
+  "events": [
+   {
+    "t": 5.4,
+    "kind": "save"
+   },
+   {
+    "t": 7.7,
+    "kind": "goal"
+   }
+  ],
+  "in": 0,
+  "out": 9.8,
+  "subject_hint": {
+   "t": 6.2,
+   "bbox": [
+    0.4031,
+    0.0167,
+    0.3536,
+    0.5898
+   ],
+   "how_identified": "Apple Vision id1 = GK in dark kit with loose ball at 6.2s; Mateta white shirt slides in at 7.4-7.8s"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Tight, high-quality replay; spill at 5.4s (events). Subject for 'Martinez spill'.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m18",
+  "desc": "Backstory: 'ESTEWOW' - Estevao's stoppage-time acrobatic winner v Liverpool (Chelsea 2-1 Liverpool, 4 Oct 2025) from the official replay: volley at ~2.6s, ball in net behind keeper.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m18.mp4",
+  "src_url": "https://www.youtube.com/watch?v=VGGa-scpPrk",
+  "title": "ESTEWOW! | Chelsea 2-1 Liverpool | HIGHLIGHTS | Premier League 2025/26",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2025-10-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 4.12,
+  "t_event": 2.6,
+  "events": [
+   {
+    "t": 2.6,
+    "kind": "strike"
+   }
+  ],
+  "in": 0,
+  "out": 4.12,
+  "subject_hint": {
+   "t": 2.6,
+   "bbox": [
+    0.7,
+    0.3,
+    0.12,
+    0.45
+   ],
+   "how_identified": "scorer per video title/celebration (m19); shirt number not readable in the airborne frames; coarse bbox"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Archive/back-story shot (date for lower-third: OCT 2025 / LIVERPOOL). Different Chelsea kit (navy). Make sure to label as 2025.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m19",
+  "desc": "Backstory: Estevao runs and slides in celebration after the Liverpool winner (Oct 2025), then team-mates join.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m19.mp4",
+  "src_url": "https://www.youtube.com/watch?v=VGGa-scpPrk",
+  "title": "ESTEWOW! | Chelsea 2-1 Liverpool | HIGHLIGHTS | Premier League 2025/26",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2025-10-04",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 4.4,
+  "t_event": 0.9,
+  "events": [
+   {
+    "t": 0.9,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0,
+  "out": 4.4,
+  "subject_hint": {
+   "t": 0.9,
+   "bbox": [
+    0.25,
+    0.1,
+    0.5,
+    0.9
+   ],
+   "how_identified": "close-up of scorer running; same man as m06/m12 (face, curls)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Old-vs-new Estevao comparison (2025 v 2026).",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m20",
+  "desc": "Latest: Estevao #41 (name+number visible) drives forward and shoots at the end - Chelsea 3-0 Liverpool, Premier League, 5 Dec 2026 (official highlights, last sequence before the end-card).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m20.mp4",
+  "src_url": "https://www.youtube.com/watch?v=rnMOttMTmdw",
+  "title": "Chelsea 3-0 Liverpool | HIGHLIGHTS | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-12-05",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 5.92,
+  "t_event": 5.75,
+  "events": [
+   {
+    "t": 5.75,
+    "kind": "strike"
+   }
+  ],
+  "in": 0,
+  "out": 5.92,
+  "subject_hint": {
+   "t": 2.36,
+   "bbox": [
+    0.47,
+    0.12,
+    0.14,
+    0.55
+   ],
+   "how_identified": "shirt ESTEVAO 41 readable in frames 1-4s of the clip"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Whether this particular shot is a goal is NOT verified (clip ends at the end-card). Use only as 'what happened next' (Liverpool visit: Chelsea won 3-0 per the official channel title) - verify the scorer from a text source.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m21",
+  "desc": "Leeds penalty (appears to be a penalty) at Stamford Bridge: Leeds #9 steps up, Chelsea #34 next to him, ball in the net - from the 1-4 defeat on 22 Nov 2026.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m21.mp4",
+  "src_url": "https://www.youtube.com/watch?v=yD6SLduQ1PA",
+  "title": "Chelsea 1-4 Leeds United | HIGHLIGHTS | Premier League 2026/27",
+  "channel": "Chelsea Football Club (official)",
+  "published": "2026-11-21",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 3.72,
+  "t_event": 2.9,
+  "events": [
+   {
+    "t": 2.9,
+    "kind": "strike"
+   }
+  ],
+  "in": 0,
+  "out": 3.72,
+  "subject_hint": {
+   "t": 1.5,
+   "bbox": [
+    0.42,
+    0.12,
+    0.12,
+    0.45
+   ],
+   "how_identified": "Leeds #9 in yellow, shirt number visible; player name NOT verified"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Upload date shows 2026-11-21 (YouTube UTC) while match was 22 Nov per research notes - double check. Scorer/kind of goal unverified.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m22",
+  "desc": "Neutral wide of Chelsea v Crystal Palace at 0-0, first half (small players, camera pans toward the Palace goal). Source = cfc_hl 7.0-15.0 s.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m22.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended",
+  "channel": "Chelsea Football Club",
+  "rights": "uncleared",
+  "src_offset_s": 7.0,
+  "added": "2026-12-07 r2 lane (from existing download dl/cfc_hl.mp4, no new download)"
+ },
+ {
+  "id": "m23",
+  "desc": "Alonso on the pitch after the 2-1 win over Palace, looking towards the camera, frontal; an official with an earpiece at the right edge (cropped out). Source = dl/ext_reax.mp4 16.0-23.0 s.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t02/raw/m23.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
+  "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended",
+  "channel": "Chelsea Football Club",
+  "rights": "uncleared",
+  "src_offset_s": 16.0,
+  "added": "2026-12-07 r2 lane (existing download, no new download)"
+ }
+]

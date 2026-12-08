@@ -1,0 +1,117 @@
+{
+  "fps": 24,
+  "frames": 743,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "cover photo of Yamal and captain Morata"
+    },
+    {
+      "first": 10,
+      "end": 75,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 172.53,
+      "source_out": 175.238333,
+      "context": "close profile of Yamal beside coach Luis de la Fuente"
+    },
+    {
+      "first": 75,
+      "end": 143,
+      "camera": "moncloa-hd-WyamseH8SLg.mp4",
+      "source_in": 10.02,
+      "source_out": 12.853333,
+      "context": "Yamal with the team beside the coach"
+    },
+    {
+      "first": 143,
+      "end": 218,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 369.75,
+      "source_out": 372.875,
+      "context": "another angle of Yamal in the champions line-up"
+    },
+    {
+      "first": 218,
+      "end": 303,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 48.1,
+      "source_out": 51.641667,
+      "context": "captain Morata walking in with the trophy"
+    },
+    {
+      "first": 303,
+      "end": 376,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 87.52,
+      "source_out": 90.561667,
+      "context": "Nico Williams steps up to shake hands"
+    },
+    {
+      "first": 376,
+      "end": 451,
+      "camera": "moncloa-hd-WyamseH8SLg.mp4",
+      "source_in": 16.3,
+      "source_out": 19.425,
+      "context": "detail of the Henri Delaunay Trophy and Spain ribbons"
+    },
+    {
+      "first": 451,
+      "end": 503,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 394.58,
+      "source_out": 396.746667,
+      "context": "Yamal and the coach wearing the winner medal"
+    },
+    {
+      "first": 503,
+      "end": 567,
+      "camera": "moncloa-hd-WyamseH8SLg.mp4",
+      "source_in": 22.65,
+      "source_out": 25.316667,
+      "context": "team members applauding around the trophy"
+    },
+    {
+      "first": 567,
+      "end": 622,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 72.2,
+      "source_out": 74.491667,
+      "context": "team arrives beside the trophy"
+    },
+    {
+      "first": 622,
+      "end": 677,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 418.1,
+      "source_out": 420.391667,
+      "context": "Spain fans raising hands and flags in Madrid"
+    },
+    {
+      "first": 677,
+      "end": 722,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 430.2,
+      "source_out": 432.075,
+      "context": "captain and team pose with a commemorative number-four shirt"
+    },
+    {
+      "first": 722,
+      "end": 743,
+      "camera": "moncloa-reception.mp4",
+      "source_in": 440.19,
+      "source_out": 441.065,
+      "context": "wide view of the champions together"
+    }
+  ],
+  "age_pulse_first": 21,
+  "generated_overlay": {
+    "first": 23,
+    "end": 45,
+    "asset": "birthday-candle-17.png",
+    "region": "lower right margin, below complete original picture"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "event_key": "2025-12-09-mls-messi-first-back-to-back-mvp",
+  "event_sha256": "bbea7a85029781bc2283507bcdd5c312e1a02d177553eb62824a04e14207293a",
+  "duration_seconds": 31.5,
+  "audio_duration_seconds": 31.5,
+  "video_frame_count": 756,
+  "camera_windows": 22,
+  "picture_readback": {
+    "native_frames_matched": 756,
+    "max_patch_mean_absolute_rgb_error": 3.0212,
+    "median_patch_mean_absolute_rgb_error": 2.2631,
+    "observed_frame_motion_adjacent_within_shot": [
+      728,
+      734
+    ],
+    "conservative_low_motion_frame_exclusions": [],
+    "worst_rgb_error_each_camera_window": [
+      2.2976,
+      2.8371,
+      2.4991,
+      2.2926,
+      2.9727,
+      2.3916,
+      2.3446,
+      2.2739,
+      3.0212,
+      2.591,
+      2.1588,
+      2.9592,
+      2.2519,
+      2.353,
+      2.5165,
+      2.2665,
+      2.2606,
+      2.9334,
+      2.1951,
+      2.5589,
+      2.6776,
+      2.2403
+    ]
+  },
+  "captions": {
+    "cues": 29,
+    "shortest_seconds": 0.3,
+    "last_cue_ends_seconds": 29.57
+  },
+  "image_assets": {
+    "unique_animation_frames": 26,
+    "cels": 6,
+    "portrait_sources": 2
+  },
+  "photo_inset_ranges": [],
+  "source_sha256": {
+    "ceremony": "a95bb3c392ddf4797ec63ad7688c16dbf47caccc08b75eb6f0c143b5256002cd",
+    "garber": "28a4309ffe66388a7988b5d1661c56b75b6cecb596fca325767774f00e21b933"
+  },
+  "loudness_lufs_i": -14.7,
+  "true_peak_dbtp": -1.5,
+  "thumbnail_seconds": 31.0,
+  "master_sha256": "3c01c75a9e068c73b46717d6b6703b62a6d352a13b83b74f2fac7d35e6f5ed6b"
+}

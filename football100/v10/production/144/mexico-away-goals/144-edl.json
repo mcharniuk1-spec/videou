@@ -1,0 +1,290 @@
+{
+  "fps": 24,
+  "frames": 679,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Opening cover: Rafael M\u00e1rquez and an archive portrait of Jes\u00fas Corona",
+      "label": null
+    },
+    {
+      "first": 10,
+      "end": 80,
+      "camera": "mexico-post.mp4",
+      "source_in": 796.7,
+      "source_out": 799.616667,
+      "context": "Rafael M\u00e1rquez takes a question after the second leg",
+      "label": "AFTER THE MATCH \u00b7 17 NOV"
+    },
+    {
+      "first": 80,
+      "end": 145,
+      "camera": "mexico-pre.mp4",
+      "source_in": 418.1,
+      "source_out": 420.808333,
+      "context": "Rafael M\u00e1rquez and C\u00e9sar Montes at the pre-match media session",
+      "label": "BEFORE THE MATCH \u00b7 16 NOV"
+    },
+    {
+      "first": 145,
+      "end": 212,
+      "camera": "mexico-pre.mp4",
+      "source_in": 1253.2,
+      "source_out": 1255.991667,
+      "context": "C\u00e9sar Montes at the pre-match media session",
+      "label": "M\u00c1RQUEZ AND C\u00c9SAR MONTES"
+    },
+    {
+      "first": 212,
+      "end": 260,
+      "camera": "mexico-post.mp4",
+      "source_in": 968.03,
+      "source_out": 970.03,
+      "context": "Rafael M\u00e1rquez answers questions after the second leg",
+      "label": "AFTER THE MATCH \u00b7 17 NOV"
+    },
+    {
+      "first": 260,
+      "end": 320,
+      "camera": "mexico-stadium.mp4",
+      "source_in": 1248.22,
+      "source_out": 1250.72,
+      "context": "Federation and venue officials display team shirts at the fixture announcement",
+      "label": "FIXTURE ANNOUNCEMENT \u00b7 14 OCT"
+    },
+    {
+      "first": 320,
+      "end": 380,
+      "camera": "mexico-post.mp4",
+      "source_in": 1133.03,
+      "source_out": 1135.53,
+      "context": "M\u00e1rquez gestures after the home leg",
+      "label": "AFTER THE MATCH \u00b7 17 NOV"
+    },
+    {
+      "first": 380,
+      "end": 443,
+      "camera": "mexico-post.mp4",
+      "source_in": 1328.33,
+      "source_out": 1330.955,
+      "context": "M\u00e1rquez listens during his post-match interview",
+      "label": null
+    },
+    {
+      "first": 443,
+      "end": 493,
+      "camera": "mexico-pre.mp4",
+      "source_in": 1140.2,
+      "source_out": 1142.283333,
+      "context": "M\u00e1rquez speaks before the home leg as Montes listens",
+      "label": "BEFORE THE MATCH \u00b7 16 NOV"
+    },
+    {
+      "first": 493,
+      "end": 546,
+      "camera": "mexico-post.mp4",
+      "source_in": 1177.3,
+      "source_out": 1179.508333,
+      "context": "M\u00e1rquez discusses the qualifying result",
+      "label": "AFTER THE MATCH \u00b7 17 NOV"
+    },
+    {
+      "first": 546,
+      "end": 592,
+      "camera": "mexico-post.mp4",
+      "source_in": 836.45,
+      "source_out": 838.366667,
+      "context": "M\u00e1rquez\u2019s original Spanish reaction about his first win",
+      "label": "M\u00c1RQUEZ \u00b7 TRANSLATED"
+    },
+    {
+      "first": 592,
+      "end": 644,
+      "camera": "mexico-post.mp4",
+      "source_in": 1022.72,
+      "source_out": 1024.886667,
+      "context": "M\u00e1rquez addresses the next opponent, the United States",
+      "label": null
+    },
+    {
+      "first": 644,
+      "end": 679,
+      "camera": "mexico-post.mp4",
+      "source_in": 1343.8,
+      "source_out": 1345.258333,
+      "context": "M\u00e1rquez at the closing of his post-match presser",
+      "label": null
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      33,
+      "3\u20133"
+    ],
+    [
+      23,
+      44,
+      "ON AGGREGATE"
+    ],
+    [
+      54,
+      70,
+      "HERE\u2019S WHY"
+    ],
+    [
+      67,
+      97,
+      "MEXICO WENT THROUGH"
+    ],
+    [
+      108,
+      124,
+      "JAMAICA LED"
+    ],
+    [
+      127,
+      147,
+      "3\u20130"
+    ],
+    [
+      133,
+      151,
+      "IN KINGSTON"
+    ],
+    [
+      168,
+      190,
+      "GILBERTO MORA"
+    ],
+    [
+      187,
+      223,
+      "AND JULI\u00c1N QUI\u00d1ONES"
+    ],
+    [
+      220,
+      250,
+      "PULLED TWO BACK"
+    ],
+    [
+      259,
+      272,
+      "AT HOME"
+    ],
+    [
+      275,
+      298,
+      "TECATITO CORONA"
+    ],
+    [
+      295,
+      315,
+      "STRUCK WITH"
+    ],
+    [
+      312,
+      327,
+      "HIS LEFT"
+    ],
+    [
+      324,
+      335,
+      "IN THE"
+    ],
+    [
+      332,
+      358,
+      "35TH MINUTE"
+    ],
+    [
+      375,
+      389,
+      "1\u20130"
+    ],
+    [
+      392,
+      418,
+      "3\u20133 OVERALL"
+    ],
+    [
+      428,
+      449,
+      "TWO AWAY GOALS"
+    ],
+    [
+      446,
+      467,
+      "FOR MEXICO"
+    ],
+    [
+      476,
+      497,
+      "NONE FOR JAMAICA"
+    ],
+    [
+      509,
+      520,
+      "THAT WAS"
+    ],
+    [
+      517,
+      537,
+      "THE TIEBREAKER"
+    ],
+    [
+      546,
+      568,
+      "WE WERE LOOKING"
+    ],
+    [
+      565,
+      578,
+      "FOR THAT"
+    ],
+    [
+      575,
+      590,
+      "FIRST WIN"
+    ],
+    [
+      592,
+      607,
+      "NEXT UP"
+    ],
+    [
+      611,
+      635,
+      "THE UNITED STATES"
+    ],
+    [
+      632,
+      665,
+      "IN THE SEMI-FINAL"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 428,
+    "end": 447,
+    "asset": "two-away-goals.png",
+    "region": "lower right margin, below complete original picture"
+  },
+  "original_audio": [
+    {
+      "first_frame": 546,
+      "end_seconds": 24.47,
+      "camera": "mexico-post.mp4",
+      "actor": "Rafael M\u00e1rquez",
+      "source_in": 836.45,
+      "source_out": 838.17
+    }
+  ],
+  "scorecard_overlay": {
+    "first": 389,
+    "end": 446
+  }
+}

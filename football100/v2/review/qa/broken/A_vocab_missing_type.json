@@ -1,0 +1,793 @@
+{
+ "no": 16,
+ "style": "SITCOM-YELLOW",
+ "prop": "sticker",
+ "cast": {
+  "modric": {
+   "role": "player",
+   "number": "10",
+   "shirt": "#e8505b",
+   "hair": "#6b4a2a"
+  },
+  "rookie": {
+   "role": "rookie",
+   "shirt": "#4f8fd6"
+  },
+  "rookie2": {
+   "role": "rookie",
+   "shirt": "#3fb8af",
+   "hair": "#2b2b3a"
+  },
+  "rookie3": {
+   "role": "rookie",
+   "shirt": "#f4a259",
+   "hair": "#a03a2a"
+  },
+  "staff": {
+   "role": "staff"
+  }
+ },
+ "sequences": {
+  "s01": {
+   "type": "HOOK",
+   "q": "How do you lose 7-0 as captain?",
+   "prop": "scoreboard",
+   "prop_text": "7:0",
+   "emote": "shock",
+   "board": "sign"
+  },
+  "s02": {
+   "type": "COMIC",
+   "bg": "moon-base",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "modric",
+       "x": 250,
+       "y": 1440,
+       "pose": "moonwalk",
+       "emote": "sweat",
+       "scale": 1.4,
+       "label": "Luka Modric"
+      }
+     ],
+     "props": [
+      {
+       "kind": "jetpack",
+       "x": 690,
+       "y": 700,
+       "scale": 2.7,
+       "text": "7:0",
+       "face": "shock"
+      },
+      {
+       "kind": "sticker",
+       "x": 545,
+       "y": 1030,
+       "scale": 0.9
+      }
+     ],
+     "fx": [
+      {
+       "kind": "smoke",
+       "x": 680,
+       "y": 470
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.52,
+     "actors": [
+      {
+       "id": "modric",
+       "x": 250,
+       "y": 1440,
+       "pose": "present",
+       "emote": "sweat",
+       "scale": 1.4,
+       "label": "Luka Modric"
+      }
+     ],
+     "props": [
+      {
+       "kind": "scoreboard",
+       "x": 690,
+       "y": 700,
+       "scale": 2.7,
+       "text": "7:0",
+       "face": "neutral"
+      },
+      {
+       "kind": "sticker",
+       "x": 610,
+       "y": 800,
+       "scale": 1.2,
+       "anim": "shake"
+      }
+     ],
+     "cam": "push",
+     "fx": [
+      {
+       "kind": "smoke",
+       "x": 680,
+       "y": 470
+      }
+     ]
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.52,
+     "t1": 0.64
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "modric",
+       "x": 250,
+       "y": 1440,
+       "pose": "cheer",
+       "emote": "wink",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "scoreboard",
+       "x": 690,
+       "y": 700,
+       "scale": 2.7,
+       "text": "0:0",
+       "face": "happy"
+      },
+      {
+       "kind": "sticker",
+       "x": 790,
+       "y": 830,
+       "scale": 1.2
+      }
+     ],
+     "sfx": {
+      "text": "DING",
+      "x": 300,
+      "y": 520
+     },
+     "fx": [
+      {
+       "kind": "sparkle",
+       "x": 690,
+       "y": 700
+      }
+     ]
+    }
+   ]
+  },
+  "s03": {
+   "type": "NEWS",
+   "items": [
+    {
+     "icon": "ball",
+     "value": "2",
+     "label": "Merino scores twice"
+    },
+    {
+     "icon": "flag",
+     "value": "2-1",
+     "label": "Spain won"
+    },
+    {
+     "icon": "whistle",
+     "value": "1",
+     "label": "Croatia scored once"
+    }
+   ]
+  },
+  "s04": {
+   "type": "NEWS",
+   "name": "Luka Modric",
+   "fact": "Modric has six Champions League titles",
+   "ticker": "Six Champions Leagues",
+   "icons": [
+    "trophy",
+    "medal",
+    "star"
+   ],
+   "role": "player"
+  },
+  "s05": {
+   "type": "COMIC",
+   "bg": "boardroom",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "modric",
+       "x": 290,
+       "y": 1440,
+       "pose": "think",
+       "emote": "neutral",
+       "scale": 1.4
+      },
+      {
+       "id": "staff",
+       "x": 885,
+       "y": 1440,
+       "pose": "present",
+       "emote": "happy",
+       "scale": 1.1,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "hanger",
+       "x": 640,
+       "y": 650,
+       "scale": 1.5
+      },
+      {
+       "kind": "suit",
+       "x": 640,
+       "y": 840,
+       "scale": 2.2,
+       "rot": -3
+      },
+      {
+       "kind": "sticker",
+       "x": 560,
+       "y": 980,
+       "scale": 0.7
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.44,
+     "actors": [
+      {
+       "id": "modric",
+       "x": 290,
+       "y": 1440,
+       "pose": "present",
+       "emote": "happy",
+       "scale": 1.4
+      },
+      {
+       "id": "staff",
+       "x": 885,
+       "y": 1440,
+       "pose": "thumbsup",
+       "emote": "happy",
+       "scale": 1.1,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "suit",
+       "x": 290,
+       "y": 1135,
+       "scale": 1.45
+      },
+      {
+       "kind": "sticker",
+       "x": 560,
+       "y": 980,
+       "scale": 0.7
+      }
+     ],
+     "fx": [
+      {
+       "kind": "sparkle",
+       "x": 290,
+       "y": 1120
+      }
+     ],
+     "cam": "push"
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.44,
+     "t1": 0.54,
+     "actors": [
+      {
+       "id": "modric",
+       "x": 290,
+       "y": 1440,
+       "pose": "idle",
+       "emote": "sweat",
+       "scale": 1.4,
+       "look": "boots"
+      },
+      {
+       "id": "staff",
+       "x": 885,
+       "y": 1440,
+       "pose": "shock",
+       "emote": "shock",
+       "scale": 1.1,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "suit",
+       "x": 290,
+       "y": 1135,
+       "scale": 1.45
+      },
+      {
+       "kind": "boot",
+       "x": 232,
+       "y": 1425,
+       "scale": 0.95,
+       "anim": "pop",
+       "flip": true
+      },
+      {
+       "kind": "boot",
+       "x": 350,
+       "y": 1425,
+       "scale": 0.95,
+       "anim": "pop"
+      },
+      {
+       "kind": "sticker",
+       "x": 560,
+       "y": 980,
+       "scale": 0.7
+      }
+     ],
+     "sfx": {
+      "text": "POP",
+      "x": 560,
+      "y": 1100,
+      "r": 150
+     }
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.54,
+     "t1": 0.64
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "modric",
+       "x": 290,
+       "y": 1440,
+       "pose": "shrug",
+       "emote": "smug",
+       "scale": 1.4
+      },
+      {
+       "id": "staff",
+       "x": 885,
+       "y": 1440,
+       "pose": "facepalm",
+       "emote": "sweat",
+       "scale": 1.1,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "suit",
+       "x": 290,
+       "y": 1135,
+       "scale": 1.45
+      },
+      {
+       "kind": "boot",
+       "x": 232,
+       "y": 1425,
+       "scale": 0.95,
+       "flip": true
+      },
+      {
+       "kind": "boot",
+       "x": 350,
+       "y": 1425,
+       "scale": 0.95
+      },
+      {
+       "kind": "sticker",
+       "x": 382,
+       "y": 1162,
+       "scale": 0.55,
+       "anim": "pop"
+      }
+     ],
+     "fx": [
+      {
+       "kind": "sparkle",
+       "x": 380,
+       "y": 1160
+      }
+     ]
+    }
+   ]
+  },
+  "s06": {
+   "type": "PROVOC",
+   "q": "A 1880 football gift: classy or odd?",
+   "a": "Classy",
+   "b": "Odd",
+   "split": [
+    64,
+    36
+   ],
+   "mood": "cheeky"
+  },
+  "s07": {
+   "type": "COMIC",
+   "bg": "training",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "rookie2",
+       "x": 105,
+       "y": 1440,
+       "pose": "tired",
+       "emote": "sweat",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie3",
+       "x": 320,
+       "y": 1440,
+       "pose": "tired",
+       "emote": "sweat",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie",
+       "x": 535,
+       "y": 1440,
+       "pose": "tired",
+       "emote": "sweat",
+       "scale": 0.98
+      },
+      {
+       "id": "modric",
+       "x": 860,
+       "y": 1440,
+       "pose": "run",
+       "emote": "neutral",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "stopwatch",
+       "x": 400,
+       "y": 560,
+       "scale": 2.1,
+       "anim": "pulse"
+      },
+      {
+       "kind": "sticker",
+       "x": 610,
+       "y": 470,
+       "scale": 0.7
+      },
+      {
+       "kind": "scoreboard",
+       "x": 870,
+       "y": 560,
+       "scale": 1.3,
+       "text": "7:0",
+       "face": "sleepy"
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.42,
+     "actors": [
+      {
+       "id": "rookie2",
+       "x": 105,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie3",
+       "x": 320,
+       "y": 1440,
+       "pose": "tired",
+       "emote": "sweat",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie",
+       "x": 535,
+       "y": 1440,
+       "pose": "tired",
+       "emote": "sweat",
+       "scale": 0.98
+      },
+      {
+       "id": "modric",
+       "x": 860,
+       "y": 1440,
+       "pose": "run",
+       "emote": "neutral",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "stopwatch",
+       "x": 400,
+       "y": 560,
+       "scale": 2.1,
+       "anim": "pulse"
+      },
+      {
+       "kind": "sticker",
+       "x": 610,
+       "y": 470,
+       "scale": 0.7
+      },
+      {
+       "kind": "scoreboard",
+       "x": 870,
+       "y": 560,
+       "scale": 1.3,
+       "text": "7:0",
+       "face": "sleepy"
+      }
+     ],
+     "sfx": {
+      "text": "THUD",
+      "x": 130,
+      "y": 1050
+     },
+     "fx": [
+      {
+       "kind": "dust",
+       "x": 130,
+       "y": 1430
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.42,
+     "t1": 0.54,
+     "actors": [
+      {
+       "id": "rookie2",
+       "x": 105,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie3",
+       "x": 320,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie",
+       "x": 535,
+       "y": 1440,
+       "pose": "tired",
+       "emote": "sweat",
+       "scale": 0.98
+      },
+      {
+       "id": "modric",
+       "x": 860,
+       "y": 1440,
+       "pose": "idle",
+       "emote": "smug",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "stopwatch",
+       "x": 400,
+       "y": 560,
+       "scale": 2.1,
+       "anim": "pulse"
+      },
+      {
+       "kind": "sticker",
+       "x": 610,
+       "y": 470,
+       "scale": 0.7
+      },
+      {
+       "kind": "scoreboard",
+       "x": 870,
+       "y": 560,
+       "scale": 1.3,
+       "text": "7:0",
+       "face": "sleepy"
+      }
+     ],
+     "sfx": {
+      "text": "THUD",
+      "x": 330,
+      "y": 1050
+     },
+     "fx": [
+      {
+       "kind": "dust",
+       "x": 330,
+       "y": 1430
+      }
+     ],
+     "bubble": {
+      "who": "modric",
+      "text": "?"
+     }
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.54,
+     "t1": 0.64,
+     "actors": [
+      {
+       "id": "rookie2",
+       "x": 105,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie3",
+       "x": 320,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie",
+       "x": 535,
+       "y": 1440,
+       "pose": "tired",
+       "emote": "sweat",
+       "scale": 0.98
+      },
+      {
+       "id": "modric",
+       "x": 860,
+       "y": 1440,
+       "pose": "idle",
+       "emote": "smug",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "stopwatch",
+       "x": 400,
+       "y": 560,
+       "scale": 2.1,
+       "anim": "pulse"
+      },
+      {
+       "kind": "sticker",
+       "x": 610,
+       "y": 470,
+       "scale": 0.7
+      },
+      {
+       "kind": "scoreboard",
+       "x": 870,
+       "y": 560,
+       "scale": 1.3,
+       "text": "7:0",
+       "face": "sleepy"
+      }
+     ]
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "rookie2",
+       "x": 105,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie3",
+       "x": 320,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 0.98
+      },
+      {
+       "id": "rookie",
+       "x": 535,
+       "y": 1440,
+       "pose": "hold",
+       "emote": "cry",
+       "scale": 0.98
+      },
+      {
+       "id": "modric",
+       "x": 860,
+       "y": 1440,
+       "pose": "thumbsup",
+       "emote": "wink",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "stopwatch",
+       "x": 535,
+       "y": 1255,
+       "scale": 0.9
+      },
+      {
+       "kind": "sticker",
+       "x": 600,
+       "y": 1200,
+       "scale": 0.55
+      },
+      {
+       "kind": "scoreboard",
+       "x": 870,
+       "y": 560,
+       "scale": 1.3,
+       "text": "3:1",
+       "face": "happy"
+      }
+     ],
+     "sfx": {
+      "text": "DING",
+      "x": 470,
+      "y": 600
+     }
+    }
+   ]
+  },
+  "s09": {
+   "type": "HOOK",
+   "q": "Why?",
+   "prop": "ball",
+   "emote": "shock",
+   "board": "sign"
+  }
+ }
+}

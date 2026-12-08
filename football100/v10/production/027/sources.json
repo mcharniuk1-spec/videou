@@ -1,0 +1,84 @@
+{
+  "sources": [
+    "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026/2098?documento=Documentos+Gerais",
+    "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-c/2026?documento=Tabela+Detalhada",
+    "https://stcbfsiteprdimgbrs.blob.core.windows.net/img-site/cdn/REC_Brasileiro_Serie_C_2026_f894bdfed3.pdf#page=9",
+    "https://ge.globo.com/sp/campinas-e-regiao/futebol/times/inter-de-limeira/noticia/2026/10/11/agora-saf-com-ronaldo-e-roberto-carlos-inter-de-limeira-volta-a-serie-b-depois-de-35-anos.ghtml",
+    "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/10/19/saf-da-inter-de-limeira-com-ronaldo-e-roberto-carlos-entre-os-investidores-e-assinada.ghtml"
+  ],
+  "archive": [
+    {
+      "asset": "media/fonte-luminosa-2016.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg",
+      "creator": "Sanbjork",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "archive_label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+      "sha256": "c12803dc607dcdf378b431e883622791676fd6053a2205595e6f7ae8abbc4da0"
+    },
+    {
+      "asset": "media/limeirao-2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg",
+      "creator": "Renato Patinhas",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "archive_label": "LIMEIRÃO ARCHIVE · 2010",
+      "sha256": "f065681ca49bd569715890908ef6ae6ef63bdb019fbc639a5e73e508b4283031"
+    },
+    {
+      "asset": "media/limeira-2011.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg",
+      "creator": "FSogumo",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "archive_label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+      "sha256": "239b6d982586fef765bcecd980cc5c21de362e84568265d824efdaac28de8369"
+    },
+    {
+      "asset": "media/brusque-2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramabrusque.jpg",
+      "creator": "Jezreel Grimm",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "archive_label": "BRUSQUE CITY ARCHIVE · 14 MAR 2010",
+      "sha256": "150daa6493209f7d2fd2847338437b1b4260102050b85d14bb9527464e874d73"
+    },
+    {
+      "asset": "media/ronaldo-2019.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg",
+      "creator": "Stephen McCarthy / Web Summit via Sportsfile",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "archive_label": "WEB SUMMIT ARCHIVE · 5 NOV 2019",
+      "sha256": "339d016c94c371066ec6f157d06592394845335f29b06a6efa3e4ffbc0c4a542"
+    },
+    {
+      "asset": "media/roberto-carlos-2023.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg",
+      "creator": "Lukas Schulze / Web Summit via Sportsfile",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "archive_label": "WEB SUMMIT ARCHIVE · 14 NOV 2023",
+      "sha256": "218e3399d1af0b70c75630932b0cf3b2d671414f855c055874672d447bdcb94a"
+    }
+  ],
+  "audio": [
+    {
+      "asset": "voice-dry.wav",
+      "source": "British narration, local Kokoro bm_george"
+    },
+    {
+      "asset": "procedural synth bed and effects",
+      "source": "Original score, v10/production/027/render.py"
+    }
+  ],
+  "generated": {
+    "assets": [
+      "art/s01.mp4",
+      "art/s02.mp4",
+      "art/s03.mp4"
+    ],
+    "source": "About Football original ImageGen-assisted art and editorial match-data overlays"
+  },
+  "exact_match_video_seconds_cleared": 0
+}

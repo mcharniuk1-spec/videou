@@ -1,0 +1,118 @@
+{
+ "no": 1,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/001_andriy_shevchenko.mp4",
+ "total": 49.8,
+ "outro_start": 43.79,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "INTERVIEW",
+   "start": 4.6,
+   "end": 6.366666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s02.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 10.533333333333333,
+   "end": 12.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 16.5,
+   "end": 18.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s04.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 22.033333333333335,
+   "end": 24.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "STATS",
+   "start": 28.6,
+   "end": 30.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 34.93333333333333,
+   "end": 36.93333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 41.46666666666667,
+   "end": 42.96666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/001/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Third of four",
+   "a": 6.533333333333333,
+   "b": 8.333333333333334
+  },
+  {
+   "text": "73% ball, lost 0-3",
+   "a": 15.2,
+   "b": 16.366666666666667
+  },
+  {
+   "text": "Ballon d'Or 2004",
+   "a": 26.633333333333333,
+   "b": 28.466666666666665
+  },
+  {
+   "text": "Three Kopa trophies",
+   "a": 39.766666666666666,
+   "b": 41.333333333333336
+  }
+ ],
+ "caption_sprites": 117,
+ "whoosh": [
+  0.0,
+  4.449999999999999,
+  10.383333333333333,
+  16.35,
+  21.883333333333336,
+  28.450000000000003,
+  34.78333333333333,
+  41.31666666666667,
+  43.69
+ ],
+ "shots": 16
+}

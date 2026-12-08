@@ -1,0 +1,18 @@
+[prep] tracking ...
+[track] seed frame pts=2.6 size=1920x1080 fps=50.0
+[track fwd] frames=10 tracked=10 det=0 hold=0
+[track bwd] frames=51 tracked=35 det=0 hold=16
+[track] seed frame pts=3.0 size=1920x1080 fps=50.0
+[track fwd] frames=10 tracked=10 det=0 hold=0
+[track bwd] frames=11 tracked=11 det=0 hold=0
+[track] seed frame pts=3.4 size=1920x1080 fps=50.0
+[track fwd] frames=8 tracked=8 det=0 hold=0
+[track bwd] frames=11 tracked=10 det=0 hold=1
+[track] seed frame pts=3.7 size=1920x1080 fps=50.0
+[track fwd] frames=35 tracked=34 det=0 hold=1
+[track bwd] frames=8 tracked=8 det=0 hold=0
+[prep] tracking took 5.9s
+[prep] output 48 frames = 1.60s (source 1.60s)
+[render] 30/48  1.5s
+[render] done 48 frames in 2.2s (mask hits 43, fails 5, vt used 0, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v13/work/p04/clips/19.mp4  (1.60s, 11.1s total, 7.0 s/out-s, upscale x1.78)

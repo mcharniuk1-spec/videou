@@ -1,0 +1,99 @@
+{
+  "source": {
+    "file": "v10/production/162/media/ajax-madrid-cc.webm",
+    "sha256": "3d58ce945143b0ba74d090735028ab6b48e47fb8763c259dc1c48304565601fe",
+    "status": "creative_commons_attribution_3_0",
+    "credit": "Real Madrid C.F. / Ajax 1-2 Real Madrid | Behind The Scenes EXCLUSIVE",
+    "licence": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "beats": [
+    [
+      {
+        "kind": "poster",
+        "seconds": 1.125
+      },
+      {
+        "kind": "motion",
+        "seconds": 3.0,
+        "source_in": 11.2,
+        "label": "JOHAN CRUIJFF ARENA"
+      },
+      {
+        "kind": "motion",
+        "source_in": 78.4,
+        "label": "MADRID FANS IN AMSTERDAM"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.6,
+        "source_in": 104.05,
+        "label": "TEAM TUNNEL"
+      },
+      {
+        "kind": "heading",
+        "seconds": 3.125
+      },
+      {
+        "kind": "scorer"
+      }
+    ],
+    [
+      {
+        "kind": "interference",
+        "seconds": 3.3333
+      },
+      {
+        "kind": "pair",
+        "seconds": 2.25
+      },
+      {
+        "kind": "motion",
+        "source_in": 119.2,
+        "label": "PRE-MATCH WARM-UP"
+      }
+    ],
+    [
+      {
+        "kind": "review",
+        "seconds": 3.3333
+      },
+      {
+        "kind": "keeper",
+        "seconds": 2.375
+      },
+      {
+        "kind": "motion",
+        "source_in": 92.2,
+        "label": "MATCH-DAY STADIUM"
+      }
+    ],
+    [
+      {
+        "kind": "benzema",
+        "seconds": 3.1
+      },
+      {
+        "kind": "motion",
+        "seconds": 2.55,
+        "source_in": 161.7,
+        "label": "BENZEMA / MATCH DAY"
+      },
+      {
+        "kind": "result"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.65,
+        "source_in": 143.85,
+        "label": "BENZEMA WARMING UP"
+      },
+      {
+        "kind": "cover"
+      }
+    ]
+  ]
+}

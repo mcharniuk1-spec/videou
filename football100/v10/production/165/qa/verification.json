@@ -1,0 +1,97 @@
+{
+  "frames": 1376,
+  "seconds": 57.333333333333336,
+  "real_motion": 42.458333333333336,
+  "real_photo": 9.0,
+  "animation": 5.875,
+  "animation_frames": 141,
+  "caps_cues": 44,
+  "full_interview_windows_verified": [
+    {
+      "frame": 51,
+      "source_second": 2.541666666666667,
+      "mean_rgb_absolute_error": 1.0463
+    },
+    {
+      "frame": 128,
+      "source_second": 104.86666666666667,
+      "mean_rgb_absolute_error": 1.1895
+    },
+    {
+      "frame": 196,
+      "source_second": 9.316666666666666,
+      "mean_rgb_absolute_error": 1.1834
+    },
+    {
+      "frame": 252,
+      "source_second": 20.066666666666666,
+      "mean_rgb_absolute_error": 0.9854
+    },
+    {
+      "frame": 308,
+      "source_second": 27.166666666666668,
+      "mean_rgb_absolute_error": 1.6073
+    },
+    {
+      "frame": 437,
+      "source_second": 78.08333333333333,
+      "mean_rgb_absolute_error": 2.9526
+    },
+    {
+      "frame": 625,
+      "source_second": 67.13333333333333,
+      "mean_rgb_absolute_error": 3.4245
+    },
+    {
+      "frame": 731,
+      "source_second": 108.20833333333333,
+      "mean_rgb_absolute_error": 1.2945
+    },
+    {
+      "frame": 777,
+      "source_second": 115.01666666666667,
+      "mean_rgb_absolute_error": 1.7707
+    },
+    {
+      "frame": 835,
+      "source_second": 121.5,
+      "mean_rgb_absolute_error": 1.19
+    },
+    {
+      "frame": 910,
+      "source_second": 126.68333333333332,
+      "mean_rgb_absolute_error": 2.2254
+    },
+    {
+      "frame": 978,
+      "source_second": 129.62833333333333,
+      "mean_rgb_absolute_error": 1.1497
+    },
+    {
+      "frame": 1038,
+      "source_second": 133.29166666666666,
+      "mean_rgb_absolute_error": 2.6806
+    },
+    {
+      "frame": 1096,
+      "source_second": 30.083333333333332,
+      "mean_rgb_absolute_error": 1.8723
+    },
+    {
+      "frame": 1149,
+      "source_second": 12.063333333333334,
+      "mean_rgb_absolute_error": 1.2356
+    },
+    {
+      "frame": 1203,
+      "source_second": 112.275,
+      "mean_rgb_absolute_error": 1.1933
+    },
+    {
+      "frame": 1265,
+      "source_second": 136.15833333333333,
+      "mean_rgb_absolute_error": 1.1211
+    }
+  ],
+  "master_sha256": "2c715657588c419ac6eacc7976ecfe1205dc21c376f279231eacc3f71e9be9f9"
+}

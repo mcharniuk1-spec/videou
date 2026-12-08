@@ -1,0 +1,1 @@
+Mixkit Sound Effects Free License (https://mixkit.co/license/#sfxFree): coins_clink 1993, coins_handling 1939, money_bag 1989, coins_pour 2003 (preview mp3 from https://mixkit.co/free-sound-effects/money/).

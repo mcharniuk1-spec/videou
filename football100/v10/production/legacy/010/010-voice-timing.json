@@ -1,0 +1,665 @@
+{
+  "duration": 55.83,
+  "beats": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.3,
+      "words": [
+        {
+          "word": "Benzema",
+          "start": 0.225,
+          "end": 0.7625
+        },
+        {
+          "word": "called",
+          "start": 0.7625,
+          "end": 1.0625
+        },
+        {
+          "word": "himself",
+          "start": 1.0625,
+          "end": 1.7625
+        },
+        {
+          "word": "Formula",
+          "start": 1.7625,
+          "end": 2.3125
+        },
+        {
+          "word": "One.",
+          "start": 2.3125,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.52,
+      "end": 10.32,
+      "words": [
+        {
+          "word": "In",
+          "start": 3.77,
+          "end": 3.895
+        },
+        {
+          "word": "twenty",
+          "start": 3.895,
+          "end": 4.22
+        },
+        {
+          "word": "twenty,",
+          "start": 4.22,
+          "end": 5.02
+        },
+        {
+          "word": "he",
+          "start": 5.02,
+          "end": 5.17
+        },
+        {
+          "word": "compared",
+          "start": 5.17,
+          "end": 5.6825
+        },
+        {
+          "word": "Olivier",
+          "start": 5.6825,
+          "end": 6.17
+        },
+        {
+          "word": "Giroud",
+          "start": 6.17,
+          "end": 6.695
+        },
+        {
+          "word": "to",
+          "start": 6.695,
+          "end": 6.8325
+        },
+        {
+          "word": "karting.",
+          "start": 6.8325,
+          "end": 7.782500000000001
+        },
+        {
+          "word": "Two",
+          "start": 7.782500000000001,
+          "end": 8.02
+        },
+        {
+          "word": "years",
+          "start": 8.02,
+          "end": 8.345
+        },
+        {
+          "word": "later",
+          "start": 8.345,
+          "end": 8.7825
+        },
+        {
+          "word": "came",
+          "start": 8.7825,
+          "end": 9.0825
+        },
+        {
+          "word": "the",
+          "start": 9.0825,
+          "end": 9.1825
+        },
+        {
+          "word": "trophy.",
+          "start": 9.1825,
+          "end": 10.22
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.54,
+      "end": 15.49,
+      "words": [
+        {
+          "word": "Benzema",
+          "start": 10.764999999999999,
+          "end": 11.5025
+        },
+        {
+          "word": "won",
+          "start": 11.5025,
+          "end": 11.677499999999998
+        },
+        {
+          "word": "the",
+          "start": 11.677499999999998,
+          "end": 11.764999999999999
+        },
+        {
+          "word": "Ballon",
+          "start": 11.764999999999999,
+          "end": 12.165
+        },
+        {
+          "word": "d’Or",
+          "start": 12.165,
+          "end": 12.59
+        },
+        {
+          "word": "by",
+          "start": 12.59,
+          "end": 12.802499999999998
+        },
+        {
+          "word": "three",
+          "start": 12.802499999999998,
+          "end": 13.09
+        },
+        {
+          "word": "hundred",
+          "start": 13.09,
+          "end": 13.677499999999998
+        },
+        {
+          "word": "and",
+          "start": 13.677499999999998,
+          "end": 13.827499999999999
+        },
+        {
+          "word": "fifty",
+          "start": 13.827499999999999,
+          "end": 14.1525
+        },
+        {
+          "word": "six",
+          "start": 14.1525,
+          "end": 14.465
+        },
+        {
+          "word": "points.",
+          "start": 14.465,
+          "end": 15.389999999999999
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.71,
+      "end": 20.985,
+      "words": [
+        {
+          "word": "At",
+          "start": 15.935,
+          "end": 16.11
+        },
+        {
+          "word": "Al-Ittihad,",
+          "start": 16.11,
+          "end": 17.085
+        },
+        {
+          "word": "twenty",
+          "start": 17.085,
+          "end": 17.41
+        },
+        {
+          "word": "one",
+          "start": 17.41,
+          "end": 17.635
+        },
+        {
+          "word": "league",
+          "start": 17.635,
+          "end": 17.91
+        },
+        {
+          "word": "goals",
+          "start": 17.91,
+          "end": 18.310000000000002
+        },
+        {
+          "word": "helped",
+          "start": 18.310000000000002,
+          "end": 18.635
+        },
+        {
+          "word": "win",
+          "start": 18.635,
+          "end": 18.810000000000002
+        },
+        {
+          "word": "a",
+          "start": 18.810000000000002,
+          "end": 18.9225
+        },
+        {
+          "word": "league",
+          "start": 18.9225,
+          "end": 19.585
+        },
+        {
+          "word": "and",
+          "start": 19.585,
+          "end": 19.7725
+        },
+        {
+          "word": "cup",
+          "start": 19.7725,
+          "end": 20.035
+        },
+        {
+          "word": "double.",
+          "start": 20.035,
+          "end": 20.885
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 21.205,
+      "end": 25.655,
+      "words": [
+        {
+          "word": "His",
+          "start": 21.43,
+          "end": 21.6175
+        },
+        {
+          "word": "Al-Hilal",
+          "start": 21.6175,
+          "end": 22.1425
+        },
+        {
+          "word": "debut",
+          "start": 22.1425,
+          "end": 22.6425
+        },
+        {
+          "word": "finished",
+          "start": 22.6425,
+          "end": 23.042499999999997
+        },
+        {
+          "word": "six",
+          "start": 23.042499999999997,
+          "end": 23.3675
+        },
+        {
+          "word": "nil.",
+          "start": 23.3675,
+          "end": 24.029999999999998
+        },
+        {
+          "word": "He",
+          "start": 24.029999999999998,
+          "end": 24.1925
+        },
+        {
+          "word": "scored",
+          "start": 24.1925,
+          "end": 24.654999999999998
+        },
+        {
+          "word": "three.",
+          "start": 24.654999999999998,
+          "end": 25.555
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 25.875,
+      "end": 32.375,
+      "words": [
+        {
+          "word": "In",
+          "start": 26.125,
+          "end": 26.2625
+        },
+        {
+          "word": "August,",
+          "start": 26.2625,
+          "end": 27.0875
+        },
+        {
+          "word": "Al-Hilal",
+          "start": 27.0875,
+          "end": 27.575
+        },
+        {
+          "word": "confirmed",
+          "start": 27.575,
+          "end": 28.3875
+        },
+        {
+          "word": "they",
+          "start": 28.3875,
+          "end": 28.575
+        },
+        {
+          "word": "had",
+          "start": 28.575,
+          "end": 28.7625
+        },
+        {
+          "word": "ended",
+          "start": 28.7625,
+          "end": 29.0875
+        },
+        {
+          "word": "his",
+          "start": 29.0875,
+          "end": 29.2625
+        },
+        {
+          "word": "playing",
+          "start": 29.2625,
+          "end": 29.65
+        },
+        {
+          "word": "contract",
+          "start": 29.65,
+          "end": 30.55
+        },
+        {
+          "word": "by",
+          "start": 30.55,
+          "end": 30.775
+        },
+        {
+          "word": "mutual",
+          "start": 30.775,
+          "end": 31.225
+        },
+        {
+          "word": "agreement.",
+          "start": 31.225,
+          "end": 32.275
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 32.595,
+      "end": 39.42,
+      "words": [
+        {
+          "word": "Asharq",
+          "start": 32.845,
+          "end": 33.332499999999996
+        },
+        {
+          "word": "Al-Awsat",
+          "start": 33.332499999999996,
+          "end": 34.207499999999996
+        },
+        {
+          "word": "reported",
+          "start": 34.207499999999996,
+          "end": 34.769999999999996
+        },
+        {
+          "word": "a",
+          "start": 34.769999999999996,
+          "end": 34.894999999999996
+        },
+        {
+          "word": "separate",
+          "start": 34.894999999999996,
+          "end": 35.3075
+        },
+        {
+          "word": "ambassador",
+          "start": 35.3075,
+          "end": 35.92
+        },
+        {
+          "word": "deal",
+          "start": 35.92,
+          "end": 36.5575
+        },
+        {
+          "word": "worth",
+          "start": 36.5575,
+          "end": 36.8825
+        },
+        {
+          "word": "twenty",
+          "start": 36.8825,
+          "end": 37.2575
+        },
+        {
+          "word": "three",
+          "start": 37.2575,
+          "end": 37.5325
+        },
+        {
+          "word": "million",
+          "start": 37.5325,
+          "end": 37.945
+        },
+        {
+          "word": "dollars",
+          "start": 37.945,
+          "end": 38.32
+        },
+        {
+          "word": "a",
+          "start": 38.32,
+          "end": 38.4325
+        },
+        {
+          "word": "year.",
+          "start": 38.4325,
+          "end": 39.32
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 39.64,
+      "end": 45.99,
+      "words": [
+        {
+          "word": "In",
+          "start": 39.89,
+          "end": 39.9775
+        },
+        {
+          "word": "November,",
+          "start": 39.9775,
+          "end": 40.8275
+        },
+        {
+          "word": "French",
+          "start": 40.8275,
+          "end": 41.19
+        },
+        {
+          "word": "reporting",
+          "start": 41.19,
+          "end": 42.0525
+        },
+        {
+          "word": "put",
+          "start": 42.0525,
+          "end": 42.2025
+        },
+        {
+          "word": "a",
+          "start": 42.2025,
+          "end": 42.3025
+        },
+        {
+          "word": "possible",
+          "start": 42.3025,
+          "end": 42.8275
+        },
+        {
+          "word": "Lyon",
+          "start": 42.8275,
+          "end": 43.215
+        },
+        {
+          "word": "return",
+          "start": 43.215,
+          "end": 43.9275
+        },
+        {
+          "word": "back",
+          "start": 43.9275,
+          "end": 44.29
+        },
+        {
+          "word": "in",
+          "start": 44.29,
+          "end": 44.3775
+        },
+        {
+          "word": "the",
+          "start": 44.3775,
+          "end": 44.465
+        },
+        {
+          "word": "conversation.",
+          "start": 44.465,
+          "end": 45.89
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 46.21,
+      "end": 49.91,
+      "words": [
+        {
+          "word": "So",
+          "start": 46.46,
+          "end": 46.635
+        },
+        {
+          "word": "where",
+          "start": 46.635,
+          "end": 46.81
+        },
+        {
+          "word": "does",
+          "start": 46.81,
+          "end": 47.0725
+        },
+        {
+          "word": "Formula",
+          "start": 47.0725,
+          "end": 47.5725
+        },
+        {
+          "word": "One",
+          "start": 47.5725,
+          "end": 48.0725
+        },
+        {
+          "word": "go",
+          "start": 48.0725,
+          "end": 48.335
+        },
+        {
+          "word": "for",
+          "start": 48.335,
+          "end": 48.4475
+        },
+        {
+          "word": "the",
+          "start": 48.4475,
+          "end": 48.56
+        },
+        {
+          "word": "last",
+          "start": 48.56,
+          "end": 48.985
+        },
+        {
+          "word": "lap?",
+          "start": 48.985,
+          "end": 49.81
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 50.13,
+      "end": 55.38,
+      "words": [
+        {
+          "word": "Would",
+          "start": 50.355000000000004,
+          "end": 50.480000000000004
+        },
+        {
+          "word": "you",
+          "start": 50.480000000000004,
+          "end": 50.605000000000004
+        },
+        {
+          "word": "go",
+          "start": 50.605000000000004,
+          "end": 50.805
+        },
+        {
+          "word": "back",
+          "start": 50.805,
+          "end": 51.080000000000005
+        },
+        {
+          "word": "to",
+          "start": 51.080000000000005,
+          "end": 51.205000000000005
+        },
+        {
+          "word": "Lyon?",
+          "start": 51.205000000000005,
+          "end": 52.017500000000005
+        },
+        {
+          "word": "See",
+          "start": 52.017500000000005,
+          "end": 52.2175
+        },
+        {
+          "word": "the",
+          "start": 52.2175,
+          "end": 52.355000000000004
+        },
+        {
+          "word": "full",
+          "start": 52.355000000000004,
+          "end": 52.655
+        },
+        {
+          "word": "numbers",
+          "start": 52.655,
+          "end": 53.055
+        },
+        {
+          "word": "at",
+          "start": 53.055,
+          "end": 53.155
+        },
+        {
+          "word": "aboutfootball",
+          "start": 53.155,
+          "end": 53.9925
+        },
+        {
+          "word": "dot",
+          "start": 53.9925,
+          "end": 54.28
+        },
+        {
+          "word": "UK.",
+          "start": 54.28,
+          "end": 55.28
+        }
+      ]
+    }
+  ]
+}

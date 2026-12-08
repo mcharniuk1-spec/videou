@@ -1,0 +1,100 @@
+{
+  "fps": 24,
+  "frames": 739,
+  "shots": [
+    {
+      "first": 0,
+      "end": 30,
+      "source_in": 547.55,
+      "source_out": 548.8,
+      "scene": "Messi approaches the medal podium"
+    },
+    {
+      "first": 30,
+      "end": 83,
+      "source_in": 879.4,
+      "source_out": 881.608333,
+      "scene": "Yamal enters view wearing 19"
+    },
+    {
+      "first": 83,
+      "end": 199,
+      "source_in": 788.0,
+      "source_out": 792.833333,
+      "scene": "Ferran Torres in number 7"
+    },
+    {
+      "first": 199,
+      "end": 273,
+      "source_in": 563.8,
+      "source_out": 566.883333,
+      "scene": "Argentina players approach the podium"
+    },
+    {
+      "first": 273,
+      "end": 358,
+      "source_in": 1032.2,
+      "source_out": 1035.741667,
+      "scene": "Spain gathers after receiving medals"
+    },
+    {
+      "first": 358,
+      "end": 411,
+      "source_in": 1044.4,
+      "source_out": 1046.608333,
+      "scene": "Spain players climb the winners’ platform"
+    },
+    {
+      "first": 411,
+      "end": 458,
+      "source_in": 573.4,
+      "source_out": 575.358333,
+      "scene": "Argentina medal line"
+    },
+    {
+      "first": 458,
+      "end": 539,
+      "source_in": 1035.8,
+      "source_out": 1039.175,
+      "scene": "Spain players holding medals on the podium"
+    },
+    {
+      "first": 539,
+      "end": 613,
+      "source_in": 1062.35,
+      "source_out": 1065.433333,
+      "scene": "Spain gathers together behind the trophy"
+    },
+    {
+      "first": 613,
+      "end": 700,
+      "source_in": 1066.4,
+      "source_out": 1070.025,
+      "scene": "Spain team with trophy lifted"
+    },
+    {
+      "first": 700,
+      "end": 739,
+      "source_in": 1074.25,
+      "source_out": 1075.875,
+      "scene": "Spain team holds trophy aloft"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "ceremony context",
+      "first": 14,
+      "end": 28
+    },
+    {
+      "layer": "illustrated finish",
+      "first": 469,
+      "end": 509
+    }
+  ]
+}

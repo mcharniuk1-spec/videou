@@ -1,0 +1,87 @@
+{
+ "no": 63,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/063_como_hit_nine_at_lens_in_a_record_eq.mp4",
+ "total": 42.46666666666667,
+ "outro_start": 36.45,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/063/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.7,
+   "end": 6.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/063/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.866666666666667,
+   "end": 10.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/063/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 12.6,
+   "end": 14.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/063/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 19.633333333333333,
+   "end": 22.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/063/s05.mp4",
+   "clip_dur": 2.767,
+   "frames": 66
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 25.866666666666667,
+   "end": 27.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/063/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 30.6,
+   "end": 32.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/063/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 121,
+ "whoosh": [
+  0.0,
+  4.6000000000000005,
+  8.766666666666667,
+  12.5,
+  19.53333333333333,
+  25.766666666666666,
+  30.5,
+  36.35
+ ],
+ "shots": 14
+}

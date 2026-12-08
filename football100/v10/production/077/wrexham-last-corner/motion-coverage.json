@@ -1,0 +1,22 @@
+{
+  "master": "077-wrexham-last-corner.mp4",
+  "sha256": "5cc671fa64f9cfe43c91f5e167ddb589b5c94549e886b98250baadcabfb4ba92",
+  "fps": 24,
+  "frames": 676,
+  "real_motion_ranges": [
+    [
+      0,
+      676
+    ]
+  ],
+  "generated_ranges": [
+    [
+      438,
+      462
+    ]
+  ],
+  "real_motion_frames": 676,
+  "generated_frames": 24,
+  "real_motion_pct": 100.0,
+  "generated_pct": 3.5503
+}

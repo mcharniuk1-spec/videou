@@ -1,0 +1,5 @@
+# Run 2026120104 · 178 handoff
+
+The replacement story is the 27 October 2015 US Women's National Team White House visit, key 2015-10-27-carli-lloyd-white-house-wikipedia-president. The primary evidence is the original US government film bLFTCw3OYGQ and the White House transcript, with the 5 July 2015 FIFA final as the context. The episode uses the newest request for authentic picture, fast hard cuts, short bold italic subtitles and brief football illustration. The final quote is actual audio, contextualised as an attributed Wikipedia anecdote.
+
+Delivered the 32.875-second master with 18.917 seconds of exact visit film, 10.375 seconds of original spoken archive, 14 fixed real-photo opening frames, 43 all-caps SRT cues and 124 comic frames. Passed full-frame source checks, audio identity, full decode and mix measurements. Master SHA-256 ddc186e0a19f6404bd8ff02c8a4860b43136b73a70e0b1d764eb3f69b43d09a2. See the [package QA](../../v10/production/178/QA.md), [edit log](../../v10/production/178/178-edit-timeline.json) and [rights record](../../v10/production/178/SOURCE-REVIEW.md). Root owns the queue and Studio. No upload, rights contact or charge was made.

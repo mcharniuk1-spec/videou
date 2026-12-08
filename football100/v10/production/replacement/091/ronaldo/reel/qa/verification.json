@@ -1,0 +1,118 @@
+{
+  "sha256": "0c577c2228cf774fa7a913d6bf7041cf237c501bf82e5f1f31f18f031c780f41",
+  "older_sha256": "a016e3c0ea9f8699cb9ee53396270d3e11e407fec1666eaabd12176207fc1e2f",
+  "exact_frame_counts": {
+    "real_motion": 612,
+    "generated": 63,
+    "photo_only": 0
+  },
+  "duration_seconds": 28.125,
+  "real_motion_percent": 90.66666666666666,
+  "generated_percent": 9.333333333333334,
+  "captions": 20,
+  "audio_lufs": -14.1,
+  "audio_dbtp": -1.5,
+  "original_quote_correlation": 0.9880790474717897,
+  "negative_control_correlation": 0.0007717808918282074,
+  "source_geometry_for_all_picture_frames": [
+    {
+      "frames": [
+        0,
+        55
+      ],
+      "source_in": 151.26,
+      "mean_kept_regions_delta": 2.284,
+      "mean_source_marks_delta": 2.208
+    },
+    {
+      "frames": [
+        56,
+        105
+      ],
+      "source_in": 3.4,
+      "mean_kept_regions_delta": 1.819,
+      "mean_source_marks_delta": 2.251
+    },
+    {
+      "frames": [
+        106,
+        124
+      ],
+      "source_in": 71.48,
+      "mean_kept_regions_delta": 2.116,
+      "mean_source_marks_delta": 1.978
+    },
+    {
+      "frames": [
+        156,
+        215
+      ],
+      "source_in": 87.2,
+      "mean_kept_regions_delta": 2.038,
+      "mean_source_marks_delta": 1.565
+    },
+    {
+      "frames": [
+        216,
+        286
+      ],
+      "source_in": 6.4,
+      "mean_kept_regions_delta": 1.819,
+      "mean_source_marks_delta": 1.867
+    },
+    {
+      "frames": [
+        287,
+        347
+      ],
+      "source_in": 12.6,
+      "mean_kept_regions_delta": 2.243,
+      "mean_source_marks_delta": 2.092
+    },
+    {
+      "frames": [
+        348,
+        399
+      ],
+      "source_in": 78.9,
+      "mean_kept_regions_delta": 2.081,
+      "mean_source_marks_delta": 1.742
+    },
+    {
+      "frames": [
+        400,
+        471
+      ],
+      "source_in": 19.5,
+      "mean_kept_regions_delta": 1.857,
+      "mean_source_marks_delta": 1.391
+    },
+    {
+      "frames": [
+        472,
+        518
+      ],
+      "source_in": 159.0,
+      "mean_kept_regions_delta": 2.211,
+      "mean_source_marks_delta": 1.943
+    },
+    {
+      "frames": [
+        551,
+        621
+      ],
+      "source_in": 73.06,
+      "mean_kept_regions_delta": 2.163,
+      "mean_source_marks_delta": 1.828
+    },
+    {
+      "frames": [
+        622,
+        674
+      ],
+      "source_in": 61.16,
+      "mean_kept_regions_delta": 1.743,
+      "mean_source_marks_delta": 1.269
+    }
+  ]
+}

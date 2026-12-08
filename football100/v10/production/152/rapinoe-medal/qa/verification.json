@@ -1,0 +1,207 @@
+{
+  "master_sha256": "a7f5b50d433667d21655de287032c1fbb538bf93f4751b9ae638aefb8ae4a48c",
+  "source_sha256": {
+    "174": "7e7a0ba431d40faa271361cb8ac55c96b63f58b453abb0cc755cd771286d4eb9",
+    "2570": "1df6b6136aa31b1af0bb6981fdf4a21769c0edc018cee880b889efd3172810c9"
+  },
+  "duration": 31.0,
+  "frames_at_24fps": 744,
+  "native_motion_frames": 744,
+  "full_decoded": true,
+  "fast_start": true,
+  "caps_caption_count": 24,
+  "camera_windows_verified": [
+    {
+      "window": [
+        0,
+        57
+      ],
+      "source_start_seconds": 14.9,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5179,
+        0.2199,
+        0.454
+      ],
+      "visibly_different_internal_step_count": 56
+    },
+    {
+      "window": [
+        57,
+        111
+      ],
+      "source_start_seconds": 8.9,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5477,
+        0.2639,
+        0.6427
+      ],
+      "visibly_different_internal_step_count": 53
+    },
+    {
+      "window": [
+        111,
+        180
+      ],
+      "source_start_seconds": 27.0,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5364,
+        0.2118,
+        0.6547
+      ],
+      "visibly_different_internal_step_count": 66
+    },
+    {
+      "window": [
+        180,
+        247
+      ],
+      "source_start_seconds": 12.05,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5739,
+        0.2546,
+        0.5632
+      ],
+      "visibly_different_internal_step_count": 65
+    },
+    {
+      "window": [
+        247,
+        335
+      ],
+      "source_start_seconds": 17.45,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5648,
+        0.2604,
+        0.5594
+      ],
+      "visibly_different_internal_step_count": 87
+    },
+    {
+      "window": [
+        335,
+        384
+      ],
+      "source_start_seconds": 51.6,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.549,
+        0.2442,
+        0.6341
+      ],
+      "visibly_different_internal_step_count": 48
+    },
+    {
+      "window": [
+        384,
+        468
+      ],
+      "source_start_seconds": 17.94,
+      "source_id": 174,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.4845,
+        0.3264,
+        0.6801
+      ],
+      "visibly_different_internal_step_count": 83
+    },
+    {
+      "window": [
+        468,
+        537
+      ],
+      "source_start_seconds": 56.3,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5761,
+        0.2801,
+        0.5886
+      ],
+      "visibly_different_internal_step_count": 67
+    },
+    {
+      "window": [
+        537,
+        624
+      ],
+      "source_start_seconds": 59.5,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5889,
+        0.294,
+        0.6284
+      ],
+      "visibly_different_internal_step_count": 85
+    },
+    {
+      "window": [
+        624,
+        690
+      ],
+      "source_start_seconds": 67.8,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5545,
+        0.2847,
+        0.4885
+      ],
+      "visibly_different_internal_step_count": 65
+    },
+    {
+      "window": [
+        690,
+        744
+      ],
+      "source_start_seconds": 63.65,
+      "source_id": 2570,
+      "max_native_and_mark_and_interpreter_mean_delta": [
+        0.5493,
+        0.2558,
+        0.6887
+      ],
+      "visibly_different_internal_step_count": 53
+    }
+  ],
+  "source_audio_correlation": {
+    "verbatim_quote": 0.99728,
+    "authentic_close_audio": 0.99994
+  },
+  "dedupe": {
+    "queue": {
+      "examined": 104,
+      "matching_rows": []
+    },
+    "legacy": {
+      "examined": 100,
+      "matching_rows": []
+    },
+    "public channel snapshot": {
+      "examined": 50,
+      "matching_rows": []
+    },
+    "release ledger": {
+      "examined": 10,
+      "matching_rows": []
+    }
+  },
+  "clean_native_motion_frames": 721,
+  "clean_native_motion_percent": 96.9086,
+  "native_motion_seconds_without_illustration": 30.041666666666668,
+  "photo_overlay_frames": 0,
+  "illustration_overlay_frames": 23,
+  "illustration_percent": 3.0914,
+  "poster_sizes": [
+    [
+      1080,
+      1920
+    ],
+    [
+      2160,
+      3840
+    ]
+  ]
+}

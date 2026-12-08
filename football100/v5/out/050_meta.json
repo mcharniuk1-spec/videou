@@ -1,0 +1,98 @@
+{
+ "no": 50,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/050_bayern_beat_atletico_2_0_at_the_metr.mp4",
+ "total": 45.333333333333336,
+ "outro_start": 38.64,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/050/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 2.8666666666666667,
+   "end": 4.633333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/050/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 6.466666666666667,
+   "end": 8.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/050/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 12.933333333333334,
+   "end": 15.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/050/s04.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 20.3,
+   "end": 21.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/050/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 26.166666666666668,
+   "end": 27.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/050/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 34.53333333333333,
+   "end": 36.03333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/050/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Laimer, Kane assist",
+   "a": 19.133333333333333,
+   "b": 20.166666666666668
+  },
+  {
+   "text": "Still waiting",
+   "a": 31.333333333333332,
+   "b": 33.53333333333333
+  }
+ ],
+ "caption_sprites": 93,
+ "whoosh": [
+  0.0,
+  2.716666666666667,
+  6.316666666666666,
+  12.783333333333333,
+  20.150000000000002,
+  26.01666666666667,
+  34.38333333333333,
+  38.54
+ ],
+ "shots": 13
+}

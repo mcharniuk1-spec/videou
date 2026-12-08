@@ -1,0 +1,103 @@
+{
+  "archive_to_dry_audio_correlation": 1.0,
+  "archive_to_encoded_audio_correlation": 0.87064,
+  "duration_s": 48.208333,
+  "frames": 1157,
+  "cuts": 17,
+  "frame_counts": {
+    "real_photo": 91,
+    "real_motion": 754,
+    "ai_illustration": 235,
+    "score_graphic": 77
+  },
+  "art_frames": {
+    "awards": 78,
+    "winner": 80,
+    "debt": 77
+  },
+  "motion_windows": [
+    {
+      "clip": "lusa",
+      "source_in": 71.25,
+      "source_out": 72.875,
+      "frames": 39,
+      "ssim": 0.972034
+    },
+    {
+      "clip": "lusa",
+      "source_in": 151.25,
+      "source_out": 154.5,
+      "frames": 78,
+      "ssim": 0.983232
+    },
+    {
+      "clip": "lusa",
+      "source_in": 3.3,
+      "source_out": 5.8833,
+      "frames": 62,
+      "ssim": 0.986112
+    },
+    {
+      "clip": "lusa",
+      "source_in": 159.8,
+      "source_out": 162.3417,
+      "frames": 61,
+      "ssim": 0.987528
+    },
+    {
+      "clip": "lusa",
+      "source_in": 6.4,
+      "source_out": 9.7333,
+      "frames": 80,
+      "ssim": 0.986875
+    },
+    {
+      "clip": "lusa",
+      "source_in": 12.6,
+      "source_out": 15.85,
+      "frames": 78,
+      "ssim": 0.986014
+    },
+    {
+      "clip": "lusa",
+      "source_in": 87.1,
+      "source_out": 90.225,
+      "frames": 75,
+      "ssim": 0.993884
+    },
+    {
+      "clip": "lusa",
+      "source_in": 19.5,
+      "source_out": 22.7917,
+      "frames": 79,
+      "ssim": 0.991594
+    },
+    {
+      "clip": "lusa",
+      "source_in": 59.3,
+      "source_out": 62.2583,
+      "frames": 71,
+      "ssim": 0.991907
+    },
+    {
+      "clip": "lusa",
+      "source_in": 78.8,
+      "source_out": 81.925,
+      "frames": 75,
+      "ssim": 0.982832
+    },
+    {
+      "clip": "lusa",
+      "source_in": 155.15,
+      "source_out": 157.4833,
+      "frames": 56,
+      "ssim": 0.988927
+    }
+  ],
+  "captions": 43,
+  "all_caps_words": 126,
+  "exact_match_motion_s": 31.416667,
+  "real_picture_share": 73.03,
+  "master_sha256": "a016e3c0ea9f8699cb9ee53396270d3e11e407fec1666eaabd12176207fc1e2f",
+  "release": "agency_lusa_cc_by_3_0"
+}

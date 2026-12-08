@@ -1,0 +1,87 @@
+{
+ "no": 95,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/095_bruno_guimaraes_returns_to_st_james.mp4",
+ "total": 53.53333333333333,
+ "outro_start": 45.8,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/095/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 7.5,
+   "end": 10.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/095/s02.mp4",
+   "clip_dur": 3.0,
+   "frames": 72
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 16.633333333333333,
+   "end": 18.133333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/095/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 22.766666666666666,
+   "end": 26.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/095/s04.mp4",
+   "clip_dur": 3.267,
+   "frames": 78
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 31.3,
+   "end": 32.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/095/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 38.833333333333336,
+   "end": 40.833333333333336,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/095/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "NEWS",
+   "start": 43.13333333333333,
+   "end": 45.13333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/095/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 94,
+ "whoosh": [
+  0.0,
+  7.35,
+  16.483333333333334,
+  22.616666666666667,
+  31.150000000000002,
+  38.68333333333334,
+  42.983333333333334,
+  45.699999999999996
+ ],
+ "shots": 16
+}

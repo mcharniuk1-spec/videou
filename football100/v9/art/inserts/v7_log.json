@@ -1,0 +1,617 @@
+[
+ {
+  "id": "079",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c0.mp4",
+    "ss": 0.2,
+    "dur": 2.5,
+    "shows": "Wimborne (black and white) and Crawley (red) players in a duel on the pitch; on-screen scoreboard reads WIM 1-0 CRA at 09:19.",
+    "match": "this-event"
+   },
+   {
+    "line": 3,
+    "clip": "c0.mp4",
+    "ss": 5.2,
+    "dur": 2,
+    "shows": "Wimborne attack toward the Crawley goal, goalkeeper diving; scoreboard still WIM 1-0 CRA. The goal itself is not visible in this range.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 6,
+    "clip": "c2.mp4",
+    "ss": 8,
+    "dur": 2.5,
+    "shows": "Wide shot of Crawley and Wimborne players in a match near the goal; no name or scoreboard visible.",
+    "match": "generic"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c1.mp4",
+    "why": "Mostly blurred or empty pitch; no clear action in usable frames."
+   },
+   {
+    "clip": "c3.mp4",
+    "why": "Scoreboard reads 0-0 second half (48 min) with a purple away kit, so it is a different match from the script."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "Crawley (red) play against a yellow and blue side with a National League sponsor; opponent and competition are not identifiable as the FA Cup Boreham Wood match, so the link to line 5 is unverified."
+   }
+  ],
+  "gaps": "Line 2 (57 places, Crawley bottom of League Two): no suitable clip. Line 4 (Kevin Blackwell, three half-time changes): no Blackwell or touchline footage. Line 5 (Boreham Wood last year): no verifiable Boreham Wood footage; c4 rejected as unverified. Line 6 is only generic action."
+ },
+ {
+  "id": "097",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c2.mp4",
+    "ss": 6,
+    "dur": 2.5,
+    "shows": "Liverpool players celebrating together in burgundy kit; on-screen scoreboard reads FEN 0-1 LIV, matching the Liverpool lead.",
+    "match": "this-event"
+   },
+   {
+    "line": 3,
+    "clip": "c0.mp4",
+    "ss": 0.2,
+    "dur": 2.5,
+    "shows": "Liverpool player wearing 42 with on-screen caption NYONI; scoreboard FEN 0-0 LIV.",
+    "match": "this-event"
+   },
+   {
+    "line": 4,
+    "clip": "c0.mp4",
+    "ss": 4,
+    "dur": 2.5,
+    "shows": "Fenerbahce yellow shirt player running into the Liverpool box, goalkeeper and net in view; shows a Fenerbahce attack, no name visible.",
+    "match": "generic"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c1.mp4",
+    "why": "Pendikspor branding and a red opponent kit; a different match from Fenerbahce vs Liverpool."
+   },
+   {
+    "clip": "c3.mp4",
+    "why": "Konyaspor branding and an OG marker; a different fixture from the script."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "Post-match or press-style interview in a Fenerbahce tracksuit; it does not fit lines 1-6 and no name is visible."
+   }
+  ],
+  "gaps": "Line 2 (perfect start, Villarreal 4-3): no suitable footage. Line 5 (Muriqi off the bench): no verifiable bench or Muriqi footage. Line 6 (3-2, Fenerbahce first points): no verifiable celebration clip from this match; the Fenerbahce celebrations found belong to a different fixture."
+ },
+ {
+  "id": "091",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c1.mp4",
+    "ss": 8,
+    "dur": 3,
+    "shows": "Wide stadium shot of a night match, players in the box, crowd in the stands. Scoreboard is not visible at this point. Generic football, no visible evidence of Barboza or Tahiti.",
+    "match": "generic"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c0.mp4",
+    "why": "Presenter talking to camera in an indoor gym. Not football footage."
+   },
+   {
+    "clip": "c2.mp4",
+    "why": "Presenter in a studio for most frames. The crowd cutaway (t about 1-6 s) has a partial creator/broadcaster logo at the right edge and shows no Tahiti or Barboza evidence."
+   },
+   {
+    "clip": "c3.mp4",
+    "why": "Static handwritten Copa America 2011 team list. Static graphic, unrelated to the story."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "Static music-video style graphic (guitar, Violao Sinfonico title card). Unrelated to the story."
+   },
+   {
+    "clip": "c1.mp4 (t about 1-6 s)",
+    "why": "Scoreboard reads 0-0 at 44 minutes. Not the 5-1 debut result, and the teams are not identifiable. Not used for line 6 to avoid implying the debut match."
+   }
+  ],
+  "gaps": "Lines 2, 3, 4, 5, 6 have nothing suitable in the existing clips. Line 2 (travel CV, Laos/Nepal/Malta/Angola) has no matching footage. Line 3 (ESPN article) has no footage. Line 4 (Tahiti arrival, fans) has only a crowd cutaway that is not clearly Tahiti and carries a logo. Line 5 (WhatsApp vote) has no phone-screen footage. Line 6 (debut, 5-1 win) has no footage of the debut match. Wikimedia search is needed for those lines."
+ },
+ {
+  "id": "096",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c2.mp4",
+    "ss": 7,
+    "dur": 3,
+    "shows": "Archive photo of Karl Bushby with a bicycle trailer and a British flag, in khaki gear. Visible name caption KARL BUSHBY. Walking-gear close-up.",
+    "match": "this-event"
+   },
+   {
+    "line": 2,
+    "clip": "c0.mp4",
+    "ss": 10.8,
+    "dur": 2.6,
+    "shows": "Google Earth map of the South American Pacific coast with a red route line (Chile coastline area). Google Earth watermark only.",
+    "match": "generic"
+   },
+   {
+    "line": 3,
+    "clip": "c2.mp4",
+    "ss": 10.2,
+    "dur": 2.8,
+    "shows": "Animated world map with a red route from Chile through the Darien Gap to North America and Russia. Label START Nov 1st 1998 visible.",
+    "match": "this-event"
+   },
+   {
+    "line": 4,
+    "clip": "c0.mp4",
+    "ss": 0,
+    "dur": 3,
+    "shows": "Caption Karl's Rules: Onward Transport and Going Home on a map (t about 0 s), then Karl Bushby in a yellow T-shirt talking to camera with hand gestures (t about 1-3 s). Visible name caption for the rules.",
+    "match": "this-event"
+   },
+   {
+    "line": 5,
+    "clip": "c1.mp4",
+    "ss": 0.8,
+    "dur": 2.5,
+    "shows": "Open sea with a cargo ship in the distance and a swimmer in a red cap. Small Global News logo at lower right. The swimmer is not identified by visible evidence.",
+    "match": "generic"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c3.mp4",
+    "why": "Large burned-in lower-third banner from another channel (BRITISH MAN RETURNS HOME AFTER 28 YEARS WALKING 31,000 MILES) on every frame. Also archival and recreated walking scenes with the banner."
+   },
+   {
+    "clip": "c1.mp4 (t about 2-13 s)",
+    "why": "Beach interview of a man in a hooded jacket and a second man, with a Global News logo. The interviewee is not identified by visible name evidence, so it is not used as Bushby footage."
+   },
+   {
+    "clip": "c2.mp4 (t about 0-2 s)",
+    "why": "Man in a warm-lit cafe, not identified by visible evidence. Not used."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "Football stands, fans waving. Club not identified (yellow and red stands, sponsor board WE LOVE TO FLY TO). Not verified as Hull City or MKM Stadium, so it is not used for lines 1-6. Could fit a later stand or seat line, which is out of the 1-6 scope."
+   }
+  ],
+  "gaps": "Line 6 (Hull City City Hall welcome, club posts video in a Hull shirt) has nothing suitable in the existing clips. Wikimedia search is needed. Line 5 uses a generic swimmer clip; a better Channel-swim clip would be stronger. Line 4 is matched on the Karl's Rules caption, which is the only name evidence for that segment."
+ },
+ {
+  "id": "010",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c0.mp4",
+    "ss": 1,
+    "dur": 3,
+    "shows": "Man in dark suit speaking at a podium in front of a gold-striped stage, Ballon d'Or-style ceremony. No year or name caption visible.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 3,
+    "clip": "c3.mp4",
+    "ss": 8,
+    "dur": 3,
+    "shows": "Goal-mouth action at a Saudi match: keeper in orange diving, ball goes toward and into the net; Al-Ittihad players in yellow and black kit. Scoreboard and league not visible, so the 21-goal stat is not shown.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 5,
+    "clip": "c4.mp4",
+    "ss": 3,
+    "dur": 3,
+    "shows": "Goal in a match with a white-kit team in blue-trimmed white shirts (Al-Hilal-style kit), net view then players celebrating with arms raised. No crest or name caption confirms the club or the scorer.",
+    "match": "person-or-club"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c1.mp4",
+    "why": "Ceremony audience reaction and heavily blurred suit close-ups; no clear action or readable subject."
+   },
+   {
+    "clip": "c2.mp4",
+    "why": "Generic Saudi match action in yellow and red kits; no clear link to a specific line and no caption to confirm it."
+   },
+   {
+    "clip": "c4.mp4 (0-3 s and 6-14 s)",
+    "why": "Mostly blurred dark or green frames; only the 3-6 s window is usable."
+   }
+  ],
+  "gaps": "Line 2 (lap of honour): no suitable clip; c1 and c0 show ceremony audience shots only. Line 4 (kart joke, Giroud live): footage is an Instagram live, not present in these clips. Line 6 (Saudi deal, Formula One parked): no clip shows the contract or a relevant moment. Scorers and players are not identified; no face-based identification was used."
+ },
+ {
+  "id": "021",
+  "picks": [
+   {
+    "line": 2,
+    "clip": "c4.mp4",
+    "ss": 1,
+    "dur": 3,
+    "shows": "Wide shot of two men in dark suits seated at a press table in front of a purple FACR (Czech FA) backdrop, one speaking into a microphone. No name caption visible.",
+    "match": "generic"
+   },
+   {
+    "line": 3,
+    "clip": "c1.mp4",
+    "ss": 8,
+    "dur": 3,
+    "shows": "Goal-mouth scramble with players sprawled in the box during a Nations League match. On-screen scoreboard reads CZE vs CRO (Czechia 0-1 Croatia).",
+    "match": "this-event"
+   },
+   {
+    "line": 4,
+    "clip": "c3.mp4",
+    "ss": 4,
+    "dur": 3,
+    "shows": "Referee raises a red card on the pitch during a Nations League match. Overlays read POTENTIAL RED CARD REVIEW, then RED CARD GIVEN, scoreboard CZE 0-0 ENG. A red-shirted player is shown leaving.",
+    "match": "this-event"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c2.mp4",
+    "why": "Scoreboard reads ENG vs ESP (England 0-1 Spain), not Czechia. Wrong team for the script."
+   },
+   {
+    "clip": "c0.mp4",
+    "why": "Handheld phone footage with no scoreboard or caption; the opponent and match cannot be verified. Players in blue kits and a generic pitch shot."
+   }
+  ],
+  "gaps": "Line 1 (zero points, bench face): no Czech bench or frustrated-face clip in these footage. Line 5 (seven straight defeats, walking off): no clip shows a post-defeat walk-off. Line 6 (Denia touchline, arms folded): no touchline shot; the press-conference clip in c4 shows two men without name captions, so no identity claim is made. Line 7 (FIFA ranking 53rd): no ranking graphic in these clips. Line 4 check: on-screen clock in c3 reads about 04-12, but the script says Sulc 25'. The clip does not confirm that minute or the player, so only the red card event is matched. Line 2 identity of the man in the press-table shot is not confirmed."
+ },
+ {
+  "id": "028",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c0.mp4",
+    "ss": 7,
+    "dur": 2.5,
+    "shows": "Brazil players in yellow, close-ups of a shaved head and a Cafu-named shirt, 2002-era kit",
+    "match": "person-or-club"
+   },
+   {
+    "line": 3,
+    "clip": "c4.mp4",
+    "ss": 1,
+    "dur": 2.5,
+    "shows": "Close-ups of a shaved-head player in a Brazil yellow shirt, laughing, FIFA TV watermark only",
+    "match": "person-or-club"
+   },
+   {
+    "line": 4,
+    "clip": "c1.mp4",
+    "ss": 2.5,
+    "dur": 2.5,
+    "shows": "2002 World Cup match: a German keeper in a Coca-Cola and McDonald's board setting dives as a shot goes in; German white kit against Brazil yellow",
+    "match": "person-or-club"
+   },
+   {
+    "line": 5,
+    "clip": "c2.mp4",
+    "ss": 1.5,
+    "dur": 2.5,
+    "shows": "Barcelona players in blaugrana with Bar\u00e7a crest attacking against white opponents, late-1990s Spanish league stadium boards",
+    "match": "person-or-club"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c0.mp4 (t 0-6)",
+    "why": "Mostly blurred or dark frames and an opponent close-up with a referee-style grey shirt; no line-specific content beyond c0 7.0 pick"
+   },
+   {
+    "clip": "c3.mp4",
+    "why": "2002 group-stage Brazil match with generic play and Yahoo boards; no line-specific content (the script names no match here)"
+   },
+   {
+    "clip": "c4.mp4 (t 8-11)",
+    "why": "Brazil v China 2002 attacking play; does not illustrate lines 1-6 beyond the chosen line 3 close-up"
+   }
+  ],
+  "gaps": "Line 2 (two Ballon d'Or): no suitable clip, the Ballon d'Or award footage is absent. Line 3: the forelock itself is not clearly visible; the pick shows the shaved head and 2002 kit only. Line 4 and line 5: no scoreboard or name caption is visible, so the match is marked person-or-club, not this-event. Line 6 (Real Valladolid relegations): no suitable clip, all footage is 2002 WC or Barcelona 1996-97. Cruzeiro line 7 is out of scope for picks."
+ },
+ {
+  "id": "059",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c1.mp4",
+    "ss": 10.5,
+    "dur": 2.5,
+    "shows": "Scramble in the Arsenal penalty area: navy Arsenal shirts against red-and-white Fleetwood shirts, a shot-blocking tangle, broadcast tag 'ARS' top-left",
+    "match": "person-or-club"
+   },
+   {
+    "line": 2,
+    "clip": "c3.mp4",
+    "ss": 10,
+    "dur": 2.5,
+    "shows": "A penalty set-up: ball on the spot, yellow referee and blue goalkeeper at a goal with Kellogg's boards, night match at a small stadium",
+    "match": "generic"
+   },
+   {
+    "line": 6,
+    "clip": "c4.mp4",
+    "ss": 1,
+    "dur": 2.5,
+    "shows": "Arsenal manager Arteta in a post-match Sky Sports interview, face and mic visible, no creator text",
+    "match": "person-or-club"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c0.mp4",
+    "why": "Wide night pitch shots with Fleetwood and Arsenal in play, no specific event for any line; c1 covers line 1 better"
+   },
+   {
+    "clip": "c2.mp4",
+    "why": "Wide night shot, mostly a blurred foreground silhouette and empty pitch; no line-specific event"
+   }
+  ],
+  "gaps": "Line 3 (Haughey winner) and line 4 (Lynch save): no clip shows a taken penalty by Haughey or a save by Lynch, so none picked. Line 5 (Dowman red card, drone stoppage): no clip shows a red card or the drone. Line 2 pick shows a penalty set-up but not the shootout score, so it is marked generic."
+ },
+ {
+  "id": "061",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c0.mp4",
+    "ss": 0,
+    "dur": 3,
+    "shows": "Brighton head coach at a press conference, Brighton and AmEx sponsor backdrop, speaking to the room. The clip has no visible name, so the match rests on the club backdrop.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 3,
+    "clip": "c0.mp4",
+    "ss": 9,
+    "dur": 3,
+    "shows": "Same press conference, talking to camera with hands on table. Fits the 'fully committed' remark.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 5,
+    "clip": "c2.mp4",
+    "ss": 2.5,
+    "dur": 2.5,
+    "shows": "Sideline staff in a Brighton-crest jacket on the bench during a Brighton match. No name is visible, so this is only a sideline shot.",
+    "match": "person-or-club"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c1.mp4 (t=7-10)",
+    "why": "Celebrating player wears a plain blue shirt; the scoreboard reads A 2-0 ARS (Arsenal). Wrong club for the script."
+   },
+   {
+    "clip": "c3.mp4 and c4.mp4",
+    "why": "Studio or presenter talking to camera, with burned-in captions and a graphic ('Mesut Ozil' card). Rejected by rule."
+   },
+   {
+    "clip": "c4.mp4 (t=11-13)",
+    "why": "Man in a suit in the stands is not identifiable as a match moment and looks like a presenter piece. Not used."
+   }
+  ],
+  "gaps": "Line 2 (Hurzeler stays, tunnel or stadium exterior): nothing suitable found. Line 4 (second in table, Amex crowd): no clean Brighton crowd shot. Line 6 (Pochettino longer shortlist): no Pochettino footage in the clips."
+ },
+ {
+  "id": "067",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c0.mp4",
+    "ss": 10,
+    "dur": 3,
+    "shows": "Lamine Yamal celebrating with a visible on-screen name card 'LAMINE YAMAL 10' and a LaLiga Barcelona scoreboard (BAR 3-0). Matches the 'Yamal number one' line.",
+    "match": "this-event"
+   },
+   {
+    "line": 2,
+    "clip": "c3.mp4",
+    "ss": 3,
+    "dur": 3,
+    "shows": "Barcelona players in a huddle, shirt names 'RAPHINHA 11' visible, Champions League scoreboard BAR 3-1 CPH. Shows Raphinha, not a goal compilation.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 4,
+    "clip": "c3.mp4",
+    "ss": 7,
+    "dur": 3,
+    "shows": "Barcelona squad walk-and-hug with shirt names including CUBARSI 5 and Raphinha 11. Supports the Barcelona-in-the-top-ten line only generally.",
+    "match": "person-or-club"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c0.mp4 (t=0-9)",
+    "why": "Wide-angle pitch play, not specific to any named player in the script."
+   },
+   {
+    "clip": "c1.mp4 (t=11-13)",
+    "why": "Glowing countdown graphic '6', not football footage."
+   },
+   {
+    "clip": "c2.mp4 (t=5-10)",
+    "why": "Shot hits the post with a Barcelona player on a Benfica (BAR 2-1 BEN) match. Not Kane; wrong player for line 3."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "Interview with large burned-in subtitles from another creator and an unrelated presenter. Rejected by rule."
+   }
+  ],
+  "gaps": "Line 3 (Kane finishing slump): no clip shows Kane. Line 5 (no Dortmund in top ten, Bellingham or Mbappe): nothing suitable. Line 6 (Yamal shot quality): no clear Yamal shot segment."
+ },
+ {
+  "id": "069",
+  "picks": [
+   {
+    "line": 2,
+    "clip": "c1.mp4",
+    "ss": 0.2,
+    "dur": 3,
+    "shows": "Arsenal press conference, manager at the table in Arsenal kit talking and gesturing. Arsenal branding is visible, but no name caption, so the speaker is not confirmed by visible evidence.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 4,
+    "clip": "c3.mp4",
+    "ss": 2,
+    "dur": 3,
+    "shows": "Wide match action, Arsenal red players in a goalmouth scramble against a light-blue opponent. Generic defensive footage; the Konsa and Calafiori names are not visible, so this is not a match for those specific players.",
+    "match": "generic"
+   },
+   {
+    "line": 5,
+    "clip": "c4.mp4",
+    "ss": 0.2,
+    "dur": 3,
+    "shows": "Close-up of the Arsenal manager at a press setup with Emirates and Arsenal branding, speaking on camera. Speaker identity is not confirmed by a visible name.",
+    "match": "person-or-club"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c0.mp4",
+    "why": "Press conference of a Manchester City manager (Mon City scoreboard), a different club from the Arsenal story."
+   },
+   {
+    "clip": "c2.mp4",
+    "why": "Studio presenter in a Roma shirt talking to camera with a fantasy-team graphic."
+   },
+   {
+    "clip": "c3.mp4 (t 8-14 s)",
+    "why": "Studio pundit talking to camera with a large red '3' graphic; presenter footage."
+   },
+   {
+    "clip": "c4.mp4 (t 8-14 s)",
+    "why": "Arsenal player with raised arm, no link to the Tzolis or self-pick story; the player is not identified by visible evidence."
+   }
+  ],
+  "gaps": "Line 1 (Tzolis picked and captained himself): no Tzolis footage and no fantasy-screen footage in the clips. Line 3 (captain hint, warm-up): no training-ground footage in the clips. Line 6 (Chelsea warning): no Chelsea footage in the clips. Line 4 uses generic Arsenal action only. Chosen timings were read from the sheet labels, and the montage tile ordering was not fully legible, so the editor should check the in and out points before use."
+ },
+ {
+  "id": "070",
+  "picks": [
+   {
+    "line": 1,
+    "clip": "c0.mp4",
+    "ss": 10.2,
+    "dur": 3,
+    "shows": "Man in a white shirt seated in a sofa interview set with glass and greenery behind him. Interview setting is clear, but no name caption is visible, so the speaker is not confirmed as the protagonist.",
+    "match": "generic"
+   },
+   {
+    "line": 3,
+    "clip": "c2.mp4",
+    "ss": 2.2,
+    "dur": 3,
+    "shows": "Wide MLS match shot, Vancouver players attacking into the Seattle box. A SEA 0-1 VAN scoreboard is visible from about 4 s, so the club is confirmed by the scoreboard.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 5,
+    "clip": "c3.mp4",
+    "ss": 2,
+    "dur": 3,
+    "shows": "Vancouver players celebrating a goal in a huddle, with a VAN 3-2 DC scoreboard and WHITE and CVETKOVIC shirt names visible. The Muller identity is not confirmed by visible evidence.",
+    "match": "person-or-club"
+   },
+   {
+    "line": 6,
+    "clip": "c3.mp4",
+    "ss": 7.2,
+    "dur": 3,
+    "shows": "Vancouver captain in a TELUS kit with an armband on the pitch. The club is visible through the kit, but no renewal graphic or name caption is shown.",
+    "match": "generic"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c0.mp4 (t 0-8 s)",
+    "why": "LA Galaxy celebration and a trophy shot of a different player; not the Muller story."
+   },
+   {
+    "clip": "c1.mp4",
+    "why": "Bald man in a white jacket at a stadium touchline, not identified; no visible evidence links him to Muller or the story."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "FC Bayern match footage with burned-in German subtitles from another creator, and a different club from the Vancouver story."
+   }
+  ],
+  "gaps": "Line 2 (Global News interview, no relegation): no clear Muller-on-the-ball or interview-to-camera footage beyond the generic sofa interview used for line 1. Line 4 (defending, players jogging back): no clear Muller defending clip. Muller identity is not confirmed by any visible name caption in any clip, so lines 1 and 6 need the editor to confirm the protagonist before use. Clip c3 at t 10-14 s shows a NEXT HOME MATCH promo graphic and is not used."
+ },
+ {
+  "id": "072",
+  "picks": [],
+  "rejected": [
+   {
+    "clip": "c0.mp4",
+    "why": "Billy Sharp goal and celebration at Doncaster (name caption visible), but a CNN 'The Beautiful Game' lower-third is burned in. That is another creator's text, so it is rejected. Usable only if the editor accepts that bar; it would fit line 6 (299 career goals)."
+   },
+   {
+    "clip": "c1.mp4",
+    "why": "Interview of a man in a navy club jacket. No name caption or other visible evidence ties him to Chris Wilder or Sharp, so the identity cannot be confirmed."
+   },
+   {
+    "clip": "c2.mp4",
+    "why": "Generic match with a Leeds Utd vs Doncaster scoreboard (44:xx). Not the comeback, not Rushden, and no Sharp visible."
+   },
+   {
+    "clip": "c3.mp4",
+    "why": "Yellow-kit team vs blue/white team with a 'JANUARY 2019' banner and sponsor boards. No visible club or crest matches the script (Burton Albion is not confirmed), so the match cannot be identified."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "Sheffield United match, but a large Liamjm10TV burned-in name and subscribe banner runs across the bottom. Other creator's text, so rejected."
+   }
+  ],
+  "gaps": "Lines 1-7 have no suitable clip. Line 1 (comeback, back in November), line 2 (Rushden crest or signing), line 3 (Burton FA Cup cover), line 4 (hat-trick vs Peterborough), line 5 (best goals), line 6 (299 goals, only the CNN-branded clip) and line 7 (Chris Wilder fit) remain unfilled. No Rushden, Burton or Peterborough footage is in the downloaded clips. Line 8 (CTA) is not a footage line."
+ },
+ {
+  "id": "074",
+  "picks": [
+   {
+    "line": 3,
+    "clip": "c3.mp4",
+    "ss": 7.6,
+    "dur": 2.4,
+    "shows": "Cardiff players celebrate. Jack Moylan (shirt 8) and Willock (16) are visible and the on-screen scoreboard reads CAR 2-0 WES, so the match is Cardiff vs West Ham.",
+    "match": "this-event"
+   }
+  ],
+  "rejected": [
+   {
+    "clip": "c0.mp4",
+    "why": "Cardiff (blue) vs West Ham (white/claret) match action with no visible scoreboard or goal. Fits line 1 only as generic match play, which is weak, so it was not chosen."
+   },
+   {
+    "clip": "c1.mp4",
+    "why": "Same match with Moylan 8 and a 2-0 scoreboard. Only one pick per line, so line 3 uses c3. Available as an alternate for the Moylan line if needed."
+   },
+   {
+    "clip": "c2.mp4",
+    "why": "Goal and header sequences carry blue narration captions ('His second showed composure', 'He rises above defenders', etc.) burned in by another creator. Rejected for the caption text, although the Kilman header (line 5) is otherwise the best fit."
+   },
+   {
+    "clip": "c4.mp4",
+    "why": "Talking-head YouTuber in a mint hoodie with a 'cab.com' ticker burned in. Presenter talking to camera, rejected."
+   }
+  ],
+  "gaps": "Line 1 (3-3 full time): only generic match play in c0, not chosen. Line 2 (Parker's first game): no Parker visible. Line 4 (Parker's changes, Mukasa goal): no Mukasa visible. Line 5 (Kilman equaliser): the only goal sequence (c2) carries another creator's captions, so it is rejected. Line 6 (eighth place): no suitable clip. Line 7 (Parker unbeaten, touchline): no Parker visible. Line 8 is a CTA, not footage. Only one pick, at line 3."
+ }
+]

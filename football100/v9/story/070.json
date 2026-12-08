@@ -1,0 +1,539 @@
+{
+ "no": 70,
+ "title": "Muller says no relegation makes MLS careless",
+ "logline": "Muller explains why a league with no relegation alarm defends carelessly, praises its attacking, and stays anyway.",
+ "recurring_prop": "a red wind-up twin-bell alarm clock standing for relegation pressure",
+ "cast": [
+  {
+   "id": "muller",
+   "name": "Thomas Muller",
+   "real_person": true,
+   "role": "Vancouver Whitecaps forward giving his verdict",
+   "look": "yellow-sitcom skin with soft ochre shading; short brown hair, slightly tousled; long narrow face, wide grin; clean shaven; tall lean build",
+   "outfit": "plain white shirt with navy trim, white shorts, no crest",
+   "signature_prop": "red wind-up twin-bell alarm clock"
+  },
+  {
+   "id": "reporter",
+   "name": "Jo",
+   "real_person": false,
+   "role": "original character: Canadian reporter",
+   "look": "yellow skin; adult woman, heart-shaped face, freckles, auburn chin-length bob, bright green eyes, small slim build",
+   "outfit": "teal raincoat, no station logo",
+   "signature_prop": "furry microphone"
+  },
+  {
+   "id": "defender",
+   "name": "Chip",
+   "real_person": false,
+   "role": "original character: easily distracted MLS defender",
+   "look": "yellow skin; enormous shoulders and chest, tiny round head, blond flat-top, no neck, heavy brow",
+   "outfit": "plain white shirt with navy trim, headband",
+   "signature_prop": "paper cup of orange slices"
+  },
+  {
+   "id": "fan",
+   "name": "Alf",
+   "real_person": false,
+   "role": "original character: fan of a bottom club in Europe",
+   "look": "yellow skin with ruddy cheeks; stocky older man, weathered round face, grey sideburns, red nose from the cold",
+   "outfit": "brown flat cap, claret bobble scarf, no crest",
+   "signature_prop": "a thermos he never opens"
+  }
+ ],
+ "locations": [
+  {
+   "id": "whitecaps_pitch",
+   "desc": "bright MLS-style stadium with mountains and water behind the stands"
+  },
+  {
+   "id": "interview_spot",
+   "desc": "touchline interview corner with a bench and a plain backdrop beside the same pitch"
+  },
+  {
+   "id": "europe_ground",
+   "desc": "cold, muddy European ground under floodlights, packed old terrace, a wall of dark water-stained brick"
+  },
+  {
+   "id": "office_corner",
+   "desc": "small club office by the tunnel with a table, a contract and a window onto the pitch"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Thomas Muller says MLS can be careless at the back. And he still plays there.",
+   "card": "Careless defending",
+   "link_from_previous": "Opening image: a ball rolls past a defender who is not looking.",
+   "scene": {
+    "location": "whitecaps_pitch",
+    "summary": "Muller watches his own side's defender ignore the ball, then points.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "defender",
+       "muller"
+      ],
+      "action_start": "Chip stands at the back admiring the mountains, eating an orange slice",
+      "action_mid": "A ball rolls between his boots",
+      "action_end": "It trickles on while he keeps chewing",
+      "expression": "blissful ignorance",
+      "camera": "low tracking with the ball",
+      "on_screen_text": "careless"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "muller"
+      ],
+      "action_start": "Muller stands with hands on hips",
+      "action_mid": "He watches the ball pass and raises one finger",
+      "action_end": "He turns to the camera and points at the turf under his own boots",
+      "expression": "wry, 'yes, here'",
+      "camera": "whip pan to him",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "muller",
+       "defender"
+      ],
+      "action_start": "Muller's grin fills half the frame",
+      "action_mid": "Chip finally notices the ball behind Muller",
+      "action_end": "Chip waves at it politely",
+      "expression": "dry grin, vacant wave",
+      "camera": "rack focus",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "ball_kick",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "A World Cup and Champions League winner, he joined MLS side Vancouver Whitecaps in August twenty twenty-five.",
+   "card": "Joined August 2025",
+   "link_from_previous": "Muller walks from the pitch to his bench, where his things are.",
+   "scene": {
+    "location": "interview_spot",
+    "summary": "His credentials: two trophies, a Vancouver arrival and a red alarm clock in his bag.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "muller",
+       "defender"
+      ],
+      "action_start": "Muller opens a kit bag on the bench",
+      "action_mid": "He lifts out two plain golden trophy shapes and sets them down",
+      "action_end": "Chip peers at them with his orange cup",
+      "expression": "Muller matter-of-fact, Chip awed",
+      "camera": "slow slide along the bench",
+      "on_screen_text": "World Cup, Champions League"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "muller"
+      ],
+      "action_start": "A calendar board by the bench shows August",
+      "action_mid": "He walks in a white shirt with the bag on his shoulder past a backdrop of mountains",
+      "action_end": "He drops the bag and the year 2025 flips into place",
+      "expression": "cheerful arrival",
+      "camera": "tracking side view",
+      "on_screen_text": "August 2025"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "muller"
+      ],
+      "action_start": "His hand reaches deep into the bag",
+      "action_mid": "He pulls out a red twin-bell alarm clock",
+      "action_end": "He sets it between the trophies and winds the key",
+      "expression": "only hands",
+      "camera": "push-in on the clock",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "He told Global News: with no promotion or relegation, players feel less pressure, and ninety-minute focus suffers.",
+   "card": "No relegation",
+   "link_from_previous": "Jo's microphone arrives just as the clock is set on the bench.",
+   "scene": {
+    "location": "interview_spot",
+    "summary": "Muller explains with the clock: pull out the pressure and the ringing stops.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "reporter",
+       "muller"
+      ],
+      "action_start": "Jo pops up with a furry microphone",
+      "action_mid": "Muller holds the clock up beside it",
+      "action_end": "He lifts the little hammer off the bells and pockets it",
+      "expression": "Jo curious, Muller explaining",
+      "camera": "two-shot push-in",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "muller"
+      ],
+      "action_start": "The clock has no hammer",
+      "action_mid": "Its hands race round but the bells stay still",
+      "action_end": "A league table board behind shows its bottom row with no red drop zone painted under it",
+      "expression": "no face",
+      "camera": "macro hold",
+      "on_screen_text": "No relegation"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "defender",
+       "muller",
+       "reporter"
+      ],
+      "action_start": "Chip starts a drill upright and alert",
+      "action_mid": "His shoulders sink and his eyes drift to a passing balloon",
+      "action_end": "He sits down on a ball",
+      "expression": "slow fade of attention",
+      "camera": "slow pull back",
+      "on_screen_text": "focus suffers"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "Muller contrasts that with Europe, where bottom clubs fight to survive as relegation threatens budgets, staff and fans.",
+   "card": "Fight to survive",
+   "link_from_previous": "Muller turns the clock face; its glass reflects a cold European floodlight.",
+   "scene": {
+    "location": "europe_ground",
+    "summary": "Contrast: the same clock rings wildly while a bottom club defends for its life.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "The red clock sits on a muddy touchline, hammer fitted",
+      "action_mid": "The hammer batters the bells and mud jumps",
+      "action_end": "Alf's boots stamp beside it",
+      "expression": "only boots",
+      "camera": "snap zoom out of the reflection",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "Mud-caked defenders in claret, backs turned, stand in a line",
+      "action_mid": "A shot flies in and one throws himself to block it",
+      "action_end": "The ball cannons away and the terrace surges",
+      "expression": "desperate effort",
+      "camera": "handheld shake",
+      "on_screen_text": "Fight to survive"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "Alf grips his thermos with white knuckles",
+      "action_mid": "He holds his breath through the block",
+      "action_end": "He roars and squeezes his cap",
+      "expression": "terror to relief",
+      "camera": "slow push-in",
+      "on_screen_text": ""
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "A kit worker and a steward stand behind Alf by a cash tin",
+      "action_mid": "The clock rings again and all three look at the pitch together",
+      "action_end": "They link arms",
+      "expression": "shared worry",
+      "camera": "pan across the three",
+      "on_screen_text": "budgets, staff, fans"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_roar",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "But this is no demolition job: he praises the attacking football and its individual moments.",
+   "card": "Praise for attack",
+   "link_from_previous": "The ringing cuts as Muller lowers the silent clock back in Vancouver.",
+   "scene": {
+    "location": "whitecaps_pitch",
+    "summary": "Muller applauds MLS attacking play: open space, flicks and a fine finish.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "muller",
+       "reporter"
+      ],
+      "action_start": "Muller sets the clock down and waves Jo towards the pitch",
+      "action_mid": "He claps as a move starts behind them",
+      "action_end": "Jo swings her microphone to follow",
+      "expression": "genuine enthusiasm",
+      "camera": "pan from clock to pitch",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "defender",
+       "muller"
+      ],
+      "action_start": "Space opens everywhere across the pitch",
+      "action_mid": "Muller flicks the ball over an anonymous opponent in a plain green shirt and runs round him",
+      "action_end": "The opponent spins like a top and sits while Chip applauds from deep",
+      "expression": "joy",
+      "camera": "fast lateral tracking",
+      "on_screen_text": "attacking football"
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "muller"
+      ],
+      "action_start": "The ball drops to his boot",
+      "action_mid": "He volleys it",
+      "action_end": "The net billows and he raises both arms",
+      "expression": "delight",
+      "camera": "behind-goal low angle",
+      "on_screen_text": "individual moments"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 3
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "The catch, he says, is that the quality is simply less consistent.",
+   "card": "Less consistent",
+   "link_from_previous": "Muller jogs back from the goal and finds his own defence at the other end.",
+   "scene": {
+    "location": "whitecaps_pitch",
+    "summary": "The same match flips: right after brilliance, Chip wanders off and lets a goal in.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "muller",
+       "defender"
+      ],
+      "action_start": "Muller jogs back, still smiling",
+      "action_mid": "Chip strolls away from his post to collect his orange cup",
+      "action_end": "A ball rolls through the gap he left",
+      "expression": "smile freezes",
+      "camera": "single continuous side track",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "defender"
+      ],
+      "action_start": "Chip offers an orange slice to nobody",
+      "action_mid": "The net behind him ripples",
+      "action_end": "He turns round, slice still raised",
+      "expression": "slow realisation",
+      "camera": "static, action behind",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "muller"
+      ],
+      "action_start": "He tilts a hand flat, level",
+      "action_mid": "The hand rocks up and down",
+      "action_end": "He sighs and looks at the silent clock",
+      "expression": "honest, fond exasperation",
+      "camera": "push-in on hand then face",
+      "on_screen_text": "Less consistent"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_groan",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "Still, Muller has renewed his contract. The man calling MLS careless is staying for more.",
+   "card": "Honest and staying",
+   "link_from_previous": "Muller picks up the clock from the touchline and carries it into the club office.",
+   "scene": {
+    "location": "office_corner",
+    "summary": "Payoff: he signs again, refits the hammer and gives Chip a wake-up call.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "muller",
+       "reporter"
+      ],
+      "action_start": "A contract and pen wait on the table beside the clock",
+      "action_mid": "Muller signs with a flourish",
+      "action_end": "Jo's microphone droops in surprise",
+      "expression": "Muller content, Jo surprised",
+      "camera": "overhead to two-shot",
+      "on_screen_text": "renewed his contract"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "muller"
+      ],
+      "action_start": "He takes the little hammer from his pocket",
+      "action_mid": "He screws it back between the bells",
+      "action_end": "He winds the key hard",
+      "expression": "only hands",
+      "camera": "macro push-in",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "muller",
+       "defender",
+       "reporter"
+      ],
+      "action_start": "He creeps up to Chip dozing on a ball by the pitch",
+      "action_mid": "The clock rings beside Chip's ear and Chip leaps up",
+      "action_end": "Chip sprints back to defend while Muller stands in his Vancouver shirt, hands on hips, staying put",
+      "expression": "Chip alarmed, Muller grinning",
+      "camera": "slow pull back",
+      "on_screen_text": "still plays there"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 3
+     },
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Muller says MLS teams can be careless defensively; he plays for Vancouver",
+   "source": "news id 65"
+  },
+  {
+   "claim": "Muller won the World Cup and Champions League and joined the Whitecaps in August 2025",
+   "source": "news id 65 background"
+  },
+  {
+   "claim": "He told Global News that no relegation means less pressure and hurts focus over ninety minutes",
+   "source": "news id 65"
+  },
+  {
+   "claim": "In Europe bottom teams fight to survive; relegation threatens budgets, staff and fans",
+   "source": "news id 65 and src line 3"
+  },
+  {
+   "claim": "He praised attacking play and strong individual moments but said quality is less consistent",
+   "source": "news id 65"
+  },
+  {
+   "claim": "He renewed his contract",
+   "source": "news id 65 background"
+  }
+ ],
+ "dropped_or_changed": [
+  "Left out his age (editor note) and 'with Bayern Munich' (ambiguous wording for the World Cup).",
+  "Left out 'through next year' to avoid a relative date.",
+  "Dropped the 'long meeting' joke.",
+  "The alarm clock and defender Chip are comic devices; no real player is shown making the mistakes.",
+  "Fact check: added 'promotion' to the no-relegation claim; attributed the Europe contrast to Muller.",
+  "Removed 'one moment brilliant, the next one wandering' (read as his words but was not) and the causal 'So' before the contract line.",
+  "Muller no longer dribbles past his own team-mate in scene 5.",
+  "Series pass: 'Global News' on-screen text removed so the invented reporter is not shown as that outlet's staff."
+ ]
+}

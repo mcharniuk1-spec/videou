@@ -1,0 +1,296 @@
+{
+  "fps": 24,
+  "frames": 695,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Opening cover with real Isak, Burn and Cup photographs"
+    },
+    {
+      "first": 10,
+      "end": 83,
+      "camera": "fotofree-1080.webm",
+      "source_in": 80.6,
+      "source_out": 83.641667,
+      "context": "Alexander Isak and teammates on the first bus"
+    },
+    {
+      "first": 83,
+      "end": 149,
+      "camera": "fotofree-1080.webm",
+      "source_in": 53.75,
+      "source_out": 56.5,
+      "context": "Fans raise their scarves as the team bus comes into view"
+    },
+    {
+      "first": 149,
+      "end": 204,
+      "camera": "fotofree-1080.webm",
+      "source_in": 65.7,
+      "source_out": 67.991667,
+      "context": "The winners\u2019 bus comes past St James\u2019 Park"
+    },
+    {
+      "first": 204,
+      "end": 261,
+      "camera": "fotofree-1080.webm",
+      "source_in": 94.2,
+      "source_out": 96.575,
+      "context": "The winning squad waves from the back of the first bus"
+    },
+    {
+      "first": 261,
+      "end": 316,
+      "camera": "fotofree-1080.webm",
+      "source_in": 38.8,
+      "source_out": 41.091667,
+      "context": "Fans lift black-and-white scarves by the closed public road"
+    },
+    {
+      "first": 316,
+      "end": 382,
+      "camera": "fotofree-1080.webm",
+      "source_in": 116.9,
+      "source_out": 119.65,
+      "context": "More members of the parade on the second open-top bus"
+    },
+    {
+      "first": 382,
+      "end": 446,
+      "camera": "fotofree-1080.webm",
+      "source_in": 83.8,
+      "source_out": 86.466667,
+      "context": "Isak\u2019s section of the first bus passes the foreground"
+    },
+    {
+      "first": 446,
+      "end": 485,
+      "camera": "fotofree-1080.webm",
+      "source_in": 62.23,
+      "source_out": 63.855,
+      "context": "Carabao Cup Winners appears on the bus front"
+    },
+    {
+      "first": 485,
+      "end": 550,
+      "camera": "fotofree-1080.webm",
+      "source_in": 120.8,
+      "source_out": 123.508333,
+      "context": "The second bus acknowledges supporters"
+    },
+    {
+      "first": 550,
+      "end": 611,
+      "camera": "fotofree-1080.webm",
+      "source_in": 69.8,
+      "source_out": 72.341667,
+      "context": "The first bus draws alongside the spectators"
+    },
+    {
+      "first": 611,
+      "end": 671,
+      "camera": "fotofree-1080.webm",
+      "source_in": 88.0,
+      "source_out": 90.5,
+      "context": "Gordon, the flag and Howe on the first bus"
+    },
+    {
+      "first": 671,
+      "end": 695,
+      "camera": "fotofree-1080.webm",
+      "source_in": 136.0,
+      "source_out": 137.0,
+      "context": "The bus drives away through the city centre"
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      21,
+      "THIS BUS"
+    ],
+    [
+      21,
+      30,
+      "WAS"
+    ],
+    [
+      30,
+      51,
+      "70 YEARS"
+    ],
+    [
+      51,
+      74,
+      "IN THE MAKING"
+    ],
+    [
+      85,
+      102,
+      "NEWCASTLE\u2019S"
+    ],
+    [
+      102,
+      127,
+      "FIRST MAJOR"
+    ],
+    [
+      127,
+      151,
+      "DOMESTIC TROPHY"
+    ],
+    [
+      151,
+      166,
+      "SINCE"
+    ],
+    [
+      166,
+      204,
+      "1955"
+    ],
+    [
+      206,
+      229,
+      "THE BOYHOOD FAN"
+    ],
+    [
+      232,
+      245,
+      "THEY LET GO"
+    ],
+    [
+      245,
+      258,
+      "AT 11"
+    ],
+    [
+      265,
+      281,
+      "PUT THEM AHEAD"
+    ],
+    [
+      281,
+      299,
+      "AT WEMBLEY"
+    ],
+    [
+      306,
+      327,
+      "DAN BURN"
+    ],
+    [
+      330,
+      337,
+      "A HEADER"
+    ],
+    [
+      337,
+      353,
+      "JUST BEFORE"
+    ],
+    [
+      353,
+      374,
+      "HALF-TIME"
+    ],
+    [
+      384,
+      387,
+      "THEN"
+    ],
+    [
+      387,
+      423,
+      "ALEXANDER ISAK"
+    ],
+    [
+      423,
+      442,
+      "MADE IT TWO"
+    ],
+    [
+      442,
+      453,
+      "IN THE"
+    ],
+    [
+      453,
+      480,
+      "52ND MINUTE"
+    ],
+    [
+      488,
+      493,
+      "LIVERPOOL"
+    ],
+    [
+      493,
+      520,
+      "GOT ONE BACK"
+    ],
+    [
+      529,
+      541,
+      "NEWCASTLE"
+    ],
+    [
+      541,
+      557,
+      "HELD ON"
+    ],
+    [
+      565,
+      594,
+      "13 DAYS LATER"
+    ],
+    [
+      602,
+      606,
+      "THE CUP"
+    ],
+    [
+      606,
+      625,
+      "CAME HOME"
+    ],
+    [
+      635,
+      647,
+      "AND THE STREETS"
+    ],
+    [
+      647,
+      656,
+      "TURNED"
+    ],
+    [
+      656,
+      680,
+      "BLACK AND WHITE"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 30,
+    "end": 53,
+    "asset": "art/calendar.png",
+    "region": "lower-right outside original picture"
+  },
+  "photo_overlays": [
+    {
+      "first": 305,
+      "end": 354,
+      "asset": "dan-burn-newcastle-2026.jpg"
+    },
+    {
+      "first": 601,
+      "end": 645,
+      "asset": "anthony-foster-same-day.jpg"
+    }
+  ],
+  "original_audio": []
+}

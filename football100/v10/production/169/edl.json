@@ -1,0 +1,122 @@
+{
+  "fps": 24,
+  "total_frames": 768,
+  "source_rectangle": [
+    0,
+    542,
+    1080,
+    608
+  ],
+  "clean_thumbnail_time": 0.416667,
+  "source": "source-review/telam-S0M6DieLD2M.mp4",
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 64,
+      "source_start_seconds": 4.67,
+      "source_end_seconds": 7.336666666666666,
+      "content": "Opening celebration close-up"
+    },
+    {
+      "start_frame": 64,
+      "end_frame": 119,
+      "source_start_seconds": 8.85,
+      "source_end_seconds": 11.141666666666666,
+      "content": "Supporters in both colours"
+    },
+    {
+      "start_frame": 119,
+      "end_frame": 174,
+      "source_start_seconds": 25.9,
+      "source_end_seconds": 28.191666666666666,
+      "content": "Messi’s name on a flag"
+    },
+    {
+      "start_frame": 174,
+      "end_frame": 228,
+      "source_start_seconds": 29.3,
+      "source_end_seconds": 31.55,
+      "content": "People walking alongside the stadium"
+    },
+    {
+      "start_frame": 228,
+      "end_frame": 291,
+      "source_start_seconds": 13.1,
+      "source_end_seconds": 15.725,
+      "content": "Group waves at the camera"
+    },
+    {
+      "start_frame": 291,
+      "end_frame": 351,
+      "source_start_seconds": 79.7,
+      "source_end_seconds": 82.2,
+      "content": "A supporter drops to his knees"
+    },
+    {
+      "start_frame": 351,
+      "end_frame": 409,
+      "source_start_seconds": 23.3,
+      "source_end_seconds": 25.71666666666667,
+      "content": "Flags and face paint"
+    },
+    {
+      "start_frame": 409,
+      "end_frame": 459,
+      "source_start_seconds": 45.55,
+      "source_end_seconds": 47.63333333333333,
+      "content": "Chaco sign and supporters"
+    },
+    {
+      "start_frame": 459,
+      "end_frame": 512,
+      "source_start_seconds": 125.0,
+      "source_end_seconds": 127.20833333333333,
+      "content": "Wider festival gathering"
+    },
+    {
+      "start_frame": 512,
+      "end_frame": 567,
+      "source_start_seconds": 128.3,
+      "source_end_seconds": 130.59166666666667,
+      "content": "Crowd close-up"
+    },
+    {
+      "start_frame": 567,
+      "end_frame": 633,
+      "source_start_seconds": 131.6,
+      "source_end_seconds": 134.35,
+      "content": "Flags over the crowd"
+    },
+    {
+      "start_frame": 633,
+      "end_frame": 705,
+      "source_start_seconds": 115.5,
+      "source_end_seconds": 118.5,
+      "content": "Supporters in front of the Mineirão exterior"
+    },
+    {
+      "start_frame": 705,
+      "end_frame": 768,
+      "source_start_seconds": 119.7,
+      "source_end_seconds": 122.325,
+      "content": "Post-match crowd with original atmospheric sound"
+    }
+  ],
+  "photo_overlays": [
+    [
+      0,
+      30,
+      "messi-match-warm.jpg"
+    ],
+    [
+      512,
+      528,
+      "messi-celebration.jpg"
+    ]
+  ],
+  "illustration_overlay": [
+    453,
+    477
+  ],
+  "caption_zone_centre_y": 1024
+}

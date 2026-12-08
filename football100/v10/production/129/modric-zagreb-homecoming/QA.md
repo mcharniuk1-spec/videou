@@ -1,0 +1,8 @@
+# 129 · Croatia’s silver medal homecoming
+
+**CROATIA LOST THE FINAL. HALF A MILLION STILL TURNED UP.** Canonical `2018-07-16-croatia-zagreb-world-cup-silver-homecoming`. Master SHA-256 `71b1700210f987fbb755c44786758bf4621b2e396f06a5c34d06f3b61f6409e0`.
+
+- 27.5417 seconds, 661 frames, portrait 1080 × 1920 CFR24 H.264 and 44.1 kHz stereo AAC. 25 distinct original eyewitness windows, none repeated. All 651 native-shot panels matched. The comparison found 625 of 626 within-shot differences and worst difference of 2.7115 on 0–255. Full decode passed. Measured −14.7 LUFS and −2.4 dBTP.
+- **90.3177% clean original moving footage** after conservatively excluding 22 genuine photo inserts, 32 illustrated accent frames, and the 10-frame genuine opening cover. Generated content **4.8411%** of final runtime. Native footage remains visible during the story inserts. The isolated fan and medal assets move on independent transparent cels, all 32 with distinct content.
+- 25 non-overlapping English CAPS captions follow the spoken line. Poster uses the two real separately dated photos beside an original comic supporter. Both 1080 × 1920 and 2160 × 3840 JPGs pass the package check. Suggested Shorts frame at **0.25s**. Two occluded camera angles were replaced, and final video was re-encoded and checked.
+- Story claims verified against the federation, FIFA, UEFA and Croatia’s ministry. Chart fact is generic estimated attendance. In the photo label both are June 2018 and in the open the celebration is July 16. The illustrated medal appears with “SILVER” as tournament context. [Full source review](SOURCE-REVIEW.md)

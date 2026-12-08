@@ -1,0 +1,103 @@
+{
+ "no": 51,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/051_beckham_rapinoe_altidore_and_ertz_vo.mp4",
+ "total": 44.06666666666667,
+ "outro_start": 37.84,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.066666666666666,
+   "end": 6.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.133333333333333,
+   "end": 9.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "INTERVIEW",
+   "start": 12.7,
+   "end": 14.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 18.5,
+   "end": 20.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC2",
+   "start": 24.233333333333334,
+   "end": 26.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s06.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 33.1,
+   "end": 34.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Two World Cups",
+   "a": 10.066666666666666,
+   "b": 12.133333333333333
+  },
+  {
+   "text": "42 international goals",
+   "a": 16.566666666666666,
+   "b": 18.333333333333332
+  },
+  {
+   "text": "Plano, Texas, 16 April",
+   "a": 30.266666666666666,
+   "b": 32.46666666666667
+  }
+ ],
+ "caption_sprites": 117,
+ "whoosh": [
+  0.0,
+  3.9166666666666665,
+  7.9833333333333325,
+  12.549999999999999,
+  18.35,
+  24.083333333333336,
+  32.95,
+  37.739999999999995
+ ],
+ "shots": 14
+}

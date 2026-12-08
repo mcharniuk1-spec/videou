@@ -1,0 +1,243 @@
+{
+ "no": 21,
+ "style": "INK-COMIC",
+ "prop": "padlock",
+ "cast": {
+  "nedved": {
+   "role": "boss"
+  },
+  "kid": {
+   "role": "kid",
+   "skin": "#b97a4f"
+  },
+  "mascot": {
+   "role": "mascot"
+  }
+ },
+ "sequences": {
+  "s03": {
+   "type": "COMIC",
+   "bg": "tunnel",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.2,
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 260,
+       "y": 1440,
+       "pose": "run",
+       "emote": "happy",
+       "scale": 1.3
+      },
+      {
+       "id": "kid",
+       "x": 700,
+       "y": 1440,
+       "pose": "sit",
+       "emote": "sleepy",
+       "scale": 1.5
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "x": 300,
+       "y": 700,
+       "scale": 1.0,
+       "anim": "arc"
+      },
+      {
+       "kind": "padlock",
+       "x": 900,
+       "y": 600,
+       "scale": 1.0,
+       "anim": "float"
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.2,
+     "t1": 0.36,
+     "bg": "night-city",
+     "actors": [
+      {
+       "id": "nedved",
+       "x": 820,
+       "y": 1440,
+       "pose": "kick",
+       "emote": "angry-cheeky",
+       "scale": 1.3,
+       "flip": true
+      },
+      {
+       "id": "kid",
+       "x": 700,
+       "y": 1440,
+       "pose": "shock",
+       "emote": "shock",
+       "scale": 1.5
+      },
+      {
+       "id": "mascot",
+       "x": 150,
+       "y": 1440,
+       "pose": "dance",
+       "emote": "happy",
+       "scale": 1.2
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "x": 760,
+       "y": 1100,
+       "scale": 1.0,
+       "anim": "spin"
+      },
+      {
+       "kind": "padlock",
+       "x": 900,
+       "y": 600,
+       "scale": 1.0,
+       "anim": "float"
+      },
+      {
+       "kind": "zzz-unknown",
+       "x": 200,
+       "y": 700,
+       "scale": 1.2
+      }
+     ],
+     "cam": "shake",
+     "sfx": {
+      "text": "BANG",
+      "x": 540,
+      "y": 700
+     },
+     "fx": [
+      {
+       "kind": "speed",
+       "x": 540,
+       "y": 900
+      },
+      {
+       "kind": "confetti",
+       "x": 540,
+       "y": 900
+      }
+     ],
+     "bubble": {
+      "who": "ghost",
+      "text": "WHAT"
+     }
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.36,
+     "t1": 0.52,
+     "bg": "pub",
+     "actors": [
+      {
+       "id": "kid",
+       "x": 300,
+       "y": 1440,
+       "pose": "fall",
+       "emote": "dizzy",
+       "scale": 1.5,
+       "lift": 40,
+       "rot": -20
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "x": 300,
+       "y": 900,
+       "scale": 1.4,
+       "anim": "bounce",
+       "face": "love"
+      },
+      {
+       "kind": "padlock",
+       "x": 700,
+       "y": 1000,
+       "scale": 1.6,
+       "anim": "shake"
+      }
+     ],
+     "cam": "pan",
+     "bubble": {
+      "who": "kid",
+      "icon": "heart",
+      "thought": true
+     }
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.52,
+     "t1": 0.6
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.6,
+     "t1": 1.0,
+     "cam": "zoom-out",
+     "actors": [
+      {
+       "id": "kid",
+       "x": 300,
+       "y": 1440,
+       "pose": "cheer",
+       "emote": "love",
+       "scale": 1.5
+      },
+      {
+       "id": "nedved",
+       "x": 1200,
+       "y": 1440,
+       "pose": "wave",
+       "emote": "neutral",
+       "scale": 1.3
+      }
+     ],
+     "props": [
+      {
+       "kind": "ball",
+       "x": 300,
+       "y": 900,
+       "scale": 1.4,
+       "face": "happy"
+      },
+      {
+       "kind": "padlock",
+       "x": 700,
+       "y": 1000,
+       "scale": 1.6
+      }
+     ],
+     "fx": [
+      {
+       "kind": "smoke",
+       "x": 500,
+       "y": 900
+      },
+      {
+       "kind": "dust",
+       "x": 300,
+       "y": 1440
+      },
+      {
+       "kind": "sparkle",
+       "x": 700,
+       "y": 900
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

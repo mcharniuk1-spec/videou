@@ -1,0 +1,109 @@
+{
+ "src_url": "https://www.youtube.com/watch?v=e0OCuntUIPo",
+ "src_file": "<VIDEO_OPS>/research/football100/v13/work/p04/raw/m02.mp4",
+ "src_in": 0.8,
+ "src_out": 1.0,
+ "src_fps": 50.0,
+ "src_res": [
+  1920,
+  1080
+ ],
+ "speed_map": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.2,
+   1.0
+  ]
+ ],
+ "subject_track": [
+  {
+   "t": 0.0,
+   "cx": 0.4915,
+   "cy": 0.599,
+   "w": 0.5179,
+   "h": 0.6281
+  },
+  {
+   "t": 0.0333,
+   "cx": 0.4886,
+   "cy": 0.5966,
+   "w": 0.52,
+   "h": 0.6333
+  },
+  {
+   "t": 0.0667,
+   "cx": 0.4877,
+   "cy": 0.5932,
+   "w": 0.5217,
+   "h": 0.6404
+  },
+  {
+   "t": 0.1,
+   "cx": 0.4899,
+   "cy": 0.589,
+   "w": 0.5227,
+   "h": 0.6488
+  },
+  {
+   "t": 0.1333,
+   "cx": 0.4946,
+   "cy": 0.5845,
+   "w": 0.523,
+   "h": 0.6581
+  },
+  {
+   "t": 0.1667,
+   "cx": 0.5001,
+   "cy": 0.5805,
+   "w": 0.5225,
+   "h": 0.6673
+  }
+ ],
+ "events": [],
+ "notes": "p04 clip 18 from m02: Loop frame: identical crop and zoom as clip 01 so the last frame (frozen, under the end card) echoes frame 1. upscaled x1.78 (max x1.78) from 1920x1080 source; slow-mo method: none; blur 1.0",
+ "prep": {
+  "tool": "prep_clip.py",
+  "out_size": [
+   1080,
+   1920
+  ],
+  "out_fps": 30,
+  "frames": 6,
+  "duration": 0.2,
+  "zoom_base": 1.0,
+  "zoom_punch": 1.2,
+  "event_t_src": null,
+  "subject_t": 1.0,
+  "subject_box": [
+   0.6,
+   0.1722,
+   0.1536,
+   0.7676
+  ],
+  "upscale_mean": 1.778,
+  "upscale_max": 1.778,
+  "upscale_min": 1.778,
+  "crop_px_h": [
+   1080.0,
+   1080.0
+  ],
+  "tracker": {
+   "frames": 12,
+   "hold_frac": 0.0,
+   "det_frac": 0.0,
+   "mean_conf": 0.887
+  },
+  "blur": 1.0,
+  "blur_mode": "auto",
+  "grade": "subtle",
+  "smooth_s": 0.32,
+  "slowmo": null,
+  "slowmo_method": null,
+  "render_seconds": 2.0,
+  "total_seconds": 3.5,
+  "sec_per_out_sec": 17.66
+ }
+}

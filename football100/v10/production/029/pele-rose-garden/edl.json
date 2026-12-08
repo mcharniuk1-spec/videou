@@ -1,0 +1,152 @@
+{
+  "fps": 24,
+  "total_frames": 797,
+  "source_rectangle": [
+    0,
+    395,
+    1080,
+    793
+  ],
+  "native_dimensions": [
+    654,
+    480
+  ],
+  "clean_thumbnail_time": 32.666666666666664,
+  "source": "media/whtv-391-pele.mp4",
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 38,
+      "source_start_seconds": 123.35,
+      "source_end_seconds": 124.9333333,
+      "content": "Pel\u00e9 smiles and turns beside Reagan"
+    },
+    {
+      "start_frame": 38,
+      "end_frame": 70,
+      "source_start_seconds": 190.05,
+      "source_end_seconds": 191.3833333,
+      "content": "Pel\u00e9 follows the ball in the suit during the passing demonstration"
+    },
+    {
+      "start_frame": 70,
+      "end_frame": 103,
+      "source_start_seconds": 12.25,
+      "source_end_seconds": 13.625,
+      "content": "Pel\u00e9 and the other adults walk into the Rose Garden"
+    },
+    {
+      "start_frame": 103,
+      "end_frame": 151,
+      "source_start_seconds": 253.03,
+      "source_end_seconds": 255.03,
+      "content": "All three adults face the teams beside the flower beds"
+    },
+    {
+      "start_frame": 151,
+      "end_frame": 181,
+      "source_start_seconds": 66.84,
+      "source_end_seconds": 68.09,
+      "content": "Reagan introducing the visitors to the audience"
+    },
+    {
+      "start_frame": 181,
+      "end_frame": 237,
+      "source_start_seconds": 34.91,
+      "source_end_seconds": 37.2433333,
+      "content": "Rose Garden wide view with the teams seated on the lawn"
+    },
+    {
+      "start_frame": 237,
+      "end_frame": 277,
+      "source_start_seconds": 147.45,
+      "source_end_seconds": 149.1166667,
+      "content": "The adults look towards the ball as it is brought over"
+    },
+    {
+      "start_frame": 277,
+      "end_frame": 328,
+      "source_start_seconds": 158.92,
+      "source_end_seconds": 161.045,
+      "content": "Pel\u00e9 gives instructions before the demonstration"
+    },
+    {
+      "start_frame": 328,
+      "end_frame": 420,
+      "source_start_seconds": 162.8,
+      "source_end_seconds": 166.6333333,
+      "content": "Pel\u00e9 asks Reagan to kick the ball"
+    },
+    {
+      "start_frame": 420,
+      "end_frame": 453,
+      "source_start_seconds": 180.7,
+      "source_end_seconds": 182.075,
+      "content": "Reagan puts the ball down and plays the first kick"
+    },
+    {
+      "start_frame": 453,
+      "end_frame": 504,
+      "source_start_seconds": 208.66,
+      "source_end_seconds": 210.785,
+      "content": "Pel\u00e9 and Moyers demonstrate touches in the air"
+    },
+    {
+      "start_frame": 504,
+      "end_frame": 566,
+      "source_start_seconds": 220.12,
+      "source_end_seconds": 222.7033333,
+      "content": "Moyers passes across the lawn while Pel\u00e9 moves on the other side"
+    },
+    {
+      "start_frame": 566,
+      "end_frame": 604,
+      "source_start_seconds": 384.22,
+      "source_end_seconds": 385.8033333,
+      "content": "Reagan tosses the ball and the children begin playing"
+    },
+    {
+      "start_frame": 604,
+      "end_frame": 645,
+      "source_start_seconds": 389.02,
+      "source_end_seconds": 390.7283333,
+      "content": "Wide game with the ball and the two youth teams moving"
+    },
+    {
+      "start_frame": 645,
+      "end_frame": 704,
+      "source_start_seconds": 550.62,
+      "source_end_seconds": 553.0783333,
+      "content": "Pel\u00e9 joins play in his suit while players move on the lawn"
+    },
+    {
+      "start_frame": 704,
+      "end_frame": 755,
+      "source_start_seconds": 343.75,
+      "source_end_seconds": 345.875,
+      "content": "Pel\u00e9 engages the teams in the Rose Garden"
+    },
+    {
+      "start_frame": 755,
+      "end_frame": 797,
+      "source_start_seconds": 125.0,
+      "source_end_seconds": 126.75,
+      "content": "Pel\u00e9 looks across at Reagan on the same day"
+    }
+  ],
+  "documentary_date_cue": {
+    "start_frame": 0,
+    "end_frame": 32,
+    "text": "WHITE HOUSE \u00b7 1982"
+  },
+  "art_overlay": {
+    "start_frame": 467,
+    "end_frame": 492,
+    "description": "Original dress-shoe football sprite and ball below full original picture."
+  },
+  "verbatim_quote": {
+    "source_begin": 162.8,
+    "first_frame": 328,
+    "end_frame": 420
+  }
+}

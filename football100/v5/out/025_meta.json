@@ -1,0 +1,108 @@
+{
+ "no": 25,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/025_ronaldinho.mp4",
+ "total": 53.36666666666667,
+ "outro_start": 48.27,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 9.0,
+   "end": 11.266666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 16.0,
+   "end": 17.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 22.1,
+   "end": 24.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 26.8,
+   "end": 28.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 32.266666666666666,
+   "end": 34.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 40.9,
+   "end": 42.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 45.9,
+   "end": 47.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/025/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Ravenna debut",
+   "a": 4.6,
+   "b": 6.8
+  },
+  {
+   "text": "299 career goals",
+   "a": 14.366666666666667,
+   "b": 15.866666666666667
+  }
+ ],
+ "caption_sprites": 135,
+ "whoosh": [
+  0.0,
+  8.85,
+  15.85,
+  21.950000000000003,
+  26.650000000000002,
+  32.11666666666667,
+  40.75,
+  45.75,
+  48.17
+ ],
+ "shots": 18
+}

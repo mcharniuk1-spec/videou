@@ -1,0 +1,732 @@
+{
+  "fps": 24,
+  "frames": 785,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Opening photo cover, Rapinoe and Purce",
+      "native_band": null,
+      "main_crop": null
+    },
+    {
+      "first": 10,
+      "end": 37,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 555.3,
+      "source_out": 556.425,
+      "context": "Rapinoe looks up during her March 2021 address",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        215,
+        83,
+        570,
+        541
+      ]
+    },
+    {
+      "first": 37,
+      "end": 65,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 41.3,
+      "source_out": 42.4666667,
+      "context": "Purce gestures from the same lectern",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        188,
+        94,
+        585,
+        550
+      ]
+    },
+    {
+      "first": 65,
+      "end": 101,
+      "camera": "whitehouse-2021-03-24-oval-office.webm",
+      "source_in": 39.38,
+      "source_out": 40.88,
+      "context": "Rapinoe enters with Purce just behind, a second same-day official camera",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        339,
+        74,
+        726,
+        556
+      ]
+    },
+    {
+      "first": 101,
+      "end": 132,
+      "camera": "whitehouse-2021-03-24-oval-office.webm",
+      "source_in": 40.94,
+      "source_out": 42.2316667,
+      "context": "The same pair on arrival in the Oval Office earlier that day",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        79,
+        45,
+        505,
+        599
+      ]
+    },
+    {
+      "first": 132,
+      "end": 162,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 499.8,
+      "source_out": 501.05,
+      "context": "Wide stage as Rapinoe is invited forward",
+      "native_band": [
+        0,
+        509,
+        1080,
+        608
+      ],
+      "main_crop": null
+    },
+    {
+      "first": 162,
+      "end": 196,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 515.5,
+      "source_out": 516.9166667,
+      "context": "Rapinoe opens her remarks",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        170,
+        103,
+        596,
+        566
+      ]
+    },
+    {
+      "first": 196,
+      "end": 241,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 624.79,
+      "source_out": 626.665,
+      "context": "Rapinoe original audio begins on her own picture",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        215,
+        83,
+        570,
+        541
+      ]
+    },
+    {
+      "first": 241,
+      "end": 276,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 626.665,
+      "source_out": 628.1233333,
+      "context": "Same quote and continuous original camera, tighter at the main line",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        234,
+        98,
+        554,
+        509
+      ]
+    },
+    {
+      "first": 276,
+      "end": 310,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 628.1233333333333,
+      "source_out": 629.54,
+      "context": "Hand and look-away of the actual speaking athlete",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        170,
+        103,
+        596,
+        566
+      ]
+    },
+    {
+      "first": 310,
+      "end": 343,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 629.54,
+      "source_out": 630.915,
+      "context": "Rapinoe finishes her original line",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        234,
+        98,
+        554,
+        509
+      ]
+    },
+    {
+      "first": 343,
+      "end": 365,
+      "camera": "whitehouse-2021-03-24-oval-office.webm",
+      "source_in": 42.3,
+      "source_out": 43.2166667,
+      "context": "Both women and the same-day arrivals, reverse composition",
+      "native_band": [
+        0,
+        509,
+        1080,
+        608
+      ],
+      "main_crop": null
+    },
+    {
+      "first": 365,
+      "end": 394,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 91.14,
+      "source_out": 92.3483333,
+      "context": "Purce looks down and back up at the lectern",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        215,
+        83,
+        570,
+        541
+      ]
+    },
+    {
+      "first": 394,
+      "end": 415,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 94.2,
+      "source_out": 95.075,
+      "context": "Purce raises her eyes before making her challenge",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        188,
+        94,
+        585,
+        550
+      ]
+    },
+    {
+      "first": 415,
+      "end": 454,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 96.33,
+      "source_out": 97.955,
+      "context": "Purce original audio begins on her own picture",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        215,
+        83,
+        570,
+        541
+      ]
+    },
+    {
+      "first": 454,
+      "end": 481,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 97.955,
+      "source_out": 99.08,
+      "context": "Same source and continuous original quote, tighter",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        234,
+        98,
+        554,
+        509
+      ]
+    },
+    {
+      "first": 481,
+      "end": 511,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 99.08,
+      "source_out": 100.33,
+      "context": "Return to a wider crop as Purce concludes the line",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        170,
+        103,
+        596,
+        566
+      ]
+    },
+    {
+      "first": 511,
+      "end": 535,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 739.15,
+      "source_out": 740.15,
+      "context": "The official first-hand stage camera shows the athlete descending from the lectern",
+      "native_band": [
+        0,
+        509,
+        1080,
+        608
+      ],
+      "main_crop": null
+    },
+    {
+      "first": 535,
+      "end": 562,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 31.3,
+      "source_out": 32.425,
+      "context": "Purce gestures from the lectern before the date-labelled 2022 photo",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        188,
+        94,
+        585,
+        550
+      ]
+    },
+    {
+      "first": 562,
+      "end": 600,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 726.9,
+      "source_out": 728.4833333,
+      "context": "White House camera pans past the two athletes. The signing photo follows",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        170,
+        103,
+        596,
+        566
+      ]
+    },
+    {
+      "first": 600,
+      "end": 637,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 51.22,
+      "source_out": 52.7616667,
+      "context": "Purce on the original camera before the two-Cups explanation",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        188,
+        94,
+        585,
+        550
+      ]
+    },
+    {
+      "first": 637,
+      "end": 669,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 640.22,
+      "source_out": 641.5533333,
+      "context": "Rapinoe changes posture as the prize-pool figure lands",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        215,
+        83,
+        570,
+        541
+      ]
+    },
+    {
+      "first": 669,
+      "end": 702,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 735.05,
+      "source_out": 736.425,
+      "context": "Rapinoe smiling on the original camera as the prize-pool mechanism lands",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        170,
+        103,
+        596,
+        566
+      ]
+    },
+    {
+      "first": 702,
+      "end": 736,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 77.3,
+      "source_out": 78.7166667,
+      "context": "Purce gestures in the original speech",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        170,
+        103,
+        596,
+        566
+      ]
+    },
+    {
+      "first": 736,
+      "end": 759,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 617.47,
+      "source_out": 618.4283333,
+      "context": "Rapinoe looks towards the audience to close the story",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        215,
+        83,
+        570,
+        541
+      ]
+    },
+    {
+      "first": 759,
+      "end": 785,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 106.36,
+      "source_out": 107.4433333,
+      "context": "Purce looks towards the audience to close the story",
+      "native_band": [
+        145,
+        66,
+        790,
+        445
+      ],
+      "main_crop": [
+        234,
+        98,
+        554,
+        509
+      ]
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      28,
+      "TWO WORLD CUPS"
+    ],
+    [
+      28,
+      53,
+      "ONE PRIZE POT"
+    ],
+    [
+      58,
+      65,
+      "HOW DID THE"
+    ],
+    [
+      65,
+      85,
+      "U.S. GET THERE?"
+    ],
+    [
+      105,
+      145,
+      "IN MARCH 2021"
+    ],
+    [
+      145,
+      160,
+      "MEGAN RAPINOE"
+    ],
+    [
+      160,
+      179,
+      "PUT IT BLUNTLY"
+    ],
+    [
+      203,
+      228,
+      "DESPITE ALL"
+    ],
+    [
+      228,
+      243,
+      "THE WINS"
+    ],
+    [
+      252,
+      264,
+      "I\u2019M STILL"
+    ],
+    [
+      264,
+      278,
+      "PAID LESS"
+    ],
+    [
+      278,
+      290,
+      "THAN MEN"
+    ],
+    [
+      290,
+      302,
+      "WHO DO"
+    ],
+    [
+      302,
+      321,
+      "THE SAME JOB"
+    ],
+    [
+      321,
+      337,
+      "THAT I DO"
+    ],
+    [
+      346,
+      359,
+      "HER TEAMMATE"
+    ],
+    [
+      361,
+      376,
+      "MIDGE PURCE"
+    ],
+    [
+      376,
+      394,
+      "HAD A CHALLENGE"
+    ],
+    [
+      418,
+      446,
+      "INVEST IN WOMEN"
+    ],
+    [
+      456,
+      471,
+      "THEN LET\u2019S TALK"
+    ],
+    [
+      471,
+      487,
+      "AGAIN WHEN YOU"
+    ],
+    [
+      487,
+      507,
+      "SEE THE RETURN"
+    ],
+    [
+      512,
+      553,
+      "IN SEPTEMBER 2022"
+    ],
+    [
+      553,
+      564,
+      "THEY SIGNED"
+    ],
+    [
+      564,
+      573,
+      "THE DEAL"
+    ],
+    [
+      573,
+      587,
+      "AFTER THE WOMEN"
+    ],
+    [
+      587,
+      609,
+      "BEAT NIGERIA"
+    ],
+    [
+      624,
+      638,
+      "2\u20131"
+    ],
+    [
+      639,
+      657,
+      "THE U.S. POOLED"
+    ],
+    [
+      657,
+      672,
+      "90%"
+    ],
+    [
+      672,
+      677,
+      "OF ITS"
+    ],
+    [
+      677,
+      691,
+      "PRIZE MONEY"
+    ],
+    [
+      691,
+      705,
+      "FROM THOSE TWO"
+    ],
+    [
+      705,
+      722,
+      "WORLD CUPS"
+    ],
+    [
+      732,
+      740,
+      "THE PLAYERS"
+    ],
+    [
+      740,
+      761,
+      "SPLIT IT EQUALLY"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 740,
+    "end": 761,
+    "asset": "art/split-trophy.png",
+    "region": "lower right over continuing original motion, outside the source band and subtitles"
+  },
+  "original_audio": [
+    {
+      "first": 196,
+      "end": 338,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 624.79,
+      "source_out": 630.71,
+      "speaker": "Megan Rapinoe"
+    },
+    {
+      "first": 415,
+      "end": 507,
+      "camera": "whitehouse-2021-03-24-stage.webm",
+      "source_in": 96.33,
+      "source_out": 100.13,
+      "speaker": "Midge Purce"
+    }
+  ],
+  "confirmed_context_cues": [
+    [
+      88,
+      161,
+      "WASHINGTON \u00b7 24 MAR 2021"
+    ],
+    [
+      511,
+      540,
+      "WASHINGTON \u00b7 MARCH 2021"
+    ],
+    [
+      650,
+      735,
+      "2022 MEN\u2019S / 2023 WOMEN\u2019S"
+    ]
+  ],
+  "documentary_stills_overlay": [
+    [
+      541,
+      582,
+      "dol-signing-alt.jpg",
+      "AUDI FIELD \u00b7 6 SEP 2022"
+    ]
+  ]
+}

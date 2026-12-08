@@ -1,0 +1,66 @@
+{
+  "master": "141-donovan-goal-58.mp4",
+  "sha256": "4f0a1afe4bd775dd51ae85bc0e1274e4a828b4d02aa67342fb116c9eb9aadf1a",
+  "fps": 24,
+  "frames": 717,
+  "real_motion_ranges": [
+    [
+      10,
+      64
+    ],
+    [
+      64,
+      122
+    ],
+    [
+      122,
+      189
+    ],
+    [
+      189,
+      245
+    ],
+    [
+      245,
+      311
+    ],
+    [
+      311,
+      356
+    ],
+    [
+      356,
+      417
+    ],
+    [
+      417,
+      465
+    ],
+    [
+      465,
+      534
+    ],
+    [
+      534,
+      585
+    ],
+    [
+      585,
+      620
+    ],
+    [
+      620,
+      717
+    ]
+  ],
+  "generated_ranges": [
+    [
+      417,
+      439
+    ]
+  ],
+  "real_motion_frames": 707,
+  "generated_frames": 22,
+  "real_motion_pct": 98.6053,
+  "generated_pct": 3.0683
+}

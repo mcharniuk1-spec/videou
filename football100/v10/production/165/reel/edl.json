@@ -1,0 +1,141 @@
+{
+  "fps": 24,
+  "frames": 698,
+  "shots": [
+    {
+      "first": 0,
+      "end": 48,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 1.0,
+      "source_out": 3.0,
+      "layout": "tight"
+    },
+    {
+      "first": 48,
+      "end": 109,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 102.2,
+      "source_out": 104.741667,
+      "layout": "wide"
+    },
+    {
+      "first": 109,
+      "end": 145,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 112.9,
+      "source_out": 114.4,
+      "layout": "tight"
+    },
+    {
+      "first": 145,
+      "end": 197,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 8.15,
+      "source_out": 10.316667,
+      "layout": "mid"
+    },
+    {
+      "first": 197,
+      "end": 236,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 26.0,
+      "source_out": 27.625,
+      "layout": "tight"
+    },
+    {
+      "first": 236,
+      "end": 278,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 76.75,
+      "source_out": 78.5,
+      "layout": "mid"
+    },
+    {
+      "first": 278,
+      "end": 327,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 67.0,
+      "source_out": 69.041667,
+      "layout": "tight"
+    },
+    {
+      "first": 327,
+      "end": 365,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 58.6,
+      "source_out": 60.183333,
+      "layout": "wide"
+    },
+    {
+      "first": 365,
+      "end": 423,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 68.9,
+      "source_out": 71.316667,
+      "layout": "tight"
+    },
+    {
+      "first": 423,
+      "end": 477,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 71.4,
+      "source_out": 73.65,
+      "layout": "mid"
+    },
+    {
+      "first": 477,
+      "end": 529,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 125.1,
+      "source_out": 127.266667,
+      "layout": "tight"
+    },
+    {
+      "first": 529,
+      "end": 573,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 127.35,
+      "source_out": 129.183333,
+      "layout": "mid"
+    },
+    {
+      "first": 573,
+      "end": 618,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 133.65,
+      "source_out": 135.525,
+      "layout": "tight"
+    },
+    {
+      "first": 618,
+      "end": 698,
+      "source_type": "real_motion",
+      "source": "media/realmadrid-original.mp4",
+      "source_in": 138.9,
+      "source_out": 142.233333,
+      "layout": "wide"
+    }
+  ],
+  "generated_overlay_ranges": [
+    {
+      "first": 424,
+      "end": 462,
+      "asset": "../art/ronaldo-kick.png"
+    }
+  ],
+  "original_audio_source_in": 138.9,
+  "original_audio_first": 618
+}

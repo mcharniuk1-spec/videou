@@ -1,0 +1,44 @@
+{
+  "frames": 495,
+  "duration_seconds": 20.625,
+  "aac_sample_rate": 44100,
+  "shots": 15,
+  "actual_camera_files": [
+    "real-madrid-farewell-source.mp4"
+  ],
+  "actual_camera_shots": 14,
+  "actual_camera_frames": 485,
+  "actual_camera_seconds": 20.208333333333332,
+  "actual_camera_percent": 97.9798,
+  "still_only_frames": 10,
+  "generated_only_frames": 0,
+  "generated_overlay_frames": 20,
+  "generated_overlay_seconds": 0.8333333333333334,
+  "generated_overlay_percent": 4.0404,
+  "generated_overlay_range": [
+    430,
+    450
+  ],
+  "maximum_source_window_greyscale_mae_0_to_255": 0.8444778806584362,
+  "source_window_mae": [
+    0.7519422743055556,
+    0.8131921750181554,
+    0.7985773533950618,
+    0.7821415165165165,
+    0.7885956790123457,
+    0.5785807291666667,
+    0.723478835978836,
+    0.7875226449275362,
+    0.6970775462962963,
+    0.7217668488160291,
+    0.7810913923182442,
+    0.7529513888888889,
+    0.7084846866096867,
+    0.8444778806584362
+  ],
+  "caps_cues": 14,
+  "cover_second": 0.35,
+  "lufs": -14.53,
+  "true_peak_dbtp": -3.11,
+  "sha256": "f506445c1f63ab31d2f9be97a2cb17d98ab3f0c48ea5f11d20a5ddb2455d37e6"
+}

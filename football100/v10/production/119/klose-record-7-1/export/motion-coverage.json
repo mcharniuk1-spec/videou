@@ -1,0 +1,42 @@
+{
+  "master": "119-klose-record-7-1.mp4",
+  "sha256": "2b9fd2d903dccfeeeb3c3cc72da99dfcc6e46c21de9d15cc64c48d946a0936c5",
+  "fps": 24,
+  "frames": 776,
+  "real_motion_ranges": [
+    [
+      10,
+      179
+    ],
+    [
+      193,
+      255
+    ],
+    [
+      271,
+      325
+    ],
+    [
+      341,
+      776
+    ]
+  ],
+  "generated_ranges": [
+    [
+      179,
+      193
+    ],
+    [
+      255,
+      271
+    ],
+    [
+      325,
+      341
+    ]
+  ],
+  "real_motion_frames": 720,
+  "generated_frames": 46,
+  "real_motion_pct": 92.7835,
+  "generated_pct": 5.9278
+}

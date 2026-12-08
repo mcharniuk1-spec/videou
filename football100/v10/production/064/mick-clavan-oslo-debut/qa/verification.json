@@ -1,0 +1,515 @@
+{
+  "master": "064-mick-clavan-oslo-debut.mp4",
+  "sha256": "e39ff2754de984cdf2d57b045b4d7e8bf63b1624511954e1a5641316edea4338",
+  "event_key": "1948-05-26-mick-clavan-scoring-debut-norway-netherlands",
+  "event_key_sha256": "80c134f712b0da9145ca2408112eab272dbf8ba87baf10ce1d85cf164860b433",
+  "decoded_frames": 743,
+  "duration_seconds": 30.958333333333332,
+  "edit_cuts": 19,
+  "subtitles": {
+    "cues": 32,
+    "shortest_ms": 300,
+    "last_cue_seconds": 28.993
+  },
+  "catalogue": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "camera": {
+    "verified_authentic_frames": 743,
+    "frames_with_still_or_illustration": {
+      "art_overlay": 28,
+      "photo_inset": 24
+    },
+    "union_frames_with_static_or_original_illustration": 52,
+    "camera_only_frame_count": 691,
+    "portrait_crop_count": 11,
+    "verified_portrait_and_full_companion_frames": 373,
+    "verified_wide_frames": 370,
+    "decoded_source_change_matches": 711,
+    "reference_source_change_steps": 711,
+    "source_cadence_repeats_or_low_motion_steps": 12
+  },
+  "per_cut": [
+    {
+      "frames": [
+        0,
+        33
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        38.65,
+        40.025
+      ],
+      "per_frame_max_mean_error": 1.9889,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 1,
+      "portrait_frames": 33,
+      "portrait_max_mean_error": 1.9809
+    },
+    {
+      "frames": [
+        33,
+        69
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        27.05,
+        28.55
+      ],
+      "per_frame_max_mean_error": 2.3143,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 1
+    },
+    {
+      "frames": [
+        69,
+        102
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        45.25,
+        46.625
+      ],
+      "per_frame_max_mean_error": 2.1148,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 1,
+      "portrait_frames": 33,
+      "portrait_max_mean_error": 1.9285
+    },
+    {
+      "frames": [
+        102,
+        124
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        58.2,
+        59.1166667
+      ],
+      "per_frame_max_mean_error": 2.0059,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 21,
+      "recovered_changes": 21,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 22,
+      "portrait_max_mean_error": 1.9334
+    },
+    {
+      "frames": [
+        124,
+        172
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        73.45,
+        75.45
+      ],
+      "per_frame_max_mean_error": 2.1377,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 46,
+      "recovered_changes": 46,
+      "repeated_or_low_motion_steps": 1
+    },
+    {
+      "frames": [
+        172,
+        198
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        84.91,
+        85.9933333
+      ],
+      "per_frame_max_mean_error": 2.2756,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 25,
+      "recovered_changes": 25,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 26,
+      "portrait_max_mean_error": 2.0478
+    },
+    {
+      "frames": [
+        198,
+        227
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        94.7,
+        95.9083333
+      ],
+      "per_frame_max_mean_error": 1.9942,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 27,
+      "recovered_changes": 27,
+      "repeated_or_low_motion_steps": 1
+    },
+    {
+      "frames": [
+        227,
+        254
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        121.8,
+        122.925
+      ],
+      "per_frame_max_mean_error": 2.0988,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 26,
+      "recovered_changes": 26,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        254,
+        280
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        126.06,
+        127.1433333
+      ],
+      "per_frame_max_mean_error": 2.284,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 24,
+      "recovered_changes": 24,
+      "repeated_or_low_motion_steps": 1,
+      "portrait_frames": 26,
+      "portrait_max_mean_error": 2.0426
+    },
+    {
+      "frames": [
+        280,
+        308
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        128.0,
+        129.1666667
+      ],
+      "per_frame_max_mean_error": 2.031,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 27,
+      "recovered_changes": 27,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 28,
+      "portrait_max_mean_error": 1.9722
+    },
+    {
+      "frames": [
+        308,
+        372
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        131.16,
+        133.8266667
+      ],
+      "per_frame_max_mean_error": 2.1666,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 63,
+      "recovered_changes": 63,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        372,
+        401
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        215.2,
+        216.4083333
+      ],
+      "per_frame_max_mean_error": 2.4206,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 28,
+      "recovered_changes": 28,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 29,
+      "portrait_max_mean_error": 2.0699
+    },
+    {
+      "frames": [
+        401,
+        433
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        218.19,
+        219.5233333
+      ],
+      "per_frame_max_mean_error": 2.121,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 32,
+      "portrait_max_mean_error": 1.9605
+    },
+    {
+      "frames": [
+        433,
+        489
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        221.0,
+        223.3333333
+      ],
+      "per_frame_max_mean_error": 2.2677,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 55,
+      "recovered_changes": 55,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        489,
+        525
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        224.74,
+        226.24
+      ],
+      "per_frame_max_mean_error": 2.1734,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 1
+    },
+    {
+      "frames": [
+        525,
+        558
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        231.05,
+        232.425
+      ],
+      "per_frame_max_mean_error": 1.949,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 1
+    },
+    {
+      "frames": [
+        558,
+        599
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        153.3,
+        155.0083333
+      ],
+      "per_frame_max_mean_error": 1.9553,
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "source_change_steps": 39,
+      "recovered_changes": 39,
+      "repeated_or_low_motion_steps": 1
+    },
+    {
+      "frames": [
+        599,
+        641
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        166.5,
+        168.25
+      ],
+      "per_frame_max_mean_error": 2.0302,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 40,
+      "recovered_changes": 40,
+      "repeated_or_low_motion_steps": 1,
+      "portrait_frames": 42,
+      "portrait_max_mean_error": 1.9126
+    },
+    {
+      "frames": [
+        641,
+        689
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        109.85,
+        111.85
+      ],
+      "per_frame_max_mean_error": 2.2723,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 46,
+      "recovered_changes": 46,
+      "repeated_or_low_motion_steps": 1,
+      "portrait_frames": 48,
+      "portrait_max_mean_error": 1.9727
+    },
+    {
+      "frames": [
+        689,
+        743
+      ],
+      "source": "oslo",
+      "source_fps": 25,
+      "source_seconds": [
+        51.7,
+        53.95
+      ],
+      "per_frame_max_mean_error": 2.2722,
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ],
+      "source_change_steps": 52,
+      "recovered_changes": 52,
+      "repeated_or_low_motion_steps": 1,
+      "portrait_frames": 54,
+      "portrait_max_mean_error": 2.0315
+    }
+  ]
+}

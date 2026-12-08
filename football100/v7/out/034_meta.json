@@ -1,0 +1,103 @@
+{
+ "no": 34,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/034_real_madrid_expected_to_trigger_eur.mp4",
+ "total": 47.1,
+ "outro_start": 41.59,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/034/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.8,
+   "end": 6.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/034/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 9.766666666666667,
+   "end": 12.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/034/s03.mp4",
+   "clip_dur": 2.767,
+   "frames": 66
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 14.7,
+   "end": 16.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/034/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 19.266666666666666,
+   "end": 21.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/034/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "STATS",
+   "start": 27.533333333333335,
+   "end": 29.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/034/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 35.6,
+   "end": 37.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/034/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Unconfirmed",
+   "a": 17.4,
+   "b": 19.133333333333333
+  },
+  {
+   "text": "6 goals, 8 assists",
+   "a": 23.933333333333334,
+   "b": 26.133333333333333
+  },
+  {
+   "text": "Fabregas's problem",
+   "a": 31.733333333333334,
+   "b": 33.96666666666667
+  }
+ ],
+ "caption_sprites": 118,
+ "whoosh": [
+  0.0,
+  3.65,
+  9.616666666666667,
+  14.549999999999999,
+  19.116666666666667,
+  27.383333333333336,
+  35.45,
+  41.489999999999995
+ ],
+ "shots": 14
+}

@@ -1,0 +1,86 @@
+{
+ "no": 86,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/086_real_madrid_reportedly_still_trackin.mp4",
+ "total": 35.93333333333333,
+ "outro_start": 30.22,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/086/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 6.0,
+   "end": 8.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/086/s02.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 14.466666666666667,
+   "end": 15.966666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/086/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 22.0,
+   "end": 24.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/086/s04.mp4",
+   "clip_dur": 2.767,
+   "frames": 66
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 27.3,
+   "end": 29.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/086/s05.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [
+  "s06 dropped (no room)",
+  "s07 dropped (no room)"
+ ],
+ "cards": [
+  {
+   "text": "Rumour, not a bid",
+   "a": 11.233333333333333,
+   "b": 13.433333333333334
+  },
+  {
+   "text": "Two years left",
+   "a": 17.733333333333334,
+   "b": 19.933333333333334
+  },
+  {
+   "text": "Shop window",
+   "a": 24.9,
+   "b": 25.933333333333334
+  }
+ ],
+ "caption_sprites": 94,
+ "whoosh": [
+  0.0,
+  5.85,
+  14.316666666666666,
+  21.85,
+  27.150000000000002,
+  30.12
+ ],
+ "shots": 11
+}

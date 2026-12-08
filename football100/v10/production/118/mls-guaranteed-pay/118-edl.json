@@ -1,0 +1,520 @@
+{
+  "fps": 24,
+  "frames": 686,
+  "cuts": [
+    {
+      "first": 10,
+      "end": 40,
+      "camera": "mls-messi-training",
+      "source_in": 46.14,
+      "source_out": 47.39,
+      "crop": [
+        161,
+        67,
+        693,
+        681
+      ],
+      "area": [
+        111,
+        323,
+        858,
+        990
+      ]
+    },
+    {
+      "first": 40,
+      "end": 67,
+      "camera": "mls-messi-training",
+      "source_in": 77.95,
+      "source_out": 79.075,
+      "crop": [
+        262,
+        50,
+        962,
+        707
+      ],
+      "area": [
+        13,
+        323,
+        1054,
+        990
+      ]
+    },
+    {
+      "first": 67,
+      "end": 93,
+      "camera": "mls-messi-training",
+      "source_in": 16.97,
+      "source_out": 18.053333333,
+      "crop": [
+        109,
+        88,
+        1179,
+        702
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        620
+      ]
+    },
+    {
+      "first": 93,
+      "end": 120,
+      "camera": "mls-messi-training",
+      "source_in": 100.12,
+      "source_out": 101.245,
+      "crop": [
+        320,
+        71,
+        1050,
+        703
+      ],
+      "area": [
+        1,
+        323,
+        1078,
+        934
+      ]
+    },
+    {
+      "first": 120,
+      "end": 145,
+      "camera": "mls-messi-training",
+      "source_in": 22.95,
+      "source_out": 23.991666667,
+      "crop": [
+        184,
+        70,
+        1019,
+        701
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        816
+      ]
+    },
+    {
+      "first": 145,
+      "end": 171,
+      "camera": "mls-messi-training",
+      "source_in": 36.1,
+      "source_out": 37.183333333,
+      "crop": [
+        493,
+        21,
+        1076,
+        710
+      ],
+      "area": [
+        121,
+        323,
+        838,
+        990
+      ]
+    },
+    {
+      "first": 171,
+      "end": 196,
+      "camera": "mls-messi-training",
+      "source_in": 53.38,
+      "source_out": 54.421666667,
+      "crop": [
+        224,
+        89,
+        737,
+        703
+      ],
+      "area": [
+        127,
+        323,
+        826,
+        990
+      ]
+    },
+    {
+      "first": 196,
+      "end": 219,
+      "camera": "mls-messi-training",
+      "source_in": 79.16,
+      "source_out": 80.118333333,
+      "crop": [
+        226,
+        89,
+        896,
+        713
+      ],
+      "area": [
+        9,
+        323,
+        1062,
+        990
+      ]
+    },
+    {
+      "first": 219,
+      "end": 244,
+      "camera": "mls-messi-training",
+      "source_in": 114.94,
+      "source_out": 115.981666667,
+      "crop": [
+        217,
+        101,
+        923,
+        705
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        924
+      ]
+    },
+    {
+      "first": 244,
+      "end": 272,
+      "camera": "mls-messi-training",
+      "source_in": 86.14,
+      "source_out": 87.306666667,
+      "crop": [
+        91,
+        123,
+        1238,
+        705
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        548
+      ]
+    },
+    {
+      "first": 272,
+      "end": 297,
+      "camera": "mls-messi-training",
+      "source_in": 8.32,
+      "source_out": 9.361666667,
+      "crop": [
+        111,
+        32,
+        1138,
+        703
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        706
+      ]
+    },
+    {
+      "first": 297,
+      "end": 322,
+      "camera": "mls-messi-training",
+      "source_in": 74.59,
+      "source_out": 75.631666667,
+      "crop": [
+        389,
+        100,
+        1040,
+        705
+      ],
+      "area": [
+        8,
+        323,
+        1064,
+        990
+      ]
+    },
+    {
+      "first": 322,
+      "end": 347,
+      "camera": "mls-messi-training",
+      "source_in": 62.98,
+      "source_out": 64.021666667,
+      "crop": [
+        101,
+        89,
+        1196,
+        709
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        612
+      ]
+    },
+    {
+      "first": 347,
+      "end": 373,
+      "camera": "mls-messi-training",
+      "source_in": 102.96,
+      "source_out": 104.043333333,
+      "crop": [
+        203,
+        85,
+        1008,
+        710
+      ],
+      "area": [
+        1,
+        323,
+        1078,
+        838
+      ]
+    },
+    {
+      "first": 373,
+      "end": 392,
+      "camera": "mls-messi-training",
+      "source_in": 97.31,
+      "source_out": 98.101666667,
+      "crop": [
+        136,
+        71,
+        763,
+        700
+      ],
+      "area": [
+        47,
+        323,
+        986,
+        990
+      ]
+    },
+    {
+      "first": 392,
+      "end": 419,
+      "camera": "mls-son-training",
+      "source_in": 0.18,
+      "source_out": 1.305,
+      "crop": [
+        474,
+        75,
+        918,
+        712
+      ],
+      "area": [
+        195,
+        323,
+        690,
+        990
+      ]
+    },
+    {
+      "first": 419,
+      "end": 446,
+      "camera": "mls-son-training",
+      "source_in": 17.68,
+      "source_out": 18.805,
+      "crop": [
+        246,
+        30,
+        1018,
+        716
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        960
+      ]
+    },
+    {
+      "first": 446,
+      "end": 472,
+      "camera": "mls-son-training",
+      "source_in": 4.82,
+      "source_out": 5.903333333,
+      "crop": [
+        157,
+        88,
+        812,
+        712
+      ],
+      "area": [
+        21,
+        323,
+        1038,
+        990
+      ]
+    },
+    {
+      "first": 472,
+      "end": 500,
+      "camera": "mls-son-training",
+      "source_in": 25.6,
+      "source_out": 26.766666667,
+      "crop": [
+        248,
+        76,
+        951,
+        711
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        976
+      ]
+    },
+    {
+      "first": 500,
+      "end": 525,
+      "camera": "mls-messi-training",
+      "source_in": 30.14,
+      "source_out": 31.181666667,
+      "crop": [
+        284,
+        69,
+        910,
+        709
+      ],
+      "area": [
+        56,
+        323,
+        968,
+        990
+      ]
+    },
+    {
+      "first": 525,
+      "end": 552,
+      "camera": "mls-messi-training",
+      "source_in": 41.32,
+      "source_out": 42.445,
+      "crop": [
+        543,
+        56,
+        1216,
+        710
+      ],
+      "area": [
+        31,
+        323,
+        1018,
+        990
+      ]
+    },
+    {
+      "first": 552,
+      "end": 579,
+      "camera": "mls-messi-training",
+      "source_in": 56.06,
+      "source_out": 57.185,
+      "crop": [
+        99,
+        85,
+        960,
+        708
+      ],
+      "area": [
+        1,
+        323,
+        1078,
+        780
+      ]
+    },
+    {
+      "first": 579,
+      "end": 606,
+      "camera": "mls-messi-training",
+      "source_in": 105.15,
+      "source_out": 106.275,
+      "crop": [
+        456,
+        95,
+        1196,
+        714
+      ],
+      "area": [
+        1,
+        323,
+        1078,
+        902
+      ]
+    },
+    {
+      "first": 606,
+      "end": 632,
+      "camera": "mls-messi-training",
+      "source_in": 64.15,
+      "source_out": 65.233333333,
+      "crop": [
+        217,
+        83,
+        946,
+        710
+      ],
+      "area": [
+        1,
+        323,
+        1078,
+        928
+      ]
+    },
+    {
+      "first": 632,
+      "end": 656,
+      "camera": "mls-messi-training",
+      "source_in": 113.18,
+      "source_out": 114.18,
+      "crop": [
+        264,
+        52,
+        954,
+        706
+      ],
+      "area": [
+        18,
+        323,
+        1044,
+        990
+      ]
+    },
+    {
+      "first": 656,
+      "end": 686,
+      "camera": "mls-messi-training",
+      "source_in": 107.94,
+      "source_out": 109.19,
+      "crop": [
+        316,
+        95,
+        1079,
+        704
+      ],
+      "area": [
+        0,
+        323,
+        1080,
+        862
+      ]
+    }
+  ],
+  "cover": [
+    [
+      0,
+      10
+    ]
+  ],
+  "generated": [
+    [
+      24,
+      37
+    ],
+    [
+      182,
+      198
+    ],
+    [
+      322,
+      335
+    ]
+  ]
+}

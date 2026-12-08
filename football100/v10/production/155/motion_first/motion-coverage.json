@@ -1,0 +1,70 @@
+{
+  "master": "155-ronaldo-cap197-motion-first.mp4",
+  "sha256": "b6e03f274f08004cb1eee0eb0a0862d846d2f8f3413f755e2a9cca2a3e7afab2",
+  "fps": 24,
+  "frames": 720,
+  "real_motion_ranges": [
+    [
+      0,
+      84
+    ],
+    [
+      84,
+      117
+    ],
+    [
+      117,
+      177
+    ],
+    [
+      177,
+      238
+    ],
+    [
+      238,
+      288
+    ],
+    [
+      288,
+      343
+    ],
+    [
+      343,
+      404
+    ],
+    [
+      404,
+      465
+    ],
+    [
+      465,
+      525
+    ],
+    [
+      525,
+      576
+    ],
+    [
+      576,
+      630
+    ],
+    [
+      630,
+      688
+    ],
+    [
+      688,
+      720
+    ]
+  ],
+  "generated_ranges": [
+    [
+      84,
+      117
+    ]
+  ],
+  "real_motion_frames": 720,
+  "generated_frames": 33,
+  "real_motion_pct": 100.0,
+  "generated_pct": 4.5833
+}

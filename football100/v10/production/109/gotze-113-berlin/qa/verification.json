@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 29.791666666666668,
+  "frames": 715,
+  "fps": 24,
+  "actual_moving_frames": 705,
+  "actual_moving_ratio": 0.986013986013986,
+  "generated_frames": 21,
+  "generated_ratio": 0.02937062937062937,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.02937062937062937,
+  "cover_seconds": 0.35,
+  "caption_cues": 32,
+  "loudness": {
+    "input_i": "-14.63",
+    "input_tp": "-2.83",
+    "input_lra": "1.10",
+    "input_thresh": "-24.92",
+    "output_i": "-14.56",
+    "output_tp": "-2.74",
+    "output_lra": "1.00",
+    "output_thresh": "-24.81",
+    "normalization_type": "dynamic",
+    "target_offset": "0.06"
+  },
+  "sha256": {
+    "109-gotze-113-berlin.mp4": "dc013700dade54a1a0af1c851e8f87e50c0aed75e3b1b0d5ef50dd3020be3444",
+    "109-gotze-113-berlin.srt": "0a75b413dba8a895a9569831518a8b5a09457ee8133a2e58cd2ea729c14ae56e",
+    "poster-1080x1920.jpg": "40a3138431f81a85acdab37d814921a103b54fa8873d2e73d5c93ab939a02ffc",
+    "poster-2160x3840.jpg": "e8be6442ea5f5b067f5f3014ec31dee2a648ce1b87c66a59d75140bc62f52ac4"
+  }
+}

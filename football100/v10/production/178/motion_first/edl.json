@@ -1,0 +1,190 @@
+{
+  "frames": 785,
+  "fps": 24,
+  "aside": {
+    "source_in": 452.65,
+    "source_out": 456.15,
+    "first": 300,
+    "end": 384
+  },
+  "payoff": {
+    "source_in": 459.12,
+    "source_out": 469.495,
+    "first": 536,
+    "end": 785
+  },
+  "shots": [
+    {
+      "first": 0,
+      "end": 61,
+      "type": "motion",
+      "source_in": 434.62,
+      "source_out": 437.1616666666667,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "WHITE HOUSE · 27 OCT 2015"
+    },
+    {
+      "first": 61,
+      "end": 124,
+      "type": "motion",
+      "source_in": 669.55,
+      "source_out": 672.175,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 124,
+      "end": 179,
+      "type": "motion",
+      "source_in": 396.3,
+      "source_out": 398.5916666666667,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 179,
+      "end": 228,
+      "type": "motion",
+      "source_in": 214.5,
+      "source_out": 216.54166666666666,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 228,
+      "end": 263,
+      "type": "motion",
+      "source_in": 404.4,
+      "source_out": 405.8583333333333,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 263,
+      "end": 300,
+      "type": "halfway",
+      "source_in": null,
+      "source_out": null,
+      "source_rectangle": null,
+      "context": null
+    },
+    {
+      "first": 300,
+      "end": 364,
+      "type": "aside",
+      "source_in": 452.65,
+      "source_out": 455.31666666666666,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 364,
+      "end": 384,
+      "type": "aside_ball",
+      "source_in": 455.31666666666666,
+      "source_out": 456.15,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 384,
+      "end": 441,
+      "type": "motion",
+      "source_in": 686.48,
+      "source_out": 688.855,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "WHITE HOUSE · 27 OCT 2015"
+    },
+    {
+      "first": 441,
+      "end": 459,
+      "type": "score_photo",
+      "source_in": null,
+      "source_out": null,
+      "source_rectangle": null,
+      "context": null
+    },
+    {
+      "first": 459,
+      "end": 489,
+      "type": "motion",
+      "source_in": 421.2,
+      "source_out": 422.45,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 489,
+      "end": 536,
+      "type": "motion",
+      "source_in": 449.62,
+      "source_out": 451.5783333333333,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 536,
+      "end": 785,
+      "type": "payoff",
+      "source_in": 459.12,
+      "source_out": 469.495,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    }
+  ]
+}

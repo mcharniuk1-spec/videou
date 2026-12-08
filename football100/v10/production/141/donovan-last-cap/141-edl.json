@@ -1,0 +1,304 @@
+{
+  "fps": 24,
+  "frames": 717,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Opening cover: Donovan and Altidore"
+    },
+    {
+      "first": 10,
+      "end": 64,
+      "camera": "donovan-full.webm",
+      "source_in": 423.89,
+      "source_out": 426.14,
+      "context": "Donovan makes his goalpost joke with original sound"
+    },
+    {
+      "first": 64,
+      "end": 122,
+      "camera": "donovan-hd.webm",
+      "source_in": 24.0,
+      "source_out": 26.416667,
+      "context": "Donovan smiles and signals from the press table"
+    },
+    {
+      "first": 122,
+      "end": 189,
+      "camera": "donovan-full.webm",
+      "source_in": 101.55,
+      "source_out": 104.341667,
+      "context": "Donovan sits at the microphone after his final cap"
+    },
+    {
+      "first": 189,
+      "end": 245,
+      "camera": "donovan-klinsmann.webm",
+      "source_in": 267.35,
+      "source_out": 269.683333,
+      "context": "Klinsmann answers questions about the match"
+    },
+    {
+      "first": 245,
+      "end": 311,
+      "camera": "altidore.webm",
+      "source_in": 22.2,
+      "source_out": 24.95,
+      "context": "Teammate Jozy Altidore after the match"
+    },
+    {
+      "first": 311,
+      "end": 356,
+      "camera": "altidore.webm",
+      "source_in": 34.88,
+      "source_out": 36.755,
+      "context": "Altidore recalls the backheel with original sound"
+    },
+    {
+      "first": 356,
+      "end": 417,
+      "camera": "donovan-hd.webm",
+      "source_in": 16.25,
+      "source_out": 18.791667,
+      "context": "Donovan gestures as he takes a question"
+    },
+    {
+      "first": 417,
+      "end": 465,
+      "camera": "donovan-full.webm",
+      "source_in": 428.02,
+      "source_out": 430.02,
+      "context": "Donovan reflects on the shot and the goalpost"
+    },
+    {
+      "first": 465,
+      "end": 534,
+      "camera": "donovan-klinsmann.webm",
+      "source_in": 253.85,
+      "source_out": 256.725,
+      "context": "Klinsmann at the press table after the match"
+    },
+    {
+      "first": 534,
+      "end": 585,
+      "camera": "donovan-full.webm",
+      "source_in": 547.85,
+      "source_out": 549.975,
+      "context": "Donovan answers a late question"
+    },
+    {
+      "first": 585,
+      "end": 620,
+      "camera": "altidore.webm",
+      "source_in": 43.3,
+      "source_out": 44.758333,
+      "context": "Altidore reflects on his teammate"
+    },
+    {
+      "first": 620,
+      "end": 717,
+      "camera": "donovan-full.webm",
+      "source_in": 17.74,
+      "source_out": 21.781667,
+      "context": "Donovan\u2019s reaction to his farewell, with original sound"
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      20,
+      "I THINK"
+    ],
+    [
+      17,
+      28,
+      "THE GOAL"
+    ],
+    [
+      25,
+      48,
+      "WAS OFF-CENTRED"
+    ],
+    [
+      42,
+      61,
+      "A LITTLE BIT"
+    ],
+    [
+      64,
+      84,
+      "LANDON DONOVAN"
+    ],
+    [
+      81,
+      108,
+      "WAS INCHES"
+    ],
+    [
+      105,
+      137,
+      "FROM GOAL 58"
+    ],
+    [
+      148,
+      158,
+      "IT WAS"
+    ],
+    [
+      155,
+      179,
+      "HIS LAST GAME"
+    ],
+    [
+      176,
+      195,
+      "FOR THE U.S."
+    ],
+    [
+      205,
+      212,
+      "IN THE"
+    ],
+    [
+      209,
+      234,
+      "25TH MINUTE"
+    ],
+    [
+      244,
+      282,
+      "JOZY ALTIDORE\u2019S BACKHEEL"
+    ],
+    [
+      279,
+      302,
+      "SENT HIM THROUGH"
+    ],
+    [
+      311,
+      321,
+      "I TRIED"
+    ],
+    [
+      318,
+      331,
+      "TO DO WHAT"
+    ],
+    [
+      328,
+      344,
+      "HE ALWAYS DOES"
+    ],
+    [
+      341,
+      354,
+      "FOR ME"
+    ],
+    [
+      359,
+      380,
+      "DONOVAN BEAT"
+    ],
+    [
+      377,
+      391,
+      "THE KEEPER"
+    ],
+    [
+      402,
+      420,
+      "THE SHOT HIT"
+    ],
+    [
+      417,
+      442,
+      "THE FAR POST"
+    ],
+    [
+      450,
+      460,
+      "HE LEFT"
+    ],
+    [
+      457,
+      468,
+      "TO A"
+    ],
+    [
+      465,
+      490,
+      "STANDING OVATION"
+    ],
+    [
+      487,
+      503,
+      "IN THE"
+    ],
+    [
+      500,
+      526,
+      "41ST MINUTE"
+    ],
+    [
+      537,
+      588,
+      "HIS 157TH CAP"
+    ],
+    [
+      585,
+      614,
+      "ENDED 1\u20131"
+    ],
+    [
+      620,
+      666,
+      "IT WAS BEYOND"
+    ],
+    [
+      663,
+      693,
+      "MY WILDEST DREAMS"
+    ],
+    [
+      690,
+      707,
+      "FOR SURE"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 417,
+    "end": 439,
+    "asset": "ball-post.png",
+    "region": "lower right margin, below complete original picture"
+  },
+  "original_audio": [
+    {
+      "first_frame": 10,
+      "end_seconds": 2.4266666666666667,
+      "camera": "donovan-full.webm",
+      "actor": "Landon Donovan",
+      "source_in": 423.89,
+      "source_out": 425.9
+    },
+    {
+      "first_frame": 311,
+      "end_seconds": 14.698333333333334,
+      "camera": "altidore.webm",
+      "actor": "Jozy Altidore",
+      "source_in": 34.88,
+      "source_out": 36.62
+    },
+    {
+      "first_frame": 620,
+      "end_seconds": 29.423041666666666,
+      "camera": "donovan-full.webm",
+      "actor": "Landon Donovan",
+      "source_in": 17.74,
+      "source_out": 21.33
+    }
+  ]
+}

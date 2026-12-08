@@ -1,0 +1,42 @@
+{
+ "mix": "v13/work/_asm_test/mix.wav",
+ "duration_s": 14.966666666666667,
+ "voice_rms_dbfs": -15.39,
+ "music_vs_voice_db_in_speech": -10.0,
+ "music_vs_voice_db_in_pauses": -4.66,
+ "music_target_db": {
+  "speech": -10.0,
+  "pauses": -4.0
+ },
+ "music_level_correction_db": 0.7,
+ "duck": {
+  "attack_tau_s": 0.09,
+  "release_tau_s": 0.4,
+  "lookahead_s": 0.06
+ },
+ "music_fade_in_s": 0.4,
+ "music_fade_out_s": 1.8,
+ "music_file": "<VIDEO_OPS>/research/football100/v3/music/369.mp3",
+ "music_highpass_hz": 60,
+ "sfx": [
+  {
+   "name": "kick",
+   "t": 0.42,
+   "gain_db_rel_voice": -6.0
+  },
+  {
+   "name": "swell",
+   "t": 11.171,
+   "gain_db_rel_voice": -9.0
+  }
+ ],
+ "loudnorm_pass1_in": {
+  "input_i": "-13.35",
+  "input_tp": "0.26",
+  "input_lra": "3.80"
+ },
+ "final_I_lufs": -14.0,
+ "final_TP_dbtp": -1.5,
+ "final_LRA": 1.2,
+ "final_sample_peak": 0.8414
+}

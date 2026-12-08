@@ -1,0 +1,16 @@
+{
+  "verified_authentic_frames": 743,
+  "frames_with_still_or_illustration": {
+    "art_overlay": 24,
+    "photo_inset": 25,
+    "companion_photo": 20
+  },
+  "union_frames_with_static_or_original_illustration": 69,
+  "camera_only_frame_count": 674,
+  "portrait_crop_count": 11,
+  "verified_portrait_and_full_companion_frames": 430,
+  "verified_wide_frames": 313,
+  "decoded_source_change_matches": 723,
+  "reference_source_change_steps": 723,
+  "source_cadence_repeats_or_low_motion_steps": 0
+}

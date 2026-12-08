@@ -1,0 +1,20 @@
+{
+ "fps": 30,
+ "duration": 4,
+ "style": "dot",
+ "captions": [],
+ "subject_tracks": [],
+ "items": [
+  {
+   "type": "transition",
+   "t": 1.5,
+   "len": 1,
+   "props": {
+    "kind": "hourglass",
+    "mode": "cover",
+    "theme": "ink",
+    "seed": 3
+   }
+  }
+ ]
+}

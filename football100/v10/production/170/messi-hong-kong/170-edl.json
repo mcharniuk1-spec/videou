@@ -1,0 +1,154 @@
+{
+  "fps": 24,
+  "frames": 695,
+  "camera_area": [
+    0,
+    469,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "sequence": "Exact real photo cover from the reporter\u2019s camera"
+    },
+    {
+      "first": 10,
+      "end": 50,
+      "camera": "cns-match.mp4",
+      "source_in": 76.1,
+      "source_out": 77.766667
+    },
+    {
+      "first": 50,
+      "end": 89,
+      "camera": "cns-match.mp4",
+      "source_in": 79.6,
+      "source_out": 81.225
+    },
+    {
+      "first": 89,
+      "end": 125,
+      "camera": "cns-match.mp4",
+      "source_in": 62.26,
+      "source_out": 63.76
+    },
+    {
+      "first": 125,
+      "end": 168,
+      "camera": "cns-match.mp4",
+      "source_in": 136.5,
+      "source_out": 138.291667
+    },
+    {
+      "first": 168,
+      "end": 203,
+      "camera": "cns-match.mp4",
+      "source_in": 129.5,
+      "source_out": 130.958333
+    },
+    {
+      "first": 203,
+      "end": 242,
+      "camera": "cns-match.mp4",
+      "source_in": 31.5,
+      "source_out": 33.125
+    },
+    {
+      "first": 242,
+      "end": 278,
+      "camera": "cns-match.mp4",
+      "source_in": 95.1,
+      "source_out": 96.6
+    },
+    {
+      "first": 278,
+      "end": 320,
+      "camera": "cns-match.mp4",
+      "source_in": 158.2,
+      "source_out": 159.95
+    },
+    {
+      "first": 320,
+      "end": 360,
+      "camera": "cns-match.mp4",
+      "source_in": 21.4,
+      "source_out": 23.066667
+    },
+    {
+      "first": 360,
+      "end": 401,
+      "camera": "cns-match.mp4",
+      "source_in": 85.3,
+      "source_out": 87.008333
+    },
+    {
+      "first": 401,
+      "end": 441,
+      "camera": "cns-match.mp4",
+      "source_in": 123.9,
+      "source_out": 125.566667
+    },
+    {
+      "first": 441,
+      "end": 482,
+      "camera": "cns-match.mp4",
+      "source_in": 10.12,
+      "source_out": 11.828333
+    },
+    {
+      "first": 482,
+      "end": 522,
+      "camera": "cns-match.mp4",
+      "source_in": 170.2,
+      "source_out": 171.866667
+    },
+    {
+      "first": 522,
+      "end": 556,
+      "camera": "cns-match.mp4",
+      "source_in": 36.8,
+      "source_out": 38.216667
+    },
+    {
+      "first": 556,
+      "end": 591,
+      "camera": "cns-match.mp4",
+      "source_in": 193.1,
+      "source_out": 194.558333
+    },
+    {
+      "first": 591,
+      "end": 624,
+      "camera": "cns-match.mp4",
+      "source_in": 33.35,
+      "source_out": 34.725
+    },
+    {
+      "first": 624,
+      "end": 667,
+      "camera": "cns-match.mp4",
+      "source_in": 46.5,
+      "source_out": 48.291667
+    },
+    {
+      "first": 667,
+      "end": 695,
+      "camera": "cns-match.mp4",
+      "source_in": 81.3,
+      "source_out": 82.466667
+    }
+  ],
+  "generated_overlay": {
+    "first": 577,
+    "end": 611,
+    "asset": "media/ticket.png"
+  },
+  "graphic_overlay": {
+    "first": 362,
+    "end": 377,
+    "asset": "drawn Japan flag"
+  }
+}

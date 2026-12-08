@@ -1,0 +1,610 @@
+{
+ "patched_shots": [],
+ "video": "059",
+ "kind": "short",
+ "file": "v9/art/exports/short/059_fleetwood_no_practice_no_problem_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 527,
+ "endcard_frames": 112,
+ "total_frames": 642,
+ "duration_s": 26.75,
+ "scenes": [
+  1,
+  2,
+  5,
+  6
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 47
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 92
+  },
+  {
+   "shot": "s2k1",
+   "src_first": 1,
+   "src_last": 55,
+   "out_first": 136
+  },
+  {
+   "shot": "s2k2",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 191
+  },
+  {
+   "shot": "s2k3",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 236
+  },
+  {
+   "shot": "s5k1",
+   "src_first": 7,
+   "src_last": 44,
+   "out_first": 281
+  },
+  {
+   "shot": "s5k2",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 319
+  },
+  {
+   "shot": "s5k3",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 363
+  },
+  {
+   "shot": "s6k1",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 408
+  },
+  {
+   "shot": "s6k2",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 452
+  },
+  {
+   "shot": "s6k3",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 485
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 2,
+   "next_scene": 5,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 281,
+   "offset_to_beat_frames": 1.0
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 5.283,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 2,
+   "src0": 5.633,
+   "src1": 11.788,
+   "out": 5.858,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 5,
+   "src0": 22.405,
+   "src1": 27.61,
+   "out": 12.033,
+   "lag_s": 0.303
+  },
+  {
+   "scene": 6,
+   "src0": 27.96,
+   "src1": 32.717,
+   "out": 17.258,
+   "lag_s": 0.365
+  },
+  {
+   "scene": 8,
+   "src0": 40.399,
+   "src1": 44.462,
+   "out": 22.263,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whistle_short",
+   "t": 4.183
+  },
+  {
+   "name": "boot_steps_tunnel",
+   "t": 10.183
+  },
+  {
+   "name": "ball_kick",
+   "t": 13.641
+  },
+  {
+   "name": "crowd_roar",
+   "t": 15.475
+  },
+  {
+   "name": "net_swish",
+   "t": 19.183
+  },
+  {
+   "name": "crowd_roar",
+   "t": 20.558
+  }
+ ],
+ "music": {
+  "track": "78",
+  "source_start_s": 2.174
+ },
+ "captions": [
+  {
+   "w": "A",
+   "s": 0.225,
+   "e": 0.305,
+   "line": 0
+  },
+  {
+   "w": "League",
+   "s": 0.305,
+   "e": 0.445,
+   "line": 0
+  },
+  {
+   "w": "Two",
+   "s": 0.445,
+   "e": 0.705,
+   "line": 0
+  },
+  {
+   "w": "club",
+   "s": 0.705,
+   "e": 1.005,
+   "line": 0
+  },
+  {
+   "w": "knocked",
+   "s": 1.005,
+   "e": 1.465,
+   "line": 0
+  },
+  {
+   "w": "out",
+   "s": 1.465,
+   "e": 1.665,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "s": 1.665,
+   "e": 1.825,
+   "line": 0
+  },
+  {
+   "w": "Premier",
+   "s": 1.825,
+   "e": 1.985,
+   "line": 0
+  },
+  {
+   "w": "League",
+   "s": 1.985,
+   "e": 2.305,
+   "line": 0
+  },
+  {
+   "w": "champions,",
+   "s": 2.305,
+   "e": 2.665,
+   "line": 0
+  },
+  {
+   "w": "with",
+   "s": 2.665,
+   "e": 3.405,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "s": 3.405,
+   "e": 3.505,
+   "line": 0
+  },
+  {
+   "w": "winner",
+   "s": 3.505,
+   "e": 3.725,
+   "line": 0
+  },
+  {
+   "w": "who",
+   "s": 3.725,
+   "e": 4.025,
+   "line": 0
+  },
+  {
+   "w": "hadn't",
+   "s": 4.025,
+   "e": 4.325,
+   "line": 0
+  },
+  {
+   "w": "practised",
+   "s": 4.325,
+   "e": 4.665,
+   "line": 0
+  },
+  {
+   "w": "penalties.",
+   "s": 4.665,
+   "e": 5.265,
+   "line": 0
+  },
+  {
+   "w": "Fleetwood",
+   "s": 5.878,
+   "e": 6.165,
+   "line": 1
+  },
+  {
+   "w": "sat",
+   "s": 6.165,
+   "e": 6.425,
+   "line": 1
+  },
+  {
+   "w": "eighteenth",
+   "s": 6.425,
+   "e": 7.045,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "s": 7.045,
+   "e": 7.145,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "s": 7.145,
+   "e": 7.245,
+   "line": 1
+  },
+  {
+   "w": "fourth",
+   "s": 7.245,
+   "e": 7.425,
+   "line": 1
+  },
+  {
+   "w": "tier;",
+   "s": 7.425,
+   "e": 7.725,
+   "line": 1
+  },
+  {
+   "w": "Arsenal",
+   "s": 8.265,
+   "e": 8.485,
+   "line": 1
+  },
+  {
+   "w": "were",
+   "s": 8.485,
+   "e": 8.785,
+   "line": 1
+  },
+  {
+   "w": "champions",
+   "s": 8.785,
+   "e": 9.145,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "s": 9.145,
+   "e": 9.725,
+   "line": 1
+  },
+  {
+   "w": "last",
+   "s": 9.725,
+   "e": 9.965,
+   "line": 1
+  },
+  {
+   "w": "season's",
+   "s": 9.965,
+   "e": 10.585,
+   "line": 1
+  },
+  {
+   "w": "beaten",
+   "s": 10.585,
+   "e": 10.745,
+   "line": 1
+  },
+  {
+   "w": "League",
+   "s": 10.745,
+   "e": 11.045,
+   "line": 1
+  },
+  {
+   "w": "Cup",
+   "s": 11.045,
+   "e": 11.305,
+   "line": 1
+  },
+  {
+   "w": "finalists.",
+   "s": 11.305,
+   "e": 11.905,
+   "line": 1
+  },
+  {
+   "w": "Level,",
+   "s": 12.053,
+   "e": 12.228,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "s": 12.228,
+   "e": 12.448,
+   "line": 4
+  },
+  {
+   "w": "went",
+   "s": 12.448,
+   "e": 12.588,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "s": 12.588,
+   "e": 12.748,
+   "line": 4
+  },
+  {
+   "w": "penalties,",
+   "s": 12.748,
+   "e": 13.128,
+   "line": 4
+  },
+  {
+   "w": "where",
+   "s": 13.128,
+   "e": 13.728,
+   "line": 4
+  },
+  {
+   "w": "Jay",
+   "s": 13.728,
+   "e": 13.988,
+   "line": 4
+  },
+  {
+   "w": "Lynch",
+   "s": 13.988,
+   "e": 14.188,
+   "line": 4
+  },
+  {
+   "w": "saved",
+   "s": 14.188,
+   "e": 14.608,
+   "line": 4
+  },
+  {
+   "w": "from",
+   "s": 14.608,
+   "e": 14.808,
+   "line": 4
+  },
+  {
+   "w": "Bruno",
+   "s": 14.808,
+   "e": 15.088,
+   "line": 4
+  },
+  {
+   "w": "Guimaraes,",
+   "s": 15.088,
+   "e": 15.668,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "s": 15.668,
+   "e": 16.128,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "s": 16.128,
+   "e": 16.228,
+   "line": 4
+  },
+  {
+   "w": "upset",
+   "s": 16.228,
+   "e": 16.508,
+   "line": 4
+  },
+  {
+   "w": "looked",
+   "s": 16.508,
+   "e": 16.788,
+   "line": 4
+  },
+  {
+   "w": "real.",
+   "s": 16.788,
+   "e": 17.128,
+   "line": 4
+  },
+  {
+   "w": "Up",
+   "s": 17.278,
+   "e": 17.428,
+   "line": 5
+  },
+  {
+   "w": "stepped",
+   "s": 17.428,
+   "e": 17.829,
+   "line": 5
+  },
+  {
+   "w": "nineteen-year-old",
+   "s": 17.829,
+   "e": 18.73,
+   "line": 5
+  },
+  {
+   "w": "Conor",
+   "s": 18.478,
+   "e": 18.818,
+   "line": 5
+  },
+  {
+   "w": "Haughey,",
+   "s": 18.818,
+   "e": 19.058,
+   "line": 5
+  },
+  {
+   "w": "who",
+   "s": 19.298,
+   "e": 19.378,
+   "line": 5
+  },
+  {
+   "w": "hadn't",
+   "s": 19.378,
+   "e": 19.558,
+   "line": 5
+  },
+  {
+   "w": "practised",
+   "s": 19.558,
+   "e": 19.838,
+   "line": 5
+  },
+  {
+   "w": "them.",
+   "s": 19.838,
+   "e": 20.138,
+   "line": 5
+  },
+  {
+   "w": "He",
+   "s": 20.538,
+   "e": 20.618,
+   "line": 5
+  },
+  {
+   "w": "scored.",
+   "s": 20.618,
+   "e": 21.018,
+   "line": 5
+  },
+  {
+   "w": "Five-three.",
+   "s": 21.384,
+   "e": 21.985,
+   "line": 5
+  },
+  {
+   "w": "Football",
+   "s": 22.283,
+   "e": 22.404,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 22.404,
+   "e": 22.844,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 23.204,
+   "e": 23.364,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 23.364,
+   "e": 23.724,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 23.724,
+   "e": 24.124,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 24.124,
+   "e": 24.544,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 24.544,
+   "e": 24.904,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 24.904,
+   "e": 25.524,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 25.85,
+   "e": 26.088,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 25.87,
+   "e": 26.064,
+   "line": 7
+  }
+ ]
+}

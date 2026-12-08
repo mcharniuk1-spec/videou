@@ -1,0 +1,151 @@
+{
+  "fps": 24,
+  "frames": 793,
+  "camera_area": [
+    0,
+    477,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "sequence": "Exact Klopp and Salah portraits"
+    },
+    {
+      "first": 10,
+      "end": 62,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 45.7,
+      "source_out": 47.866667,
+      "sequence": "Silver trophy hangs over the bus front"
+    },
+    {
+      "first": 62,
+      "end": 99,
+      "camera": "sarah-lorde-parade.mp4",
+      "source_in": 44.6,
+      "source_out": 46.141667,
+      "sequence": "The same parade from street level, players looking down"
+    },
+    {
+      "first": 99,
+      "end": 159,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 35.1,
+      "source_out": 37.6,
+      "sequence": "Supporters and the next approaching bus"
+    },
+    {
+      "first": 159,
+      "end": 205,
+      "camera": "sarah-lorde-parade.mp4",
+      "source_in": 33.2,
+      "source_out": 35.116667,
+      "sequence": "The first bus rounds the corner past supporters"
+    },
+    {
+      "first": 205,
+      "end": 257,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 48.6,
+      "source_out": 50.766667,
+      "sequence": "Fists and scarves above the red bus"
+    },
+    {
+      "first": 257,
+      "end": 293,
+      "camera": "sarah-lorde-parade.mp4",
+      "source_in": 48.8,
+      "source_out": 50.3,
+      "sequence": "Players celebrate along the street"
+    },
+    {
+      "first": 293,
+      "end": 354,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 72.7,
+      "source_out": 75.241667,
+      "sequence": "Wide view of supporters by the city buildings"
+    },
+    {
+      "first": 354,
+      "end": 408,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 86.8,
+      "source_out": 89.05,
+      "sequence": "The length of the crowd from higher up"
+    },
+    {
+      "first": 408,
+      "end": 469,
+      "camera": "sarah-lorde-parade.mp4",
+      "source_in": 53.8,
+      "source_out": 56.341667,
+      "sequence": "Players and bus side pass the street camera"
+    },
+    {
+      "first": 469,
+      "end": 515,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 121.7,
+      "source_out": 123.616667,
+      "sequence": "Camera tracks the open-top bus lettering"
+    },
+    {
+      "first": 515,
+      "end": 570,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 42.7,
+      "source_out": 44.991667,
+      "sequence": "Supporters see the silver cup above street level"
+    },
+    {
+      "first": 570,
+      "end": 619,
+      "camera": "sarah-lorde-parade.mp4",
+      "source_in": 59.8,
+      "source_out": 61.841667,
+      "sequence": "Supporters raise their arms as the bus drives away"
+    },
+    {
+      "first": 619,
+      "end": 678,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 94.2,
+      "source_out": 96.658333,
+      "sequence": "A wider view of the parade crowd"
+    },
+    {
+      "first": 678,
+      "end": 725,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 133.0,
+      "source_out": 134.958333,
+      "sequence": "Bus rail and people holding their scarves in the air"
+    },
+    {
+      "first": 725,
+      "end": 768,
+      "camera": "sarah-lorde-parade.mp4",
+      "source_in": 62.7,
+      "source_out": 64.491667,
+      "sequence": "Street crowd following the two buses"
+    },
+    {
+      "first": 768,
+      "end": 793,
+      "camera": "tideswellman-parade.mp4",
+      "source_in": 139.4,
+      "source_out": 140.441667,
+      "sequence": "Last angle of the open-top parade before the credits"
+    }
+  ],
+  "generated_overlay": {
+    "first": 520,
+    "end": 554,
+    "asset": "media/comic-trophy.png"
+  }
+}

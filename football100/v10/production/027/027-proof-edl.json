@@ -1,0 +1,236 @@
+{
+  "id": "027",
+  "status": "archive proof only",
+  "fps": 24,
+  "total_frames": 1304,
+  "frame_count_by_kind": {
+    "photo": 1110,
+    "animation": 182,
+    "poster": 12
+  },
+  "cleared_exact_match_moving_footage_seconds": 0,
+  "timeline": [
+    {
+      "first_frame": 0,
+      "end_frame": 12,
+      "kind": "poster",
+      "asset": "poster.jpg"
+    },
+    {
+      "first_frame": 12,
+      "end_frame": 44,
+      "kind": "photo",
+      "asset": "media/fonte-luminosa-2016.jpg",
+      "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+      "overlay": "LOST 2–0. STILL WENT UP.",
+      "weight": 1,
+      "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+    },
+    {
+      "first_frame": 44,
+      "end_frame": 108,
+      "kind": "photo",
+      "asset": "media/fonte-luminosa-2016.jpg",
+      "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+      "overlay": "11 OCT 2026 · GROUP C",
+      "weight": 1,
+      "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+    },
+    {
+      "first_frame": 108,
+      "end_frame": 171,
+      "kind": "animation",
+      "asset": "art/s01.mp4",
+      "label": "AI STADIUM ILLUSTRATION",
+      "overlay": "FERROVIÁRIA 2–0 INTER",
+      "start": 0,
+      "end": 3,
+      "weight": 1,
+      "source": "About Football original ImageGen-assisted illustration with typeset CBF facts."
+    },
+    {
+      "first_frame": 171,
+      "end_frame": 235,
+      "kind": "photo",
+      "asset": "media/limeirao-2010.jpg",
+      "label": "LIMEIRÃO ARCHIVE · 2010",
+      "overlay": "BRAZIL · SÉRIE C",
+      "weight": 1,
+      "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+    },
+    {
+      "first_frame": 235,
+      "end_frame": 304,
+      "kind": "photo",
+      "asset": "media/brusque-2010.jpg",
+      "label": "BRUSQUE CITY ARCHIVE · 14 MAR 2010",
+      "overlay": "BRUSQUE 1–1 PAYSANDU",
+      "weight": 1,
+      "source": "Jezreel Grimm · CC BY 3.0 · BRUSQUE CITY ARCHIVE · 14 MAR 2010 · https://commons.wikimedia.org/wiki/File:Panoramabrusque.jpg"
+    },
+    {
+      "first_frame": 304,
+      "end_frame": 373,
+      "kind": "photo",
+      "asset": "media/limeira-2011.jpg",
+      "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+      "overlay": "SECOND PLACE TIED ON POINTS",
+      "weight": 1,
+      "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+    },
+    {
+      "first_frame": 373,
+      "end_frame": 433,
+      "kind": "photo",
+      "asset": "media/limeirao-2010.jpg",
+      "label": "LIMEIRÃO ARCHIVE · 2010",
+      "overlay": "7 POINTS EACH · 1 WIN EACH",
+      "weight": 1,
+      "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+    },
+    {
+      "first_frame": 433,
+      "end_frame": 493,
+      "kind": "photo",
+      "asset": "media/fonte-luminosa-2016.jpg",
+      "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+      "overlay": "GOAL DIFFERENCE · BOTH 0",
+      "weight": 1,
+      "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+    },
+    {
+      "first_frame": 493,
+      "end_frame": 553,
+      "kind": "photo",
+      "asset": "media/limeira-2011.jpg",
+      "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+      "overlay": "ARTICLE 20 · GOALS SCORED",
+      "weight": 1,
+      "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+    },
+    {
+      "first_frame": 553,
+      "end_frame": 613,
+      "kind": "photo",
+      "asset": "media/limeirao-2010.jpg",
+      "label": "LIMEIRÃO ARCHIVE · 2010",
+      "overlay": "WINS → GOAL DIFFERENCE → GOALS",
+      "weight": 1,
+      "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+    },
+    {
+      "first_frame": 613,
+      "end_frame": 669,
+      "kind": "animation",
+      "asset": "art/s02.mp4",
+      "label": "AI STADIUM ILLUSTRATION",
+      "overlay": "11–10 · GOALS SCORED",
+      "start": 0,
+      "end": 3,
+      "weight": 1,
+      "source": "About Football original ImageGen-assisted illustration with typeset CBF facts."
+    },
+    {
+      "first_frame": 669,
+      "end_frame": 725,
+      "kind": "photo",
+      "asset": "media/limeira-2011.jpg",
+      "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+      "overlay": "INTER · 11 GOALS",
+      "weight": 1,
+      "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+    },
+    {
+      "first_frame": 725,
+      "end_frame": 781,
+      "kind": "photo",
+      "asset": "media/brusque-2010.jpg",
+      "label": "BRUSQUE CITY ARCHIVE · 14 MAR 2010",
+      "overlay": "BRUSQUE · 10 GOALS",
+      "weight": 1,
+      "source": "Jezreel Grimm · CC BY 3.0 · BRUSQUE CITY ARCHIVE · 14 MAR 2010 · https://commons.wikimedia.org/wiki/File:Panoramabrusque.jpg"
+    },
+    {
+      "first_frame": 781,
+      "end_frame": 828,
+      "kind": "photo",
+      "asset": "media/fonte-luminosa-2016.jpg",
+      "label": "FONTE LUMINOSA ARCHIVE · 20 OCT 2016",
+      "overlay": "1ST · FERROVIÁRIA",
+      "weight": 1,
+      "source": "Sanbjork · CC BY-SA 4.0 · FONTE LUMINOSA ARCHIVE · 20 OCT 2016 · https://commons.wikimedia.org/wiki/File:Arena_Fonte_Araraquara_(2).jpg"
+    },
+    {
+      "first_frame": 828,
+      "end_frame": 875,
+      "kind": "photo",
+      "asset": "media/limeirao-2010.jpg",
+      "label": "LIMEIRÃO ARCHIVE · 2010",
+      "overlay": "2ND · INTER DE LIMEIRA",
+      "weight": 1,
+      "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+    },
+    {
+      "first_frame": 875,
+      "end_frame": 938,
+      "kind": "animation",
+      "asset": "art/s03.mp4",
+      "label": "AI STADIUM ILLUSTRATION",
+      "overlay": "35 YEARS · BACK TO SÉRIE B",
+      "start": 0,
+      "end": 3,
+      "weight": 1,
+      "source": "About Football original ImageGen-assisted illustration with typeset CBF facts."
+    },
+    {
+      "first_frame": 938,
+      "end_frame": 1001,
+      "kind": "photo",
+      "asset": "media/limeira-2011.jpg",
+      "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+      "overlay": "SÉRIE B · PROMOTION CONFIRMED",
+      "weight": 1,
+      "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+    },
+    {
+      "first_frame": 1001,
+      "end_frame": 1085,
+      "kind": "photo",
+      "asset": "media/ronaldo-2019.jpg",
+      "label": "WEB SUMMIT ARCHIVE · 5 NOV 2019",
+      "overlay": "19 OCT · AGREEMENT SIGNED",
+      "weight": 1,
+      "source": "Stephen McCarthy / Web Summit via Sportsfile · CC BY 2.0 · WEB SUMMIT ARCHIVE · 5 NOV 2019 · https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg"
+    },
+    {
+      "first_frame": 1085,
+      "end_frame": 1169,
+      "kind": "photo",
+      "asset": "media/roberto-carlos-2023.jpg",
+      "label": "WEB SUMMIT ARCHIVE · 14 NOV 2023",
+      "overlay": "AFTER PROMOTION · INVESTORS",
+      "weight": 1,
+      "source": "Lukas Schulze / Web Summit via Sportsfile · CC BY 2.0 · WEB SUMMIT ARCHIVE · 14 NOV 2023 · https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg"
+    },
+    {
+      "first_frame": 1169,
+      "end_frame": 1237,
+      "kind": "photo",
+      "asset": "media/limeirao-2010.jpg",
+      "label": "LIMEIRÃO ARCHIVE · 2010",
+      "overlay": "WHICH COLUMN FIRST?",
+      "weight": 1,
+      "source": "Renato Patinhas · CC BY 3.0 · LIMEIRÃO ARCHIVE · 2010 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Major_Jos%C3%A9_Levy_Sobrinho.jpg"
+    },
+    {
+      "first_frame": 1237,
+      "end_frame": 1304,
+      "kind": "photo",
+      "asset": "media/limeira-2011.jpg",
+      "label": "LIMEIRA CITY ARCHIVE · 5 JAN 2011",
+      "overlay": "ABOUTFOOTBALL.UK",
+      "weight": 1,
+      "source": "FSogumo · CC BY-SA 3.0 · LIMEIRA CITY ARCHIVE · 5 JAN 2011 · https://commons.wikimedia.org/wiki/File:Limeira_centro_planalto.jpg"
+    }
+  ]
+}

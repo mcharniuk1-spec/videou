@@ -1,0 +1,22 @@
+{
+  "master": "043-raul-first-world-cup.mp4",
+  "sha256": "623b2e60c90be1683a1f347ececfbddeb3130cefffd423b2b1f4076022fbc40e",
+  "fps": 24,
+  "frames": 697,
+  "real_motion_ranges": [
+    [
+      0,
+      697
+    ]
+  ],
+  "generated_ranges": [
+    [
+      345,
+      370
+    ]
+  ],
+  "real_motion_frames": 697,
+  "generated_frames": 25,
+  "real_motion_pct": 100.0,
+  "generated_pct": 3.5868
+}

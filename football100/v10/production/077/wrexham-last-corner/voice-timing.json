@@ -1,0 +1,224 @@
+{
+  "total_frames": 676,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.373061,
+      "spoken": "Wrexham led 3 -1. They still needed a winner in the 96th minute."
+    },
+    {
+      "start": 4.666666666666667,
+      "end": 10.121587,
+      "spoken": "Paul Mullins scored Wrexham's first two, but Aldershot were back to 3 -2 by half -time."
+    },
+    {
+      "start": 10.416666666666666,
+      "end": 16.536553,
+      "spoken": "In the 86th, Sam Dalby replaced Mullen. Three minutes later, an own goal made it three all."
+    },
+    {
+      "start": 17.041666666666668,
+      "end": 22.622143,
+      "spoken": "Then came a corner, watch number 18. Dalby met it with his head for three to rex him."
+    },
+    {
+      "start": 22.916666666666668,
+      "end": 26.447007,
+      "spoken": "seven goals, and the substitute had the last word."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.64,
+      "text": "WREXHAM LED",
+      "beat": 0
+    },
+    {
+      "start": 0.64,
+      "end": 1.64,
+      "text": "3–1.",
+      "beat": 0
+    },
+    {
+      "start": 1.64,
+      "end": 2.0,
+      "text": "THEY STILL",
+      "beat": 0
+    },
+    {
+      "start": 2.0,
+      "end": 2.74,
+      "text": "NEEDED A WINNER",
+      "beat": 0
+    },
+    {
+      "start": 2.74,
+      "end": 3.14,
+      "text": "IN THE",
+      "beat": 0
+    },
+    {
+      "start": 3.14,
+      "end": 4.3731,
+      "text": "96TH MINUTE.",
+      "beat": 0
+    },
+    {
+      "start": 4.6667,
+      "end": 5.2667,
+      "text": "PAUL MULLIN",
+      "beat": 1
+    },
+    {
+      "start": 5.2667,
+      "end": 6.2667,
+      "text": "SCORED WREXHAM’S",
+      "beat": 1
+    },
+    {
+      "start": 6.2667,
+      "end": 7.3267,
+      "text": "FIRST TWO.",
+      "beat": 1
+    },
+    {
+      "start": 7.3267,
+      "end": 8.0067,
+      "text": "BUT ALDERSHOT",
+      "beat": 1
+    },
+    {
+      "start": 8.0067,
+      "end": 8.6267,
+      "text": "WERE BACK TO",
+      "beat": 1
+    },
+    {
+      "start": 8.6267,
+      "end": 9.1067,
+      "text": "3–2",
+      "beat": 1
+    },
+    {
+      "start": 9.1067,
+      "end": 10.1216,
+      "text": "BY HALF-TIME.",
+      "beat": 1
+    },
+    {
+      "start": 10.4167,
+      "end": 11.7767,
+      "text": "IN THE 86TH,",
+      "beat": 2
+    },
+    {
+      "start": 11.7767,
+      "end": 12.3967,
+      "text": "SAM DALBY",
+      "beat": 2
+    },
+    {
+      "start": 12.3967,
+      "end": 13.6767,
+      "text": "REPLACED MULLIN.",
+      "beat": 2
+    },
+    {
+      "start": 13.6767,
+      "end": 14.8167,
+      "text": "THREE MINUTES LATER,",
+      "beat": 2
+    },
+    {
+      "start": 14.8167,
+      "end": 15.4567,
+      "text": "AN OWN GOAL",
+      "beat": 2
+    },
+    {
+      "start": 15.4567,
+      "end": 15.8567,
+      "text": "MADE IT",
+      "beat": 2
+    },
+    {
+      "start": 15.8567,
+      "end": 16.5366,
+      "text": "3–3.",
+      "beat": 2
+    },
+    {
+      "start": 17.0417,
+      "end": 17.4217,
+      "text": "THEN CAME",
+      "beat": 3
+    },
+    {
+      "start": 17.4217,
+      "end": 18.2617,
+      "text": "A CORNER.",
+      "beat": 3
+    },
+    {
+      "start": 18.2617,
+      "end": 18.7217,
+      "text": "WATCH NUMBER",
+      "beat": 3
+    },
+    {
+      "start": 18.7217,
+      "end": 19.7217,
+      "text": "18.",
+      "beat": 3
+    },
+    {
+      "start": 19.7217,
+      "end": 20.4817,
+      "text": "DALBY MET IT",
+      "beat": 3
+    },
+    {
+      "start": 20.4817,
+      "end": 21.0617,
+      "text": "WITH HIS HEAD.",
+      "beat": 3
+    },
+    {
+      "start": 21.0617,
+      "end": 21.8017,
+      "text": "4–3",
+      "beat": 3
+    },
+    {
+      "start": 21.8017,
+      "end": 22.6221,
+      "text": "TO WREXHAM.",
+      "beat": 3
+    },
+    {
+      "start": 22.9167,
+      "end": 24.0967,
+      "text": "SEVEN GOALS.",
+      "beat": 4
+    },
+    {
+      "start": 24.0967,
+      "end": 24.3767,
+      "text": "AND THE",
+      "beat": 4
+    },
+    {
+      "start": 24.3767,
+      "end": 25.3567,
+      "text": "SUBSTITUTE HAD",
+      "beat": 4
+    },
+    {
+      "start": 25.3567,
+      "end": 26.447,
+      "text": "THE LAST WORD.",
+      "beat": 4
+    }
+  ]
+}

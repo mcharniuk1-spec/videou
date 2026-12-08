@@ -1,0 +1,21 @@
+{
+  "id": "029",
+  "event_key": "unl-2026-11-12-england-croatia-kane-126",
+  "event_date": "2026-11-12",
+  "style": "neo-synthwave",
+  "title": "KANE PASSED SHILTON, THEN SCORED ENGLAND'S WINNER",
+  "source": "https://www.englandfootball.com/england/mens-senior-team/fixtures-results/2026-27/Nations-League/england-v-croatia-uefa-nations-league-thursday-12-november-2026-match-centre",
+  "verification": "https://www.uefa.com/uefanationsleague/match/2047879--england-vs-croatia/",
+  "beats": [
+    {"id": 1, "role": "hook", "vo": "Kane passed Shilton. Then he won it.", "overlay": "KANE PASSES SHILTON", "detail": "125 → 126", "assets": ["kane-ghana.jpg"]},
+    {"id": 2, "role": "provocation", "vo": "His record night nearly ended level at Wembley.", "overlay": "WEMBLEY STADIUM", "detail": "12 NOVEMBER 2026", "assets": ["wembley.jpg"]},
+    {"id": 3, "role": "context", "vo": "Starting against Croatia gave him cap one hundred and twenty six for England.", "overlay": "126 CAPS", "detail": "ENGLAND MEN’S SENIOR TEAM", "assets": ["kane-panama-a.jpg", "kane-ghana.jpg"]},
+    {"id": 4, "role": "previous record", "vo": "Peter Shilton, the previous men’s record holder, had played one hundred and twenty five.", "overlay": "125 CAPS", "detail": "PETER SHILTON", "assets": ["shilton-derby.png", "caps"]},
+    {"id": 5, "role": "first reversal", "vo": "Morgan Rogers scored first. Petar Sučić made it one all in the fifty ninth minute.", "overlay": "ROGERS 24′", "detail": "SUČIĆ 59′  •  1–1", "assets": ["rogers-ghana.jpg", "sucic-portugal.jpg"]},
+    {"id": 6, "role": "re-hook", "vo": "Five minutes later, England had a penalty. Kane took it.", "overlay": "59′ → 64′", "detail": "FIVE MINUTES APART", "assets": ["kane-panama-b.jpg", "penalty"]},
+    {"id": 7, "role": "winner", "vo": "He scored his ninety second England goal, and the winner.", "overlay": "92ND ENGLAND GOAL", "detail": "64′ PENALTY  •  2–1", "assets": ["kane-panama-b.jpg"]},
+    {"id": 8, "role": "consequence", "vo": "England won two one, and reached the Nations League quarter finals with a game to spare.", "overlay": "ENGLAND 2–1 CROATIA", "detail": "QUARTER-FINALS SEALED", "assets": ["wembley.jpg", "clock"]},
+    {"id": 9, "role": "payoff", "vo": "The cap was his at kick off. The goal settled the match.", "overlay": "CAP AT KICK-OFF", "detail": "WINNER AT 64′", "assets": ["kane-ghana.jpg", "kane-panama-a.jpg"]},
+    {"id": 10, "role": "question and CTA", "vo": "Which record lasts longer? See the full numbers at About Football dot U K.", "overlay": "WHICH RECORD LASTS?", "detail": "ABOUTFOOTBALL.UK", "assets": ["shilton-derby.png", "kane-panama-b.jpg"]}
+  ]
+}

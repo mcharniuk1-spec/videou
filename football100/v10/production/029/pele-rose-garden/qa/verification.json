@@ -1,0 +1,214 @@
+{
+  "sha256": "81e5467512876d5d27578b8d5d581a51e6145442e47992a1596150645747f3d4",
+  "frames": 797,
+  "seconds": 33.208333333333336,
+  "original_moving_frame_count": 797,
+  "generated_overlay_frame_count": 25,
+  "pure_original_source_frames": 772,
+  "still_only_frames": 0,
+  "original_unmixed_percent": 96.86324,
+  "generated_visual_percent": 3.13676,
+  "quote_correlation": 0.990629,
+  "caption_check": {
+    "count": 40,
+    "min_milliseconds": 200
+  },
+  "duplicate_check": {
+    "queue": {
+      "rows": 104,
+      "matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "matches": 0
+    }
+  },
+  "source_readback": [
+    {
+      "frames": [
+        0,
+        38
+      ],
+      "source_start": 123.35,
+      "source_end": 124.9333333,
+      "maximum_full_source_frame_mean_error": 1.49082,
+      "changing_steps": 37
+    },
+    {
+      "frames": [
+        38,
+        70
+      ],
+      "source_start": 190.05,
+      "source_end": 191.3833333,
+      "maximum_full_source_frame_mean_error": 2.31644,
+      "changing_steps": 30
+    },
+    {
+      "frames": [
+        70,
+        103
+      ],
+      "source_start": 12.25,
+      "source_end": 13.625,
+      "maximum_full_source_frame_mean_error": 1.37358,
+      "changing_steps": 31
+    },
+    {
+      "frames": [
+        103,
+        151
+      ],
+      "source_start": 253.03,
+      "source_end": 255.03,
+      "maximum_full_source_frame_mean_error": 1.91793,
+      "changing_steps": 46
+    },
+    {
+      "frames": [
+        151,
+        181
+      ],
+      "source_start": 66.84,
+      "source_end": 68.09,
+      "maximum_full_source_frame_mean_error": 1.81798,
+      "changing_steps": 28
+    },
+    {
+      "frames": [
+        181,
+        237
+      ],
+      "source_start": 34.91,
+      "source_end": 37.2433333,
+      "maximum_full_source_frame_mean_error": 2.33132,
+      "changing_steps": 54
+    },
+    {
+      "frames": [
+        237,
+        277
+      ],
+      "source_start": 147.45,
+      "source_end": 149.1166667,
+      "maximum_full_source_frame_mean_error": 2.47594,
+      "changing_steps": 38
+    },
+    {
+      "frames": [
+        277,
+        328
+      ],
+      "source_start": 158.92,
+      "source_end": 161.045,
+      "maximum_full_source_frame_mean_error": 2.39225,
+      "changing_steps": 46
+    },
+    {
+      "frames": [
+        328,
+        420
+      ],
+      "source_start": 162.8,
+      "source_end": 166.6333333,
+      "maximum_full_source_frame_mean_error": 2.37718,
+      "changing_steps": 79
+    },
+    {
+      "frames": [
+        420,
+        453
+      ],
+      "source_start": 180.7,
+      "source_end": 182.075,
+      "maximum_full_source_frame_mean_error": 2.31806,
+      "changing_steps": 32
+    },
+    {
+      "frames": [
+        453,
+        504
+      ],
+      "source_start": 208.66,
+      "source_end": 210.785,
+      "maximum_full_source_frame_mean_error": 2.42854,
+      "changing_steps": 50
+    },
+    {
+      "frames": [
+        504,
+        566
+      ],
+      "source_start": 220.12,
+      "source_end": 222.7033333,
+      "maximum_full_source_frame_mean_error": 2.44338,
+      "changing_steps": 60
+    },
+    {
+      "frames": [
+        566,
+        604
+      ],
+      "source_start": 384.22,
+      "source_end": 385.8033333,
+      "maximum_full_source_frame_mean_error": 1.50443,
+      "changing_steps": 36
+    },
+    {
+      "frames": [
+        604,
+        645
+      ],
+      "source_start": 389.02,
+      "source_end": 390.7283333,
+      "maximum_full_source_frame_mean_error": 1.76591,
+      "changing_steps": 40
+    },
+    {
+      "frames": [
+        645,
+        704
+      ],
+      "source_start": 550.62,
+      "source_end": 553.0783333,
+      "maximum_full_source_frame_mean_error": 1.80294,
+      "changing_steps": 57
+    },
+    {
+      "frames": [
+        704,
+        755
+      ],
+      "source_start": 343.75,
+      "source_end": 345.875,
+      "maximum_full_source_frame_mean_error": 1.88018,
+      "changing_steps": 49
+    },
+    {
+      "frames": [
+        755,
+        797
+      ],
+      "source_start": 125.0,
+      "source_end": 126.75,
+      "maximum_full_source_frame_mean_error": 1.4727,
+      "changing_steps": 40
+    }
+  ],
+  "loudness": {
+    "integrated_lufs": "-14.6",
+    "peak_dbfs": "-1.4"
+  }
+}

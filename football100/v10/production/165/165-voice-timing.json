@@ -1,0 +1,693 @@
+{
+  "duration": 56.46,
+  "beats": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.775,
+      "words": [
+        {
+          "word": "Cristiano",
+          "start": 0.225,
+          "end": 1.1125
+        },
+        {
+          "word": "Ronaldo",
+          "start": 1.1125,
+          "end": 1.7
+        },
+        {
+          "word": "scored",
+          "start": 1.7,
+          "end": 2.2
+        },
+        {
+          "word": "against",
+          "start": 2.2,
+          "end": 2.6
+        },
+        {
+          "word": "Juventus.",
+          "start": 2.6,
+          "end": 3.75
+        },
+        {
+          "word": "Then",
+          "start": 3.75,
+          "end": 3.975
+        },
+        {
+          "word": "their",
+          "start": 3.975,
+          "end": 4.1875
+        },
+        {
+          "word": "own",
+          "start": 4.1875,
+          "end": 4.4625
+        },
+        {
+          "word": "fans",
+          "start": 4.4625,
+          "end": 4.9375
+        },
+        {
+          "word": "stood",
+          "start": 4.9375,
+          "end": 5.1875
+        },
+        {
+          "word": "up",
+          "start": 5.1875,
+          "end": 5.375
+        },
+        {
+          "word": "to",
+          "start": 5.375,
+          "end": 5.525
+        },
+        {
+          "word": "applaud",
+          "start": 5.525,
+          "end": 5.9375
+        },
+        {
+          "word": "him.",
+          "start": 5.9375,
+          "end": 6.675
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.995,
+      "end": 13.82,
+      "words": [
+        {
+          "word": "He'd",
+          "start": 7.22,
+          "end": 7.37
+        },
+        {
+          "word": "already",
+          "start": 7.37,
+          "end": 7.72
+        },
+        {
+          "word": "put",
+          "start": 7.72,
+          "end": 7.97
+        },
+        {
+          "word": "Madrid",
+          "start": 7.97,
+          "end": 8.370000000000001
+        },
+        {
+          "word": "ahead",
+          "start": 8.370000000000001,
+          "end": 9.0075
+        },
+        {
+          "word": "in",
+          "start": 9.0075,
+          "end": 9.1075
+        },
+        {
+          "word": "the",
+          "start": 9.1075,
+          "end": 9.245000000000001
+        },
+        {
+          "word": "third",
+          "start": 9.245000000000001,
+          "end": 9.620000000000001
+        },
+        {
+          "word": "minute.",
+          "start": 9.620000000000001,
+          "end": 10.42
+        },
+        {
+          "word": "His",
+          "start": 10.42,
+          "end": 10.6325
+        },
+        {
+          "word": "second",
+          "start": 10.6325,
+          "end": 11.02
+        },
+        {
+          "word": "goal",
+          "start": 11.02,
+          "end": 11.445
+        },
+        {
+          "word": "changed",
+          "start": 11.445,
+          "end": 11.870000000000001
+        },
+        {
+          "word": "the",
+          "start": 11.870000000000001,
+          "end": 12.0075
+        },
+        {
+          "word": "mood",
+          "start": 12.0075,
+          "end": 12.495000000000001
+        },
+        {
+          "word": "in",
+          "start": 12.495000000000001,
+          "end": 12.67
+        },
+        {
+          "word": "Turin.",
+          "start": 12.67,
+          "end": 13.719999999999999
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 14.04,
+      "end": 19.315,
+      "words": [
+        {
+          "word": "Dani Carvajal",
+          "start": 14.29,
+          "end": 15.5025
+        },
+        {
+          "word": "chased",
+          "start": 15.5025,
+          "end": 15.889999999999999
+        },
+        {
+          "word": "the",
+          "start": 15.889999999999999,
+          "end": 16.015
+        },
+        {
+          "word": "loose",
+          "start": 16.015,
+          "end": 16.3025
+        },
+        {
+          "word": "ball",
+          "start": 16.3025,
+          "end": 16.9275
+        },
+        {
+          "word": "and",
+          "start": 16.9275,
+          "end": 17.0775
+        },
+        {
+          "word": "clipped",
+          "start": 17.0775,
+          "end": 17.3525
+        },
+        {
+          "word": "it",
+          "start": 17.3525,
+          "end": 17.465
+        },
+        {
+          "word": "back",
+          "start": 17.465,
+          "end": 17.765
+        },
+        {
+          "word": "across",
+          "start": 17.765,
+          "end": 18.14
+        },
+        {
+          "word": "the",
+          "start": 18.14,
+          "end": 18.265
+        },
+        {
+          "word": "box.",
+          "start": 18.265,
+          "end": 19.215
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 19.535,
+      "end": 26.635,
+      "words": [
+        {
+          "word": "Ronaldo",
+          "start": 19.785,
+          "end": 20.2975
+        },
+        {
+          "word": "threw",
+          "start": 20.2975,
+          "end": 20.4975
+        },
+        {
+          "word": "himself",
+          "start": 20.4975,
+          "end": 20.935
+        },
+        {
+          "word": "backwards",
+          "start": 20.935,
+          "end": 21.76
+        },
+        {
+          "word": "and",
+          "start": 21.76,
+          "end": 21.9475
+        },
+        {
+          "word": "caught",
+          "start": 21.9475,
+          "end": 22.26
+        },
+        {
+          "word": "the",
+          "start": 22.26,
+          "end": 22.3975
+        },
+        {
+          "word": "ball",
+          "start": 22.3975,
+          "end": 22.7975
+        },
+        {
+          "word": "in",
+          "start": 22.7975,
+          "end": 22.96
+        },
+        {
+          "word": "mid-air.",
+          "start": 22.96,
+          "end": 23.86
+        },
+        {
+          "word": "The",
+          "start": 23.86,
+          "end": 23.985
+        },
+        {
+          "word": "net",
+          "start": 23.985,
+          "end": 24.46
+        },
+        {
+          "word": "billowed",
+          "start": 24.46,
+          "end": 24.86
+        },
+        {
+          "word": "behind",
+          "start": 24.86,
+          "end": 25.36
+        },
+        {
+          "word": "Buffon.",
+          "start": 25.36,
+          "end": 26.535
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 26.855,
+      "end": 33.08,
+      "words": [
+        {
+          "word": "Then",
+          "start": 27.105,
+          "end": 27.392500000000002
+        },
+        {
+          "word": "came",
+          "start": 27.392500000000002,
+          "end": 27.705000000000002
+        },
+        {
+          "word": "the",
+          "start": 27.705000000000002,
+          "end": 27.855
+        },
+        {
+          "word": "applause.",
+          "start": 27.855,
+          "end": 28.9675
+        },
+        {
+          "word": "Ronaldo",
+          "start": 28.9675,
+          "end": 29.5425
+        },
+        {
+          "word": "called",
+          "start": 29.5425,
+          "end": 29.88
+        },
+        {
+          "word": "it",
+          "start": 29.88,
+          "end": 30.255
+        },
+        {
+          "word": "one",
+          "start": 30.255,
+          "end": 30.392500000000002
+        },
+        {
+          "word": "of",
+          "start": 30.392500000000002,
+          "end": 30.4675
+        },
+        {
+          "word": "the",
+          "start": 30.4675,
+          "end": 30.555
+        },
+        {
+          "word": "most",
+          "start": 30.555,
+          "end": 30.8425
+        },
+        {
+          "word": "beautiful",
+          "start": 30.8425,
+          "end": 31.355
+        },
+        {
+          "word": "moments",
+          "start": 31.355,
+          "end": 31.880000000000003
+        },
+        {
+          "word": "of",
+          "start": 31.880000000000003,
+          "end": 31.9675
+        },
+        {
+          "word": "the",
+          "start": 31.9675,
+          "end": 32.08
+        },
+        {
+          "word": "night.",
+          "start": 32.08,
+          "end": 32.980000000000004
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 33.3,
+      "end": 39.325,
+      "words": [
+        {
+          "word": "In",
+          "start": 33.55,
+          "end": 33.637499999999996
+        },
+        {
+          "word": "Madrid's",
+          "start": 33.637499999999996,
+          "end": 34.262499999999996
+        },
+        {
+          "word": "interview",
+          "start": 34.262499999999996,
+          "end": 34.762499999999996
+        },
+        {
+          "word": "afterwards,",
+          "start": 34.762499999999996,
+          "end": 35.8
+        },
+        {
+          "word": "he",
+          "start": 35.8,
+          "end": 35.949999999999996
+        },
+        {
+          "word": "said",
+          "start": 35.949999999999996,
+          "end": 36.162499999999994
+        },
+        {
+          "word": "he",
+          "start": 36.162499999999994,
+          "end": 36.262499999999996
+        },
+        {
+          "word": "had",
+          "start": 36.262499999999996,
+          "end": 36.4
+        },
+        {
+          "word": "liked",
+          "start": 36.4,
+          "end": 36.699999999999996
+        },
+        {
+          "word": "Juventus",
+          "start": 36.699999999999996,
+          "end": 37.625
+        },
+        {
+          "word": "since",
+          "start": 37.625,
+          "end": 37.9
+        },
+        {
+          "word": "he",
+          "start": 37.9,
+          "end": 38.025
+        },
+        {
+          "word": "was",
+          "start": 38.025,
+          "end": 38.199999999999996
+        },
+        {
+          "word": "a",
+          "start": 38.199999999999996,
+          "end": 38.3125
+        },
+        {
+          "word": "kid.",
+          "start": 38.3125,
+          "end": 39.224999999999994
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 39.545,
+      "end": 44.37,
+      "words": [
+        {
+          "word": "He",
+          "start": 39.77,
+          "end": 39.9075
+        },
+        {
+          "word": "finished",
+          "start": 39.9075,
+          "end": 40.2325
+        },
+        {
+          "word": "his",
+          "start": 40.2325,
+          "end": 40.395
+        },
+        {
+          "word": "reply",
+          "start": 40.395,
+          "end": 40.995000000000005
+        },
+        {
+          "word": "with",
+          "start": 40.995000000000005,
+          "end": 41.1325
+        },
+        {
+          "word": "a",
+          "start": 41.1325,
+          "end": 41.245000000000005
+        },
+        {
+          "word": "thank-you",
+          "start": 41.245000000000005,
+          "end": 41.8325
+        },
+        {
+          "word": "in",
+          "start": 41.8325,
+          "end": 41.97
+        },
+        {
+          "word": "Italian.",
+          "start": 41.97,
+          "end": 43.0075
+        },
+        {
+          "word": "Grazie.",
+          "start": 43.0075,
+          "end": 44.27
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 44.59,
+      "end": 51.015,
+      "words": [
+        {
+          "word": "Marcelo",
+          "start": 44.84,
+          "end": 45.49
+        },
+        {
+          "word": "made",
+          "start": 45.49,
+          "end": 45.7025
+        },
+        {
+          "word": "it",
+          "start": 45.7025,
+          "end": 45.865
+        },
+        {
+          "word": "three",
+          "start": 45.865,
+          "end": 46.2025
+        },
+        {
+          "word": "nil.",
+          "start": 46.2025,
+          "end": 46.965
+        },
+        {
+          "word": "But",
+          "start": 46.965,
+          "end": 47.102500000000006
+        },
+        {
+          "word": "the",
+          "start": 47.102500000000006,
+          "end": 47.190000000000005
+        },
+        {
+          "word": "moment",
+          "start": 47.190000000000005,
+          "end": 47.6775
+        },
+        {
+          "word": "Ronaldo",
+          "start": 47.6775,
+          "end": 48.3275
+        },
+        {
+          "word": "singled",
+          "start": 48.3275,
+          "end": 48.8275
+        },
+        {
+          "word": "out",
+          "start": 48.8275,
+          "end": 49.352500000000006
+        },
+        {
+          "word": "was",
+          "start": 49.352500000000006,
+          "end": 49.565000000000005
+        },
+        {
+          "word": "the",
+          "start": 49.565000000000005,
+          "end": 49.74
+        },
+        {
+          "word": "ovation.",
+          "start": 49.74,
+          "end": 50.915000000000006
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 51.235,
+      "end": 56.01,
+      "words": [
+        {
+          "word": "Would",
+          "start": 51.46,
+          "end": 51.585
+        },
+        {
+          "word": "you",
+          "start": 51.585,
+          "end": 51.71
+        },
+        {
+          "word": "applaud",
+          "start": 51.71,
+          "end": 52.1725
+        },
+        {
+          "word": "an",
+          "start": 52.1725,
+          "end": 52.26
+        },
+        {
+          "word": "opponent",
+          "start": 52.26,
+          "end": 52.91
+        },
+        {
+          "word": "who",
+          "start": 52.91,
+          "end": 53.11
+        },
+        {
+          "word": "scored",
+          "start": 53.11,
+          "end": 53.585
+        },
+        {
+          "word": "like",
+          "start": 53.585,
+          "end": 53.81
+        },
+        {
+          "word": "that",
+          "start": 53.81,
+          "end": 54.31
+        },
+        {
+          "word": "against",
+          "start": 54.31,
+          "end": 54.76
+        },
+        {
+          "word": "your",
+          "start": 54.76,
+          "end": 54.9725
+        },
+        {
+          "word": "club?",
+          "start": 54.9725,
+          "end": 55.91
+        }
+      ]
+    }
+  ]
+}

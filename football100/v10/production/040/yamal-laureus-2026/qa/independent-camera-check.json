@@ -1,0 +1,13 @@
+{
+  "camera_matches": 691,
+  "camera_aperture_xywh": [
+    0,
+    545,
+    1080,
+    460
+  ],
+  "distinct_motion_transitions": 674,
+  "mean_luma_error": 2.7617,
+  "max_luma_error": 4.7027,
+  "master_sha256": "b3ed44b86762b9befd065308f829f515a24ce706f70e24f7cbca7b1338ea272b"
+}

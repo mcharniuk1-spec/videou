@@ -1,0 +1,117 @@
+{
+  "fps": 24,
+  "frames": 804,
+  "shots": [
+    {
+      "first": 0,
+      "end": 44,
+      "source_in": 17.4,
+      "source_out": 19.233333,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 44,
+      "end": 110,
+      "source_in": 31.9,
+      "source_out": 34.65,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 110,
+      "end": 180,
+      "source_in": 12.87,
+      "source_out": 15.786667,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 180,
+      "end": 251,
+      "source_in": 21.3,
+      "source_out": 24.258333,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 251,
+      "end": 309,
+      "source_in": 15.8,
+      "source_out": 18.216667,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 309,
+      "end": 365,
+      "source_in": 41.9,
+      "source_out": 44.233333,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 365,
+      "end": 427,
+      "source_in": 53.0,
+      "source_out": 55.583333,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 427,
+      "end": 467,
+      "source_in": 28.1,
+      "source_out": 29.766667,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 467,
+      "end": 510,
+      "source_in": 34.8,
+      "source_out": 36.591667,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 510,
+      "end": 589,
+      "source_in": 24.44,
+      "source_out": 27.731667,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 589,
+      "end": 671,
+      "source_in": 44.5,
+      "source_out": 47.916667,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 671,
+      "end": 744,
+      "source_in": 38.3,
+      "source_out": 41.341667,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    },
+    {
+      "first": 744,
+      "end": 804,
+      "source_in": 50.0,
+      "source_out": 52.5,
+      "source_type": "real_motion",
+      "source": "media/cns-original-pVemUx1g6lg.mp4"
+    }
+  ],
+  "generated_overlay_ranges": [
+    {
+      "first": 427,
+      "end": 467,
+      "asset": "original shot schematic"
+    }
+  ]
+}

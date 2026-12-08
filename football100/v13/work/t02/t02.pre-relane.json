@@ -1,0 +1,719 @@
+{
+ "id": "t02",
+ "title": "Alonso was 4/1 to be sacked, then Chelsea v Liverpool",
+ "topic": "ALONSO SACK RACE",
+ "hook": "ALONSO WAS 4/1 TO BE SACKED.",
+ "status": {
+  "tag": "MARKET",
+  "color": "#FF5620"
+ },
+ "news_date": "2026-12-05",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.1
+ },
+ "music": {
+  "track": "dot-brainiac",
+  "start_s": 4.069,
+  "level": 0
+ },
+ "style": {
+  "renderer": "dot",
+  "drift": 0.03
+ },
+ "gap_s": 0.15,
+ "quiz": {
+  "type": "outcome",
+  "question": "CHELSEA V LIVERPOOL: THE SCORE?",
+  "question_short": "CHELSEA V LIVERPOOL",
+  "options": [
+   {
+    "key": "A",
+    "text": "CHELSEA 3-0"
+   },
+   {
+    "key": "B",
+    "text": "1-1 DRAW"
+   },
+   {
+    "key": "C",
+    "text": "LIVERPOOL 2-0"
+   }
+  ],
+  "correct": "A",
+  "answer_text": "3-0",
+  "answer_source": "ESPN, 5 Dec 2026",
+  "trigger_words": {
+   "card": "Liverpool",
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Alonso was four-to-one to be sacked.",
+   "hi": [
+    "four-to-one"
+   ],
+   "shots": [
+    {
+     "clip": "10",
+     "anchor": "talk"
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 1,
+   "vo": "Liverpool visited. Score? A, Chelsea three-nil. B, one-all. C, Liverpool two-nil.",
+   "shots": [
+    {
+     "clip": "11"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "lead_s": 0.4,
+   "vo": "Unbeaten champion with Leverkusen. Sacked by Real Madrid in January.",
+   "transition_in": {
+    "kind": "dot_wipe",
+    "anchor_out": {
+     "track": "clip:13"
+    },
+    "theme": "ink"
+   },
+   "hero": {
+    "kicker": "LEVERKUSEN 2023-24",
+    "word": "UNBEATEN",
+    "sub": "Bundesliga title · Al Jazeera · 17 May 2026",
+    "dot": "none",
+    "trigger_word": "Unbeaten",
+    "len": 2.3,
+    "pos": "upper"
+   },
+   "items": [
+    {
+     "type": "ball_marker",
+     "t_offset": 3.0,
+     "len": 2.4,
+     "props": {
+      "track": "clip:13",
+      "label": "XABI ALONSO",
+      "sublabel": "CHELSEA MANAGER"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "clip": "13"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "lead_s": 0.25,
+   "vo": "Three defeats running. Then Palace: seven losses in a row.",
+   "gap_s": 0.85,
+   "transition_in": {
+    "kind": "streak",
+    "label": "LAST PLACE",
+    "theme": "ink"
+   },
+   "hero": {
+    "kicker": "PALACE HAD LOST",
+    "word": "7",
+    "sub": "league games in a row · NBC Sports · 2 Dec 2026",
+    "dot": "none",
+    "trigger_word": "seven",
+    "len": 2.0,
+    "pos": "upper"
+   },
+   "shots": [
+    {
+     "clip": "15"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "lead_s": 0.25,
+   "vo": "Palace led. Colwill levelled late. Ninety-sixth minute: Estevao won it.",
+   "gap_s": 0.4,
+   "transition_in": {
+    "kind": "dot_wipe",
+    "theme": "ink"
+   },
+   "hero": {
+    "kicker": "THE WINNER",
+    "word": "90+6'",
+    "sub": "Estevao · VAVEL · 2 Dec 2026",
+    "dot": "none",
+    "trigger_word": "ninety-sixth",
+    "len": 2.2,
+    "pos": "upper"
+   },
+   "shots": [
+    {
+     "clip": "17",
+     "dur_s": 1.6,
+     "anchor": "goal",
+     "into": "cut"
+    },
+    {
+     "clip": "03",
+     "dur_s": 1.6,
+     "anchor": "strike"
+    },
+    {
+     "clip": "09",
+     "anchor": "strike"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "lead_s": 0.5,
+   "vo": "Ninety-fifth minute, last October: his winner sank Liverpool.",
+   "transition_in": {
+    "kind": "halftone",
+    "theme": "ink"
+   },
+   "hero": {
+    "kicker": "LAST OCTOBER",
+    "word": "90+5'",
+    "sub": "v Liverpool · RTE · 4 Oct 2025",
+    "dot": "none",
+    "trigger_word": "ninety-fifth",
+    "len": 2.2,
+    "pos": "upper"
+   },
+   "items": [
+    {
+     "type": "lower_third",
+     "at_word": "October",
+     "len": 2.2,
+     "props": {
+      "name": "CHELSEA V LIVERPOOL",
+      "role": "ARCHIVE · 4 OCT 2025"
+     }
+    }
+   ],
+   "shots": [
+    {
+     "clip": "18",
+     "dur_s": 3.3,
+     "anchor": "strike",
+     "rate": 0.85
+    },
+    {
+     "clip": "19"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "lead_s": 0.25,
+   "vo": "Betano, Friday: four-to-one. Alonso called it paper talk.",
+   "transition_in": {
+    "kind": "streak",
+    "label": "4/1",
+    "theme": "ink"
+   },
+   "hero": {
+    "kicker": "BETANO, FRIDAY",
+    "word": "4/1",
+    "sub": "about 20% implied · Bookies.com · 4 Dec 2026",
+    "dot": "none",
+    "trigger_word": "four-to-one",
+    "len": 2.2,
+    "pos": "upper"
+   },
+   "shots": [
+    {
+     "clip": "07"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "lead_s": 0.25,
+   "vo": "Sunderland's Le Bris was shorter: five-to-two. My read: calm until City away.",
+   "transition_in": {
+    "kind": "hourglass",
+    "theme": "ink"
+   },
+   "hero": {
+    "kicker": "SUNDERLAND'S LE BRIS",
+    "word": "5/2",
+    "sub": "Betano · Bookies.com · 4 Dec 2026",
+    "dot": "none",
+    "trigger_word": "five-to-two",
+    "len": 2.3,
+    "pos": "upper"
+   },
+   "shots": [
+    {
+     "clip": "06",
+     "dur_s": 3.2
+    },
+    {
+     "clip": "08"
+    }
+   ]
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "shots": [
+    {
+     "clip": "14"
+    }
+   ]
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "hold_s": 2.5,
+   "shots": [
+    {
+     "clip": "12"
+    }
+   ]
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "It's A. Three-nil. Estevao got the third.",
+   "sfx": [
+    {
+     "name": "ding",
+     "t_offset": 0.0,
+     "gain": -6
+    }
+   ],
+   "shots": [
+    {
+     "clip": "20",
+     "anchor": "strike"
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Friday, four-to-one. Saturday, three-nil. Did you pick A?",
+   "gap_s": 1.25,
+   "shots": [
+    {
+     "clip": "24",
+     "dur_s": 1.9
+    },
+    {
+     "clip": "10",
+     "in_s": 0.0,
+     "drift": 0
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Chelsea 3-0 Liverpool, Stamford Bridge, 5 Dec 2026: Caicedo 17', Emegha 82', Estevao 87' (the quiz answer)",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879213",
+   "name": "ESPN",
+   "date": "2026-12-05",
+   "show": true
+  },
+  {
+   "claim": "Betano: Xabi Alonso 4/1 and Regis Le Bris 5/2 to be the next Premier League manager sacked (odds snapshot)",
+   "url": "https://bookies.com/uk/news/next-premier-league-manager-sacked-odds-le-bris-faourite-to-be-the-third-manager-sacked-this-season",
+   "name": "Bookies.com",
+   "date": "2026-12-04",
+   "show": true
+  },
+  {
+   "claim": "Chelsea 2-1 Crystal Palace, 2 Dec 2026: Mateta 49'; Palace bottom, seven straight league defeats; Chelsea three-game losing run ended",
+   "url": "https://www.nbcsports.com/soccer/live/chelsea-vs-crystal-palace-live-updates-can-blues-stop-the-rot-against-last-place-eagles",
+   "name": "NBC Sports",
+   "date": "2026-12-02",
+   "show": false
+  },
+  {
+   "claim": "Colwill 90+4' (feeds list 90+5'), Estevao 90+6' (assist Barco)",
+   "url": "https://www.vavel.com/en/football/2026/12/02/1281760-chelsea-vs-crystal-palace-live-latest-score-goals-and-premier-league-updates.html",
+   "name": "VAVEL",
+   "date": "2026-12-02",
+   "show": false
+  },
+  {
+   "claim": "Alonso quote 'more paper talk than real talk'",
+   "url": "https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/xabi-alonso-chelsea-sack-more-paper-talk-than-real",
+   "name": "FootballTransfers",
+   "date": "2026-12-05",
+   "show": false
+  },
+  {
+   "claim": "Alonso appointed 17 May 2026; Leverkusen unbeaten Bundesliga title 2023-24; left Real Madrid in January",
+   "url": "https://www.aljazeera.com/sports/2026/5/17/chelsea-appoint-xabi-alonso-as-new-manager-premier-league-club-says",
+   "name": "Al Jazeera",
+   "date": "2026-05-17",
+   "show": false
+  },
+  {
+   "claim": "Estevao 90+5' winner v Liverpool, 4 Oct 2025 (Chelsea 2-1)",
+   "url": "https://www.rte.ie/sport/soccer/2025/1004/1536807-estevao-the-hero-as-chelsea-shatter-liverpool-late-on/",
+   "name": "RTE",
+   "date": "2025-10-04",
+   "show": false
+  },
+  {
+   "claim": "Chelsea 1-4 Leeds at Stamford Bridge (Saturday 21 Nov 2026)",
+   "url": "https://sports.yahoo.com/articles/alonso-admits-chelsea-fragile-4-195644869.html",
+   "name": "Yahoo Sports",
+   "date": "2026-11-21",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Chelsea Football Club official YouTube channel, 'Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended' (youtube.com/watch?v=KiKsF7pZyp0, uploaded 2026-12-04): moments m03, m06, m07, m08, m09, m10, m11, m12, m13, m15, m17",
+  "Chelsea Football Club official YouTube channel, 'ESTEWOW! Chelsea 2-1 Liverpool' (youtube.com/watch?v=VGGa-scpPrk; match 4 Oct 2025): moments m18, m19",
+  "Chelsea Football Club official YouTube channel, 'Chelsea 3-0 Liverpool | HIGHLIGHTS' (youtube.com/watch?v=rnMOttMTmdw, 2026-12-05): moment m20",
+  "Rights: uncleared third-party broadcast footage; needs clearance or counsel decision. Music: 'Brainiac' by Alejandro Magana, Mixkit (Mixkit Stock Music Free License)"
+ ],
+ "publish": {
+  "title": "ALONSO WAS 4/1 TO BE SACKED. THEN CAME LIVERPOOL.",
+  "description": "Xabi Alonso was 4/1 to be sacked on 4 Dec. Then Liverpool came to Stamford Bridge. Can you pick the score? A, B or C.\n\nChelsea beat Crystal Palace 2-1 on 2 Dec with two stoppage-time goals (NBC Sports, VAVEL, 2 Dec 2026). On 4 Dec Betano had Alonso at 4/1 to be the next Premier League manager sacked, about 20% implied, and Sunderland's Regis Le Bris at 5/2 (Bookies.com, 4 Dec 2026). Next: Manchester City away.\n\nWhich of Estevao and Colwill would you trust in the 90th minute?\n\nOdds are bookmaker/market snapshots for information, with the source and date shown in the video. They are not betting advice.\nFootage: Chelsea FC official YouTube channel, used for commentary/news reporting; narration is AI-generated (synthetic voice). Credits and takedown on request.\nMusic: \"Brainiac\" by Alejandro Magana, Mixkit.\n\nMore football news and stories: https://aboutfootball.uk\n#Shorts #Alonso #Chelsea",
+  "tags": [
+   "Xabi Alonso",
+   "Chelsea",
+   "Estevao",
+   "Levi Colwill",
+   "Chelsea v Liverpool",
+   "Premier League",
+   "sack race",
+   "football quiz",
+   "football shorts"
+  ],
+  "pinned_comment": "Did you pick A? The answer is in the video. Drop your pick (A, B or C) and why.",
+  "category": "Sports"
+ },
+ "clips_plan": [
+  {
+   "clip": "10",
+   "moment": "m10",
+   "in_s": 0.0,
+   "out_s": 3.2,
+   "subject_t": 0.3,
+   "subject_box": [
+    0.009,
+    0.011,
+    0.685,
+    0.979
+   ],
+   "event_t": 0.8,
+   "event_kind": "talk",
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.3,
+   "why": "L1 claim 'Alonso was four-to-one to be sacked' (also the closing echo of frame 1): Alonso crouched on the touchline, hands clasped, tense (peek m10_0.3, face visible 0-1.6 s). Only the first 2.6 s are used in L1; box fills the frame so blur is light."
+  },
+  {
+   "clip": "11",
+   "moment": "m11",
+   "in_s": 0.0,
+   "out_s": 4.5,
+   "subject_t": 1.5,
+   "subject_box": [
+    0.3,
+    0.62,
+    0.3,
+    0.25
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.0,
+   "why": "L2 quiz question: Stamford Bridge stand while the card reads Liverpool/score; neutral atmosphere, no claim about the picture. Subject = the slide/pile-on group at the corner flag (no clean single subject), so no blur. Trim at 4.5 s (game-wide after)."
+  },
+  {
+   "clip": "13",
+   "moment": "m13",
+   "in_s": 0.6,
+   "out_s": 6.0,
+   "subject_t": 3.0,
+   "subject_box": [
+    0.212,
+    0.306,
+    0.266,
+    0.69
+   ],
+   "event_t": 2.4,
+   "event_kind": "talk",
+   "zoom_punch": 1.12,
+   "slowmo": null,
+   "blur": 0.6,
+   "why": "L3 Alonso backstory (Leverkusen, Real Madrid, Chelsea): clean face close-up of Alonso, no scorebug. ball_marker XABI ALONSO hangs from this track. White-coat man at the right edge in the first ~1 s only."
+  },
+  {
+   "clip": "15",
+   "moment": "m15",
+   "in_s": 0.0,
+   "out_s": 4.3,
+   "subject_t": 3.4,
+   "subject_box": [
+    0.62,
+    0.3,
+    0.15,
+    0.3
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.0,
+   "why": "L4 'Three defeats running. Then Palace: seven losses in a row.': live wide of the Chelsea v Palace match at 0-0 (scorebug), trimmed before the goal at 4.5 s so Mateta's goal is not shown before L5. WIDE shot, players about 60 px: used only as an establishing shot (2x punch would be soft), no tag."
+  },
+  {
+   "clip": "17",
+   "moment": "m17",
+   "in_s": 6.4,
+   "out_s": 8.4,
+   "subject_t": 7.7,
+   "subject_box": [
+    0.319,
+    0.283,
+    0.482,
+    0.462
+   ],
+   "event_t": 7.7,
+   "event_kind": "goal",
+   "zoom_punch": 1.2,
+   "slowmo": "7.4:8.0:0.6",
+   "blur": 0.4,
+   "why": "L5 'Palace led.' (first 1.6 s of the line): replay of the 49' goal after the Martinez spill (scorebug 0-1 CHE-CRY), ball goes in at 7.7 s. Scorer not named on screen (not separable by shirt in this frame); the vo names him and m15/m16 show #14 MATETA."
+  },
+  {
+   "clip": "03",
+   "moment": "m03",
+   "in_s": 3.7,
+   "out_s": 5.7,
+   "subject_t": 4.4,
+   "subject_box": [
+    0.131,
+    0.117,
+    0.222,
+    0.579
+   ],
+   "event_t": 4.45,
+   "event_kind": "strike",
+   "zoom_punch": 1.3,
+   "slowmo": "4.3:5.0:0.5",
+   "blur": 0.8,
+   "why": "L5 'Colwill levelled late.' (line seconds 1.6-3.2): touchline replay, Colwill #6 pokes in at the near post (strike 4.45, ball in net 5.3 s). Shirt 6 readable at 4.3-4.6 s and COLWILL 6 in m02."
+  },
+  {
+   "clip": "09",
+   "moment": "m09",
+   "in_s": 3.5,
+   "out_s": 6.3,
+   "subject_t": 4.7,
+   "subject_box": [
+    0.269,
+    0.161,
+    0.213,
+    0.506
+   ],
+   "event_t": 4.7,
+   "event_kind": "strike",
+   "zoom_punch": 1.35,
+   "slowmo": "4.5:5.3:0.5",
+   "blur": 1.0,
+   "why": "L5 'Ninety-sixth minute: Estevao won it.' (from line second 3.2): hero replay, Estevao #41 takes it on and strikes at 4.7 s, ball in the net by about 5.9 s. Single clear subject. With in_s 3.5 the strike lands near the words 'Estevao won it' (production: retime with the voice)."
+  },
+  {
+   "clip": "18",
+   "moment": "m18",
+   "in_s": 0.0,
+   "out_s": 3.2,
+   "subject_t": 2.6,
+   "subject_box": [
+    0.637,
+    0.383,
+    0.126,
+    0.584
+   ],
+   "event_t": 2.6,
+   "event_kind": "strike",
+   "zoom_punch": 1.3,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "L6 'Ninety-fifth minute, last October: his winner sank Liverpool.': official 'ESTEWOW' replay (Chelsea v Liverpool, 4 Oct 2025, scorebug 1-1 then Chelsea winner). The scorer's shirt is not readable (wide): the lower-third says ARCHIVE · 4 OCT 2025 and no name caption goes on the player. Plays at rate 0.85 so the strike (2.6 s of the clip) lands around the word 'winner'."
+  },
+  {
+   "clip": "19",
+   "moment": "m19",
+   "in_s": 0.3,
+   "out_s": 2.3,
+   "subject_t": 0.9,
+   "subject_box": [
+    0.125,
+    0.061,
+    0.36,
+    0.929
+   ],
+   "event_t": 0.9,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.4,
+   "why": "L6 'sank Liverpool' (last 1.1 s): celebration after the Liverpool winner, Oct 2025 (scorebug 2-1 CHE-LIV in the frame). Close portrait; identity inferred from the clip title, no caption."
+  },
+  {
+   "clip": "07",
+   "moment": "m07",
+   "in_s": 0.0,
+   "out_s": 4.8,
+   "subject_t": 4.4,
+   "subject_box": [
+    0.078,
+    0.206,
+    0.391,
+    0.784
+   ],
+   "event_t": 2.4,
+   "event_kind": "celebration",
+   "zoom_punch": 1.1,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "L7 'Alonso called it paper talk.': Alonso embraces a player then walks back smiling and clapping (box = Alonso at 4.4 s). Slow (rate about 0.8) to fill the line. The picture does not claim the quote was said at this moment."
+  },
+  {
+   "clip": "06",
+   "moment": "m06",
+   "in_s": 0.0,
+   "out_s": 4.4,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.531,
+    0.05,
+    0.213,
+    0.94
+   ],
+   "event_t": 1.9,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.3,
+   "why": "L8 forecast: generic Chelsea celebration at Stamford Bridge (Estevao run and slide, fans). No factual claim is made by the picture; the vo is the market line and 'My read'. Trim before the pile-on ends."
+  },
+  {
+   "clip": "08",
+   "moment": "m08",
+   "in_s": 0.0,
+   "out_s": 2.6,
+   "subject_t": 1.5,
+   "subject_box": [
+    0.416,
+    0.111,
+    0.341,
+    0.879
+   ],
+   "event_t": 1.5,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.3,
+   "why": "L8 close: pile-on hug (Colwill 6, Rogers 17, Estevao). Short clip (2.6 s): freeze the last frame if needed."
+  },
+  {
+   "clip": "14",
+   "moment": "m13",
+   "in_s": 3.4,
+   "out_s": 5.2,
+   "subject_t": 3.4,
+   "subject_box": [
+    0.212,
+    0.306,
+    0.266,
+    0.69
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 1.1,
+   "slowmo": null,
+   "blur": 0.6,
+   "why": "L9 'Lock in your answer.': Alonso still, looking away, no scorebug (second window of m13, separate file from clip 13)."
+  },
+  {
+   "clip": "12",
+   "moment": "m12",
+   "in_s": 2.4,
+   "out_s": 4.9,
+   "subject_t": 3.0,
+   "subject_box": [
+    0.241,
+    0.083,
+    0.382,
+    0.906
+   ],
+   "event_t": 3.0,
+   "event_kind": "celebration",
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.2,
+   "why": "L10 think (2.5 s, silent): Estevao portrait pointing to the sky, natural shallow depth of field, no scorebug; builder adds the slow push-in (drift). Shot dimmed by the hourglass window."
+  },
+  {
+   "clip": "20",
+   "moment": "m20",
+   "in_s": 2.2,
+   "out_s": 5.92,
+   "subject_t": 5.2,
+   "subject_box": [
+    0.5,
+    0.217,
+    0.172,
+    0.59
+   ],
+   "event_t": 5.75,
+   "event_kind": "strike",
+   "zoom_punch": 1.25,
+   "slowmo": "5.3:5.92:0.6",
+   "blur": 0.8,
+   "why": "L11 reveal 'It's A. Three-nil. Estevao got the third.': Estevao #41 (ESTEVAO on the shirt) drives and shoots, Chelsea 3-0 Liverpool scorebug visible; ESPN lists his goal at 87'. The clip ends on the strike (the ball in the net is not in the source): freeze the last frame 0.2 s if needed. NOT to be shown before the reveal (scorebug = answer)."
+  },
+  {
+   "clip": "24",
+   "moment": "m20",
+   "in_s": 0.0,
+   "out_s": 2.0,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.381,
+    0.161,
+    0.257,
+    0.745
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 1.0,
+   "slowmo": null,
+   "blur": 0.6,
+   "why": "L12 closer 'Saturday, three-nil.': Estevao #41 on the ball, 3-0 scorebug (first 2 s of m20, separate file from clip 20). After the reveal only."
+  }
+ ]
+}

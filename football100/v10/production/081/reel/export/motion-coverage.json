@@ -1,0 +1,62 @@
+{
+  "master": "081-cubarsi-golden-boy.mp4",
+  "sha256": "935495213bebdca76617b5a78378db35b2a822a8db04c2cc74b988f2e7352045",
+  "fps": 24,
+  "frames": 721,
+  "real_motion_ranges": [
+    [
+      11,
+      72
+    ],
+    [
+      72,
+      127
+    ],
+    [
+      127,
+      181
+    ],
+    [
+      181,
+      249
+    ],
+    [
+      249,
+      304
+    ],
+    [
+      304,
+      372
+    ],
+    [
+      372,
+      439
+    ],
+    [
+      439,
+      490
+    ],
+    [
+      490,
+      540
+    ],
+    [
+      540,
+      597
+    ],
+    [
+      597,
+      662
+    ]
+  ],
+  "generated_ranges": [
+    [
+      560,
+      581
+    ]
+  ],
+  "real_motion_frames": 651,
+  "generated_frames": 21,
+  "real_motion_pct": 90.2913,
+  "generated_pct": 2.9126
+}

@@ -1,0 +1,103 @@
+{
+ "no": 51,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/051_beckham_rapinoe_altidore_and_ertz_vo.mp4",
+ "total": 40.766666666666666,
+ "outro_start": 34.54,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.533333333333333,
+   "end": 5.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 7.6,
+   "end": 9.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "INTERVIEW",
+   "start": 11.6,
+   "end": 13.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 16.866666666666667,
+   "end": 18.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC2",
+   "start": 22.033333333333335,
+   "end": 24.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s06.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 30.333333333333332,
+   "end": 31.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/051/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Two World Cups",
+   "a": 9.533333333333333,
+   "b": 11.033333333333333
+  },
+  {
+   "text": "42 international goals",
+   "a": 14.933333333333334,
+   "b": 16.733333333333334
+  },
+  {
+   "text": "Plano, Texas, 16 April",
+   "a": 27.533333333333335,
+   "b": 29.733333333333334
+  }
+ ],
+ "caption_sprites": 117,
+ "whoosh": [
+  0.0,
+  3.433333333333333,
+  7.5,
+  11.5,
+  16.766666666666666,
+  21.933333333333334,
+  30.23333333333333,
+  34.44
+ ],
+ "shots": 12
+}

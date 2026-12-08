@@ -1,0 +1,173 @@
+[
+  {
+    "first": 10,
+    "end": 49,
+    "camera": "ovalle-fmf-2025.mkv",
+    "mean_luma_change": 2.992,
+    "visibly_active_frame_pairs": 36,
+    "within_shot_pairs": 38,
+    "source_match_mean_luma_error": 1.914
+  },
+  {
+    "first": 49,
+    "end": 92,
+    "camera": "training.mp4",
+    "mean_luma_change": 14.1,
+    "visibly_active_frame_pairs": 42,
+    "within_shot_pairs": 42,
+    "source_match_mean_luma_error": 1.859
+  },
+  {
+    "first": 92,
+    "end": 125,
+    "camera": "training.mp4",
+    "mean_luma_change": 14.082,
+    "visibly_active_frame_pairs": 32,
+    "within_shot_pairs": 32,
+    "source_match_mean_luma_error": 1.658
+  },
+  {
+    "first": 125,
+    "end": 166,
+    "camera": "celebration-short.mp4",
+    "mean_luma_change": 17.004,
+    "visibly_active_frame_pairs": 40,
+    "within_shot_pairs": 40,
+    "source_match_mean_luma_error": 3.566
+  },
+  {
+    "first": 166,
+    "end": 192,
+    "camera": "training.mp4",
+    "mean_luma_change": 0.215,
+    "visibly_active_frame_pairs": 25,
+    "within_shot_pairs": 25,
+    "source_match_mean_luma_error": 1.781
+  },
+  {
+    "first": 192,
+    "end": 219,
+    "camera": "ovalle-fmf-2025.mkv",
+    "mean_luma_change": 4.745,
+    "visibly_active_frame_pairs": 23,
+    "within_shot_pairs": 26,
+    "source_match_mean_luma_error": 1.942
+  },
+  {
+    "first": 219,
+    "end": 253,
+    "camera": "training.mp4",
+    "mean_luma_change": 15.936,
+    "visibly_active_frame_pairs": 33,
+    "within_shot_pairs": 33,
+    "source_match_mean_luma_error": 1.832
+  },
+  {
+    "first": 253,
+    "end": 294,
+    "camera": "training.mp4",
+    "mean_luma_change": 9.97,
+    "visibly_active_frame_pairs": 40,
+    "within_shot_pairs": 40,
+    "source_match_mean_luma_error": 1.786
+  },
+  {
+    "first": 294,
+    "end": 338,
+    "camera": "training.mp4",
+    "mean_luma_change": 10.712,
+    "visibly_active_frame_pairs": 43,
+    "within_shot_pairs": 43,
+    "source_match_mean_luma_error": 1.857
+  },
+  {
+    "first": 338,
+    "end": 382,
+    "camera": "ovalle-fmf-2025.mkv",
+    "mean_luma_change": 0.309,
+    "visibly_active_frame_pairs": 41,
+    "within_shot_pairs": 43,
+    "source_match_mean_luma_error": 1.875
+  },
+  {
+    "first": 382,
+    "end": 424,
+    "camera": "training.mp4",
+    "mean_luma_change": 15.038,
+    "visibly_active_frame_pairs": 41,
+    "within_shot_pairs": 41,
+    "source_match_mean_luma_error": 1.907
+  },
+  {
+    "first": 424,
+    "end": 470,
+    "camera": "celebration-short.mp4",
+    "mean_luma_change": 11.367,
+    "visibly_active_frame_pairs": 45,
+    "within_shot_pairs": 45,
+    "source_match_mean_luma_error": 4.167
+  },
+  {
+    "first": 470,
+    "end": 499,
+    "camera": "ovalle-fmf-2025.mkv",
+    "mean_luma_change": 0.546,
+    "visibly_active_frame_pairs": 23,
+    "within_shot_pairs": 28,
+    "source_match_mean_luma_error": 1.901
+  },
+  {
+    "first": 499,
+    "end": 520,
+    "camera": "ovalle-fmf-2025.mkv",
+    "mean_luma_change": 3.872,
+    "visibly_active_frame_pairs": 19,
+    "within_shot_pairs": 20,
+    "source_match_mean_luma_error": 1.809
+  },
+  {
+    "first": 520,
+    "end": 572,
+    "camera": "celebration-short.mp4",
+    "mean_luma_change": 12.262,
+    "visibly_active_frame_pairs": 51,
+    "within_shot_pairs": 51,
+    "source_match_mean_luma_error": 4.859
+  },
+  {
+    "first": 572,
+    "end": 625,
+    "camera": "training.mp4",
+    "mean_luma_change": 8.766,
+    "visibly_active_frame_pairs": 52,
+    "within_shot_pairs": 52,
+    "source_match_mean_luma_error": 1.781
+  },
+  {
+    "first": 625,
+    "end": 677,
+    "camera": "celebration-short.mp4",
+    "mean_luma_change": 13.025,
+    "visibly_active_frame_pairs": 51,
+    "within_shot_pairs": 51,
+    "source_match_mean_luma_error": 4.555
+  },
+  {
+    "first": 677,
+    "end": 730,
+    "camera": "celebration-short.mp4",
+    "mean_luma_change": 8.583,
+    "visibly_active_frame_pairs": 52,
+    "within_shot_pairs": 52,
+    "source_match_mean_luma_error": 4.527
+  },
+  {
+    "first": 730,
+    "end": 761,
+    "camera": "celebration-short.mp4",
+    "mean_luma_change": 17.944,
+    "visibly_active_frame_pairs": 30,
+    "within_shot_pairs": 30,
+    "source_match_mean_luma_error": 3.445
+  }
+]

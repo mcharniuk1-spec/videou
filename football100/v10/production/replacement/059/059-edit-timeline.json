@@ -1,0 +1,186 @@
+{
+  "fps": 24,
+  "duration": 49.416666666666664,
+  "source": "media/whitehouse-cwc.webm",
+  "shots": [
+    {
+      "scene": "poster",
+      "start_frame": 0,
+      "end_frame": 22,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": "",
+      "static_frames": 14,
+      "transition_frames": 8
+    },
+    {
+      "scene": "archive",
+      "start_frame": 22,
+      "end_frame": 101,
+      "headline": "TWO IN EIGHT.",
+      "detail": "CLUB WORLD CUP FINAL AT METLIFE",
+      "metric": "22′   30′",
+      "metric_detail": "COLE PALMER’S TWO GOALS",
+      "source_in": 0.22,
+      "source_out": 3.511667,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "start_frame": 101,
+      "end_frame": 179,
+      "headline": "THEN CAME THE LIFT.",
+      "detail": "THE CLUB WORLD CUP TROPHY",
+      "metric": "3–0",
+      "metric_detail": "CHELSEA VS PARIS SAINT-GERMAIN",
+      "source_in": 3.51,
+      "source_out": 6.76,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "start_frame": 179,
+      "end_frame": 270,
+      "headline": "THE EUROPEAN CHAMPIONS.",
+      "detail": "CHELSEA HAD TO FACE THE CHAMPIONS LEAGUE WINNERS",
+      "metric": "PSG",
+      "metric_detail": "WINNERS OF THE 2024/25 UEFA CHAMPIONS LEAGUE",
+      "source_in": 12.02,
+      "source_out": 15.811667,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "start_frame": 270,
+      "end_frame": 323,
+      "headline": "CHELSEA WENT AT THEM.",
+      "detail": "LIVE FIELD VIEW  /  ORIGINAL CAMERA",
+      "metric": "CHELSEA VS PSG",
+      "metric_detail": "FINAL  /  METLIFE STADIUM",
+      "source_in": 15.58,
+      "source_out": 17.390833,
+      "rate": 0.82
+    },
+    {
+      "scene": "first",
+      "start_frame": 323,
+      "end_frame": 462,
+      "headline": "LEFT FOOT. FAR CORNER.",
+      "detail": "MALO GUSTO SET UP THE OPENER",
+      "metric": "22′",
+      "metric_detail": "CHELSEA 1–0 PARIS SAINT-GERMAIN"
+    },
+    {
+      "scene": "second",
+      "start_frame": 462,
+      "end_frame": 550,
+      "headline": "SAME FOOT. SAME CORNER.",
+      "detail": "A SECOND FINISH EIGHT MINUTES LATER",
+      "metric": "30′",
+      "metric_detail": "CHELSEA 2–0 PARIS SAINT-GERMAIN"
+    },
+    {
+      "scene": "assist",
+      "start_frame": 550,
+      "end_frame": 654,
+      "headline": "THE PASS FOR THREE.",
+      "detail": "PALMER SENDS JOÃO PEDRO THROUGH",
+      "metric": "43′",
+      "metric_detail": "CHELSEA 3–0 PARIS SAINT-GERMAIN"
+    },
+    {
+      "scene": "archive",
+      "start_frame": 654,
+      "end_frame": 708,
+      "headline": "THREE AT HALF-TIME.",
+      "detail": "FIELD AND STAND VIEWS FROM THE FINAL",
+      "metric": "3–0",
+      "metric_detail": "THE SCORE HELD UNTIL THE FINAL WHISTLE",
+      "source_in": 21.63,
+      "source_out": 23.88,
+      "rate": 1
+    },
+    {
+      "scene": "archive",
+      "start_frame": 708,
+      "end_frame": 761,
+      "headline": "THE GOLDEN BALL.",
+      "detail": "COLE PALMER CARRIES HIS AWARD",
+      "metric": "COLE PALMER",
+      "metric_detail": "PLAYER OF THE TOURNAMENT",
+      "source_in": 26.38,
+      "source_out": 27.44,
+      "rate": 0.48
+    },
+    {
+      "scene": "archive",
+      "start_frame": 761,
+      "end_frame": 811,
+      "headline": "TWO GOALS. ONE ASSIST.",
+      "detail": "CHELSEA WALK UP TO THE PODIUM",
+      "metric": "3 GOALS INVOLVED",
+      "metric_detail": "PALMER’S FINAL  /  22′, 30′, 43′",
+      "source_in": 25.32,
+      "source_out": 26.340833,
+      "rate": 0.49
+    },
+    {
+      "scene": "archive",
+      "start_frame": 811,
+      "end_frame": 881,
+      "headline": "REECE JAMES LIFTS IT.",
+      "detail": "CHELSEA’S CAPTAIN RAISES THE TROPHY",
+      "metric": "CWC WINNERS",
+      "metric_detail": "CHELSEA  /  3–0",
+      "source_in": 32.46,
+      "source_out": 33.976667,
+      "rate": 0.52
+    },
+    {
+      "scene": "archive",
+      "start_frame": 881,
+      "end_frame": 958,
+      "headline": "ON THE PODIUM.",
+      "detail": "CHELSEA’S PLAYERS RECEIVE THEIR AWARDS",
+      "metric": "THE PRESENTATION",
+      "metric_detail": "THE U.S. PRESIDENT AND FIFA OFFICIALS",
+      "source_in": 27.54,
+      "source_out": 29.914167,
+      "rate": 0.74
+    },
+    {
+      "scene": "archive",
+      "start_frame": 958,
+      "end_frame": 1014,
+      "headline": "HE STAYED FOR THE LIFT.",
+      "detail": "WATCH THE RED TIE BESIDE THE TROPHY",
+      "metric": "THE TROPHY LIFT",
+      "metric_detail": "REECE JAMES AND CHELSEA  /  13 JUL 2025",
+      "source_in": 32.69,
+      "source_out": 33.95,
+      "rate": 0.54
+    },
+    {
+      "scene": "archive",
+      "start_frame": 1014,
+      "end_frame": 1096,
+      "headline": "WHICH GETS THE REPLAY?",
+      "detail": "PALMER’S SECOND OR CHELSEA’S TROPHY LIFT?",
+      "metric": "22′  /  30′  /  43′",
+      "metric_detail": "TWO FINISHES AND A THROUGH BALL",
+      "source_in": 30.02,
+      "source_out": 32.445833,
+      "rate": 0.71
+    },
+    {
+      "scene": "poster",
+      "start_frame": 1096,
+      "end_frame": 1186,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": ""
+    }
+  ]
+}

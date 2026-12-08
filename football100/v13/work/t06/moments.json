@@ -1,0 +1,407 @@
+[
+ {
+  "id": "m01",
+  "desc": "Isak goal 1 v Club Brugge (UCL, 25 Nov): scramble in the box, ball in at t_event, Isak #9 close-up celebration from 3.6 s",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=p2GSrlfy3X4",
+  "title": "Highlights: Club Brugge 0-3 Liverpool | Isak & Wirtz Goals In Champions League Win!",
+  "channel": "Liverpool FC",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 8.0,
+  "t_event": 1.9,
+  "in": 0.8,
+  "out": 6.4,
+  "subject_hint": {
+   "t": 4.3,
+   "bbox": [
+    0.497,
+    0.222,
+    0.194,
+    0.768
+   ],
+   "how_identified": "#9 on shirt, close-up at 4.3 s (frame viewed + peek.py box); celebration shot, strike itself is wide so Isak is tiny during the strike"
+  },
+  "quality": "4",
+  "has_burned_in_graphics": "Scorebug top-left 'BRU 0-0 LIV' + UCL badge (x<0.32,y<0.10 of source) and LFC crest top-right; both outside a centred 9:16 crop",
+  "notes": "Strike is a wide-angle scramble: only the celebration is suitable for tracking/punch-in. Researcher wording 'slotted after Szoboszlai pass' NOT verified (no commentary/pass visible). Without audio.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Isak goal 3 v Club Brugge (0-3): wide live run then Isak #9 pointing/celebrating",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=p2GSrlfy3X4",
+  "title": "Highlights: Club Brugge 0-3 Liverpool | Isak & Wirtz Goals In Champions League Win!",
+  "channel": "Liverpool FC",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 8.8,
+  "t_event": 3.8,
+  "in": 3.0,
+  "out": 8.6,
+  "subject_hint": {
+   "t": 6.8,
+   "bbox": [
+    0.12,
+    0.05,
+    0.45,
+    0.95
+   ],
+   "how_identified": "#9 visible in celebration (4.2-8.6 s); during the run he is a tiny figure"
+  },
+  "quality": "3",
+  "has_burned_in_graphics": "Scorebug 'BRU 0-2 LIV' top-left, LFC crest",
+  "notes": "t_event approximate (celebration starts at 4.2 s). This is Isak's chip goal live; wide camera so 9:16 crop is upscaled heavily. Replay in m03.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Isak chip over keeper, replay from behind the goal (Brugge 0-3, 25 Nov): Isak runs onto the ball, chip at ~7.0 s",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=p2GSrlfy3X4",
+  "title": "Highlights: Club Brugge 0-3 Liverpool | Isak & Wirtz Goals In Champions League Win!",
+  "channel": "Liverpool FC",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 8.2,
+  "t_event": 7.0,
+  "in": 5.0,
+  "out": 8.2,
+  "subject_hint": {
+   "t": 7.0,
+   "bbox": [
+    0.64,
+    0.5,
+    0.12,
+    0.3
+   ],
+   "how_identified": "APPROXIMATE: replay of the 0-3 goal (identified by sequence order and the #9 celebration in m02/m04); Isak is tiny, peek.py found no person boxes"
+  },
+  "quality": "2",
+  "has_burned_in_graphics": "No scorebug (replay), only LFC crest top-right",
+  "notes": "Best 'chip over the keeper' picture but low subject size (wide high camera). 'After a long pass from Alisson' NOT verified. Use as a short insert with a graphic arrow rather than a tracked punch-in.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "note_r1_2026-12-07": "Clip 22 (out 0-3.3 s used) under quiz options B/C as a generic wide shot; players not identifiable."
+ },
+ {
+  "id": "m04",
+  "desc": "Isak close-up celebration (arms out, smiling) after the Brugge double",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=p2GSrlfy3X4",
+  "title": "Highlights: Club Brugge 0-3 Liverpool | Isak & Wirtz Goals In Champions League Win!",
+  "channel": "Liverpool FC",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 3.2,
+  "t_event": null,
+  "in": 0.5,
+  "out": 3.2,
+  "subject_hint": {
+   "t": 1.0,
+   "bbox": [
+    0.27,
+    0.12,
+    0.6,
+    0.88
+   ],
+   "how_identified": "close-up face and Standard Chartered shirt; matches the goal-3 celebration sequence"
+  },
+  "quality": "4",
+  "has_burned_in_graphics": "LFC crest top-right only",
+  "notes": "Good reaction shot with a fan crowd behind; first 0.4 s is a blurred transition.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Isak goal 1 v Ipswich (0-1, early Sept): live wide shot, ball in at ~3.1 s; Isak 'ISAK 9' back shot, kneeling celebration, hug",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=P6ZdGvsJ1WM",
+  "title": "Highlights: Ipswich 0-2 Liverpool | Alexander Isak scores two quick-fire goals!",
+  "channel": "Liverpool FC",
+  "published": "2026-09-04",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 9.6,
+  "t_event": 3.1,
+  "in": 2.4,
+  "out": 9.0,
+  "subject_hint": {
+   "t": 4.8,
+   "bbox": [
+    0.2656,
+    0.4167,
+    0.2943,
+    0.5787
+   ],
+   "how_identified": "'ISAK 9' name+number on shirt at 4.4-5.6 s (viewed)"
+  },
+  "quality": "5",
+  "has_burned_in_graphics": "Scorebug top-left 'IPS 0-0 -> 0-1 LIV' + PL badge, LFC crest",
+  "notes": "50 fps. Strike is wide; celebration part is strong and close. Researcher said 'two away goals at Ipswich' - both are in the source highlights; goal 2 is not isolated here (see notes).",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Isak goal 1 v Ipswich, close replay angle: #9 shoots past defender #3, keeper beaten (strike at 2.2 s, keeper dive 3.0-5.5 s)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=P6ZdGvsJ1WM",
+  "title": "Highlights: Ipswich 0-2 Liverpool | Alexander Isak scores two quick-fire goals!",
+  "channel": "Liverpool FC",
+  "published": "2026-09-04",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 7.0,
+  "t_event": 2.2,
+  "in": 0.8,
+  "out": 5.5,
+  "subject_hint": {
+   "t": 2.2,
+   "bbox": [
+    0.5125,
+    0.2222,
+    0.1505,
+    0.462
+   ],
+   "how_identified": "#9 with 'ISAK' name on shirt, peek.py box 2 at the strike frame (viewed)"
+  },
+  "quality": "5",
+  "has_burned_in_graphics": "Scorebug 'IPS 0-1 LIV' top-left, LFC crest",
+  "notes": "BEST striking shot: close low camera, 50 fps, Isak ~15% of frame width, ideal for tracking + blur + punch-in + slow-mo on the strike. First 0.8 s is a wide replay lead-in.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Isak (#9) standing close-up after the Ipswich goals",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=P6ZdGvsJ1WM",
+  "title": "Highlights: Ipswich 0-2 Liverpool | Alexander Isak scores two quick-fire goals!",
+  "channel": "Liverpool FC",
+  "published": "2026-09-04",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 1.9,
+  "t_event": null,
+  "in": 0.0,
+  "out": 1.9,
+  "subject_hint": {
+   "t": 1.2,
+   "bbox": [
+    0.206,
+    0.189,
+    0.472,
+    0.8
+   ],
+   "how_identified": "#9 on shirt at 1.2-1.7 s (viewed)"
+  },
+  "quality": "4",
+  "has_burned_in_graphics": "Scorebug 'IPS 0-2 LIV' top-left, LFC crest",
+  "notes": "Cutaway only (1.9 s).",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Isak winner v Bournemouth (0-1, 20 Sept): live wide shot, goal ~1.8 s, Isak #9 runs out and celebrates (away kit)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=GAvCftCXL0E",
+  "title": "Highlights: Bournemouth 0-1 Liverpool | Isak Goal! Premier League",
+  "channel": "Liverpool FC",
+  "published": "2026-09-20",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.8,
+  "t_event": 1.8,
+  "in": 1.0,
+  "out": 6.5,
+  "subject_hint": {
+   "t": 3.0,
+   "bbox": [
+    0.43,
+    0.33,
+    0.17,
+    0.6
+   ],
+   "how_identified": "#9 on white away shirt at 2.6-6 s (peek.py frame viewed); 'ISAK' also seen on the replay m09"
+  },
+  "quality": "4",
+  "has_burned_in_graphics": "Scorebug 'BOU 0-0 -> 0-1 LIV' top-left + LFC crest",
+  "notes": "Goal itself happens in a crowded goal-mouth (wide). Isak bigger from 2.6 s. Fans-in-stand shots (not included) follow in the source at 81-85 s.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Isak winner v Bournemouth, close replay from the goal line: Isak #9 meets the ball at the near post and scores (strike ~2.2 s, ball in ~2.6 s)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=GAvCftCXL0E",
+  "title": "Highlights: Bournemouth 0-1 Liverpool | Isak Goal! Premier League",
+  "channel": "Liverpool FC",
+  "published": "2026-09-20",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 3.8,
+  "t_event": 2.2,
+  "in": 0.4,
+  "out": 3.6,
+  "subject_hint": {
+   "t": 2.4,
+   "bbox": [
+    0.31,
+    0.33,
+    0.14,
+    0.5
+   ],
+   "how_identified": "#9 + 'ISAK' on white shirt, frame at 98.4 s source viewed with peek.py"
+  },
+  "quality": "4",
+  "has_burned_in_graphics": "Scorebug 'BOU 0-1 LIV' top-left, LFC crest",
+  "notes": "Good tight goal-line angle; contact point is clear. Subject ~14% frame width.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m10",
+  "desc": "Isak reaction in the Everton derby (EVE 1-1 LIV): looks down, shrugs, thumbs-up smile",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=9ER5bjZ4UO0",
+  "title": "Highlights: Everton 1-1 Liverpool | Szoboszlai Scores In Merseyside Derby | Premier League",
+  "channel": "Liverpool FC",
+  "published": "2026-11-29",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 3.4,
+  "t_event": null,
+  "in": 0.0,
+  "out": 3.0,
+  "subject_hint": {
+   "t": 1.2,
+   "bbox": [
+    0.2188,
+    0.1278,
+    0.5505,
+    0.862
+   ],
+   "how_identified": "face/shirt close-up (viewed)"
+  },
+  "quality": "4",
+  "has_burned_in_graphics": "Scorebug 'EVE 1-1 LIV' top-left, LFC crest",
+  "notes": "Contrast/'frustration' reaction shot. The missed chance itself is NOT isolated (see FOOTAGE_NOTES). Last 0.4 s is Everton manager - cut at 3.0.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m11",
+  "desc": "Isak reaction after the derby chance: hands on head by the goal, then wry smile (Everton FC feed)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=M9S2NK65UAQ",
+  "title": "EVERTON v LIVERPOOL | Premier League highlights",
+  "channel": "Everton Football Club",
+  "published": "2026-11-29",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 3.4,
+  "t_event": null,
+  "in": 0.2,
+  "out": 3.2,
+  "subject_hint": {
+   "t": 0.8,
+   "bbox": [
+    0.22,
+    0.08,
+    0.58,
+    0.92
+   ],
+   "how_identified": "face/shirt close-up (viewed); same moment as m10 from the Everton broadcast feed"
+  },
+  "quality": "4",
+  "has_burned_in_graphics": "Everton FC scorebug '1-1 / 36 MIN' top-left (large, outside a centred crop)",
+  "notes": "Hands-on-head = reads as a miss. Live chip 0.0-0.3 s is the wide tail of play, no usable strike.",
+  "hero_player": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m12",
+  "desc": "Szoboszlai goal celebration at Everton (EVE 0-1, 29 Nov): hugs at the corner flag, 'SZOBOSZLAI 8'",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=9ER5bjZ4UO0",
+  "title": "Highlights: Everton 1-1 Liverpool | Szoboszlai Scores In Merseyside Derby | Premier League",
+  "channel": "Liverpool FC",
+  "published": "2026-11-29",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 5.2,
+  "t_event": null,
+  "in": 0.5,
+  "out": 5.2,
+  "subject_hint": null,
+  "quality": "4",
+  "has_burned_in_graphics": "Scorebug 'EVE 0-1 LIV' top-left, LFC crest",
+  "notes": "Context shot for the derby (not the featured player Isak). Szoboszlai's name on shirt visible.",
+  "hero_player": false,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m13",
+  "desc": "Leeds United 2-1 Ipswich Town (5 Dec 2026, Elland Road): goal 1 wide live angle (volley ~12.45 s), winner celebration knee slide front view (91.45-93.3 s), Calvert-Lewin close-up after goal 1 (18.9-20.65 s)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/dl_leeds/leeds_ips.mp4",
+  "src_url": "https://www.youtube.com/watch?v=lhodVnPYiNM",
+  "title": "Leeds United 2-1 Ipswich Town | Premier League highlights | Calvert-Lewin 91st-minute winner!",
+  "channel": "Leeds United Official (verified, channel UCyQcJHDN4uYfPa1DHzKVSnw)",
+  "published": "2026-12-05",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 119.68,
+  "downloaded": "2026-12-07 STORY FIX LANE round 1, yt-dlp format 137 (1080p video only)",
+  "has_burned_in_graphics": "scorebug top-left, Red Bull 'gives you wings' bug top-right (energy drink, not betting). BETANO (betting) boards appear behind the winner build-up 80-90.9 s and in the 93.3+ dissolve and 100-104 s header replay: NOT used. Used windows have grass/crowd/Hisense boards only.",
+  "identity": "Leeds #9; shirt name CALVERT-LEWIN on the back in the 89-91.3 s back shots (not used before the reveal). Clip 19 (wide) shows no legible name.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "clips": [
+   "19",
+   "20",
+   "21"
+  ],
+  "note_r1_2026-12-07": "Clip 19 re-prepped with source out 14.7 (was 13.6)."
+ },
+ {
+  "id": "m14",
+  "desc": "Chelsea 3-0 Liverpool (5 Dec 2026): Isak 'ISAK 9' profile/back close-up at 0-0, 20.45-22.6 s",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t06/raw/dl_chelsea/che_liv.mp4",
+  "src_url": "https://www.youtube.com/watch?v=S69BGpOPjXU",
+  "title": "Highlights: Chelsea 3-0 Liverpool | 10-Man Reds lose at Stamford Bridge",
+  "channel": "Liverpool FC (verified, channel UC9LQwHZoucFT94I2h6JOcjw)",
+  "published": "2026-12-05",
+  "res": "1920x1080",
+  "fps": 50,
+  "duration_s": 120.0,
+  "downloaded": "2026-12-07 STORY FIX LANE round 1, yt-dlp format 137",
+  "has_burned_in_graphics": "CHE 0-0 LIV scorebug top-left and LFC crest top-right (outside the crop); Linglong Tire board behind (tyre brand). BETWAY (betting) boards appear elsewhere in this video (40-60 s): NOT used.",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "clips": [
+   "15"
+  ]
+ },
+ {
+  "id": "x_t05_m04",
+  "desc": "Reused from the t05 pool: Haaland goal reaction, Man City 2-0 Leeds (2 Dec 2026), Man City official. Clip 13 = face close-up 3.0-5.4 s (only the first ~1.8 s used, a Leeds player enters later), clip 14 = HAALAND 9 celebration 0.28-2.5 s (the source frames before the 0.24 s cut show betway boards: excluded).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/t05/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=xOC1zR6wsB4",
+  "channel": "Man City (official)",
+  "published": "2026-12-03",
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision",
+  "clips": [
+   "13",
+   "14"
+  ]
+ }
+]

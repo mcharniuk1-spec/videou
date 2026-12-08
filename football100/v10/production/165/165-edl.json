@@ -1,0 +1,252 @@
+{
+  "fps": 24,
+  "total_frames": 1376,
+  "shots": [
+    {
+      "first": 0,
+      "end": 14,
+      "beat": 1,
+      "visual": "poster",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 14,
+      "end": 88,
+      "beat": 1,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 1.0,
+      "source_out": 4.0833,
+      "motion_label": "RONALDO AT THE INTERVIEW",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 88,
+      "end": 168,
+      "beat": 1,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 103.2,
+      "source_out": 106.5333,
+      "motion_label": "RONALDO ON THE OVATION",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 168,
+      "end": 224,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 8.15,
+      "source_out": 10.4833,
+      "motion_label": "RONALDO ON THE SECOND GOAL",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 224,
+      "end": 280,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 18.9,
+      "source_out": 21.2333,
+      "motion_label": "RONALDO ON THE TEAM",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 280,
+      "end": 337,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 26.0,
+      "source_out": 28.375,
+      "motion_label": "RONALDO ON THE MATCH",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 337,
+      "end": 405,
+      "beat": 3,
+      "visual": "carvajal",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 405,
+      "end": 469,
+      "beat": 3,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 76.75,
+      "source_out": 79.4167,
+      "motion_label": "RONALDO ON THE CHANCE",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 469,
+      "end": 547,
+      "beat": 4,
+      "visual": "kick",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 547,
+      "end": 605,
+      "beat": 4,
+      "visual": "buffon",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 605,
+      "end": 645,
+      "beat": 4,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 66.3,
+      "source_out": 67.9667,
+      "motion_label": "RONALDO ON THE FINISH",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 645,
+      "end": 708,
+      "beat": 5,
+      "visual": "ovation",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 708,
+      "end": 755,
+      "beat": 5,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 107.25,
+      "source_out": 109.2083,
+      "motion_label": "RONALDO ON THE CROWD",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 755,
+      "end": 799,
+      "beat": 5,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 114.1,
+      "source_out": 115.9333,
+      "motion_label": "RONALDO ON THE OVATION",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 799,
+      "end": 872,
+      "beat": 6,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 120.0,
+      "source_out": 123.0417,
+      "motion_label": "RONALDO ON THE MEMORY",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 872,
+      "end": 949,
+      "beat": 6,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 125.1,
+      "source_out": 128.3083,
+      "motion_label": "RONALDO ON JUVENTUS",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 949,
+      "end": 1007,
+      "beat": 7,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 128.42,
+      "source_out": 130.8367,
+      "motion_label": "RONALDO ON THE FANS",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 1007,
+      "end": 1070,
+      "beat": 7,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 132.0,
+      "source_out": 134.625,
+      "motion_label": "RONALDO THANKS THE CROWD",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 1070,
+      "end": 1123,
+      "beat": 8,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 29.0,
+      "source_out": 31.2083,
+      "motion_label": "RONALDO ON THE AWAY WIN",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 1123,
+      "end": 1176,
+      "beat": 8,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 10.98,
+      "source_out": 13.1883,
+      "motion_label": "RONALDO ON THE TEAM",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 1176,
+      "end": 1230,
+      "beat": 8,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 111.15,
+      "source_out": 113.4,
+      "motion_label": "RONALDO ON THE OVATION",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 1230,
+      "end": 1300,
+      "beat": 9,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/165/media/realmadrid-original.mp4",
+      "source_in": 134.7,
+      "source_out": 137.6167,
+      "motion_label": "RONALDO AFTER THE MATCH",
+      "release": "creative_commons_attribution_3_0"
+    },
+    {
+      "first": 1300,
+      "end": 1376,
+      "beat": 9,
+      "visual": "cover",
+      "source_type": "real_photo"
+    }
+  ]
+}

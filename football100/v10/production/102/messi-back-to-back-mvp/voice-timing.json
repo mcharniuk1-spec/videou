@@ -1,0 +1,206 @@
+{
+  "total_frames": 756,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 3.790726,
+      "spoken": "29 goals, 19 assists, one league first."
+    },
+    {
+      "start": 4.083333333333333,
+      "end": 8.937188,
+      "spoken": "Lionel Messi put those numbers up in just 28 regular season games."
+    },
+    {
+      "start": 9.25,
+      "end": 13.921542,
+      "spoken": "28 goals came from open play that alone broke a league record."
+    },
+    {
+      "start": 14.416666666666666,
+      "end": 20.391519,
+      "spoken": "He came one goal contribution short of Carlos Vellas' best season in three fewer matches."
+    },
+    {
+      "start": 20.708333333333332,
+      "end": 29.569762,
+      "spoken": "On the 9th of December, MLS named its regular season MVP. Messi again, nobody in the league had won it two years running."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 1.22,
+      "text": "29 GOALS.",
+      "beat": 0
+    },
+    {
+      "start": 1.22,
+      "end": 2.66,
+      "text": "19 ASSISTS.",
+      "beat": 0
+    },
+    {
+      "start": 2.66,
+      "end": 3.7907,
+      "text": "ONE LEAGUE FIRST.",
+      "beat": 0
+    },
+    {
+      "start": 4.0833,
+      "end": 4.8033,
+      "text": "LIONEL MESSI",
+      "beat": 1
+    },
+    {
+      "start": 4.8033,
+      "end": 6.0033,
+      "text": "PUT THOSE NUMBERS",
+      "beat": 1
+    },
+    {
+      "start": 6.0033,
+      "end": 6.8833,
+      "text": "UP IN JUST",
+      "beat": 1
+    },
+    {
+      "start": 6.8833,
+      "end": 8.9372,
+      "text": "28 REGULAR-SEASON GAMES.",
+      "beat": 1
+    },
+    {
+      "start": 9.25,
+      "end": 10.03,
+      "text": "28 GOALS",
+      "beat": 2
+    },
+    {
+      "start": 10.03,
+      "end": 10.65,
+      "text": "CAME FROM",
+      "beat": 2
+    },
+    {
+      "start": 10.65,
+      "end": 11.49,
+      "text": "OPEN PLAY.",
+      "beat": 2
+    },
+    {
+      "start": 11.49,
+      "end": 12.43,
+      "text": "THAT ALONE",
+      "beat": 2
+    },
+    {
+      "start": 12.43,
+      "end": 13.05,
+      "text": "BROKE A",
+      "beat": 2
+    },
+    {
+      "start": 13.05,
+      "end": 13.9215,
+      "text": "LEAGUE RECORD.",
+      "beat": 2
+    },
+    {
+      "start": 14.4167,
+      "end": 14.7167,
+      "text": "HE CAME",
+      "beat": 3
+    },
+    {
+      "start": 14.7167,
+      "end": 15.9367,
+      "text": "ONE GOAL CONTRIBUTION",
+      "beat": 3
+    },
+    {
+      "start": 15.9367,
+      "end": 16.6767,
+      "text": "SHORT OF",
+      "beat": 3
+    },
+    {
+      "start": 16.6767,
+      "end": 17.7767,
+      "text": "CARLOS VELA’S",
+      "beat": 3
+    },
+    {
+      "start": 17.7767,
+      "end": 18.4167,
+      "text": "BEST SEASON,",
+      "beat": 3
+    },
+    {
+      "start": 18.4167,
+      "end": 19.2767,
+      "text": "IN THREE",
+      "beat": 3
+    },
+    {
+      "start": 19.2767,
+      "end": 20.3915,
+      "text": "FEWER MATCHES.",
+      "beat": 3
+    },
+    {
+      "start": 20.7083,
+      "end": 20.8683,
+      "text": "ON THE",
+      "beat": 4
+    },
+    {
+      "start": 20.8683,
+      "end": 22.0883,
+      "text": "9TH OF DECEMBER,",
+      "beat": 4
+    },
+    {
+      "start": 22.0883,
+      "end": 23.2283,
+      "text": "MLS NAMED ITS",
+      "beat": 4
+    },
+    {
+      "start": 23.2283,
+      "end": 25.5883,
+      "text": "REGULAR-SEASON MVP.",
+      "beat": 4
+    },
+    {
+      "start": 25.5883,
+      "end": 26.7483,
+      "text": "MESSI AGAIN.",
+      "beat": 4
+    },
+    {
+      "start": 26.7483,
+      "end": 27.3883,
+      "text": "NOBODY IN",
+      "beat": 4
+    },
+    {
+      "start": 27.3883,
+      "end": 27.7483,
+      "text": "THE LEAGUE",
+      "beat": 4
+    },
+    {
+      "start": 27.7483,
+      "end": 28.3883,
+      "text": "HAD WON IT",
+      "beat": 4
+    },
+    {
+      "start": 28.3883,
+      "end": 29.5698,
+      "text": "2 YEARS RUNNING.",
+      "beat": 4
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# 165 · Turin motion-first Short
+
+**Final local master.** 698 frames at 24 fps and 29.083 seconds of picture. All 698 frames show Real Madrid’s original match-night interview. A turquoise-kit illustration underscores the bicycle kick for 38 frames, 1.583 seconds or 5.444%. The real face and moving frame stay visible above the artwork. An original boot-contact cue underscores the illustration. Both archive faces on the cover are real photographs. [Master](165-turin-ovation-reel.mp4) · [Encoded contact](qa/encoded-contact.jpg) · [Motion record](motion-coverage.json)
+
+The original closing audio starts at 25.750 and corresponds to source 138.90–142.233. Local speech readback locates “grazie” at source 141.32–142.04. Encoded correlation with the released original exceeds 0.98. The last shot retains the complete source image and its English translation. All 14 source-window samples matched their documented crop and source offsets. The interview does not show the actual goal. [Rights ledger](../SOURCES.md) · [EDL](edl.json) · [Verification](qa/verification.json)
+
+H.264 yuv420p at 1080 × 1920 and stereo AAC at 44.1 kHz fully decoded. Final audio −15.5 LUFS and −3.3 dBTP. 26 uppercase cues checked for timing. The 1080 and 4K covers use Ronaldo’s actual face and one key metric. Use a frame near 0.417 seconds if a separate cover cannot be selected. [Captions](165.srt) · [Metadata](metadata.txt) · [Cover](poster.jpg) · [4K cover](poster-4k.jpg)

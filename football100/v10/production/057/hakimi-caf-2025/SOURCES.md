@@ -1,0 +1,30 @@
+# Hakimi’s 2025 CAF award
+
+Event key `2025-11-19-hakimi-african-player-of-year-rabat-knee-walker`. The match-free edit takes place on the red carpet at the 19 November 2025 awards in Rabat, Morocco. The vote is reported as fact under footage of the arrival and press line.
+
+## Original pictures
+
+| Source | Author and licence | Role and limits |
+|---|---|---|
+| [Alyaoum24 arrival camera](https://www.youtube.com/watch?v=is8ZV7j9IKM) | YouTube uploader Alyaoum24, channel UCPzevQHoZvT3jEfvOXEValw; 2025-11-19; direct public metadata “Creative Commons Attribution license (reuse allowed)” [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). 5,593 views at intake. | First-hand Alyaoum24 red carpet. Consistent Alyaoum24 logo, own framing and borders across 77.900s. Viewable other photographers provide an independent reality check. Keep native picture geometry and all marks. Raw original audio excluded. Ingress includes medical knee walker and dismount. Skips source outro. |
+| [Alyaoum24 red-carpet reporter camera](https://www.youtube.com/watch?v=jGY6BxKCILk) | Same creator, date and verified Creative Commons Attribution licence [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 3,217 views at intake. | Own Alyaoum24 microphone flag and source marks. Original on-the-scene reporters, with no included quoted speech. Audited alternate, absent from the master. Final edit avoids juxtaposing an unnamed reporter with the Salah and Osimhen captions. |
+| Stills at 15.84s and 42.75s | Alyaoum24 same 19 Nov carpet and licence as arrival above. | Full intact native rectangles. Hakimi alone and Hakimi with his mother. No simulated photographic face. |
+| `art/hakimi-neosynthwave-atlas.png` | About Football original ImageGen illustrations. | Two fully isolated hero poses and two isolated props. Only 26 composited cels below the intact photo/video line. Symbolic award, separate from official trophy. |
+
+Video track only retrieved from both uploads for review. The master uses only the arrival camera. No CAF award broadcast, beIN match film, FIFA match feed, late 2026 archive or unrelated source audio. Bios/manufacturer backdrop inspected for CAF Awards, TotalEnergies, Haier and Visit Morocco logos. The excerpt preserves source marks and the complete 16:9 picture. On fourteen cuts it duplicates the intact frame as a synchronized smaller panel next to a proportional portrait crop from that same camera. Photos are exact event frame extracts. Alyaoum24 supplies licence via exact item publication rather than a presumption based on its news website.
+
+## Fact check
+
+- [CAF winners and season record](https://www.cafonline.com/news/achraf-hakimi-ghizlane-chebbak-lead-morocco-s-golden-night-at-caf-awards-2025/) and [CAF event announcement](https://www.cafonline.com/news/caf-awards-2025-to-be-staged-in-rabat-morocco-on-19-november/) verify the date, place, category and winner. CAF also reports Ghizlane Chebbak won the women’s award, a separate award.
+- [CAF full voting report, page 3](https://www.cafonline.com/media/ynzd50qe/caf-awards-2025-voting-results__.pdf#page=3), read as rendered original PDF. Hakimi 402 coaches/captains + 131 media = 533 points; runner-up Salah 241 + 76 = 317; third Osimhen 182 + 58 = 240. All figures are points, not number of voters. [CAF shortlist](https://www.cafonline.com/news/mohamed-salah-achraf-hakimi-and-victor-osimhen-make-shortlist-for-men-s-player-of-the-year-at-caf-awards-2025/).
+- [PSG's 5 November PSG–Bayern medical bulletin](https://www.psg.fr/content/point-medical-concernant-achraf-hakimi-ousmane-dembele-nuno-mendes-et-desire-doue-paris-saint-germain-fc-bayern-munich-uefa-champions-league-2025-2026) records severe sprain of the left ankle. Use the already public team statement only.
+- [CAF winners history](https://www.cafonline.com/news/the-rich-history-of-the-caf-mens-player-of-the-year-award/) identifies Mustapha Hadji as Morocco's 1998 winner and the intervening winner list has other nationalities.
+- [SNRT original red-carpet reporting](https://snrtnews.com/ar/article/achraf-hakimi-present-aux-caf-awards-en-compagnie-de-sa-famille-141524) and [Le360 original corroborating coverage](https://sport.le360.ma/football/caf-awards-2025-achraf-hakimi-futur-ballon-dor-africain-fait-son-entree-aux-cotes-de-sa-mere-et-de_MXPAC5GN5FGCBF73ZQZANKK4OA/) identify his mother and brother in the same family pose. These alternate films are fact references only. The reader-safe voice says “his mum” without naming or inventing details.
+
+## Demand and duplicates
+
+[ESPN UK’s 15-second independent knee-walker upload](https://www.youtube.com/watch?v=qkxRJ7SAXIU) 132,802 views at check, [ESPN FC’s 19-second angle](https://www.youtube.com/watch?v=hSz2gPKA-I0) 46,129 views. Both are demand references with no confirmed reusable licence. The human arrival is stronger short-form framing than a generic awards recap. The 533-to-317 voting reveal answers why this strange entrance mattered.
+
+Original 057's PSG–Le Havre 5–1, 30 Oct 2026, remains different. [PSG stats](https://www.psg.fr/content/stats-facts-retour-sur-la-victoire-au-havre-paris-saint-germain-ligue-1-2026-2027) confirm 3 goals and 2 assists and 127th Luis Enrique win. Existing c0–c4 are already reframed with incomplete mark lineage and apparent feed graphics. PSG public matchcentre `V2fMkAb5nKU` standard metadata. No exact footage with affirmative grant cleared.
+
+A separate alternate, 2022 Spain–Morocco Panenka to first quarter-final, has potential exact original outside-the-stadium camera via [Genk streets](https://www.youtube.com/watch?v=ktQxL7-49Mg) and [Guineematin Conakry watch party](https://www.youtube.com/watch?v=A57WKedzHpk), both explicitly CC BY at check. These clips aren't used; original Hakimi footage is much stronger here. The CAF 2025 red carpet and first African player award are separately indexed from 137’s PSG first UCL win in Munich (May) and 124’s Arsenal 2026 parade/final. `verify.py` checks source IDs, event key and equivalent subject/hook across scoped prior catalogues.

@@ -1,0 +1,176 @@
+{
+  "fps": 24,
+  "frames": 708,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 39,
+      "camera": "training",
+      "source_in": 1540.17,
+      "source_out": 1541.795,
+      "scene": "Marta steadies the football, Lula on the left, and teammates surround them"
+    },
+    {
+      "first": 39,
+      "end": 79,
+      "camera": "training",
+      "source_in": 1560.77,
+      "source_out": 1562.436667,
+      "scene": "The reverse camera follows Marta carrying the ball"
+    },
+    {
+      "first": 79,
+      "end": 117,
+      "camera": "training",
+      "source_in": 1533.78,
+      "source_out": 1535.363333,
+      "scene": "Marta steps out from the front line of players to the ball"
+    },
+    {
+      "first": 117,
+      "end": 144,
+      "camera": "training",
+      "source_in": 1548.62,
+      "source_out": 1549.745,
+      "scene": "Marta turns back towards the applauding players"
+    },
+    {
+      "first": 144,
+      "end": 184,
+      "camera": "training",
+      "source_in": 486.94,
+      "source_out": 488.606667,
+      "scene": "Brasília ground, stands and the moving delegation"
+    },
+    {
+      "first": 184,
+      "end": 222,
+      "camera": "training",
+      "source_in": 567.0,
+      "source_out": 568.583333,
+      "scene": "From the near camera, players assemble for the group picture"
+    },
+    {
+      "first": 222,
+      "end": 257,
+      "camera": "training",
+      "source_in": 588.54,
+      "source_out": 589.998333,
+      "scene": "Players arrange the front row beside coach Pia Sundhage"
+    },
+    {
+      "first": 257,
+      "end": 293,
+      "camera": "training",
+      "source_in": 655.02,
+      "source_out": 656.52,
+      "scene": "The first-party camera shows the black number-ten shirt lifted for Lula"
+    },
+    {
+      "first": 293,
+      "end": 328,
+      "camera": "training",
+      "source_in": 1298.71,
+      "source_out": 1300.168333,
+      "scene": "Lula talks to the group on the grass, field camera close to the microphone"
+    },
+    {
+      "first": 328,
+      "end": 365,
+      "camera": "training",
+      "source_in": 1125.58,
+      "source_out": 1127.121667,
+      "scene": "The camera from the other side sees the team around the microphone"
+    },
+    {
+      "first": 365,
+      "end": 404,
+      "camera": "training",
+      "source_in": 1543.14,
+      "source_out": 1544.765,
+      "scene": "Marta with the ball gestures back towards the squad"
+    },
+    {
+      "first": 404,
+      "end": 439,
+      "camera": "training",
+      "source_in": 773.89,
+      "source_out": 775.348333,
+      "scene": "Players and visitors reposition after the group picture"
+    },
+    {
+      "first": 439,
+      "end": 480,
+      "camera": "training",
+      "source_in": 906.71,
+      "source_out": 908.418333,
+      "scene": "The side camera sees people listening and the Mané Garrincha stands"
+    },
+    {
+      "first": 480,
+      "end": 517,
+      "camera": "training",
+      "source_in": 1476.18,
+      "source_out": 1477.721667,
+      "scene": "The microphone passes through the front row of Brazilian players"
+    },
+    {
+      "first": 517,
+      "end": 556,
+      "camera": "training",
+      "source_in": 987.35,
+      "source_out": 988.975,
+      "scene": "The players’ expressions behind the microphone from the reverse field camera"
+    },
+    {
+      "first": 556,
+      "end": 593,
+      "camera": "training",
+      "source_in": 669.13,
+      "source_out": 670.671667,
+      "scene": "A genuine yellow team shirt is unfolded in front of the squad"
+    },
+    {
+      "first": 593,
+      "end": 631,
+      "camera": "training",
+      "source_in": 1516.75,
+      "source_out": 1518.333333,
+      "scene": "The reverse field camera follows the team applauding"
+    },
+    {
+      "first": 631,
+      "end": 671,
+      "camera": "training",
+      "source_in": 1553.06,
+      "source_out": 1554.726667,
+      "scene": "Players applaud around Marta and her football"
+    },
+    {
+      "first": 671,
+      "end": 708,
+      "camera": "training",
+      "source_in": 1565.48,
+      "source_out": 1567.021667,
+      "scene": "Marta holds onto the football as the team closes in around her"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 43,
+      "end": 74
+    }
+  ]
+}

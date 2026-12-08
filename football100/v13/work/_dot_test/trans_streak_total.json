@@ -1,0 +1,21 @@
+{
+ "fps": 30,
+ "duration": 4,
+ "style": "dot",
+ "captions": [],
+ "subject_tracks": [],
+ "items": [
+  {
+   "type": "transition",
+   "t": 1.7,
+   "len": 0.6,
+   "props": {
+    "kind": "streak",
+    "theme": "paper",
+    "label": "3 - 1",
+    "seed": 9,
+    "covers_cut": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "transcript": [
+    {
+      "text": "Hoy soy uno de los vuestros.",
+      "start": 0.0,
+      "end": 1.66
+    }
+  ],
+  "engine": "faster-whisper small, cached weights, CPU",
+  "expected": "Hoy soy uno de los vuestros."
+}

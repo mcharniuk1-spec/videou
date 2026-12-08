@@ -1,0 +1,223 @@
+{
+ "id": "_asm_test",
+ "fps": 30,
+ "frames": 449,
+ "duration_s": 14.966666666666667,
+ "speech_s": 12.715,
+ "lines": [
+  {
+   "i": 0,
+   "start_s": 0.0,
+   "lead_s": 0.25,
+   "voice_start_s": 0.25,
+   "voice_dur_s": 3.534,
+   "gap_s": 0.3,
+   "end_s": 4.084,
+   "wav": "v13/work/_asm_test/voice/_asm_test_1.wav",
+   "f0": 0,
+   "f1": 123
+  },
+  {
+   "i": 1,
+   "start_s": 4.084,
+   "lead_s": 0.1,
+   "voice_start_s": 4.183999999999999,
+   "voice_dur_s": 6.687,
+   "gap_s": 0.3,
+   "end_s": 11.171,
+   "wav": "v13/work/_asm_test/voice/_asm_test_2.wav",
+   "f0": 123,
+   "f1": 335
+  },
+  {
+   "i": 2,
+   "start_s": 11.171,
+   "lead_s": 0.1,
+   "voice_start_s": 11.270999999999999,
+   "voice_dur_s": 2.494,
+   "gap_s": 1.2,
+   "end_s": 14.966666666666667,
+   "wav": "v13/work/_asm_test/voice/_asm_test_3.wav",
+   "f0": 335,
+   "f1": 449
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "j": 0,
+   "clip": "01",
+   "f0": 0,
+   "n": 62,
+   "a": 0.21866666666666656,
+   "rate": 1.0,
+   "freeze_s": 0.0,
+   "mode": "trim@event",
+   "src_len": 6.0,
+   "event": {
+    "t": 1.5,
+    "kind": "goal"
+   },
+   "into": "cut",
+   "into_f": 5,
+   "drift": 0.03,
+   "drift_dir": "in",
+   "head_f": 0,
+   "tail_f": 3,
+   "t0_s": 0.0,
+   "t1_s": 2.0667
+  },
+  {
+   "line": 0,
+   "j": 1,
+   "clip": "03",
+   "f0": 62,
+   "n": 61,
+   "a": 0.0,
+   "rate": 1.0,
+   "freeze_s": 0.033333333333333215,
+   "mode": "trim+freeze(<=3f)",
+   "src_len": 2.0,
+   "event": {
+    "t": 1.0,
+    "kind": "talk"
+   },
+   "into": "dissolve",
+   "into_f": 6,
+   "drift": 0.03,
+   "drift_dir": "out",
+   "head_f": 3,
+   "tail_f": 0,
+   "track_id": "ronaldo_test",
+   "t0_s": 2.0667,
+   "t1_s": 4.1
+  },
+  {
+   "line": 1,
+   "j": 0,
+   "clip": "02",
+   "f0": 123,
+   "n": 104,
+   "a": 0.0,
+   "rate": 1.0,
+   "freeze_s": 0.4666666666666668,
+   "mode": "freeze_last",
+   "src_len": 3.0,
+   "event": null,
+   "into": "cut",
+   "into_f": 5,
+   "drift": 0.03,
+   "drift_dir": "in",
+   "head_f": 0,
+   "tail_f": 0,
+   "t0_s": 4.1,
+   "t1_s": 7.5667
+  },
+  {
+   "line": 1,
+   "j": 1,
+   "clip": "04",
+   "f0": 227,
+   "n": 108,
+   "a": 0.0,
+   "rate": 0.8333333333333333,
+   "freeze_s": 0.0,
+   "mode": "slow x0.83",
+   "src_len": 3.0,
+   "event": {
+    "t": 2.0,
+    "kind": "strike"
+   },
+   "into": "cut",
+   "into_f": 5,
+   "drift": 0.03,
+   "drift_dir": "out",
+   "head_f": 0,
+   "tail_f": 3,
+   "t0_s": 7.5667,
+   "t1_s": 11.1667
+  },
+  {
+   "line": 2,
+   "j": 0,
+   "clip": "03",
+   "f0": 335,
+   "n": 57,
+   "a": 0.0,
+   "rate": 1.0,
+   "freeze_s": 0.0,
+   "mode": "trim@event",
+   "src_len": 2.0,
+   "event": {
+    "t": 1.0,
+    "kind": "talk"
+   },
+   "into": "dip",
+   "into_f": 6,
+   "drift": 0.03,
+   "drift_dir": "in",
+   "head_f": 3,
+   "tail_f": 0,
+   "track_id": "ronaldo_test_2",
+   "t0_s": 11.1667,
+   "t1_s": 13.0667
+  },
+  {
+   "line": 2,
+   "j": 1,
+   "clip": "01",
+   "f0": 392,
+   "n": 57,
+   "a": 3.0,
+   "rate": 1.0,
+   "freeze_s": 0.0,
+   "mode": "trim",
+   "src_len": 6.0,
+   "event": {
+    "t": 1.5,
+    "kind": "goal"
+   },
+   "into": "cut",
+   "into_f": 5,
+   "drift": 0.0,
+   "drift_dir": "out",
+   "head_f": 0,
+   "tail_f": 0,
+   "t0_s": 13.0667,
+   "t1_s": 14.9667
+  }
+ ],
+ "clips": {
+  "01": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "C": 6.0,
+   "nb": 180
+  },
+  "03": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "C": 2.0,
+   "nb": 60
+  },
+  "02": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "C": 3.0,
+   "nb": 90
+  },
+  "04": {
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "C": 3.0,
+   "nb": 90
+  }
+ },
+ "beats_snapped": 1,
+ "beats_used": true,
+ "warnings": []
+}

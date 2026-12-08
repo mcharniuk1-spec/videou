@@ -1,0 +1,30 @@
+{
+  "master": "108-kika-world-cup-first-win.mp4",
+  "sha256": "91d18d78cda3ecc8e1f5fce180ed7102e80493d772cd01f2a4a154adb69e1073",
+  "fps": 24,
+  "frames": 708,
+  "real_motion_ranges": [
+    [
+      14,
+      111
+    ],
+    [
+      112,
+      452
+    ],
+    [
+      489,
+      708
+    ]
+  ],
+  "generated_ranges": [
+    [
+      452,
+      489
+    ]
+  ],
+  "real_motion_frames": 656,
+  "generated_frames": 37,
+  "real_motion_pct": 92.6554,
+  "generated_pct": 5.226
+}

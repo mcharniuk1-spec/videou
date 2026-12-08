@@ -1,0 +1,103 @@
+{
+ "no": 89,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/089_iraola_goes_viral_after_visiting_a_g.mp4",
+ "total": 37.96666666666667,
+ "outro_start": 33.19,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.4,
+   "end": 6.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.466666666666667,
+   "end": 10.233333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 13.166666666666666,
+   "end": 15.166666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC3",
+   "start": 17.1,
+   "end": 19.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 21.1,
+   "end": 22.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 24.866666666666667,
+   "end": 26.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 30.933333333333334,
+   "end": 32.43333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Down-to-earth",
+   "a": 26.8,
+   "b": 27.9
+  }
+ ],
+ "caption_sprites": 102,
+ "whoosh": [
+  0.0,
+  4.25,
+  8.316666666666666,
+  13.016666666666666,
+  16.950000000000003,
+  20.950000000000003,
+  24.71666666666667,
+  30.783333333333335,
+  33.09
+ ],
+ "shots": 12
+}

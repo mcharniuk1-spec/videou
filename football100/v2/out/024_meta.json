@@ -1,0 +1,97 @@
+{
+ "no": 24,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/024_rodri.mp4",
+ "total": 46.56666666666667,
+ "outro_start": 40.46,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.933333333333333,
+   "end": 5.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "INTERVIEW",
+   "start": 10.333333333333334,
+   "end": 12.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 13.6,
+   "end": 15.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 16.933333333333334,
+   "end": 18.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 22.7,
+   "end": 24.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 30.6,
+   "end": 32.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 38.1,
+   "end": 39.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/024/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 128,
+ "whoosh": [
+  0.0,
+  3.833333333333333,
+  10.233333333333334,
+  13.5,
+  16.833333333333332,
+  22.599999999999998,
+  30.5,
+  38.0,
+  40.36
+ ],
+ "shots": 14
+}

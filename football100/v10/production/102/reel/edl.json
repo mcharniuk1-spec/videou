@@ -1,0 +1,84 @@
+{
+  "fps": 24,
+  "frames": 699,
+  "shots": [
+    {
+      "first": 0,
+      "end": 41,
+      "visual": "portrait",
+      "source_second": null
+    },
+    {
+      "first": 41,
+      "end": 90,
+      "visual": "motion",
+      "source_second": 58.55
+    },
+    {
+      "first": 90,
+      "end": 138,
+      "visual": "motion",
+      "source_second": 61.0
+    },
+    {
+      "first": 138,
+      "end": 199,
+      "visual": "motion",
+      "source_second": 0.2
+    },
+    {
+      "first": 199,
+      "end": 236,
+      "visual": "motion",
+      "source_second": 3.65
+    },
+    {
+      "first": 236,
+      "end": 305,
+      "visual": "motion",
+      "source_second": 10.25
+    },
+    {
+      "first": 305,
+      "end": 362,
+      "visual": "motion",
+      "source_second": 13.53
+    },
+    {
+      "first": 362,
+      "end": 415,
+      "visual": "motion",
+      "source_second": 45.7
+    },
+    {
+      "first": 415,
+      "end": 473,
+      "visual": "motion",
+      "source_second": 53.0
+    },
+    {
+      "first": 473,
+      "end": 519,
+      "visual": "motion",
+      "source_second": 55.89
+    },
+    {
+      "first": 519,
+      "end": 571,
+      "visual": "motion",
+      "source_second": 58.22
+    },
+    {
+      "first": 571,
+      "end": 647,
+      "visual": "portrait",
+      "source_second": null
+    },
+    {
+      "first": 647,
+      "end": 699,
+      "visual": "motion",
+      "source_second": 25.0
+    }
+  ]
+}

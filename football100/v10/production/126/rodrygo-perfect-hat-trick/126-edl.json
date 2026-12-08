@@ -1,0 +1,390 @@
+{
+  "fps": 24,
+  "frames": 649,
+  "camera_area": [
+    0,
+    500,
+    1080,
+    500
+  ],
+  "cuts": [
+    {
+      "first": 10,
+      "end": 38,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 4.2,
+      "source_out": 5.366667,
+      "context": "Rodrygo\u2019s original match-day diary greeting",
+      "filter": "fps=24,crop=590:528:664:280,scale=1080:966:flags=lanczos",
+      "area": [
+        0,
+        295,
+        1080,
+        966
+      ]
+    },
+    {
+      "first": 38,
+      "end": 65,
+      "camera": "llegada-rodrygo-june-2019.mp4",
+      "source_in": 67.48,
+      "source_out": 68.605,
+      "context": "Rodrygo holds up the club shirt in June",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 65,
+      "end": 89,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 183.65,
+      "source_out": 184.65,
+      "context": "Rodrygo in the November post-match interview",
+      "filter": "fps=24,crop=1632:756:144:108,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 89,
+      "end": 114,
+      "camera": "llegada-rodrygo-june-2019.mp4",
+      "source_in": 117.95,
+      "source_out": 118.991667,
+      "context": "Throws a presentation ball into the crowd",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 114,
+      "end": 141,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 14.4,
+      "source_out": 15.525,
+      "context": "Crowd waves original Bernab\u00e9u flags",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 141,
+      "end": 166,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 141.65,
+      "source_out": 142.691667,
+      "context": "Match ball on the Champions League pedestal",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 166,
+      "end": 192,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 86.86,
+      "source_out": 87.943333,
+      "context": "Real Madrid prepare to warm up on the same night",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 192,
+      "end": 217,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 111.18,
+      "source_out": 112.221667,
+      "context": "Own field-level camera follows warm-ups",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 217,
+      "end": 243,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 119.24,
+      "source_out": 120.323333,
+      "context": "Players run through the warm-up",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 243,
+      "end": 266,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 124.88,
+      "source_out": 125.838333,
+      "context": "Team moves through a close warm-up shot",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 266,
+      "end": 293,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 150.8,
+      "source_out": 151.925,
+      "context": "Home crowd before kick-off",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 293,
+      "end": 320,
+      "camera": "llegada-rodrygo-june-2019.mp4",
+      "source_in": 134.58,
+      "source_out": 135.705,
+      "context": "Rodrygo taps the ball during his presentation",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 320,
+      "end": 345,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 154.0,
+      "source_out": 155.041667,
+      "context": "Flags and scarves in the Bernab\u00e9u",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 345,
+      "end": 371,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 84.75,
+      "source_out": 85.833333,
+      "context": "Wide club camera on the warm-ups",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 371,
+      "end": 398,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 107.58,
+      "source_out": 108.705,
+      "context": "Different warm-up camera angle",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 398,
+      "end": 423,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 92.53,
+      "source_out": 93.571667,
+      "context": "Madrid squad moves across the wide pitch",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 423,
+      "end": 450,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 12.08,
+      "source_out": 13.205,
+      "context": "Fans at close range at the stadium",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 450,
+      "end": 479,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 175.23,
+      "source_out": 176.438333,
+      "context": "Fans remain behind the club\u2019s post-match camera",
+      "filter": "fps=24,crop=1632:756:144:108,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 479,
+      "end": 507,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 177.22,
+      "source_out": 178.386667,
+      "context": "Benzema answers the club camera after the game",
+      "filter": "fps=24,crop=1632:756:144:108,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 507,
+      "end": 532,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 128.73,
+      "source_out": 129.771667,
+      "context": "Benzema runs past the pitchside warm-up camera",
+      "filter": "fps=24,crop=1920:890:0:66,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 532,
+      "end": 561,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 185.54,
+      "source_out": 186.748333,
+      "context": "Rodrygo speaks after his hat-trick",
+      "filter": "fps=24,crop=1632:756:144:108,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 561,
+      "end": 589,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 180.95,
+      "source_out": 182.116667,
+      "context": "Home fans wave the club\u2019s flags",
+      "filter": "fps=24,crop=1632:756:144:108,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    },
+    {
+      "first": 589,
+      "end": 617,
+      "camera": "real-madrid-galatasaray-diary.mp4",
+      "source_in": 6.53,
+      "source_out": 7.696667,
+      "context": "Rodrygo\u2019s own match-day diary close",
+      "filter": "fps=24,crop=590:528:664:280,scale=1080:966:flags=lanczos",
+      "area": [
+        0,
+        295,
+        1080,
+        966
+      ]
+    },
+    {
+      "first": 617,
+      "end": 649,
+      "camera": "llegada-rodrygo-june-2019.mp4",
+      "source_in": 109.75,
+      "source_out": 111.083333,
+      "context": "Rodrygo walks out from the Bernab\u00e9u tunnel during the June presentation",
+      "filter": "fps=24,crop=1632:756:144:108,scale=1080:500:flags=lanczos",
+      "area": [
+        0,
+        500,
+        1080,
+        500
+      ]
+    }
+  ],
+  "cover": [
+    0,
+    10
+  ],
+  "generated": [
+    [
+      269,
+      284
+    ],
+    [
+      394,
+      409
+    ],
+    [
+      544,
+      559
+    ]
+  ]
+}

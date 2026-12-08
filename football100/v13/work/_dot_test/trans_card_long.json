@@ -1,0 +1,18 @@
+{
+ "fps": 30,
+ "duration": 4,
+ "style": "dot",
+ "captions": [],
+ "subject_tracks": [],
+ "items": [
+  {
+   "type": "transition",
+   "t": 1.1,
+   "len": 1.8,
+   "props": {
+    "kind": "card",
+    "theme": "paper"
+   }
+  }
+ ]
+}

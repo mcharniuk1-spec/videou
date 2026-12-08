@@ -1,0 +1,42 @@
+{
+  "master": "126-rodrygo-perfect-hat-trick.mp4",
+  "sha256": "3757668d94206357828de3a371b15594fbf6cc4adafbf3347e482f541b4ac7db",
+  "fps": 24,
+  "frames": 649,
+  "real_motion_ranges": [
+    [
+      10,
+      269
+    ],
+    [
+      284,
+      394
+    ],
+    [
+      409,
+      544
+    ],
+    [
+      559,
+      649
+    ]
+  ],
+  "generated_ranges": [
+    [
+      269,
+      284
+    ],
+    [
+      394,
+      409
+    ],
+    [
+      544,
+      559
+    ]
+  ],
+  "real_motion_frames": 594,
+  "generated_frames": 45,
+  "real_motion_pct": 91.5254,
+  "generated_pct": 6.9337
+}

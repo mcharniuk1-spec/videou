@@ -1,0 +1,1049 @@
+{
+  "id": "t01",
+  "title": "Man Utd were 41% to go down, said Opta. Then they won.",
+  "topic": "RELEGATION RISK",
+  "hook": {
+    "text": "OPTA HAD MAN UTD AT 41 % TO GO DOWN.",
+    "source": "The Analyst (Opta)",
+    "date": "2026-12-03"
+  },
+  "status": {
+    "tag": "MARKET",
+    "color": "#FF5620"
+  },
+  "news_date": "2026-12-05",
+  "voice": {
+    "name": "bm_george",
+    "speed": 1.15,
+    "respell": {
+      "Cunha": "Koonya",
+      "Pochettino": "Potch-ettino"
+    }
+  },
+  "music": {
+    "track": "dot-tech-house-vibes",
+    "start_s": 2.488,
+    "level": 0
+  },
+  "style": {
+    "renderer": "dot",
+    "drift": 0.03
+  },
+  "lead_s": 0.06,
+  "gap_s": 0.12,
+  "quiz": {
+    "type": "number",
+    "question": "17 TEAMS. HOW MANY WENT DOWN?",
+    "question_short": "17 PL TEAMS ON 8 PTS",
+    "options": [
+      {
+        "key": "A",
+        "text": "5 of 17"
+      },
+      {
+        "key": "B",
+        "text": "8 of 17"
+      },
+      {
+        "key": "C",
+        "text": "10 of 17"
+      }
+    ],
+    "correct": "C",
+    "answer_text": "10 of 17",
+    "answer_source": "Opta Analyst, 3 Dec 2026 (PL, 38-game seasons)",
+    "trigger_words": {
+      "card": "How",
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "think_s": 2.5,
+    "answer_sub": "58.8 % were relegated",
+    "kicker": "17 PL TEAMS ON 8 PTS",
+    "question_short_display": "17 PL teams on 8 pts"
+  },
+  "lines": [
+    {
+      "role": "claim",
+      "beat": 1,
+      "vo": "Opta had Manchester United forty-one percent to go down.",
+      "hi": [
+        "forty-one"
+      ],
+      "shots": [
+        {
+          "clip": "01",
+          "dur_s": 2.4
+        },
+        {
+          "clip": "02"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.75,
+          "props": {
+            "name": "ARCHIVE · 25 NOV",
+            "role": "Pochettino · Sporting 2-2 Man Utd"
+          },
+          "t_offset": 2.05
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 1,
+      "vo": "Eight points after thirteen games. Seventeen Premier League teams.",
+      "hi": [
+        "Eight",
+        "Seventeen"
+      ],
+      "shots": [
+        {
+          "clip": "03",
+          "dur_s": 2.6
+        },
+        {
+          "clip": "04",
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 4.55,
+          "props": {
+            "name": "ARCHIVE · 2 DEC",
+            "role": "Newcastle 2-1 Man Utd · Shaw 88'"
+          },
+          "at_word": "Eight"
+        }
+      ],
+      "gap_s": 0.25
+    },
+    {
+      "role": "quiz_q",
+      "beat": 1,
+      "vo": "How many went down? A, five. B, eight. C, ten.",
+      "shots": [
+        {
+          "clip": "05",
+          "rate": 0.55,
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [],
+      "gap_s": 1.45
+    },
+    {
+      "role": "story",
+      "beat": 2,
+      "vo": "Carrick was sacked after ten games. Pochettino lost his first three league games.",
+      "hi": [
+        "three"
+      ],
+      "hero": {
+        "kicker": "Worst start in",
+        "word": "105 yrs",
+        "sub": "Pochettino, 3 league defeats · Yahoo Sports · 3 Dec 2026",
+        "dot": "none",
+        "trigger_word": "Pochettino",
+        "len": 2.4,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "19",
+          "dur_s": 2.62
+        },
+        {
+          "clip": "06"
+        },
+        {
+          "clip": "07"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.25,
+          "props": {
+            "name": "ARCHIVE · 28 NOV",
+            "role": "Man Utd 0-4 Brentford"
+          },
+          "t_offset": 0.3
+        }
+      ],
+      "transition_in": {
+        "kind": "halftone",
+        "theme": "ink",
+        "frames": 12,
+        "hold": 0.067
+      },
+      "lead_s": 0.42
+    },
+    {
+      "role": "story",
+      "beat": 3,
+      "vo": "The odds disagreed: about eighteen percent implied. TSN snapshot, third of December.",
+      "hi": [
+        "eighteen"
+      ],
+      "hero": {
+        "kicker": "Opta said 41",
+        "word": "18 %",
+        "sub": "From +450 (implied) · TSN · 3 Dec 2026, pre-Coventry",
+        "dot": "none",
+        "trigger_word": "eighteen",
+        "len": 2.2,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "08",
+          "dur_s": 3.3
+        },
+        {
+          "clip": "09",
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.35,
+          "props": {
+            "name": "ARCHIVE · 28 NOV",
+            "role": "Man Utd 0-4 Brentford"
+          },
+          "t_offset": 0.3
+        },
+        {
+          "type": "lower_third",
+          "len": 1.8,
+          "props": {
+            "name": "ARCHIVE · 28 NOV",
+            "role": "Brentford celebrate · Man Utd 0-4 Brentford"
+          },
+          "t_offset": 4.14
+        }
+      ],
+      "transition_in": {
+        "kind": "streak",
+        "label": "ODDS",
+        "theme": "ink",
+        "frames": 28
+      }
+    },
+    {
+      "role": "story",
+      "beat": 4,
+      "vo": "Then Saturday. Coventry, three-one. First league win since August.",
+      "hi": [
+        "three-one"
+      ],
+      "hero": {
+        "kicker": "Winless in 11",
+        "word": "3-1",
+        "sub": "v Coventry · ESPN · 5 Dec 2026",
+        "dot": "none",
+        "trigger_word": "three-one",
+        "len": 2.0,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "20",
+          "dur_s": 1.88
+        },
+        {
+          "clip": "18"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.6,
+          "props": {
+            "name": "MAN UTD v COVENTRY",
+            "role": "Old Trafford · Sat 5 Dec"
+          },
+          "t_offset": 0.2
+        }
+      ],
+      "transition_in": {
+        "kind": "dot_wipe",
+        "anchor": {
+          "track": "clip:20"
+        },
+        "anchor_out": {
+          "track": "clip:20"
+        },
+        "theme": "ink"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 5,
+      "vo": "By the tenth minute, Cunha had scored twice.",
+      "hi": [
+        "tenth"
+      ],
+      "hero": {
+        "kicker": "Two goals by",
+        "word": "10'",
+        "sub": "Cunha, 8' and 10' · ESPN · 5 Dec 2026",
+        "dot": "none",
+        "trigger_word": "tenth",
+        "len": 2.0,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "17"
+        }
+      ],
+      "items": []
+    },
+    {
+      "role": "story",
+      "beat": 6,
+      "vo": "History: sixty-nine percent of teams under nine points at this stage went down.",
+      "hi": [
+        "sixty-nine"
+      ],
+      "hero": {
+        "kicker": "Below 9 points",
+        "word": "69 %",
+        "sub": "relegated, after 13 games · Opta Analyst · 3 Dec 2026",
+        "dot": "none",
+        "trigger_word": "sixty-nine",
+        "len": 2.2,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "02",
+          "dur_s": 1.8
+        },
+        {
+          "clip": "07",
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.7,
+          "props": {
+            "name": "ARCHIVE · 25 NOV",
+            "role": "Sporting 2-2 Man Utd"
+          },
+          "t_offset": 0.1
+        },
+        {
+          "type": "lower_third",
+          "len": 2.3,
+          "props": {
+            "name": "ARCHIVE · 28 NOV",
+            "role": "Man Utd 0-4 Brentford"
+          },
+          "t_offset": 2.0
+        }
+      ],
+      "transition_in": {
+        "kind": "streak",
+        "label": "HISTORY",
+        "theme": "ink",
+        "frames": 28
+      }
+    },
+    {
+      "role": "story",
+      "beat": 6,
+      "vo": "Opta now: about one in three.",
+      "hi": [
+        "one"
+      ],
+      "hero": {
+        "kicker": "Down from 41",
+        "word": "1 in 3",
+        "sub": "Opta Analyst live table (18th-20th) · 6 Dec 2026",
+        "dot": "none",
+        "trigger_word": "Opta",
+        "len": 2.4,
+        "pos": "upper"
+      },
+      "shots": [
+        {
+          "clip": "06",
+          "dur_s": 1.65
+        },
+        {
+          "clip": "02",
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.65,
+          "props": {
+            "name": "ARCHIVE · 28 NOV",
+            "role": "Man Utd 0-4 Brentford"
+          },
+          "t_offset": 0.05
+        },
+        {
+          "type": "lower_third",
+          "len": 1.2,
+          "props": {
+            "name": "ARCHIVE · 25 NOV",
+            "role": "Pochettino · Sporting 2-2 Man Utd"
+          },
+          "t_offset": 1.8
+        }
+      ],
+      "gap_s": 1.02,
+      "show": "",
+      "srt": "Opta now: about one in three."
+    },
+    {
+      "role": "story",
+      "beat": 7,
+      "vo": "My read: one win buys time, not safety.",
+      "hi": [
+        "safety"
+      ],
+      "shots": [
+        {
+          "clip": "14",
+          "dur_s": 1.55
+        },
+        {
+          "clip": "05",
+          "in_s": 1.5,
+          "into": "dissolve",
+          "into_frames": 6
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.3,
+          "props": {
+            "name": "ARCHIVE · 28 NOV",
+            "role": "Full-time embrace · Man Utd 0-4 Brentford"
+          },
+          "t_offset": 0.3
+        },
+        {
+          "type": "lower_third",
+          "len": 1.1,
+          "props": {
+            "name": "ARCHIVE · 2 DEC",
+            "role": "Newcastle 2-1 Man Utd · Shaw 88'"
+          },
+          "t_offset": 1.65
+        }
+      ],
+      "transition_in": {
+        "kind": "hourglass",
+        "theme": "ink",
+        "frames": 24,
+        "hold": 0.067
+      }
+    },
+    {
+      "role": "lock_in",
+      "beat": 8,
+      "vo": "Lock in your answer.",
+      "shots": [
+        {
+          "clip": "10"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 1.3,
+          "props": {
+            "name": "ARCHIVE · 25 NOV",
+            "role": "Bruno Fernandes · Sporting 2-2 Man Utd"
+          },
+          "t_offset": 0.05
+        }
+      ]
+    },
+    {
+      "role": "think",
+      "beat": 8,
+      "vo": "",
+      "hold_s": 2.5,
+      "shots": [
+        {
+          "clip": "01",
+          "rate": 0.55
+        }
+      ]
+    },
+    {
+      "role": "reveal",
+      "beat": 8,
+      "vo": "It's C. Ten of seventeen. Fifty-nine percent.",
+      "hi": [
+        "Ten",
+        "Fifty-nine"
+      ],
+      "shots": [
+        {
+          "clip": "11",
+          "dur_s": 2.4
+        },
+        {
+          "clip": "13"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.3,
+          "props": {
+            "name": "ARCHIVE · 30 AUG",
+            "role": "Man Utd 5-2 Ipswich"
+          },
+          "t_offset": 0.1
+        },
+        {
+          "type": "lower_third",
+          "len": 1.5,
+          "props": {
+            "name": "ARCHIVE · 25 NOV",
+            "role": "Sporting 2-2 Man Utd"
+          },
+          "t_offset": 2.6
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "t_offset": 0.0,
+          "gain": -16
+        }
+      ]
+    },
+    {
+      "role": "closer",
+      "beat": 8,
+      "vo": "One win, and Opta relaxed a little. Did you pick C?",
+      "gap_s": 1.2,
+      "shots": [
+        {
+          "clip": "17",
+          "in_s": 2.4,
+          "rate": 0.7,
+          "dur_s": 2.4
+        },
+        {
+          "clip": "01",
+          "drift": 0
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "len": 2.3,
+          "props": {
+            "name": "MAN UTD 3-1 COVENTRY",
+            "role": "Old Trafford · Sat 5 Dec 2026"
+          },
+          "t_offset": 0.05
+        },
+        {
+          "type": "lower_third",
+          "len": 1.0,
+          "props": {
+            "name": "ARCHIVE · 25 NOV",
+            "role": "Pochettino · Sporting 2-2 Man Utd"
+          },
+          "t_offset": 2.45
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Opta supercomputer: Man Utd 41.3 % to be relegated (10,000 simulations); 8 points from 13 games; 17 teams had exactly 8 points after 13 matchdays of a 38-game Premier League season and 10 of them (58.8 %) were relegated; 69.4 % of teams with fewer than 9 points at this stage were relegated",
+      "url": "https://theanalyst.com/articles/man-utd-premier-league-relegation-threat-stats",
+      "name": "The Analyst (Opta)",
+      "date": "2026-12-03",
+      "show": true,
+      "hook": true
+    },
+    {
+      "claim": "Man Utd 3-1 Coventry, Old Trafford: Cunha 8' and 10', Fernandes 30', Rudoni pen 53'; Pochettino's first win in charge; ended an 11-match winless run in the Premier League; United 2W-5D-7L, 11 points from 14 (19th in the table shown)",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401879210",
+      "name": "ESPN",
+      "date": "2026-12-05",
+      "show": true
+    },
+    {
+      "claim": "Same match and scorers; standfirst: first game under Pochettino and first Premier League game since August; ended the 11-game winless run; United remain in the relegation zone (kick-off delayed 95 minutes by protests; not used in the script)",
+      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
+      "name": "Sky Sports",
+      "date": "2026-12-05",
+      "show": false
+    },
+    {
+      "claim": "Odds snapshot: Man Utd to be relegated +450 (about 18.2 % implied before margin; opening price +40000); sportsbook not named; article published 3 Dec 2026 13:22 EST, i.e. before the Coventry game",
+      "url": "https://www.tsn.ca/betting/article/what-are-the-odds-manchester-united-is-relegated-from-the-epl/",
+      "name": "TSN",
+      "date": "2026-12-03",
+      "show": false
+    },
+    {
+      "claim": "Pochettino: three defeats from three league games, worst start to a United managerial reign in 105 years; John Chapman also lost his first three games in Nov 1921 (so the start is equalled, not beaten); 2-1 loss at Newcastle",
+      "url": "https://sports.yahoo.com/soccer/articles/pochettino-makes-worst-man-utd-002058610.html",
+      "name": "Yahoo Sports",
+      "date": "2026-12-03",
+      "show": false
+    },
+    {
+      "claim": "Carrick sacked after overseeing the club's worst-ever start to a Premier League season, United in the relegation zone after 10 matches; Pochettino appointed head coach (first match Liverpool, 22 Nov)",
+      "url": "https://www.skysports.com/football/news/13610882/mauricio-pochettino-appointed-as-manchester-united-head-coach-after-michael-carricks-sacking-at-old-trafford",
+      "name": "Sky Sports",
+      "date": "2026-11-13",
+      "show": false
+    },
+    {
+      "claim": "Opta Analyst live predictions table: Man Utd chance of finishing 18th, 19th, 20th = 12.97 % + 11.45 % + 9.47 % = 33.89 % (my own sum, 'about one in three'); projected 40.68 points. The table itself carries no date; page dateModified 2026-12-06",
+      "url": "https://theanalyst.com/competition/premier-league/predictions",
+      "name": "The Analyst (Opta) live table",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "Cross-check: Opta relegation chance cut from 41 % to 34.8 % after the Coventry win; United 11 points, bottom three",
+      "url": "https://www.aol.com/articles/manchester-united-ever-relegated-red-170023000.html",
+      "name": "AOL / USA Today (citing Opta)",
+      "date": "2026-12-05",
+      "show": false
+    },
+    {
+      "claim": "Ipswich 5-2 at Old Trafford, 30 Aug 2026 (Premier League; Fernandes 3, Mbeumo 1, Greaves own goal) was the last league win before Coventry; the 11 league games in between were winless",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Manchester_United_F.C._season",
+      "name": "Wikipedia (2026-27 Manchester United season)",
+      "date": "2026-12-06",
+      "show": false
+    },
+    {
+      "claim": "Sporting 2-2 Man Utd, 25 Nov (Champions League): Fernandes scored a penalty and a long-range goal (archive footage label only)",
+      "url": "https://www.timeslive.co.za/sport/soccer/2026-11-26-fernandes-shines-on-sporting-return-as-man-united-held-lille-stun-bayern/",
+      "name": "Reuters via TimesLIVE",
+      "date": "2026-11-26",
+      "show": false
+    }
+  ],
+  "footage_credits": [
+    "Manchester United (official club channel): 'Man Utd 3-1 Coventry City | Highlights', uploaded 2026-12-05 (moments m17, m18, m20: Cunha's second goal, Fernandes celebrating, a wide Old Trafford shot at 0-0).",
+    "Newcastle United (official club channel): 'Newcastle United 2 Manchester United 1 | Premier League Highlights', uploaded 2026-12-03 (moment m01); 'EXTENDED Premier League Highlights', uploaded 2026-12-04 (moment m02).",
+    "Manchester United (official club channel): 'A Bruno Hat-Trick! | Man Utd 5-2 Ipswich | Highlights', uploaded 2026-08-30 (moments m03, m05); 'Sporting 2-2 Man Utd | Highlights | UEFA Champions League', uploaded 2026-11-26 (moments m08, m09, m10).",
+    "Brentford FC (official club channel): Man Utd 0-4 Brentford highlights, uploaded 2026-11-28 (moments m11, m12, m13, m14, m19 wide Old Trafford shot).",
+    "Rights: uncleared third-party broadcast footage; needs clearance or counsel decision. Never described as licensed. The Coventry shots (L5, L6, closer) are from the Coventry game itself; every other shot is from an earlier match and carries an ARCHIVE lower third with its match and date (except the silent think shot behind the hourglass)."
+  ],
+  "publish": {
+    "title": "MAN UTD ON 8 POINTS AFTER 13 GAMES: HOW MANY WENT DOWN?",
+    "description": "Opta had Man Utd 41 % to go down. Then they beat Coventry 3-1. Can you pick the history stat: A, B or C? The answer is in the video.\n\nFacts, all dated: Opta supercomputer, 41.3 % relegation chance, 3 Dec 2026 (The Analyst). Odds snapshot per TSN, 3 Dec 2026, before the Coventry game: about 18 % implied (+450). Carrick was sacked after ten games, United's worst Premier League start ever (Sky Sports, 13 Nov 2026). Pochettino lost his first three league games, the worst start to a United managerial reign in 105 years (Yahoo Sports, 3 Dec 2026; John Chapman also lost his first three in 1921). Man Utd 3-1 Coventry on 5 Dec 2026: Pochettino's first win, the end of an 11-game league winless run (ESPN). Opta live table, 6 Dec 2026: about one in three (my sum of the 18th, 19th and 20th place chances). My read (opinion, not a prediction of results): one win buys time, not safety.\n\nWhich one would you have picked?\n\nOdds and model figures are snapshots with source and date, for information only, not betting advice. Footage: uncleared third-party broadcast footage (Manchester United, Brentford FC and Newcastle United official channels). The Coventry shots come from Manchester United's official highlights of 5 Dec 2026; all other shots are archive from earlier matches, used as stand-ins and labelled ARCHIVE on screen; credits and takedown/clearance on request. Narration is AI-generated (synthetic voice). Music: \"Tech House vibes\" by Alejandro Magana, Mixkit.\n\nMore football stories: https://aboutfootball.uk\n#Shorts #ManUtd #PremierLeague",
+    "tags": [
+      "Manchester United",
+      "Man Utd",
+      "Pochettino",
+      "Bruno Fernandes",
+      "Opta supercomputer",
+      "relegation",
+      "Premier League",
+      "football quiz"
+    ],
+    "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+    "category": "Sports",
+    "standins": "Stand-in footage: the shots under the Carrick, Opta, odds and history lines are from earlier matches (Sporting 2-2 Man Utd 25 Nov, Man Utd 0-4 Brentford 28 Nov, Newcastle 2-1 Man Utd 2 Dec, Man Utd 5-2 Ipswich 30 Aug) and carry an ARCHIVE label; the shot under the Carrick sentence is a wide view of Old Trafford with no identifiable person."
+  },
+  "clips_plan": [
+    {
+      "clip": "01",
+      "moment": "m09",
+      "in_s": 0.32,
+      "out_s": 1.6,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.3219,
+        0.1167,
+        0.363,
+        0.8731
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.1,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Pochettino, clenched fists, intense (Sporting v Man Utd, 25 Nov; viewed peek m09_1.0). Mood only: under the claim (L1, with ARCHIVE lower third 25 NOV) the picture makes no claim. Reused as the think-time slow shot (rate 0.55) and as the last shot of the closer (ARCHIVE lower third again) so the Short loops to frame 1. Centred crop on the subject box removes the SPO 1-0 MUN scorebug (left) and the MU badge (right). [2026-12-07 build lane: window start 0.2->0.32 s; source frames 0-1 (0.20-0.28 s) belong to the previous scene (goal, crypto.com board) and showed as a 2-frame ghost at frame 0 and in the think shot]"
+    },
+    {
+      "clip": "02",
+      "moment": "m10",
+      "in_s": 0.55,
+      "out_s": 1.4,
+      "subject_t": 0.8,
+      "subject_box": [
+        0.4156,
+        0.2389,
+        0.3005,
+        0.7509
+      ],
+      "event_t": null,
+      "event_kind": "reaction",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Pochettino furious, arms out (0.85 s clean; the first 0.5 s is the goalmouth scramble, skipped). Second claim shot in L1 and again under the 'History: sixty-nine percent ... went down' line (L7, mood of a relegation scare); both uses carry the ARCHIVE lower third 25 NOV, Sporting 2-2. Builder slows ~0.72x and holds the last frame (<1 s)."
+    },
+    {
+      "clip": "03",
+      "moment": "m02",
+      "in_s": 0.6,
+      "out_s": 2.6,
+      "subject_t": 1.5,
+      "subject_box": [
+        0.3375,
+        0.1778,
+        0.2193,
+        0.8065
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Luke Shaw (SHAW 23 verified in peek m02_0.75) running back with the ball after his 88' goal at Newcastle 2-1 Man Utd, 2 Dec = the 13th league game. Under 'Eight points after thirteen games'. Labelled ARCHIVE by lower_third. Telephoto, soft: no punch-in. Clean source, no graphics."
+    },
+    {
+      "clip": "04",
+      "moment": "m01",
+      "in_s": 6.0,
+      "out_s": 7.8,
+      "subject_t": 6.5,
+      "subject_box": [
+        0.3906,
+        0.2278,
+        0.2943,
+        0.762
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Shaw picking the ball out of the net, 23 on the back (viewed peek s_m01_6.5 / m01 6.5). Still Newcastle 2-1, 2 Dec. Motion-blurred, keep under 2.5 s. The wide header (3.45 s) is NOT used: Shaw is 3% of frame there. CLIPS LANE: starts 6.0 s (a wide-shot cut at 5.96 s)."
+    },
+    {
+      "clip": "05",
+      "moment": "m02",
+      "in_s": 3.0,
+      "out_s": 6.0,
+      "subject_t": 4.5,
+      "subject_box": [
+        0.235,
+        0.02,
+        0.235,
+        0.97
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Shaw close-up with the ball under his arm (viewed peek v13s_m02_4.5; red box = Shaw, blue = Newcastle player: pick box 1). Third Newcastle shot under 'History: seventeen teams. How many went down?': the darkened quiz card carries the content, picture is atmosphere. Do not use after 8 s of the raw file (head-down blur)."
+    },
+    {
+      "clip": "06",
+      "moment": "m14",
+      "in_s": 0.68,
+      "out_s": 1.95,
+      "subject_t": 0.83,
+      "subject_box": [
+        0.32,
+        0.1,
+        0.2,
+        0.6
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Pochettino close-up after the 0-4 loss to Brentford, 28 Nov (cleanest Pochettino shot, quality 5; viewed peek m14_0.83). L3: face on screen with the name lower third (first mention of Pochettino comes in the second sentence), then ARCHIVE 28 NOV label; reused in L8 under 'Opta now: about one in three' as mood with the same label. Keep the crop at x >= 0.26 so the burned MUN 0-4 BRE bug (x<0.25, top-left) stays out. CLIPS LANE 2026-12-06: window cut to 0.68-1.95 s (1.3 s): later the face drifts under the scorebug.",
+      "track": "manual: crop centre floored at x=0.415 (clips/06_track_shift.json) so the MUN 0-4 BRE scorebug (x<0.25) stays out"
+    },
+    {
+      "clip": "07",
+      "moment": "m11",
+      "in_s": 6.16,
+      "out_s": 8.75,
+      "subject_t": 6.8,
+      "subject_box": [
+        0.4406,
+        0.1833,
+        0.2286,
+        0.8065
+      ],
+      "event_t": 8.8,
+      "event_kind": "goal",
+      "zoom_punch": 1.12,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Close replay of Callum Wilson's first Brentford goal v Man Utd, 28 Nov (ball in the net about 8.8 s; Martinez 6 and Maguire 5 beaten; viewed per FOOTAGE_NOTES). L3: one of the three defeats ('lost his first three league games'); ARCHIVE lower third 28 NOV 0-4. L7: mood under 'went down'. Do not caption the scorer. Tiny BRE bug top-left cropped by the centred 9:16 window. CLIPS LANE: starts after the wide-to-close cut at 6.12 s and ends 8.75 s (an LED sponsor board becomes legible behind the goal after 8.8 s); zoom-base 1.12 pushes a board at the top edge out of frame.",
+      "zoom_base": 1.12
+    },
+    {
+      "clip": "08",
+      "moment": "m13",
+      "in_s": 0.8,
+      "out_s": 3.3,
+      "subject_t": 1.19,
+      "subject_box": [
+        0.65,
+        0.1,
+        0.1755,
+        0.6565
+      ],
+      "event_t": 2.2,
+      "event_kind": "goal",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Schade's 4th Brentford goal at Old Trafford, 28 Nov (0-4): ball rolls in, keeper beaten (viewed peek s_m13_2.0). Under the TSN odds line: mood of the result that the market had priced around; ARCHIVE lower third. Opens with a dissolve in the source (0-0.5 s) so start at 0.7 s. Crop removes the MUN 0-4 BRE bug. CLIPS LANE: tracker lost Schade at 1 s, so a manual crop path is used; shows Schade, the ball rolling and the ball reaching the net.",
+      "track": "manual crop-centre path (clips/08_track_manual.json): Schade then the ball rolling to goal; tracker lost Schade after 1 s"
+    },
+    {
+      "clip": "09",
+      "moment": "m12",
+      "in_s": 6.0,
+      "out_s": 7.7,
+      "subject_t": 6.26,
+      "subject_box": [
+        0.5,
+        0.2333,
+        0.3505,
+        0.7565
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.6,
+      "why": "Brentford striker laughing in front of the stand after the second goal, 28 Nov (Brentford striped kit; viewed peek m12_6.26). Same game as the previous shot; atmosphere only, no caption on the player. Tiny BRE bug top-left cropped. Keep it short (the odds line is the claim, not this picture). CLIPS LANE: starts 6.0 s (source 5.0-5.94 is the wide shot before the cut)."
+    },
+    {
+      "clip": "10",
+      "moment": "m08",
+      "in_s": 0.8,
+      "out_s": 1.96,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.54,
+        0.15,
+        0.3,
+        0.84
+      ],
+      "event_t": null,
+      "event_kind": "face",
+      "zoom_punch": 1.1,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Bruno Fernandes tight close-up at Sporting, 25 Nov (viewed peek s_m08_1.0, m08_3.8). Used only under 'Lock in your answer.' (focus beat) with the ARCHIVE lower third 25 NOV; it no longer sits under the Coventry line. Crop removes the SPO 1-1 MUN scorebug and badge. CLIPS LANE: starts 0.8 s (source 0.2-0.64 is a wide shot with a bet365 board; 0.64-0.8 is cut/dissolve ghost), ends 1.96 s before the dissolve."
+    },
+    {
+      "clip": "11",
+      "moment": "m05",
+      "in_s": 3.66,
+      "out_s": 5.6,
+      "subject_t": 3.85,
+      "subject_box": [
+        0.525,
+        0.1722,
+        0.2161,
+        0.8065
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.1,
+      "slowmo": null,
+      "blur": 0.8,
+      "why": "Bruno completes the hat-trick v Ipswich (4-1, 30 Aug): knee-slide / running celebration, #8 on shorts (viewed peek m05_3.85). L5 under 'First league win since August': Ipswich 5-2 is the last league win before Coventry (Wikipedia 2026-27 season page); ARCHIVE lower third says exactly that. Reused as the first reveal shot (relief mood, ARCHIVE label). Scorebug (top-left) and MU badge (top-right) cropped by the centred window. [2026-12-07 build lane: window start 3.6->3.66 s; first output frame was a wide shot]"
+    },
+    {
+      "clip": "13",
+      "moment": "m08",
+      "in_s": 2.4,
+      "out_s": 4.3,
+      "subject_t": 3.8,
+      "subject_box": [
+        0.3688,
+        0.0222,
+        0.1693,
+        0.9065
+      ],
+      "event_t": 3.72,
+      "event_kind": "strike",
+      "zoom_punch": 1.2,
+      "slowmo": "3.55:4.15:0.5",
+      "blur": 1.0,
+      "why": "Bruno's long-range strike at Sporting, 25 Nov. Window extended to 2.4-4.3 s after a contact sheet (frames 2.4, 2.8, 3.2, 3.6, 4.0 are close and tracked on #8 with the armband; from 4.4 s the camera goes wide and a FollowScores.com board appears, so the window ends at 4.3). Ball bounces off the turf at 3.55-3.6 s, struck 3.72 s; slowmo 3.55:4.15:0.5 stays. Used alone under 'By the tenth minute, Cunha had scored twice' as an action/goal MOOD shot: it is NOT Cunha and NOT Saturday; the ARCHIVE lower third (25 NOV, Sporting 2-2) says so and the hero card '10'' carries the fact. Reused as the second reveal shot. Only the MU badge top-right to crop. Production lane: if the tracked box drifts, centre on x 0.37-0.55."
+    },
+    {
+      "clip": "14",
+      "moment": "m14",
+      "in_s": 3.3,
+      "out_s": 4.4,
+      "subject_t": 3.6,
+      "subject_box": [
+        0.15,
+        0.0778,
+        0.5005,
+        0.912
+      ],
+      "event_t": null,
+      "event_kind": "embrace",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Pochettino embracing Brentford's head coach after the 0-4 loss, 28 Nov (viewed peek v13s_m14_3.6; Pochettino = long hair on the left, box covers both). Used only under 'My read: one win buys time' (L9) as a human post-defeat moment; ARCHIVE lower third 28 NOV 0-4. Burned MUN 0-4 BRE bug top-left must be cropped (keep crop x >= 0.26). Builder slows it to ~0.72x and holds the last frame. CLIPS LANE: scorebug sits exactly over Pochettino's head, so the clean 9:16 window shows mostly the Brentford coach hugging Pochettino (Pochettino at the left edge, back of head/shoulder). Window 3.3-4.4 s (1.1 s).",
+      "track": "manual crop centre x 0.42->0.46 (clips/14_track_manual.json), keeps MUN 0-4 BRE bug out"
+    },
+    {
+      "clip": "15",
+      "moment": "m03",
+      "in_s": 4.3,
+      "out_s": 6.2,
+      "subject_t": 4.8,
+      "subject_box": [
+        0.3625,
+        0.2944,
+        0.2193,
+        0.6176
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.6,
+      "why": "Bruno kneeling / running celebration after the Ipswich equaliser, 30 Aug (#8; quality 3). L5 first shot (Ipswich 30 Aug = the last league win, labelled so) and the first closer shot (ARCHIVE 30 AUG). Crop removes the 1-1 scorebug and badge."
+    },
+    {
+      "clip": "16",
+      "moment": "m16",
+      "in_s": 4.55,
+      "out_s": 4.95,
+      "subject_t": 4.7,
+      "subject_box": [
+        0.12,
+        0.12,
+        0.32,
+        0.5
+      ],
+      "event_t": null,
+      "event_kind": "talk",
+      "zoom_base": 1.52,
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Pochettino close-up before kick-off, Man Utd v Coventry, 5 Dec 2026 (official Man Utd highlights, src 4.55-4.95 s). Under 'Then Saturday. Coventry'. zoom 1.52 keeps the KICKOFF graphic (y>0.70) out; window short because the handheld camera whips after 4.95 s. Builder plays it at rate 0.4. [fix round 1, 2026-12-07]"
+    },
+    {
+      "clip": "17",
+      "moment": "m17",
+      "in_s": 31.15,
+      "out_s": 34.25,
+      "subject_t": 31.6,
+      "subject_box": [
+        0.4469,
+        0.0056,
+        0.2693,
+        0.9343
+      ],
+      "event_t": 32.7,
+      "event_kind": "goal",
+      "zoom_base": 1.0,
+      "zoom_punch": 1.15,
+      "slowmo": "32.4:33.1:0.5",
+      "blur": 0.8,
+      "why": "Matheus Cunha (#10, CUNHA on the shirt at 2.2 s) dribbles past #6 and scores his second goal (10'), Man Utd 3-1 Coventry, 5 Dec 2026 (score 1-0 before it). Under 'By the tenth minute, Cunha had scored twice' (L6) and, from in_s 2.4 (keeper down, Cunha standing), in the closer. Scorebug top-left and MU badge cropped. [fix round 1]"
+    },
+    {
+      "clip": "18",
+      "moment": "m18",
+      "in_s": 63.55,
+      "out_s": 65.1,
+      "subject_t": 64.2,
+      "subject_box": [
+        0.2625,
+        0.2,
+        0.2349,
+        0.7898
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_base": 1.0,
+      "zoom_punch": 1.0,
+      "slowmo": "63.55:65.1:0.5",
+      "blur": 0.8,
+      "track": "manual: crop centre floored at x=0.43 (clips/18_track_floor.json) so the 3-0 scorebug (x<0.25) stays out",
+      "why": "Bruno Fernandes celebrating after United's third goal (score 3-0), Man Utd 3-1 Coventry, 5 Dec 2026. Under 'Coventry, three-one. First league win since August.' (L5 second shot). No betting boards in the crop (betway boards appear only in the wide shot before 63.44 s). [fix round 1] [fix lane r1 2026-12-07: re-prepped with real 50 fps slow-mo 0.5 (2.97 s) so the 3.9 s slot needs no 1.1 s freeze; story rate removed]"
+    },
+    {
+      "clip": "19",
+      "moment": "m19",
+      "in_s": 32.5,
+      "out_s": 35.3,
+      "subject_t": 33.0,
+      "subject_box": [
+        0.4,
+        0.15,
+        0.2,
+        0.7
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_base": 1.0,
+      "blur": 0,
+      "track": "static centre crop (clips/19_track_static.json)",
+      "why": "Round-2 fix 2026-12-07: wide Old Trafford shot (small players, no identifiable person, TICKETS.MANUTD.COM boards, no betting brand) from Brentford's official Man Utd 0-4 Brentford highlights (28 Nov 2026, match clock 31:14-31:17). Neutral picture under 'Carrick was sacked after ten games' (QA high: Pochettino's face was under Carrick's name). ARCHIVE 28 NOV lower third. Cut to clip 06 (Pochettino) on the word 'Pochettino'."
+    },
+    {
+      "clip": "20",
+      "moment": "m20",
+      "in_s": 19.0,
+      "out_s": 21.3,
+      "subject_t": 19.5,
+      "subject_box": [
+        0.4,
+        0.15,
+        0.2,
+        0.7
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_base": 1.0,
+      "blur": 0,
+      "track": "static centre crop (clips/20_track_static.json)",
+      "why": "Round-2 fix 2026-12-07: wide Old Trafford shot at 0-0 from Manchester United's official Coventry highlights (5 Dec 2026), boards 'AVAILABLE AT UNITED STORE', no betting brand, no identifiable person. Replaces clip 16 (soft x1.52 Pochettino face, QA med) under 'Then Saturday. Coventry,'. Clip 18 follows on 'three-one'."
+    }
+  ]
+}

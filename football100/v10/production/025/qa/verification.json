@@ -1,0 +1,47 @@
+{
+  "duration_s": 53.666667,
+  "frames": 1288,
+  "cuts": 23,
+  "frame_counts": {
+    "real_photo": 826,
+    "real_motion": 245,
+    "ai_illustration": 217
+  },
+  "art_frames": {
+    "corner": 74,
+    "passing": 83,
+    "bow": 60
+  },
+  "motion_windows": [
+    {
+      "source_in": 63.1,
+      "source_out": 65.6,
+      "frames": 60,
+      "ssim": 0.982246
+    },
+    {
+      "source_in": 34.1,
+      "source_out": 36.85,
+      "frames": 66,
+      "ssim": 0.986713
+    },
+    {
+      "source_in": 255.1,
+      "source_out": 257.6,
+      "frames": 60,
+      "ssim": 0.977804
+    },
+    {
+      "source_in": 264.03,
+      "source_out": 266.4883,
+      "frames": 59,
+      "ssim": 0.993002
+    }
+  ],
+  "captions": 43,
+  "all_caps_words": 122,
+  "exact_match_motion_s": 10.208333,
+  "real_picture_share": 83.15,
+  "master_sha256": "2b7b82db31d66436b169b715431b882431cdc50ab1d51e4d2f71dfc003440bb6",
+  "release": "editorial_only_unverified_reuse"
+}

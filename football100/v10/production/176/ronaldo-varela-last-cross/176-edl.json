@@ -1,0 +1,176 @@
+{
+  "fps": 24,
+  "frames": 768,
+  "full_archive_window": [
+    0,
+    407,
+    1080,
+    594
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 44,
+      "camera": "campinas-18",
+      "source_in": 34.18,
+      "source_out": 36.013333,
+      "scene": "Football passes between players at open training, Campinas 18 June"
+    },
+    {
+      "first": 44,
+      "end": 82,
+      "camera": "campinas-18",
+      "source_in": 25.13,
+      "source_out": 26.713333,
+      "scene": "Crowd runs across the frame on the close, panning Campinas stand camera"
+    },
+    {
+      "first": 82,
+      "end": 124,
+      "camera": "campinas-18",
+      "source_in": 50.12,
+      "source_out": 51.87,
+      "scene": "Close training camera tracks Portugal jerseys and loose footballs"
+    },
+    {
+      "first": 124,
+      "end": 166,
+      "camera": "campinas-18",
+      "source_in": 30.13,
+      "source_out": 31.88,
+      "scene": "Fans carry a Cristiano Ronaldo poster at Campinas"
+    },
+    {
+      "first": 166,
+      "end": 207,
+      "camera": "campinas-18",
+      "source_in": 19.46,
+      "source_out": 21.168333,
+      "scene": "The Campinas grandstand is full four days before the USA match"
+    },
+    {
+      "first": 207,
+      "end": 249,
+      "camera": "campinas-18",
+      "source_in": 41.16,
+      "source_out": 42.91,
+      "scene": "Portugal train with the public behind them"
+    },
+    {
+      "first": 249,
+      "end": 292,
+      "camera": "manaus",
+      "source_in": 23.0,
+      "source_out": 24.791667,
+      "scene": "Outside the stadium in Manaus on matchday"
+    },
+    {
+      "first": 292,
+      "end": 334,
+      "camera": "manaus",
+      "source_in": 65.51,
+      "source_out": 67.26,
+      "scene": "Portuguese supporters hold their scarves up before the match"
+    },
+    {
+      "first": 334,
+      "end": 372,
+      "camera": "manaus",
+      "source_in": 26.36,
+      "source_out": 27.943333,
+      "scene": "The USA flag unfurls outside the ground before kick-off"
+    },
+    {
+      "first": 372,
+      "end": 410,
+      "camera": "manaus",
+      "source_in": 89.08,
+      "source_out": 90.663333,
+      "scene": "United States supporters holding a flag in the street"
+    },
+    {
+      "first": 410,
+      "end": 449,
+      "camera": "manaus",
+      "source_in": 29.92,
+      "source_out": 31.545,
+      "scene": "Pre-match Portuguese group in the street, camera from across the pavement"
+    },
+    {
+      "first": 449,
+      "end": 490,
+      "camera": "manaus",
+      "source_in": 36.14,
+      "source_out": 37.848333,
+      "scene": "Portugal supporter raises his arm beside a megaphone before kick-off"
+    },
+    {
+      "first": 490,
+      "end": 530,
+      "camera": "campinas-18",
+      "source_in": 55.33,
+      "source_out": 56.996667,
+      "scene": "Archive practice at Campinas, where Portugal prepared for Manaus"
+    },
+    {
+      "first": 530,
+      "end": 569,
+      "camera": "campinas-18",
+      "source_in": 61.15,
+      "source_out": 62.775,
+      "scene": "Wide native training view behind the original cross illustration"
+    },
+    {
+      "first": 569,
+      "end": 607,
+      "camera": "manaus",
+      "source_in": 70.34,
+      "source_out": 71.923333,
+      "scene": "Matchday fans cheering for Portugal before kick-off"
+    },
+    {
+      "first": 607,
+      "end": 646,
+      "camera": "manaus",
+      "source_in": 4.18,
+      "source_out": 5.805,
+      "scene": "A supporter points and talks into the LUSA microphone before the match"
+    },
+    {
+      "first": 646,
+      "end": 689,
+      "camera": "campinas-12",
+      "source_in": 10.77,
+      "source_out": 12.561667,
+      "scene": "First Campinas open training: Brazil and Portugal flags"
+    },
+    {
+      "first": 689,
+      "end": 731,
+      "camera": "manaus",
+      "source_in": 78.72,
+      "source_out": 80.47,
+      "scene": "Supporters in red being interviewed on matchday before kick-off"
+    },
+    {
+      "first": 731,
+      "end": 768,
+      "camera": "campinas-12",
+      "source_in": 56.53,
+      "source_out": 58.071667,
+      "scene": "Portugal’s training ground: the squad holds a banner thanking Campinas"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 530,
+      "end": 561
+    }
+  ]
+}

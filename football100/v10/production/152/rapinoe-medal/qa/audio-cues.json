@@ -1,0 +1,43 @@
+{
+  "music_bpm": 103,
+  "effects": [
+    [
+      1.3,
+      "mute kick drum"
+    ],
+    [
+      3.21,
+      "short crowd-like riser"
+    ],
+    [
+      14.79,
+      "illustrated ball-to-medal"
+    ],
+    [
+      21.52,
+      "score hit"
+    ],
+    [
+      24.77,
+      "ceremonial chime"
+    ]
+  ],
+  "quote_source_file": "official-clip-174.mp4",
+  "quote_source_time": [
+    17.94,
+    21.44
+  ],
+  "quote_output_time": [
+    16.0,
+    19.5
+  ],
+  "applause_source_file": "official-clip-2570.mp4",
+  "applause_source_time": [
+    63.65,
+    65.9
+  ],
+  "applause_output_time": [
+    28.75,
+    31.0
+  ]
+}

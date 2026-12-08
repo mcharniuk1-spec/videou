@@ -1,0 +1,21 @@
+{
+  "duration_s": 47.416667,
+  "total_frames": 1138,
+  "cuts": 19,
+  "frame_counts": {
+    "archive_photo": 693,
+    "local_match_excerpt": 238,
+    "ai_illustration": 207
+  },
+  "illustrations": {
+    "flight": 77,
+    "aim": 61,
+    "red": 69
+  },
+  "exact_match_motion_s": 9.916667,
+  "documentary_picture_share": 81.81,
+  "caption_cues": 42,
+  "caption_words": 118,
+  "title_length": 54,
+  "master_sha256": "957624b715fa7106f81114347cbd70860f273ec957db993249d7afe7149a8b57"
+}

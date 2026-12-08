@@ -1,0 +1,36 @@
+[
+ {
+  "file": "c1.mp4",
+  "at": 0.5833333333333334,
+  "dur": 2.5,
+  "ss": 3.6,
+  "line": 1,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/072/c1.mp4 (v7 excerpt, original URL not logged)"
+ },
+ {
+  "file": "wm/w02.jpg",
+  "at": 5.166666666666667,
+  "dur": 2.7916666666666665,
+  "ss": 0,
+  "line": 2,
+  "credit": "Photo: https://www.flickr.com/photos/domfell/ / CC BY 2.0",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Billy_Sharp_2017-11-04_1.jpg"
+ },
+ {
+  "file": "c1.mp4",
+  "at": 21.375,
+  "dur": 2.5,
+  "ss": 8.0,
+  "line": 5,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/072/c1.mp4 (v7 excerpt, original URL not logged)"
+ }
+]

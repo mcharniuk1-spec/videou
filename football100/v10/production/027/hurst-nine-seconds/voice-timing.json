@@ -1,0 +1,229 @@
+{
+  "total_frames": 743,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 1.77,
+      "spoken": "Seconds to go. I'm tired.",
+      "source_clip": [
+        114.53,
+        116.3
+      ]
+    },
+    {
+      "start": 2.0833333333333335,
+      "end": 8.114127,
+      "spoken": "England led West Germany 3 -2, Jeff Hurst had already scored twice, nine seconds remained.",
+      "source_clip": null
+    },
+    {
+      "start": 8.416666666666666,
+      "end": 12.496667,
+      "spoken": "If it goes beyond the bar, beyond the sand, into the crowd...",
+      "source_clip": [
+        126.96,
+        131.04
+      ]
+    },
+    {
+      "start": 13.0,
+      "end": 19.949229,
+      "spoken": "That would run down the clock. His left foot's strike flew into the top corner. For two, England had won the World Cup.",
+      "source_clip": null
+    },
+    {
+      "start": 20.25,
+      "end": 29.008844,
+      "spoken": "Hurst was the first man to score three in a World Cup final. 56 years later, Mbappé matched him in the 2022 final.",
+      "source_clip": null
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "SECONDS TO GO.",
+      "beat": 0
+    },
+    {
+      "start": 1.1,
+      "end": 1.77,
+      "text": "I’M TIRED.",
+      "beat": 0
+    },
+    {
+      "start": 2.0833,
+      "end": 2.6433,
+      "text": "ENGLAND LED",
+      "beat": 1
+    },
+    {
+      "start": 2.6433,
+      "end": 3.3633,
+      "text": "WEST GERMANY",
+      "beat": 1
+    },
+    {
+      "start": 3.3633,
+      "end": 4.1633,
+      "text": "3–2.",
+      "beat": 1
+    },
+    {
+      "start": 4.1633,
+      "end": 5.0433,
+      "text": "GEOFF HURST HAD",
+      "beat": 1
+    },
+    {
+      "start": 5.0433,
+      "end": 6.6833,
+      "text": "ALREADY SCORED TWICE.",
+      "beat": 1
+    },
+    {
+      "start": 6.6833,
+      "end": 7.3433,
+      "text": "9 SECONDS",
+      "beat": 1
+    },
+    {
+      "start": 7.3433,
+      "end": 8.1141,
+      "text": "REMAINED.",
+      "beat": 1
+    },
+    {
+      "start": 8.4167,
+      "end": 8.8767,
+      "text": "IF IT GOES",
+      "beat": 2
+    },
+    {
+      "start": 8.8767,
+      "end": 10.3567,
+      "text": "BEYOND THE BAR,",
+      "beat": 2
+    },
+    {
+      "start": 10.3567,
+      "end": 11.7367,
+      "text": "BEYOND THE STAND,",
+      "beat": 2
+    },
+    {
+      "start": 11.7367,
+      "end": 12.4967,
+      "text": "INTO THE CROWD.",
+      "beat": 2
+    },
+    {
+      "start": 13.0,
+      "end": 13.22,
+      "text": "THAT WOULD",
+      "beat": 3
+    },
+    {
+      "start": 13.22,
+      "end": 13.74,
+      "text": "RUN DOWN",
+      "beat": 3
+    },
+    {
+      "start": 13.74,
+      "end": 14.64,
+      "text": "THE CLOCK.",
+      "beat": 3
+    },
+    {
+      "start": 14.64,
+      "end": 15.62,
+      "text": "HIS LEFT-FOOT STRIKE",
+      "beat": 3
+    },
+    {
+      "start": 15.62,
+      "end": 16.16,
+      "text": "FLEW INTO",
+      "beat": 3
+    },
+    {
+      "start": 16.16,
+      "end": 17.22,
+      "text": "THE TOP CORNER.",
+      "beat": 3
+    },
+    {
+      "start": 17.22,
+      "end": 18.16,
+      "text": "4–2.",
+      "beat": 3
+    },
+    {
+      "start": 18.16,
+      "end": 18.94,
+      "text": "ENGLAND HAD WON",
+      "beat": 3
+    },
+    {
+      "start": 18.94,
+      "end": 19.9492,
+      "text": "THE WORLD CUP.",
+      "beat": 3
+    },
+    {
+      "start": 20.25,
+      "end": 20.75,
+      "text": "HURST WAS",
+      "beat": 4
+    },
+    {
+      "start": 20.75,
+      "end": 21.51,
+      "text": "THE FIRST MAN",
+      "beat": 4
+    },
+    {
+      "start": 21.51,
+      "end": 22.35,
+      "text": "TO SCORE THREE",
+      "beat": 4
+    },
+    {
+      "start": 22.35,
+      "end": 22.85,
+      "text": "IN A",
+      "beat": 4
+    },
+    {
+      "start": 22.85,
+      "end": 24.37,
+      "text": "WORLD CUP FINAL.",
+      "beat": 4
+    },
+    {
+      "start": 24.37,
+      "end": 26.17,
+      "text": "56 YEARS LATER,",
+      "beat": 4
+    },
+    {
+      "start": 26.17,
+      "end": 27.27,
+      "text": "MBAPPÉ MATCHED HIM",
+      "beat": 4
+    },
+    {
+      "start": 27.27,
+      "end": 27.67,
+      "text": "IN THE",
+      "beat": 4
+    },
+    {
+      "start": 27.67,
+      "end": 29.0088,
+      "text": "2022 FINAL.",
+      "beat": 4
+    }
+  ]
+}

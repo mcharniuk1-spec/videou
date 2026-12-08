@@ -1,0 +1,575 @@
+{
+  "fps": 24,
+  "total_frames": 743,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 33,
+      "source_id": "oslo",
+      "source_start_seconds": 38.65,
+      "source_end_seconds": 40.025,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Opening low camera shot tracks the players\u2019 boots and ball with real turf movement",
+      "portrait_window": [
+        509,
+        569,
+        54,
+        655
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 33,
+      "end_frame": 69,
+      "source_id": "oslo",
+      "source_start_seconds": 27.05,
+      "source_end_seconds": 28.55,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Players are lined up for the start as shown by the original newsreel",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 69,
+      "end_frame": 102,
+      "source_id": "oslo",
+      "source_start_seconds": 45.25,
+      "source_end_seconds": 46.625,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Close pass by a moving player on the actual Ullevaal grass",
+      "portrait_window": [
+        533,
+        546,
+        50,
+        680
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 102,
+      "end_frame": 124,
+      "source_id": "oslo",
+      "source_start_seconds": 58.2,
+      "source_end_seconds": 59.1166667,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "An open midfield phase shows both sets of players",
+      "portrait_window": [
+        650,
+        633,
+        63,
+        760
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 124,
+      "end_frame": 172,
+      "source_id": "oslo",
+      "source_start_seconds": 73.45,
+      "source_end_seconds": 75.45,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Actual free-kick attack and goalmouth sequence of Norway\u2019s opener",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 172,
+      "end_frame": 198,
+      "source_id": "oslo",
+      "source_start_seconds": 84.91,
+      "source_end_seconds": 85.9933333,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "A closer touch by the wing during an open passage",
+      "portrait_window": [
+        553,
+        587,
+        79,
+        681
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 198,
+      "end_frame": 227,
+      "source_id": "oslo",
+      "source_start_seconds": 94.7,
+      "source_end_seconds": 95.9083333,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Original 1948 passage with players carrying forward after falling behind",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 227,
+      "end_frame": 254,
+      "source_id": "oslo",
+      "source_start_seconds": 121.8,
+      "source_end_seconds": 122.925,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Lifted view of the build-up before the Clavan goal",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 254,
+      "end_frame": 280,
+      "source_id": "oslo",
+      "source_start_seconds": 126.06,
+      "source_end_seconds": 127.1433333,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Dutch advance in original newsreel before the archive changes camera",
+      "portrait_window": [
+        566,
+        511,
+        36,
+        740
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 280,
+      "end_frame": 308,
+      "source_id": "oslo",
+      "source_start_seconds": 128.0,
+      "source_end_seconds": 129.1666667,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Original low-angle ball and bodies in the build-up to the equaliser",
+      "portrait_window": [
+        462,
+        555,
+        47,
+        736
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 308,
+      "end_frame": 372,
+      "source_id": "oslo",
+      "source_start_seconds": 131.16,
+      "source_end_seconds": 133.8266667,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Wide original on the actual Clavan equaliser, 33rd minute",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 372,
+      "end_frame": 401,
+      "source_id": "oslo",
+      "source_start_seconds": 215.2,
+      "source_end_seconds": 216.4083333,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Second-half archive shows defensive challenge and 1948 match recovery",
+      "portrait_window": [
+        491,
+        548,
+        70,
+        716
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 401,
+      "end_frame": 433,
+      "source_id": "oslo",
+      "source_start_seconds": 218.19,
+      "source_end_seconds": 219.5233333,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Dutch attack and close movement near the area before the winner",
+      "portrait_window": [
+        550,
+        650,
+        85,
+        725
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 433,
+      "end_frame": 489,
+      "source_id": "oslo",
+      "source_start_seconds": 221.0,
+      "source_end_seconds": 223.3333333,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Original camera of Van der Tuyn\u2019s 77th-minute winner sees the ball and aftermath",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 489,
+      "end_frame": 525,
+      "source_id": "oslo",
+      "source_start_seconds": 224.74,
+      "source_end_seconds": 226.24,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Original players walk off after the Netherlands\u2019 first victory over Norway",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 525,
+      "end_frame": 558,
+      "source_id": "oslo",
+      "source_start_seconds": 231.05,
+      "source_end_seconds": 232.425,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Original spectators form their ring dance at the end",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 558,
+      "end_frame": 599,
+      "source_id": "oslo",
+      "source_start_seconds": 153.3,
+      "source_end_seconds": 155.0083333,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Same match action after half-time with low separate original illustration",
+      "full_source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ]
+    },
+    {
+      "start_frame": 599,
+      "end_frame": 641,
+      "source_id": "oslo",
+      "source_start_seconds": 166.5,
+      "source_end_seconds": 168.25,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Wide and close camera action as additional original match context",
+      "portrait_window": [
+        486,
+        553,
+        50,
+        740
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 641,
+      "end_frame": 689,
+      "source_id": "oslo",
+      "source_start_seconds": 109.85,
+      "source_end_seconds": 111.85,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Additional early match action, illustrative of this player\u2019s first appearance",
+      "portrait_window": [
+        560,
+        544,
+        56,
+        715
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    },
+    {
+      "start_frame": 689,
+      "end_frame": 743,
+      "source_id": "oslo",
+      "source_start_seconds": 51.7,
+      "source_end_seconds": 53.95,
+      "source_rectangle": [
+        0,
+        400,
+        1080,
+        864
+      ],
+      "native_fps": 25,
+      "content": "Clean original footage of the pitch and players for the final thumbnail opportunity",
+      "portrait_window": [
+        535,
+        564,
+        26,
+        746
+      ],
+      "portrait_rectangle": [
+        0,
+        130,
+        1080,
+        1170
+      ],
+      "full_source_rectangle": [
+        60,
+        1510,
+        420,
+        336
+      ]
+    }
+  ],
+  "clean_thumbnail_time": 30.458333333333332,
+  "photo_inset": {
+    "start_frame": 201,
+    "end_frame": 225,
+    "licence": "CC BY-SA 3.0 NL"
+  },
+  "art_overlay": {
+    "start_frame": 554,
+    "end_frame": 582,
+    "box": [
+      60,
+      1480,
+      1020,
+      1900
+    ],
+    "description": "Clavan run and celebration poses, leather ball and grass flash below authentic 1948 picture."
+  }
+}

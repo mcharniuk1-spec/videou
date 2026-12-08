@@ -1,0 +1,628 @@
+{
+ "id": "F10",
+ "source_id": "025",
+ "player": "Ronaldinho",
+ "thesis": "This comeback made noise, not goals.",
+ "header_text": "RONALDINHO FILE",
+ "title": "RONALDINHO: ZERO GOALS, 200K REPORTED NEW FOLLOWERS 📈",
+ "poster": {
+  "headline": "0 GOALS, 200K FOLLOWERS?",
+  "badge": "SERIE C COMEBACK",
+  "scene_prompt": "Full-bleed 1080x1920 comic poster, sitcom-yellow style. Centre: Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. He shrugs with a huge grin, holding a giant glowing smartphone like a trophy showing a follower counter climbing, while a tiny scoreboard behind him shows 0. Fan reacting at lower right, jaw dropped, scarf flying. Layered comic panels behind for depth, speed lines, stadium-light halftone. No generic burst or arrow clipart. Headline lettering '0 GOALS, 200K FOLLOWERS?' in chunky outlined comic type in the upper third (below the safe top band)."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Ronaldinho scored nothing, yet Ravenna's Instagram reportedly surged.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": {
+    "type": "SLAM",
+    "text": "0 GOALS",
+    "sub": "ONE HALF, SERIE C",
+    "anchor_word": "nothing",
+    "lead_s": 0.3,
+    "hold_s": 1.6
+   },
+   "claim_ids": [
+    "c8",
+    "c6"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "This comeback made noise, not goals.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "He last played professionally in twenty fifteen.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": {
+    "type": "LOWER",
+    "text": "LAST PRO MATCH: 2015",
+    "sub": "BEFORE THIS COMEBACK",
+    "anchor_word": "fifteen",
+    "lead_s": 0.4,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c1"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "CONTEXT",
+   "vo": "Now a shareholder, he almost did not want to leave.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": null,
+   "claim_ids": [
+    "c2",
+    "c3"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "He played the first half of a two-nil win.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "VS",
+    "text": "RAVENNA 2-0 FORLI",
+    "sub": "SERIE C, 15 NOV 2026",
+    "anchor_word": "two-nil",
+    "lead_s": 0.4,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c4"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "FACT",
+   "vo": "He stayed on two hundred ninety-nine career goals.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": {
+    "type": "NUM",
+    "text": "299",
+    "sub": "CAREER GOALS, STILL",
+    "anchor_word": "ninety-nine",
+    "lead_s": 0.3,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c5"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "THESIS",
+   "vo": "This comeback made noise, not goals.",
+   "pause_after": 0.55,
+   "scene": "S08",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 8,
+   "block": "FACT",
+   "vo": "Reportedly, Ravenna gained over two hundred thousand followers.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": {
+    "type": "COUNTER",
+    "text": "200,000+",
+    "sub": "NEW FOLLOWERS (REPORTED)",
+    "anchor_word": "thousand",
+    "lead_s": 0.4,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "TWIST",
+   "vo": "Two thousand shirts sold in two days, before his debut.",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": {
+    "type": "BREAKING",
+    "text": "2,000 SHIRTS",
+    "sub": "48 HOURS, BEFORE HIS DEBUT",
+    "anchor_word": "thousand",
+    "lead_s": 0.3,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "THESIS",
+   "vo": "This comeback made noise, not goals.",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 11,
+   "block": "PROVOCATION",
+   "vo": "Real football, or the year's best marketing stunt?",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 12,
+   "block": "CTA",
+   "vo": "Visit aboutfootball dot UK for more news, analysis and forecasts.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "medium",
+   "lines": [
+    1
+   ],
+   "seconds": 1.1,
+   "motion": "push-in",
+   "palette_a": "#FFD60A",
+   "palette_b": "#E63946",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "start keyframe (poster, first frame)",
+     "prompt": "Full-bleed 1080x1920 comic poster, sitcom-yellow style. Centre: Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. He shrugs with a huge grin, holding a giant glowing smartphone like a trophy showing a follower counter climbing, while a tiny scoreboard behind him shows 0. Fan reacting at lower right, jaw dropped, scarf flying. Layered comic panels behind for depth, speed lines, stadium-light halftone. No generic burst or arrow clipart. Headline lettering '0 GOALS, 200K FOLLOWERS?' in chunky outlined comic type in the upper third (below the safe top band). Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "0 GOALS, 200K FOLLOWERS?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.1,
+   "motion": "shake",
+   "palette_a": "#FFD60A",
+   "palette_b": "#1D3557",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Close shot: Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. Smug shrug, hands out, mouth in a wide grin. Behind him a huge scoreboard glows 0-0 style with a single big zero. Speed lines, flat colours. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "0"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "PRESENT",
+   "distance": "wide",
+   "lines": [
+    1
+   ],
+   "seconds": 1.042,
+   "motion": "whip",
+   "palette_a": "#E63946",
+   "palette_b": "#FFD60A",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "start keyframe",
+     "prompt": "Wide stadium shot, small Serie C ground with red-yellow flags (no crests, no logos). Giant cartoon smartphone floats above the stands with a rocket of heart and follower icons shooting up from it. Tiny Ronaldinho caricature number 10 on the pitch waving. Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    2,
+    3
+   ],
+   "seconds": 6.1,
+   "motion": "push-in",
+   "palette_a": "#2A9D8F",
+   "palette_b": "#F4A261",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start keyframe (thesis)",
+     "prompt": "Medium shot: Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. He stands beside an enormous loudspeaker blasting colourful sound waves and music notes; in the background an empty goal with a net and a single zero painted on it. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "NOISE, NOT GOALS"
+    },
+    {
+     "slot": "S04b",
+     "role": "end keyframe: same shot, speaker waves redder, he winks and the net is still empty",
+     "prompt": "Same composition as S04a: loudspeaker waves now red and bigger, Ronaldinho winks and gives a thumbs-up, the empty goal behind him with the zero. Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S04c",
+     "role": "insert for line 3: calendar and boots",
+     "prompt": "Insert: wall calendar page showing 2015 in big numerals, a pair of football boots hung on a nail beside it, dust motes, soft vintage beige-yellow palette. No club badges. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "2015"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "BACKGROUND",
+   "distance": "close",
+   "lines": [
+    4
+   ],
+   "seconds": 4.396,
+   "motion": "parallax",
+   "palette_a": "#F77F00",
+   "palette_b": "#FCBF49",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Close shot: Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. In a changing room, relaxed beaming smile, scarf of young team-mates (plain kit, no logos) around him; a club shareholder certificate-style paper with no real logo on the wall. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same shot, smile bigger, he hugs his boots and shakes his head 'not leaving' while a team-mate points at the door",
+     "prompt": "Same composition as S05a: Ronaldinho hugs his boots to his chest, shaking his head no, young team-mate pointing at the exit door. Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S06",
+   "kind": "STAT_SCENE",
+   "distance": "wide",
+   "lines": [
+    5
+   ],
+   "seconds": 4.012,
+   "motion": "pan",
+   "palette_a": "#2B9348",
+   "palette_b": "#FFD60A",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Wide pitch scene during a Serie C match: red-and-yellow team (no crests) beats navy-blue team; big cartoon scoreboard reads 2-0 with names blank. Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. He jogs in the middle looking pleased. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "2-0"
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, half-time whistle, he walks off waving, grass colour graded cooler",
+     "prompt": "Same composition as S06a at half-time: Ronaldinho walks to the tunnel waving at cheering crowd, referee blowing whistle, scoreboard still 2-0, cooler blue grade. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "GAG",
+   "distance": "insert",
+   "lines": [
+    6
+   ],
+   "seconds": 3.627,
+   "motion": "push-in",
+   "palette_a": "#FF8FAB",
+   "palette_b": "#FFD60A",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "start keyframe (the pun)",
+     "prompt": "Insert gag: a big birthday cake iced with the number 300 but the final zero is missing, shown as a bare sponge hole. 299 candles' worth of flame glows. Ronaldinho caricature holds the icing bag with a sheepish grin. Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "300?"
+    },
+    {
+     "slot": "S07b",
+     "role": "end keyframe: same shot, one tiny candle stuck in the hole, he shrugs",
+     "prompt": "Same composition as S07a: a single tiny candle poked into the missing zero, Ronaldinho shrugging, palette warmer. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "QUESTION",
+   "distance": "extreme-close",
+   "lines": [
+    7
+   ],
+   "seconds": 2.858,
+   "motion": "colour-morph",
+   "palette_a": "#E63946",
+   "palette_b": "#1D3557",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "start keyframe",
+     "prompt": "Full-screen flat bold red card with ONE question in huge white outlined comic type, centred, no other art, thick black outline: 'NOISE OR GOALS?' Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "NOISE OR GOALS?"
+    },
+    {
+     "slot": "S08b",
+     "role": "end keyframe: same card in navy blue with yellow type",
+     "prompt": "Same card layout, background navy blue, type yellow with black outline: 'NOISE OR GOALS?' Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "NOISE OR GOALS?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "REACTION",
+   "distance": "medium",
+   "lines": [
+    8
+   ],
+   "seconds": 3.227,
+   "motion": "push-in",
+   "palette_a": "#8338EC",
+   "palette_b": "#FFD60A",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe",
+     "prompt": "Medium shot: Hero fan: round yellow caricature with green beanie and green scarf, holds a smartphone. stares at her phone with eyes huge and mouth open, follower number on the screen climbing; confetti of heart icons. Ravenna-red scarf optional, no logos. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: same shot, fan faints backward in delight, phone flying, numbers bigger",
+     "prompt": "Same composition as S09a: the fan leaning backwards in joyful shock, phone floating, follower counter bigger, hearts everywhere. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S10",
+   "kind": "BLACK_BEAT",
+   "distance": "close",
+   "lines": [
+    8
+   ],
+   "seconds": 0.4,
+   "motion": "push-in",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "single frame",
+     "prompt": "Pure black full-screen with one word in white chunky outlined comic type, centred: 'WAIT.' Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "WAIT."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S11",
+   "kind": "REVEAL",
+   "distance": "wide",
+   "lines": [
+    9
+   ],
+   "seconds": 4.396,
+   "motion": "pull-out",
+   "palette_a": "#FFD60A",
+   "palette_b": "#264653",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Wide shot: a fashion-style shop window full of deep-red number-10 shirts (no logos) with a long queue of cartoon fans; a calendar on the wall shows SEPT. Behind them an empty distant pitch. Hero fan: round yellow caricature with green beanie and green scarf, holds a smartphone. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "R10"
+    },
+    {
+     "slot": "S11b",
+     "role": "end keyframe: same shot, queue longer, a fan reads a 'DEBUT: 15 NOV' poster and scratches head, grade shifted to teal",
+     "prompt": "Same composition as S11a, queue longer, a poster reading DEBUT 15 NOV on the wall, a fan scratching head, teal grade. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "DEBUT 15 NOV"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    10,
+    11
+   ],
+   "seconds": 6.485,
+   "motion": "parallax",
+   "palette_a": "#2A9D8F",
+   "palette_b": "#E63946",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "start keyframe (thesis end)",
+     "prompt": "Medium shot: Ronaldinho caricature: yellow skin, round eyes, big overbite smile, wavy dark shoulder-length hair with a white headband, light stubble, deep red short-sleeve shirt with yellow trim, number 10, no crest, no sponsor, name label RONALDINHO. Same face in every image. He stands beside a giant loudspeaker (loud) and an empty goal (silent), shrugging with a grin. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S12b",
+     "role": "end keyframe: same shot, speaker sparks colour",
+     "prompt": "Same composition as S12a: loudspeaker waves in red, goal net still empty, he spreads his arms. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": ""
+    },
+    {
+     "slot": "S12c",
+     "role": "provocation split",
+     "prompt": "Split-screen comic: left panel a fan in green scarf cheering with a football, right panel a reporter in blue blazer holding a microphone and a megaphone-shaped marketing poster with no words; both facing the centre where a question mark made of confetti floats. Reporter: yellow caricature, blue blazer, plain black microphone, no logo. Hero fan: round yellow caricature with green beanie and green scarf, holds a smartphone. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "FOOTBALL OR SHOW?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "insert",
+   "lines": [
+    12
+   ],
+   "seconds": 3.846,
+   "motion": "push-in",
+   "palette_a": "#1D3557",
+   "palette_b": "#FFD60A",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start keyframe",
+     "prompt": "Insert: a smartphone screen on a clean flat yellow background with a simple generic football-pitch icon and the text 'aboutfootball.uk' in chunky outlined type; small cartoon speed lines. No real logo. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "aboutfootball.uk"
+    },
+    {
+     "slot": "S13b",
+     "role": "end keyframe: same shot, phone tilts, screen shows chart bars and a trophy-shaped silhouette generic, text 'NEWS - ANALYSIS - FORECASTS'",
+     "prompt": "Same composition as S13a, phone tilted a little, screen lines now read NEWS, ANALYSIS, FORECASTS in chunky type. Fill all 1080x1920, no frame, no empty bands. Keep top 12% and bottom 20% free of lettering and key action. Any lettering inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "NEWS ANALYSIS FORECASTS"
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 1,
+   "type": "hit",
+   "why": "Low hit on the zero-goals slam banner."
+  },
+  {
+   "line": 8,
+   "type": "riser",
+   "why": "Short riser through the pause into the black beat and the shirt twist."
+  }
+ ],
+ "music_mood": "light playful groove, steady, low under VO, no vocals",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Ronaldinho last played professionally for Fluminense in 2015 and retired in 2018.",
+   "type": "fact",
+   "source_url": "https://www.goal.com/en/originals/return-ronaldinho-pr-stunt-or-genuine-comeback/blt9bc78e084629d189",
+   "source_date": "2026-11-14",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Ronaldinho holds a stake in Ravenna.",
+   "type": "fact",
+   "source_url": "https://www.goal.com/en/originals/return-ronaldinho-pr-stunt-or-genuine-comeback/blt9bc78e084629d189",
+   "source_date": "2026-11-14",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "After the match Ronaldinho said he felt good and almost did not want to come off (Italian: 'non volevo quasi uscire').",
+   "type": "fact",
+   "source_url": "https://www.ilrestodelcarlino.it/emilia-romagna/gioca-ispira-un-gol-e-88694854",
+   "source_date": "2026-11-16",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "Ravenna beat Forli 2-0 in Serie C on 15 Nov 2026; Ronaldinho played the first half and was replaced at half-time.",
+   "type": "fact",
+   "source_url": "https://www.soccernews.com/well-see-how-things-go-ravenna-chiefs-not-ruling-out-ronaldinho-return/408276/",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "Ronaldinho did not score and stays on 299 career goals.",
+   "type": "stat",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50530520/ravenna-coach-door-open-ronaldinho-play-again",
+   "source_date": "2026-11-19",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "Ravenna's Instagram reportedly gained over 200,000 new followers around the match (single secondary source).",
+   "type": "stat",
+   "source_url": "https://www.nss-sports.com/en/news/47707/ronaldinho-day-ravenna-serie-c-report-marketing-numbers",
+   "source_date": "2026-11-16",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "2,000 R10 shirts were sold online in the first 48 hours of launch (reported 3 Sep 2026, before his debut).",
+   "type": "stat",
+   "source_url": "https://www.correiodamanha.com.br/esporte/esportes/2026/09/amp/316729-ronaldinho-gaucho-embala-o-grande-sonho-do-ravenna-de-finalmente-chegar-a-primeira-divisao-do-campeonato-italiano.html",
+   "source_date": "2026-09-03",
+   "verbatim": false
+  },
+  {
+   "id": "c8",
+   "text": "Ronaldinho did not score in the match (same source as c5).",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50530520/ravenna-coach-door-open-ronaldinho-play-again",
+   "source_date": "2026-11-19",
+   "verbatim": false
+  },
+  {
+   "id": "c9",
+   "text": "Framing question 'PR stunt or genuine comeback' echoes Goal's headline; the question is opinion, not a claim.",
+   "type": "fact",
+   "source_url": "https://www.goal.com/en/originals/return-ronaldinho-pr-stunt-or-genuine-comeback/blt9bc78e084629d189",
+   "source_date": "2026-11-14",
+   "verbatim": false
+  }
+ ],
+ "quotes": []
+}

@@ -1,0 +1,118 @@
+{
+  "source": {
+    "file": "../video_build/src/feRjEy72wvE.mp4",
+    "publisher_on_image": "SVMM",
+    "url": "https://www.youtube.com/watch?v=feRjEy72wvE",
+    "status": "editorial_only_unverified_reuse",
+    "sha256": "f24341da433eb6acbffb897f559dd1f102c726ec90883fd4424f0ebf5274cb5a"
+  },
+  "beats": [
+    [
+      {
+        "kind": "poster",
+        "seconds": 0.5833333
+      },
+      {
+        "kind": "motion",
+        "seconds": 2.5,
+        "source_in": 63.1,
+        "label": "MATCH APPEARANCE"
+      },
+      {
+        "kind": "ronaldinho",
+        "seconds": 2.7
+      },
+      {
+        "kind": "stadium"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.75,
+        "source_in": 34.1,
+        "label": "WARM-UP"
+      },
+      {
+        "kind": "stadium",
+        "seconds": 2.65
+      },
+      {
+        "kind": "ronaldinho"
+      }
+    ],
+    [
+      {
+        "kind": "ronaldinho",
+        "seconds": 2.2
+      },
+      {
+        "kind": "corner",
+        "seconds": 3.1
+      },
+      {
+        "kind": "donati"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.5,
+        "source_in": 255.1,
+        "label": "MATCH CLOSE-UP"
+      },
+      {
+        "kind": "passing",
+        "seconds": 3.45
+      },
+      {
+        "kind": "donati",
+        "seconds": 2.35
+      },
+      {
+        "kind": "pair"
+      }
+    ],
+    [
+      {
+        "kind": "pair",
+        "seconds": 2.8
+      },
+      {
+        "kind": "donati",
+        "seconds": 2.3
+      },
+      {
+        "kind": "pair",
+        "seconds": 2.4
+      },
+      {
+        "kind": "ronaldinho"
+      }
+    ],
+    [
+      {
+        "kind": "bow",
+        "seconds": 2.5
+      },
+      {
+        "kind": "motion",
+        "seconds": 2.44,
+        "source_in": 264.03,
+        "label": "MATCH CLOSE-UP"
+      },
+      {
+        "kind": "result"
+      }
+    ],
+    [
+      {
+        "kind": "pair",
+        "seconds": 2.36
+      },
+      {
+        "kind": "website"
+      }
+    ]
+  ]
+}

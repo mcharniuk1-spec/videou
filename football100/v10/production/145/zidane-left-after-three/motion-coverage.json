@@ -1,0 +1,26 @@
+{
+  "master": "145-zidane-left-after-three.mp4",
+  "sha256": "05c715b34dcfd31f04b06fa573b8d1b952bc2118681534cbb3ca3677ad16186b",
+  "fps": 24,
+  "frames": 678,
+  "real_motion_ranges": [
+    [
+      14,
+      244
+    ],
+    [
+      281,
+      678
+    ]
+  ],
+  "generated_ranges": [
+    [
+      244,
+      281
+    ]
+  ],
+  "real_motion_frames": 627,
+  "generated_frames": 37,
+  "real_motion_pct": 92.4779,
+  "generated_pct": 5.4572
+}

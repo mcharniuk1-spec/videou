@@ -1,0 +1,58 @@
+{
+  "duration_seconds": 46.416666666666664,
+  "frames": 1114,
+  "actual_finals_motion_seconds": 32.333333333333336,
+  "actual_finals_motion_share": 0.696588868940754,
+  "source_mode_frame_counts": {
+    "real_finals_photo": 219,
+    "actual_finals_motion": 776,
+    "illustration": 119
+  },
+  "distinct_motion_trims": [
+    [
+      23,
+      27.125
+    ],
+    [
+      13,
+      18.708333333333332
+    ],
+    [
+      7,
+      9.208333333333334
+    ],
+    [
+      130,
+      132.83333333333334
+    ],
+    [
+      82,
+      85.125
+    ],
+    [
+      86,
+      86.54166666666667
+    ],
+    [
+      92,
+      94.70833333333333
+    ],
+    [
+      53,
+      56.875
+    ],
+    [
+      88.48,
+      91.77166666666668
+    ],
+    [
+      1.1,
+      5.016666666666667
+    ]
+  ],
+  "keeper_save_verified": true,
+  "uppercased_cues": 18,
+  "source_hashes_verified": 4,
+  "lufs_integrated": -15.1,
+  "true_peak_dbtp": -3.4
+}

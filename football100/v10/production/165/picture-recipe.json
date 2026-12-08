@@ -1,0 +1,146 @@
+{
+  "source": {
+    "file": "v10/production/165/media/realmadrid-original.mp4",
+    "sha256": "b8b439388dc22ed5b6d934cda553fa6e497cba5ee3ae8e31b5056f66e6071b7d",
+    "status": "creative_commons_attribution_3_0",
+    "credit": "Real Madrid C.F. / Cristiano Ronaldo describes his bicycle kick GOLAZO",
+    "licence": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "beats": [
+    [
+      {
+        "kind": "poster",
+        "seconds": 0.5833333333333334
+      },
+      {
+        "kind": "motion",
+        "seconds": 3.08,
+        "source_in": 1.0,
+        "label": "RONALDO AT THE INTERVIEW"
+      },
+      {
+        "kind": "motion",
+        "source_in": 103.2,
+        "label": "RONALDO ON THE OVATION"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.35,
+        "source_in": 8.15,
+        "label": "RONALDO ON THE SECOND GOAL"
+      },
+      {
+        "kind": "motion",
+        "seconds": 2.35,
+        "source_in": 18.9,
+        "label": "RONALDO ON THE TEAM"
+      },
+      {
+        "kind": "motion",
+        "source_in": 26.0,
+        "label": "RONALDO ON THE MATCH"
+      }
+    ],
+    [
+      {
+        "kind": "carvajal",
+        "seconds": 2.82
+      },
+      {
+        "kind": "motion",
+        "source_in": 76.75,
+        "label": "RONALDO ON THE CHANCE"
+      }
+    ],
+    [
+      {
+        "kind": "kick",
+        "seconds": 3.25
+      },
+      {
+        "kind": "buffon",
+        "seconds": 2.42
+      },
+      {
+        "kind": "motion",
+        "source_in": 66.3,
+        "label": "RONALDO ON THE FINISH"
+      }
+    ],
+    [
+      {
+        "kind": "ovation",
+        "seconds": 2.62
+      },
+      {
+        "kind": "motion",
+        "seconds": 1.94,
+        "source_in": 107.25,
+        "label": "RONALDO ON THE CROWD"
+      },
+      {
+        "kind": "motion",
+        "source_in": 114.1,
+        "label": "RONALDO ON THE OVATION"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 3.05,
+        "source_in": 120.0,
+        "label": "RONALDO ON THE MEMORY"
+      },
+      {
+        "kind": "motion",
+        "source_in": 125.1,
+        "label": "RONALDO ON JUVENTUS"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.4,
+        "source_in": 128.42,
+        "label": "RONALDO ON THE FANS"
+      },
+      {
+        "kind": "motion",
+        "source_in": 132.0,
+        "label": "RONALDO THANKS THE CROWD"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.22,
+        "source_in": 29.0,
+        "label": "RONALDO ON THE AWAY WIN"
+      },
+      {
+        "kind": "motion",
+        "seconds": 2.2,
+        "source_in": 10.98,
+        "label": "RONALDO ON THE TEAM"
+      },
+      {
+        "kind": "motion",
+        "source_in": 111.15,
+        "label": "RONALDO ON THE OVATION"
+      }
+    ],
+    [
+      {
+        "kind": "motion",
+        "seconds": 2.9,
+        "source_in": 134.7,
+        "label": "RONALDO AFTER THE MATCH"
+      },
+      {
+        "kind": "cover"
+      }
+    ]
+  ]
+}

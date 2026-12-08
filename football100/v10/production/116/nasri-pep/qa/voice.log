@@ -1,0 +1,11 @@
+W1202 01:28:09.150000 89448 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-02 01:28:14.924] [ctranslate2] [thread 16150322] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+72 timed words 25 captions 78% exact ASR token alignment
+Pep left Samia Nesri out, a month later he wanted him to stay. In July 2016, Guardiola said Nesri hadn't met City's fitness standards. Then came 15 minutes against West Ham, in that time he nearly scored twice. Pep left the door open, three days later Nesri joined Jorge Sampaoli's Sevilla on loan. his choice he wanted to enjoy playing football again
+28.032s

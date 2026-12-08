@@ -1,0 +1,98 @@
+{
+ "no": 33,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/033_man_utd_come_from_two_goals_down_to.mp4",
+ "total": 40.86666666666667,
+ "outro_start": 35.34,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/033/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.966666666666667,
+   "end": 6.966666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/033/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 12.2,
+   "end": 13.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/033/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 19.1,
+   "end": 21.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/033/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 23.0,
+   "end": 24.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/033/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 26.733333333333334,
+   "end": 28.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/033/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 33.03333333333333,
+   "end": 34.53333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/033/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Cunha, twice",
+   "a": 10.066666666666666,
+   "b": 12.033333333333333
+  },
+  {
+   "text": "Hero, then bath",
+   "a": 28.666666666666668,
+   "b": 29.733333333333334
+  }
+ ],
+ "caption_sprites": 102,
+ "whoosh": [
+  0.0,
+  4.816666666666666,
+  12.049999999999999,
+  18.950000000000003,
+  22.85,
+  26.583333333333336,
+  32.88333333333333,
+  35.24
+ ],
+ "shots": 14
+}

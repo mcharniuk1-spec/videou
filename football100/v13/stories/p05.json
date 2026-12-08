@@ -1,0 +1,862 @@
+{
+  "id": "p05",
+  "title": "Vinicius: 90 days without a Madrid goal. Then he tied a legend",
+  "topic": "VINICIUS DROUGHT",
+  "hook": {
+    "text": "VINICIUS: 90 DAYS, NO MADRID GOAL.",
+    "source": "Gazeta Esportiva",
+    "date": "2026-11-24"
+  },
+  "status": {
+    "tag": "CONFIRMED",
+    "color": "#2ECC71"
+  },
+  "news_date": "2026-12-06",
+  "voice": {
+    "name": "bm_george",
+    "speed": 1.15
+  },
+  "music": {
+    "track": "dot-digital-clouds",
+    "start_s": 18.736,
+    "level": 0
+  },
+  "style": {
+    "renderer": "dot",
+    "drift": 0.03
+  },
+  "quiz": {
+    "type": "who",
+    "question": "WHICH UCL LEGEND DID HE TIE?",
+    "question_short": "WHO DID HE TIE IN UCL?",
+    "options": [
+      {
+        "key": "A",
+        "text": "RAÚL"
+      },
+      {
+        "key": "B",
+        "text": "PUSKÁS"
+      },
+      {
+        "key": "C",
+        "text": "DI STÉFANO"
+      }
+    ],
+    "correct": "B",
+    "answer_text": "PUSKÁS",
+    "answer_source": "Wikipedia, 25 Nov 2026 · UEFA.com, 24 Nov 2026",
+    "trigger_words": {
+      "A": "A#2",
+      "B": "B",
+      "C": "C"
+    },
+    "think_s": 2.5,
+    "answer_sub": "35 UCL goals in 39 games"
+  },
+  "lines": [
+    {
+      "role": "claim",
+      "beat": 1,
+      "vo": "Vinicius Junior: ninety days without a Madrid goal.",
+      "lead_s": 0.1,
+      "gap_s": 0.06,
+      "hi": [
+        "ninety"
+      ],
+      "shots": [
+        {
+          "clip": "01",
+          "in_s": 0.0,
+          "rate": 0.55
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "t_offset": 2.05,
+          "len": 1.35,
+          "props": {
+            "name": "LAST MADRID GOAL",
+            "role": "26 Aug 2026 · v Real Sociedad"
+          }
+        }
+      ]
+    },
+    {
+      "role": "quiz_q",
+      "beat": 1,
+      "vo": "Then he tied a legend. A, Raul. B, Puskas. C, Dee Stefano.",
+      "lead_s": 0.05,
+      "gap_s": 0.95,
+      "shots": [
+        {
+          "clip": "02",
+          "dur_s": 3.4,
+          "in_s": 0.0,
+          "rate": 0.82
+        },
+        {
+          "clip": "03",
+          "in_s": 0.0,
+          "rate": 0.66
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 2,
+      "vo": "Signed at sixteen, first Champions League goal at nineteen.",
+      "lead_s": 0.05,
+      "gap_s": 0.06,
+      "transition_in": {
+        "kind": "halftone",
+        "anchor": {
+          "x": 540,
+          "y": 960
+        },
+        "theme": "ink",
+        "frames": 20
+      },
+      "shots": [
+        {
+          "clip": "04",
+          "in_s": 0.0
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "t_offset": 0.6,
+          "len": 1.2,
+          "props": {
+            "name": "SIGNED 23 MAY 2017",
+            "role": "Real Madrid · aged 16"
+          }
+        },
+        {
+          "type": "lower_third",
+          "t_offset": 1.9,
+          "len": 1.6,
+          "props": {
+            "name": "ARCHIVE · 11 DEC 2019",
+            "role": "First UCL goal · Brugge v Real Madrid"
+          }
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 3,
+      "vo": "Last season: twenty-two goals in fifty-three games. This season: three in seventeen.",
+      "lead_s": 0.05,
+      "gap_s": 0.06,
+      "shots": [
+        {
+          "clip": "05",
+          "dur_s": 3.4,
+          "in_s": 0.0,
+          "rate": 0.735
+        },
+        {
+          "clip": "06",
+          "in_s": 0.0
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "at_word": "This",
+          "len": 1.8,
+          "props": {
+            "name": "THIS SEASON: 3 GOALS, 17 GAMES",
+            "role": "All competitions · Wikipedia, 6 Dec 2026"
+          },
+          "t_offset": 0.1
+        }
+      ],
+      "hero": {
+        "kicker": "Last season",
+        "word": "22",
+        "sub": "goals in 53 games, 2025-26 · Wikipedia, 6 Dec 2026",
+        "dot": "none",
+        "trigger_word": "twenty-two",
+        "len": 2.4,
+        "pos": "upper",
+        "t_offset": -0.06
+      }
+    },
+    {
+      "role": "story",
+      "beat": 4,
+      "vo": "Minute eighty-seven against PSV: Bellingham lobbed it through, Vinicius finished.",
+      "hi": [
+        "Vinicius"
+      ],
+      "lead_s": 0.2,
+      "gap_s": 0.06,
+      "transition_in": {
+        "kind": "dot_wipe",
+        "anchor": {
+          "track": "clip:07"
+        },
+        "anchor_out": {
+          "track": "clip:07"
+        },
+        "theme": "ink"
+      },
+      "shots": [
+        {
+          "clip": "07",
+          "in_s": 0.0,
+          "rate": 0.88
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "t_offset": 2.75,
+          "len": 1.4,
+          "props": {
+            "name": "REAL MADRID 5-1 PSV",
+            "role": "Champions League · 24 Nov 2026"
+          }
+        },
+        {
+          "type": "ball_marker",
+          "at_word": "Vinicius",
+          "len": 1.17,
+          "props": {
+            "track": "clip:07",
+            "label": "VINICIUS JUNIOR",
+            "sublabel": "87' · PSV · 24 NOV 2026"
+          },
+          "t_offset": -0.1
+        }
+      ],
+      "hero": {
+        "kicker": "The strike",
+        "word": "87'",
+        "sub": "v PSV · Goal.com · 25 Nov 2026",
+        "dot": "none",
+        "trigger_word": "eighty-seven",
+        "len": 2.4,
+        "pos": "upper"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 5,
+      "vo": "Champions League goal thirty-five: only four Madrid players have more, Ronaldo and Benzema among them.",
+      "hi": [
+        "thirty-five"
+      ],
+      "lead_s": 0.05,
+      "gap_s": 0.06,
+      "shots": [
+        {
+          "clip": "15",
+          "in_s": 0.0,
+          "dur_s": 3.5,
+          "rate": 0.58
+        },
+        {
+          "clip": "14",
+          "in_s": 0.0
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "at_word": "Ronaldo",
+          "len": 1.5,
+          "props": {
+            "name": "RONALDO 105 · BENZEMA 78",
+            "role": "Madrid UCL goals · Wikipedia, 25 Nov 2026 · archive clip"
+          }
+        }
+      ],
+      "hero": {
+        "kicker": "UCL tally",
+        "word": "35",
+        "sub": "for Madrid · UEFA.com · 24 Nov 2026",
+        "dot": "period",
+        "trigger_word": "thirty-five",
+        "len": 2.4,
+        "pos": "upper"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 6,
+      "vo": "Opta's model: Madrid ten point seven percent to win the Champions League, Arsenal eighteen point six.",
+      "lead_s": 0.05,
+      "gap_s": 0.06,
+      "transition_in": {
+        "kind": "streak",
+        "label": "THE MODEL",
+        "theme": "ink",
+        "frames": 28
+      },
+      "shots": [
+        {
+          "clip": "10",
+          "in_s": 0.0,
+          "rate": 0.86
+        }
+      ],
+      "items": [
+        {
+          "type": "prob_bars",
+          "at_word": "ten",
+          "len": 4.0,
+          "props": {
+            "title": "OPTA MODEL · UCL WINNER",
+            "rows": [
+              {
+                "label": "REAL MADRID",
+                "value": 10.7,
+                "display": "10.7%"
+              },
+              {
+                "label": "ARSENAL",
+                "value": 18.6,
+                "display": "18.6%"
+              }
+            ],
+            "source": "Opta via Sports Illustrated",
+            "date": "26 Nov 2026",
+            "disclaimer": "Model probability, not betting advice",
+            "variant": "hero"
+          }
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 7,
+      "vo": "Wednesday, they meet. My read: he scores again.",
+      "hi": [
+        "scores"
+      ],
+      "lead_s": 0.05,
+      "gap_s": 0.06,
+      "transition_in": {
+        "kind": "hourglass",
+        "theme": "ink"
+      },
+      "shots": [
+        {
+          "clip": "11",
+          "in_s": 0.0,
+          "rate": 0.72,
+          "drift": 0
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "t_offset": 0.6,
+          "len": 1.4,
+          "props": {
+            "name": "ARSENAL v REAL MADRID",
+            "role": "9 Dec, 20:00 UK · clip: 2 Dec v Sociedad"
+          }
+        }
+      ],
+      "hero": {
+        "kicker": "My read:",
+        "word": "HE SCORES",
+        "sub": "last goal 2 Dec · just a hunch",
+        "dot": "none",
+        "trigger_word": "he",
+        "len": 2.4,
+        "pos": "upper"
+      }
+    },
+    {
+      "role": "lock_in",
+      "beat": 8,
+      "vo": "Lock in your answer.",
+      "lead_s": 0.05,
+      "gap_s": 0.1,
+      "shots": [
+        {
+          "clip": "11",
+          "in_s": 2.448,
+          "rate": 0.584,
+          "drift": 0
+        }
+      ]
+    },
+    {
+      "role": "think",
+      "beat": 8,
+      "vo": "",
+      "hold_s": 2.5,
+      "shots": [
+        {
+          "clip": "11",
+          "in_s": 3.3,
+          "dur_s": 2.5,
+          "hold": "freeze_last_s",
+          "rate": 1.5
+        }
+      ]
+    },
+    {
+      "role": "reveal",
+      "beat": 8,
+      "vo": "It's B, Puskas. He needed thirty-nine games for thirty-five goals. Vinicius took eighty-seven. Different era.",
+      "hi": [
+        "B"
+      ],
+      "lead_s": 0.05,
+      "gap_s": 0.06,
+      "shots": [
+        {
+          "clip": "15",
+          "in_s": 0.0,
+          "dur_s": 2.0,
+          "rate": 1.0
+        },
+        {
+          "clip": "12",
+          "in_s": 0.0,
+          "dur_s": 2.1,
+          "rate": 0.9
+        },
+        {
+          "clip": "03",
+          "in_s": 0.0,
+          "rate": 0.5
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at_word": "It's",
+          "gain": -16
+        }
+      ]
+    },
+    {
+      "role": "closer",
+      "beat": 8,
+      "vo": "Ninety days, then Puskas. Does he score at Arsenal?",
+      "lead_s": 0.1,
+      "gap_s": 1.2,
+      "shots": [
+        {
+          "clip": "13",
+          "in_s": 1.0,
+          "rate": 0.6
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Vinicius's last Real Madrid goal before the PSV game was on 26 Aug 2026 (4-1 v Real Sociedad); article text: 'quase tres meses sem marcar'. '90 days' is COMPUTED from the two dates (26 Aug to 24 Nov = 5+30+31+24), it is not stated in the article",
+      "url": "https://www.gazetaesportiva.com/?p=3893225",
+      "name": "Gazeta Esportiva",
+      "date": "2026-11-24",
+      "show": true
+    },
+    {
+      "claim": "Vinicius scored 'for the first time since Aug. 26' in Real Madrid 5-1 PSV (UCL, 24 Nov 2026)",
+      "url": "https://operativmm.az/en/post/real-madrid-beat-psv-5-1-as-vinicius-ends-scoring-drought/88492",
+      "name": "Operativ MM",
+      "date": "2026-11-25"
+    },
+    {
+      "claim": "PSV goal: after Madrid had scored four, Bellingham lobbed a pass in behind PSV's defence and Vinicius scored (his first Madrid goal since August)",
+      "url": "https://www.aljazeera.com/sports/2026/11/24/bellingham-stunner-mbappe-brace-help-real-madrid-rout-psv",
+      "name": "Al Jazeera",
+      "date": "2026-11-24"
+    },
+    {
+      "claim": "Vinicius scored in the 87th minute v PSV (5-1); burned-in caption in the club footage reads 'VINI JR. MIN.87 5-1'",
+      "url": "https://www.goal.com/en-za/news/watch-signs-of-a-title-charge-real-madrid-run-riot-with-five-goal-rout-on-the-night-vinicius-came-back-to-life/bltcc31786d40b9d068",
+      "name": "Goal.com",
+      "date": "2026-11-25"
+    },
+    {
+      "claim": "Match listings: Real Madrid 5-1 PSV, 24 Nov 2026 (Valverde 50', Bellingham 60', Mbappe 64' and 84', Vinicius 87'; Perisic 32' pen) so Madrid led 4-1 before his goal; Real Sociedad 0-4 Real Madrid, 2 Dec 2026 (Vinicius 76'); Arsenal v Real Madrid, Champions League, Emirates Stadium, 9 Dec 2026, 20:00 UTC+0",
+      "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Real_Madrid_CF_season",
+      "name": "Wikipedia (2026-27 Real Madrid CF season, match listing)",
+      "date": "2026-12-06"
+    },
+    {
+      "claim": "Vinicius has 35 Champions League goals in 87 games after the PSV goal (page last updated 24 Nov 2026)",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02a7-211e51116dfc-9179f7bae880-1000--vinicius-junior-in-the-champions-league-records-stats-who-h/",
+      "name": "UEFA.com",
+      "date": "2026-11-24",
+      "show": true
+    },
+    {
+      "claim": "QUIZ ANSWER and clue: Real Madrid goals in the European Cup / Champions League (as of 25 Nov 2026): Ronaldo 105, Benzema 78, Raul 66, Di Stefano 49, Puskas 35 (36 in total incl. 1 for Honved), Vinicius 35. So Vinicius tied Puskas and only four Madrid players have more. Santillana's 47 'European' goals (all European competitions) are NOT Champions League goals and are why the script says 'Champions League', never 'in Europe', in the clue",
+      "url": "https://en.wikipedia.org/wiki/List_of_UEFA_Champions_League_top_scorers",
+      "name": "Wikipedia (List of UEFA Champions League top scorers)",
+      "date": "2026-11-25"
+    },
+    {
+      "claim": "Puskas scored 35 European Cup goals in 39 games for Real Madrid, 1958-66 (season rows sum to 39 apps / 35 goals)",
+      "url": "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s",
+      "name": "Wikipedia (Ferenc Puskas)",
+      "date": "2026-12-06"
+    },
+    {
+      "claim": "Vinicius: signed for Real Madrid 23 May 2017 (born 12 Jul 2000, so aged 16); first Champions League goal 11 Dec 2019 at Club Brugge (3-1 away win), aged 19; Real Madrid 2025-26: 53 games, 22 goals; 2026-27: 17 games, 3 goals (as of 6 Dec 2026). Single source, medium confidence",
+      "url": "https://en.wikipedia.org/wiki/Vin%C3%ADcius_J%C3%BAnior",
+      "name": "Wikipedia (Vinicius Junior)",
+      "date": "2026-12-06"
+    },
+    {
+      "claim": "Real Sociedad 0-4 Real Madrid, 2 Dec 2026: Vinicius scores",
+      "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/real-sociedad-real-madrid_mtc21891450/live-commentary.shtml",
+      "name": "TNT Sports",
+      "date": "2026-12-02"
+    },
+    {
+      "claim": "Opta supercomputer snapshot (a model probability, not a bookmaker price, not betting advice): win the 2026/27 Champions League: Arsenal 18.60 %, Bayern 16.29 %, Barcelona 12.58 %, PSG 12.37 %, Real Madrid 10.69 % (shown as 10.7 % and 18.6 %)",
+      "url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-champions-league-table-matchday-5",
+      "name": "Sports Illustrated (Opta supercomputer)",
+      "date": "2026-11-26"
+    },
+    {
+      "claim": "Freshness check 7 Dec 2026: Athletic Club 1-1 Real Madrid, 6 Dec 2026 (Laporte 51', Huijsen 56'); Vinicius played 71 minutes and did not score, so his last goal is still 2 Dec 2026 v Real Sociedad and the season total stays 3 goals in 17 games (Wikipedia, as of match played 6 Dec 2026)",
+      "url": "https://www.goal.com/en-us/news/-real-madrid-player-ratings-athletic-dean-huijsen-ten-man-visitors-/bltfc7c95c3dc6232e5",
+      "name": "Goal.com (player ratings, Athletic 1-1 Real Madrid)",
+      "date": "2026-12-06"
+    }
+  ],
+  "footage_credits": [
+    "Real Madrid (official YouTube), 'HIGHLIGHTS | Real Madrid 5-1 PSV | Champions League', 2026-11-24: m01, m02 (clips 07, 10)",
+    "Real Madrid (official YouTube), 'BELLINGHAM INSPIRES REAL MADRID TO INCREDIBLE CHAMPIONS LEAGUE WIN! | Real Madrid 5-1 PSV', 2026-11-25: m03, m04, m05 (clips 02, 03, 09)",
+    "Real Madrid (official YouTube), 'HIGHLIGHTS | Real Sociedad 0-4 Real Madrid | LaLiga', 2026-12-02: m06 (clip 11)",
+    "Real Madrid (official YouTube), 'HIGHLIGHTS | Real Madrid 4-1 Real Sociedad | LaLiga', 2026-08-26: m09, m10 (clips 01, 06, 13)",
+    "UEFA (official YouTube), 'EVERY Vinicius Junior Champions League Goal', 2026-06-19: m11, m12, m14 (clips 04, 05, 14)",
+    "Rights: uncleared third-party broadcast footage, used for commentary/news reporting; needs clearance or counsel decision; no licence is claimed. Music: 'Digital Clouds' by Alejandro Magana, Mixkit Stock Music Free License (no attribution required)."
+  ],
+  "publish": {
+    "title": "Vinicius: 90 days without a Madrid goal. Then he tied a legend",
+    "description": "Vinicius went 90 days without a Real Madrid goal. Then he tied a legend. Can you pick who? A, B or C - the answer is in the video.\n\nFacts: last Madrid goal 26 Aug 2026, next goal 24 Nov 2026 (90 days, computed from the dates; Gazeta Esportiva, Operativ MM). 22 goals in 53 games last season, 3 in 17 this season (Wikipedia, 6 Dec 2026). 35 Champions League goals in 87 games after the PSV goal (UEFA.com, 24 Nov 2026). Only four Madrid players have scored more Champions League goals for the club (Wikipedia list of Champions League top scorers, 25 Nov 2026). Model snapshot per Opta via Sports Illustrated, 26 Nov 2026: Madrid 10.7 %, Arsenal 18.6 % to win the Champions League. It is a model probability for information only, not betting advice. Arsenal v Real Madrid: Emirates, Wed 9 Dec 2026, 20:00 UK. 'My read: he scores again' is our hunch, not a model output. The answer and its source are in the video.\n\nWhich one would you have picked, A, B or C?\n\nModel figures and statistics are third-party numbers for information only, with the source and date shown in the video; not betting advice.\nFootage: uncleared third-party broadcast footage from the official Real Madrid and UEFA YouTube channels, used for commentary and news reporting; no licence is claimed; credits and takedown on request. Narration is AI-generated (synthetic voice).\nMusic: \"Digital Clouds\" - Alejandro Magana, Mixkit.\nStand-in footage: the 'Wednesday, they meet' shot is Vinicius's 2 Dec 2026 goal at Real Sociedad (labelled on screen), not the Arsenal match; the 'only four Madrid players have more' shot is an earlier Vinicius Champions League goal celebration from UEFA's compilation (labelled 'archive clip' on screen); the reveal and the closer play over Vinicius footage from the 24 Nov 2026 PSV match and the 26 Aug 2026 Real Sociedad match.\n\nMore football news and stories: https://aboutfootball.uk\n#Shorts #Vinicius #RealMadrid",
+    "tags": [
+      "Vinicius Junior",
+      "Vinicius",
+      "Real Madrid",
+      "Champions League",
+      "Bellingham",
+      "La Liga",
+      "football quiz",
+      "football shorts",
+      "Arsenal v Real Madrid"
+    ],
+    "pinned_comment": "Did you pick A, B or C? Drop your pick and why. The answer and its source are at the end of the video (UEFA.com, Wikipedia, 24-25 Nov 2026).",
+    "category": "Sports",
+    "standins": "Stand-in footage: the 'Wednesday, they meet' shot is Vinicius's 2 Dec 2026 goal at Real Sociedad (labelled on screen), not the Arsenal match; the 'only four Madrid players have more' shot is an earlier Vinicius Champions League goal celebration from UEFA's compilation (labelled 'archive clip' on screen); the reveal and the closer play over Vinicius footage from the 24 Nov 2026 PSV match and the 26 Aug 2026 Real Sociedad match."
+  },
+  "clips_plan": [
+    {
+      "clip": "01",
+      "moment": "m10",
+      "in_s": 4.0,
+      "out_s": 5.65,
+      "subject_t": 4.0,
+      "subject_box": [
+        0.375,
+        0.339,
+        0.294,
+        0.65
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 1.15,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "L1 claim 'ninety days without a Madrid goal': Vinicius #7 (VINI JR 7 on the shirt) standing with his back to the camera after his LAST goal before the drought, 26 Aug; the window stops at 5.6 s so the smile / point (from ~6.0 s) is not used. Played at rate 0.55 (about 2.9 s). lower_third 'LAST MADRID GOAL, 26 Aug 2026' from 0.3 s says what it is. First frame = loop frame (the closer ends on raw 4.0 of the same moment, same crop). Box from peek m10 t=4.0 (looked at). | CLIPS lane: window 4.0-5.65 (was 4.0-5.6) so the clip is 1.67 s and covers the 3.0 s slot at rate 0.55.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "02",
+      "moment": "m03",
+      "in_s": 0.15,
+      "out_s": 2.9,
+      "subject_t": 0.6,
+      "subject_box": [
+        0.31,
+        0.46,
+        0.1,
+        0.3
+      ],
+      "event_t": 1.9,
+      "event_kind": "strike",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.5,
+      "why": "L2 quiz question 'Then he tied a legend': the PSV goal from a low side-line angle (linesman's flag hides the strike). Starts at 0.15 s because the first ~0.1 s is a letterboxed inset frame. Vinicius ~160 px tall: no punch-in. Plays at rate 0.9 under the darkened quiz card.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "03",
+      "moment": "m05",
+      "in_s": 0.2,
+      "out_s": 2.5,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.38,
+        0.26,
+        0.23,
+        0.73
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 1.1,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "L2 second half and the reveal tail: post-match close-up, Vinicius laughing, hugged by Mbappe (clean, quality 5). The trophy in frame is NOT named. L2 rate 0.78, reveal rate 0.55 (slow, calm). | CLIPS lane: in_s 0.2 (was 0.0): the first 0.2 s of m05 is an off-moment shot. Window 0.2-2.5. Rates changed in shots: L2 0.78 kept, reveal 0.55 -> 0.5 so the clip fills the reveal tail.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "04",
+      "moment": "m11",
+      "in_s": 5.6,
+      "out_s": 6.95,
+      "subject_t": 6.2,
+      "subject_box": [
+        0.41,
+        0.31,
+        0.225,
+        0.63
+      ],
+      "event_t": 5.6,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": "5.6:6.95:0.42",
+      "blur": 0.5,
+      "why": "L3 'Signed at sixteen, first Champions League goal at nineteen': UEFA compilation, his FIRST Champions League goal, Club Brugge v Real Madrid, 11 Dec 2019 (aged 19). The goal lands at ~1.6 s ('first Champions League goal'); the board 'VINICIUS JR 25' shows at ~6.5 s raw. lower_thirds 'SIGNED 23 MAY 2017' then 'ARCHIVE 11 DEC 2019'. Vini at the left edge, soft: no punch-in. t_event approximate, not frame-verified. | CLIPS lane: window 3.4-6.95 (was 3.2-6.7): starts after the cut, ends on the VINICIUS JR 25 board back. The Club Brugge shirt sponsor (UNI)BET is visible on the keeper/defender kits in the source, not removable; no betting board in the 9:16 window. | ROUND 1 (7 Dec): QA found the Club Brugge shirt sponsor (a betting brand) legible in the old window 3.4-6.95; every Brugge shirt in m11 before raw 5.5 carries it. New window 5.6-6.95 = ball already in the net + Vinicius wheeling away + VINICIUS JR 25 back; keeper chest text is motion-blurred and unreadable (frame-checked). Slow-mo 0.42 (VT interpolation) -> 3.0 s.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "05",
+      "moment": "m12",
+      "in_s": 0.7,
+      "out_s": 3.2,
+      "subject_t": 0.7,
+      "subject_box": [
+        0.45,
+        0.04,
+        0.35,
+        0.95
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.1,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "L4 'Last season: twenty-two goals...': UEFA compilation, Vinicius celebrating his 34th Champions League goal, the last entry of the compilation published 2026-06-19, i.e. a 2025-26 goal (35 now, 1 this season). Starts at 0.7 s (the first ~0.4 s is a wide frame without him). Opponent/date of the goal are NOT stated anywhere on screen. | CLIPS lane: window unchanged. Crop shifted by waypoints so the UEFA.tv logo stays outside the 9:16 window.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "06",
+      "moment": "m09",
+      "in_s": 2.9,
+      "out_s": 5.5,
+      "subject_t": 3.0,
+      "subject_box": [
+        0.07,
+        0.47,
+        0.2,
+        0.52
+      ],
+      "event_t": 4.8,
+      "event_kind": "goal",
+      "zoom_punch": 1.15,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "L4 'This season: three in seventeen': the 26 Aug 2026 goal v Real Sociedad (RMA 3-1 on the scorebug, 68'), one of the three goals of this season: Bellingham dribbles, keeper blocks, Vinicius follows up. Follow-up finish, not a long strike: no slow-mo. | CLIPS lane: waypoints keep VINI JR 7 centred; small scorebug chip remains (not a betting board).",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "07",
+      "moment": "m01",
+      "in_s": 0.6,
+      "out_s": 4.9,
+      "subject_t": 0.8,
+      "subject_box": [
+        0.344,
+        0.233,
+        0.232,
+        0.712
+      ],
+      "event_t": 4.17,
+      "event_kind": "strike",
+      "zoom_punch": 1.2,
+      "slowmo": null,
+      "blur": 0.5,
+      "why": "L5 'Minute eighty-seven against PSV: Bellingham lobbed it through, Vinicius finished': ONE continuous close tracking shot of the run onto the lobbed pass and the strike (t_event 4.17 raw = 3.57 s into the clip, frame-verified +-0.04). At rate 0.88 the strike lands at ~4.06 s of the line, on 'finished'. Starts at 0.6 s because the first ~0.5 s of m01 is a wide shot. Box from peek m01 t=0.8 (looked at). Strike punch-in 1.2 (source 1080p: keep <= 1.3). dot_wipe anchors on this subject track.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "08",
+      "moment": "m01",
+      "in_s": 4.8,
+      "out_s": 5.9,
+      "subject_t": 4.8,
+      "subject_box": [
+        0.6719,
+        0.2333,
+        0.2099,
+        0.612
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.0,
+      "why": "L6 first 1.2 s 'Champions League goal thirty-five': continuation of the same shot straight after the strike: ball in the net, keeper beaten. Seamless across the beat boundary (clip 07 ends at raw ~4.82). No subject box, no marker. | ROUND 1: used for 0.5 s only (QA: the rest pans to an empty pitch). | ROUND 1b (7 Dec): clip 08 dropped from the cut (only ~0.15 s shows Vinicius, then empty pitch / PSV player); clip 09 fills line 6 at rate 0.5.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "09",
+      "moment": "m04",
+      "in_s": 0.4,
+      "out_s": 3.4,
+      "subject_t": 1.4,
+      "subject_box": [
+        0.62,
+        0.4,
+        0.09,
+        0.5
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.5,
+      "why": "L6 rest and the first 3.5 s of the reveal: goal-line reaction angle after the 87' goal, keeper on the ground, Vini and team-mates celebrating in front of the stand; burned-in caption 'VINI JR. MIN.87 5-1' (bottom-left, cropped out by a Vini-centred 9:16 window; check). L6 rate 0.6, reveal rate 0.86 (hidden by the full-bleed answer card). | CLIPS lane: window 0.4-3.4 (was 0.4-3.4); waypoints follow the white-shirt scorer to the Bellingham hug; footage is soft and small (identity confirmed by the on-screen caption only). A blurred 0.5 s pass in the middle where a PSV player crosses the lens. | ROUND 1b: line 6 uses the whole clip at rate 0.5; the reveal uses 0-1.7 s (under the answer card) then jumps to 2.3-3.0 s (Vinicius hug), skipping the PSV player crossing the lens.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "10",
+      "moment": "m02",
+      "in_s": 0.0,
+      "out_s": 5.9,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.4,
+        0.33,
+        0.1,
+        0.2
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.0,
+      "why": "L7 Opta line 'Madrid ten point seven percent to win the Champions League': wide broadcast frame of Madrid v PSV in the Champions League at the Bernabeu (scorebug RMA 4-1 PSV). Context picture for the prob_bars card, players tiny, no tracking, no blur, no marker. The last 0.5 s of m02 (the cut to m01) is excluded. Rate 0.86 so one continuous shot fills the line. | CLIPS lane: waypoints shift the crop centre so the PSV scorebug chip stays outside the window; the UCL board is visible, no betting board.",
+      "subject": "madrid"
+    },
+    {
+      "clip": "11",
+      "moment": "m06",
+      "in_s": 1.8,
+      "out_s": 5.3,
+      "subject_t": 2.0,
+      "subject_box": [
+        0.635,
+        0.15,
+        0.18,
+        0.61
+      ],
+      "event_t": 4.25,
+      "event_kind": "strike",
+      "zoom_punch": 1.2,
+      "slowmo": null,
+      "blur": 0.5,
+      "why": "L8 'My read: he scores again': the 2 Dec 2026 counter-attack goal at Real Sociedad (0-4), strike frame-verified at raw 4.25 = 2.25 s into the clip, so the strike lands on the word 'scores' (~2.5 s). Real Vinicius footage instead of the removed Mourinho cutaway. lower_thirds: 'ARSENAL v REAL MADRID' (text card for the fixture) then 'HIS LAST GOAL'. Box from peek m06 t=2.0 (looked at). | CLIPS lane: window 1.8-5.3 (was 2.0-5.5), waypoints keep Vini then follow the ball and the keeper; LaLiga EA logo and scorebug visible, no betting board.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "12",
+      "moment": "m01",
+      "in_s": 2.4,
+      "out_s": 4.3,
+      "subject_t": 4.17,
+      "subject_box": [
+        0.5,
+        0.23,
+        0.3,
+        0.57
+      ],
+      "event_t": 4.17,
+      "event_kind": "strike",
+      "zoom_punch": 1.15,
+      "slowmo": null,
+      "blur": 0.5,
+      "why": "L9 'Lock in your answer.' (clip 0 to 1.46 s) then the think freeze (in_s 1.53: plays 0.37 s and freezes on the frame after the strike, slow push-in): the 87' strike as the held image while the viewer thinks. Shows no answer.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "13",
+      "moment": "m10",
+      "in_s": 0.6,
+      "out_s": 4.0,
+      "subject_t": 4.0,
+      "subject_box": [
+        0.375,
+        0.339,
+        0.294,
+        0.65
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 1.15,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "L12 closer 'Ninety days, then Puskas.': the 26 Aug hug with Bellingham, then Vinicius walking to the back shot. Rate 0.86 so it ends exactly on raw 4.0 = the first frame of clip 01 (same crop): the last frame echoes frame 1 for the loop. | CLIPS lane: in_s 0.6 (was 0.0): the first 0.6 s of m10 is an off-moment shot. Window 0.6-4.0 ends on raw 4.0 = clip 01 frame 1 (loop echo, about 4 percent crop offset). Closer rate 0.86 -> 0.75 so 3.4 s of clip fills about 4.5 s.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "14",
+      "moment": "m14",
+      "in_s": 1.72,
+      "out_s": 4.32,
+      "subject_t": 2.0,
+      "subject_box": [
+        0.33,
+        0.1,
+        0.4,
+        0.9
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.6,
+      "why": "Round 2: L6 'only four Madrid players have more, Ronaldo and Benzema among them' replaces clip 09 1.2-3.0 s (a PSV player in blue crossed the lens). Vinicius identified by VINI JR 7 on the shirt; labelled ARCHIVE on screen. Waypoints 2.6/3.3/3.9 keep the crop on him and left of the UEFA.tv logo.",
+      "subject": "vinicius"
+    },
+    {
+      "clip": "15",
+      "moment": "m04",
+      "in_s": 0.4,
+      "out_s": 1.62,
+      "subject_t": 1.4,
+      "subject_box": [
+        0.62,
+        0.4,
+        0.09,
+        0.5
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": "0.4:1.62:0.5 (vt)",
+      "blur": 0.5,
+      "why": "Round 2: head of clip 09 (Vinicius celebrating at the PEPSI board after the 87' goal v PSV) before a PSV player enters the frame (clip 09 from 1.2 s). VT slow-mo 0.5, 2.3 s; used 0-2.05 s only (a PSV player reaches the right edge at 2.2 s). L6 first shot and reveal first shot.",
+      "subject": "vinicius"
+    }
+  ]
+}

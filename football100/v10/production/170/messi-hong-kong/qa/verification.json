@@ -1,0 +1,100 @@
+{
+  "exact_camera_frames": 685,
+  "source_shot_count": 18,
+  "source_transitions_over_0_1_luma": 661,
+  "mean_luma_error": 2.5887,
+  "max_luma_error": 3.2609,
+  "caps_srt_cues": 29,
+  "master": "170-messi-hong-kong.mp4",
+  "sha256": "13d755bb522db73d3026884701e4a5adc5e81e681383ba0cd79f3d62ac285bd6",
+  "fps": 24,
+  "frames": 695,
+  "real_motion_ranges": [
+    [
+      10,
+      50
+    ],
+    [
+      50,
+      89
+    ],
+    [
+      89,
+      125
+    ],
+    [
+      125,
+      168
+    ],
+    [
+      168,
+      203
+    ],
+    [
+      203,
+      242
+    ],
+    [
+      242,
+      278
+    ],
+    [
+      278,
+      320
+    ],
+    [
+      320,
+      360
+    ],
+    [
+      360,
+      401
+    ],
+    [
+      401,
+      441
+    ],
+    [
+      441,
+      482
+    ],
+    [
+      482,
+      522
+    ],
+    [
+      522,
+      556
+    ],
+    [
+      556,
+      591
+    ],
+    [
+      591,
+      624
+    ],
+    [
+      624,
+      667
+    ],
+    [
+      667,
+      695
+    ]
+  ],
+  "generated_ranges": [
+    [
+      362,
+      377
+    ],
+    [
+      577,
+      611
+    ]
+  ],
+  "real_motion_frames": 685,
+  "generated_frames": 49,
+  "real_motion_pct": 98.5612,
+  "generated_pct": 7.0504
+}

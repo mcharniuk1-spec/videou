@@ -1,0 +1,201 @@
+{
+  "master": "153-klopp-six-finals.mp4",
+  "sha256": "4ea88f428a30218e5d2a939da2187f45f7f9530cc1aef905c9f22d7ae526fd27",
+  "fps": 24,
+  "frames": 793,
+  "real_motion_ranges": [
+    [
+      10,
+      62
+    ],
+    [
+      62,
+      99
+    ],
+    [
+      99,
+      159
+    ],
+    [
+      159,
+      205
+    ],
+    [
+      205,
+      257
+    ],
+    [
+      257,
+      293
+    ],
+    [
+      293,
+      354
+    ],
+    [
+      354,
+      408
+    ],
+    [
+      408,
+      469
+    ],
+    [
+      469,
+      515
+    ],
+    [
+      515,
+      570
+    ],
+    [
+      570,
+      619
+    ],
+    [
+      619,
+      678
+    ],
+    [
+      678,
+      725
+    ],
+    [
+      725,
+      768
+    ],
+    [
+      768,
+      793
+    ]
+  ],
+  "generated_ranges": [
+    [
+      520,
+      554
+    ]
+  ],
+  "real_motion_frames": 783,
+  "generated_frames": 34,
+  "real_motion_pct": 98.739,
+  "generated_pct": 4.2875,
+  "source_comparison": [
+    {
+      "first": 10,
+      "end": 62,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.73,
+      "visibly_changing_frames": 52
+    },
+    {
+      "first": 62,
+      "end": 99,
+      "camera": "sarah-lorde-parade.mp4",
+      "maximum_mean_pixel_delta": 2.905,
+      "visibly_changing_frames": 37
+    },
+    {
+      "first": 99,
+      "end": 159,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.486,
+      "visibly_changing_frames": 60
+    },
+    {
+      "first": 159,
+      "end": 205,
+      "camera": "sarah-lorde-parade.mp4",
+      "maximum_mean_pixel_delta": 2.898,
+      "visibly_changing_frames": 46
+    },
+    {
+      "first": 205,
+      "end": 257,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.617,
+      "visibly_changing_frames": 52
+    },
+    {
+      "first": 257,
+      "end": 293,
+      "camera": "sarah-lorde-parade.mp4",
+      "maximum_mean_pixel_delta": 2.427,
+      "visibly_changing_frames": 36
+    },
+    {
+      "first": 293,
+      "end": 354,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.629,
+      "visibly_changing_frames": 61
+    },
+    {
+      "first": 354,
+      "end": 408,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.71,
+      "visibly_changing_frames": 54
+    },
+    {
+      "first": 408,
+      "end": 469,
+      "camera": "sarah-lorde-parade.mp4",
+      "maximum_mean_pixel_delta": 2.859,
+      "visibly_changing_frames": 61
+    },
+    {
+      "first": 469,
+      "end": 515,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.756,
+      "visibly_changing_frames": 45
+    },
+    {
+      "first": 515,
+      "end": 570,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.751,
+      "visibly_changing_frames": 55
+    },
+    {
+      "first": 570,
+      "end": 619,
+      "camera": "sarah-lorde-parade.mp4",
+      "maximum_mean_pixel_delta": 2.69,
+      "visibly_changing_frames": 49
+    },
+    {
+      "first": 619,
+      "end": 678,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.589,
+      "visibly_changing_frames": 58
+    },
+    {
+      "first": 678,
+      "end": 725,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.841,
+      "visibly_changing_frames": 46
+    },
+    {
+      "first": 725,
+      "end": 768,
+      "camera": "sarah-lorde-parade.mp4",
+      "maximum_mean_pixel_delta": 2.531,
+      "visibly_changing_frames": 43
+    },
+    {
+      "first": 768,
+      "end": 793,
+      "camera": "tideswellman-parade.mp4",
+      "maximum_mean_pixel_delta": 2.807,
+      "visibly_changing_frames": 25
+    }
+  ],
+  "visibly_changing_frames": 780,
+  "conservative_clean_percent": 94.0731,
+  "caps_caption_count": 31,
+  "integrated_lufs": -14.5,
+  "true_peak_dbtp": -2.5
+}

@@ -1,0 +1,103 @@
+{
+ "no": 67,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/067_espn_ranks_lamine_yamal_the_best_pla.mp4",
+ "total": 41.5,
+ "outro_start": 35.25,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.2,
+   "end": 6.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.4,
+   "end": 10.166666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 12.7,
+   "end": 14.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 20.466666666666665,
+   "end": 22.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 25.8,
+   "end": 27.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 29.6,
+   "end": 31.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 32.86666666666667,
+   "end": 34.63333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/067/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Olise third, Pedri ninth",
+   "a": 11.466666666666667,
+   "b": 12.533333333333333
+  }
+ ],
+ "caption_sprites": 108,
+ "whoosh": [
+  0.0,
+  4.05,
+  8.25,
+  12.549999999999999,
+  20.316666666666666,
+  25.650000000000002,
+  29.450000000000003,
+  32.71666666666667,
+  35.15
+ ],
+ "shots": 12
+}

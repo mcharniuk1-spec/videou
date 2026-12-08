@@ -1,0 +1,154 @@
+{
+ "id": "p03",
+ "title": "YAMAL IS OUT. HOW MANY UCL WINS HAS CITY OVER BARCA?",
+ "description": "Yamal is out until January and Man City visit Tuesday. How many Champions League games have City won v Barcelona? A, B or C.\n\nYamal has 15 goals and 15 assists in 19 games this season (Reuters, 3 Dec 2026). Barcelona say tests found a mild right hamstring injury (ESPN, 3 Dec 2026). Opta's supercomputer projected the league phase on 26 Nov 2026: Barcelona 4th, City 7th (Sports Illustrated). KickOff's prediction algorithm, read 7 Dec 2026: Barcelona 48 %, draw 20 %, City 32 %.\nNext: Barcelona v Man City, Camp Nou, Tue 8 Dec 2026.\n\nWhich letter did you lock in?\n\nModel figures and statistics are third-party numbers for information only, with the source and date shown in the video; not betting advice.\nFootage: FC Barcelona, LaLiga and Man City official YouTube channels (uncleared third-party broadcast footage, used for commentary; credits and takedown on request). Narration is AI-generated (synthetic voice).\nMusic: \"Electro Dreams\" by Arulo, Mixkit.\n\nMore football stories: https://aboutfootball.uk\n#Shorts #Yamal #Barcelona\nStand-in footage: no Celta, 2014-2016 or Barcelona-v-City match footage is used. Pictures under those lines are recent Barcelona (2 Dec and 29 Nov 2026) and Man City (2 Dec 2026) clips.",
+ "tags": [
+  "Yamal",
+  "Lamine Yamal",
+  "Barcelona",
+  "Manchester City",
+  "Champions League",
+  "Yamal injury",
+  "Barcelona v Man City",
+  "football quiz"
+ ],
+ "pinned_comment": "Which letter did you lock in: A, B or C? And who wins on Tuesday at Camp Nou? Sources are in the description.  [Use only before kick-off on 8 Dec 2026; delete the Tuesday question after.]",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 57.767,
+ "caption_file": "p03.srt",
+ "cover_frame": "p03-first-frame.png",
+ "status_tag": "CONFIRMED",
+ "news_date": "2026-12-05",
+ "music": {
+  "track": "dot-electro-dreams",
+  "title": "Electro Dreams",
+  "artist": "Arulo",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": "NONE required (Mixkit Stock Music Free License). Courtesy credit optional: \"Electro Dreams - Arulo, Mixkit\".",
+  "source_url": "https://assets.mixkit.co/music/190/190.mp3"
+ },
+ "hook_source": {
+  "source": "ESPN",
+  "date": "3 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": {
+  "correct": "B",
+  "answer_text": "1 WIN",
+  "answer_source": "UEFA.com head-to-head, 7 Dec 2026",
+  "note": "internal only; never in title/description/pinned comment"
+ },
+ "sources": [
+  {
+   "claim": "Yamal 15 goals and 15 assists in 19 appearances, all competitions, 2026/27",
+   "url": "https://www.thestar.com.my/sport/football/2026/12/03/soccer-lamine-yamal-turns-dazzling-talent-into-decisive-output-for-barcelona",
+   "name": "Reuters (via The Star)",
+   "date": "2026-12-03",
+   "show": false
+  },
+  {
+   "claim": "Barcelona say tests found a mild right hamstring injury; Yamal out until January (misses Celta, Man City, Malaga, Real Sociedad); 15 goals + 15 assists in 19 appearances; re-read 7 Dec 2026: unchanged, return to training before the Espanyol derby in early January",
+   "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+   "name": "ESPN",
+   "date": "2026-12-03",
+   "show": true,
+   "hook": true
+  },
+  {
+   "claim": "Barcelona 2-1 Atletico, 2 Dec 2026: Yamal won a penalty and scored the second goal; substituted at 62'",
+   "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-atletico-madrid-12-2-26",
+   "name": "Sports Illustrated",
+   "date": "2026-12-02",
+   "show": false
+  },
+  {
+   "claim": "Barcelona 4-1 Celta Vigo, 5 Dec 2026, Yamal absent with a hamstring injury; re-read 7 Dec 2026: unchanged",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401882783",
+   "name": "ESPN",
+   "date": "2026-12-05",
+   "show": false
+  },
+  {
+   "claim": "Opta supercomputer projection of the final league-phase table: Barcelona 4th (17.44 xPts), Man City 7th (14.87 xPts); made before the injury",
+   "url": "https://www.si.com/soccer/supercomputer-predicts-final-2026-27-champions-league-table-matchday-5",
+   "name": "Sports Illustrated (Opta)",
+   "date": "2026-11-26",
+   "show": false
+  },
+  {
+   "claim": "KickOff 'predictive algorithm' for Barcelona v Man City: Barcelona 48 %, draw 20 %, Man City 32 % (read 6 Dec 2026 19:08 UTC; page has no update stamp and changed between reads: 52/19/29 earlier on 6 Dec; archived copy work/p03/archive/kickoff_20261206T190846Z.html). Re-read 7 Dec 2026 ~05:10 UTC: still 48/20/32, kick-off 'Tuesday 8 December, 20:00' at Camp Nou. Prediction snapshot, not advice",
+   "url": "https://www.kickoff.co.uk/uefa-champions-league-predictions-stats-odds/barcelona-vs-man-city/",
+   "name": "KickOff.co.uk",
+   "date": "2026-12-07",
+   "show": true
+  },
+  {
+   "claim": "Champions League head-to-head: 6 completed games, Barcelona 5 wins, 0 draws, Man City 1 win; fixture list gives Man City 3-1 Barcelona on 01/11/2016; 2026/27 matchday 6 Barcelona v Man City upcoming; re-read 7 Dec 2026: unchanged (Barcelona 5, Man City 1, 0 draws)",
+   "url": "https://www.uefa.com/uefachampionsleague/history/h2h/50080/52919",
+   "name": "UEFA.com",
+   "date": "2026-12-07",
+   "show": false
+  },
+  {
+   "claim": "2013/14 last 16: Man City 0-2 Barcelona (18 Feb 2014), Barcelona 2-1 Man City at Camp Nou (12 Mar 2014); aggregate 4-1",
+   "url": "https://en.wikipedia.org/wiki/2013%E2%80%9314_UEFA_Champions_League_knockout_phase",
+   "name": "Wikipedia",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "2014/15 last 16: Man City 1-2 Barcelona (24 Feb 2015), Barcelona 1-0 Man City at Camp Nou (18 Mar 2015); aggregate 3-1",
+   "url": "https://en.wikipedia.org/wiki/2014%E2%80%9315_UEFA_Champions_League_knockout_phase",
+   "name": "Wikipedia",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "2016/17 group C: Barcelona 4-0 Man City at Camp Nou (19 Oct 2016); Man City 3-1 Barcelona (1 Nov 2016)",
+   "url": "https://en.wikipedia.org/wiki/2016%E2%80%9317_UEFA_Champions_League_group_stage",
+   "name": "Wikipedia",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Yamal born 13 Jul 2007; Barcelona debut 29 Apr 2023",
+   "url": "https://en.wikipedia.org/wiki/Lamine_Yamal",
+   "name": "Wikipedia",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "2025 Ballon d'Or: Dembele 1st (1,380 pts), Yamal 2nd (1,059 pts), 22 Sep 2025. Single outlet (two Wikipedia pages); no independent second source fetched",
+   "url": "https://en.wikipedia.org/wiki/2025_Ballon_d%27Or",
+   "name": "Wikipedia",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Barcelona v Man City, UEFA Champions League matchday 6, Tue 8 Dec, 21:00 CET, Spotify Camp Nou (club match page, read 7 Dec 2026)",
+   "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027",
+   "name": "FC Barcelona",
+   "date": "2026-12-07",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "FC Barcelona official YouTube channel, upload 2026-12-02: FC BARCELONA 2 vs 1 ATLETICO MADRID (lajmOdxotDQ), moments m02, m03, m09, m11, m13, m15, m16, m17, m18, m19. FC Barcelona official YouTube channel, upload 2026-11-29: Deportivo v Barcelona (Oc5YPaVODYU), moments m05, m12.",
+  "LaLiga official YouTube channel, uploads 2026-12-02 (PdN0apYhzys, moment m01) and 2026-11-29 (vs2MdiqjJkM, moment m07).",
+  "Man City official YouTube channel, upload 2026-12-03: HIGHLIGHTS Man City 2-0 Leeds (xOC1zR6wsB4), t05 pool moment m04 (clips 25-27, Haaland, used as City stand-in footage for the fixture lines) and m05 (clip 30, ball in the net from the goal-line camera, generic stand-in under the reveal; no team or score visible).",
+  "Rights: uncleared third-party broadcast footage; needs clearance or counsel decision. Not licensed. No claim of a licence is made anywhere."
+ ],
+ "auto_edits": [
+  "standins disclosure appended"
+ ],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

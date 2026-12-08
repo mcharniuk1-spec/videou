@@ -1,0 +1,108 @@
+{
+ "no": 91,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/091_brazilian_winger_sergio_barboza_beco.mp4",
+ "total": 49.733333333333334,
+ "outro_start": 43.42,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 4.9,
+   "end": 6.666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 10.1,
+   "end": 12.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "INTERVIEW",
+   "start": 14.933333333333334,
+   "end": 16.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 22.8,
+   "end": 24.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 28.6,
+   "end": 30.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 33.96666666666667,
+   "end": 35.96666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 41.2,
+   "end": 42.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/091/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Tahiti, no club",
+   "a": 16.833333333333332,
+   "b": 18.166666666666668
+  },
+  {
+   "text": "Next stop: Africa",
+   "a": 40.0,
+   "b": 41.06666666666667
+  }
+ ],
+ "caption_sprites": 120,
+ "whoosh": [
+  0.0,
+  4.75,
+  9.95,
+  14.783333333333333,
+  22.650000000000002,
+  28.450000000000003,
+  33.81666666666667,
+  41.050000000000004,
+  43.32
+ ],
+ "shots": 15
+}

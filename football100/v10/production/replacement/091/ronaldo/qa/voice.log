@@ -1,0 +1,11 @@
+W1201 16:58:31.452000 85492 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Narration: 45.848s
+[2026-12-01 16:58:36.719] [ctranslate2] [thread 13764977] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+126 timed words 44 captions 87% exact ASR token alignment
+Two honours in seven days. Cristiano Rinaldo still had a bigger wish. On the 13th of January, he beat Messi and Riberi to his second ballon adore. He first won it in 2008. A week later, President Covaco Silva made him a grand officer of the Order of Prince Henry. Then a reporter asked about the World Cup. That would be a dream. Five months later, he scored the winner against Egana on 80 minutes. Portugal still went out. They tied the United States on 4 points and lost the place on goal difference. The 4 -0 defeat to Germany in their opener left too much to fix. Would you trade a ballon ador for a World Cup? More at aboutfootball .uk

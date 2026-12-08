@@ -1,0 +1,713 @@
+{
+ "patched_shots": [
+  "s7k1",
+  "s7k2",
+  "s7k3"
+ ],
+ "video": "079",
+ "kind": "short",
+ "file": "v9/art/exports/short/079_seventh_tier_wimborne_knock_out_craw_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 570,
+ "endcard_frames": 120,
+ "total_frames": 693,
+ "duration_s": 28.875,
+ "scenes": [
+  1,
+  2,
+  3,
+  5,
+  7
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 36
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 81
+  },
+  {
+   "shot": "s2k1",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 114
+  },
+  {
+   "shot": "s2k2",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 158
+  },
+  {
+   "shot": "s2k3",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 202
+  },
+  {
+   "shot": "s3k1",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 247
+  },
+  {
+   "shot": "s3k2",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 280
+  },
+  {
+   "shot": "s3k3",
+   "src_first": 1,
+   "src_last": 24,
+   "out_first": 324
+  },
+  {
+   "shot": "s5k1",
+   "src_first": 7,
+   "src_last": 44,
+   "out_first": 348
+  },
+  {
+   "shot": "s5k2",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 386
+  },
+  {
+   "shot": "s5k3",
+   "src_first": 1,
+   "src_last": 38,
+   "out_first": 419
+  },
+  {
+   "shot": "s7k1",
+   "src_first": 7,
+   "src_last": 45,
+   "out_first": 457
+  },
+  {
+   "shot": "s7k2",
+   "src_first": 1,
+   "src_last": 33,
+   "out_first": 496
+  },
+  {
+   "shot": "s7k3",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 529
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 3,
+   "next_scene": 5,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 348,
+   "offset_to_beat_frames": 1.6
+  },
+  {
+   "after_scene": 5,
+   "next_scene": 7,
+   "trim_tail": 6,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 457,
+   "offset_to_beat_frames": -0.2
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 4.119,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 2,
+   "src0": 4.469,
+   "src1": 9.582,
+   "out": 4.694,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 3,
+   "src0": 9.932,
+   "src1": 14.554,
+   "out": 10.157,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 5,
+   "src0": 20.789,
+   "src1": 25.479,
+   "out": 14.799,
+   "lag_s": 0.277
+  },
+  {
+   "scene": 7,
+   "src0": 31.484,
+   "src1": 36.287,
+   "out": 19.509,
+   "lag_s": 0.446
+  },
+  {
+   "scene": 8,
+   "src0": 36.637,
+   "src1": 40.699,
+   "out": 24.392,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "whistle_full_time",
+   "t": 0.475
+  },
+  {
+   "name": "crowd_roar",
+   "t": 0.475
+  },
+  {
+   "name": "net_swish",
+   "t": 12.017
+  },
+  {
+   "name": "crowd_roar",
+   "t": 13.85
+  },
+  {
+   "name": "ball_kick",
+   "t": 14.6
+  },
+  {
+   "name": "net_swish",
+   "t": 17.808
+  },
+  {
+   "name": "applause",
+   "t": 22.392
+  }
+ ],
+ "music": {
+  "track": "78",
+  "source_start_s": 2.174
+ },
+ "captions": [
+  {
+   "w": "A",
+   "s": 0.225,
+   "e": 0.325,
+   "line": 0
+  },
+  {
+   "w": "part-time",
+   "s": 0.336,
+   "e": 0.888,
+   "line": 0
+  },
+  {
+   "w": "side",
+   "s": 0.765,
+   "e": 1.105,
+   "line": 0
+  },
+  {
+   "w": "from",
+   "s": 1.105,
+   "e": 1.325,
+   "line": 0
+  },
+  {
+   "w": "Dorset",
+   "s": 1.325,
+   "e": 1.805,
+   "line": 0
+  },
+  {
+   "w": "knocked",
+   "s": 1.805,
+   "e": 2.285,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "s": 2.285,
+   "e": 2.445,
+   "line": 0
+  },
+  {
+   "w": "League",
+   "s": 2.445,
+   "e": 2.545,
+   "line": 0
+  },
+  {
+   "w": "Two",
+   "s": 2.545,
+   "e": 2.785,
+   "line": 0
+  },
+  {
+   "w": "club",
+   "s": 2.785,
+   "e": 3.125,
+   "line": 0
+  },
+  {
+   "w": "out",
+   "s": 3.125,
+   "e": 3.505,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "s": 3.505,
+   "e": 3.605,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "s": 3.605,
+   "e": 3.705,
+   "line": 0
+  },
+  {
+   "w": "FA",
+   "s": 3.705,
+   "e": 3.985,
+   "line": 0
+  },
+  {
+   "w": "Cup.",
+   "s": 3.985,
+   "e": 4.305,
+   "line": 0
+  },
+  {
+   "w": "Wimborne",
+   "s": 4.714,
+   "e": 4.985,
+   "line": 1
+  },
+  {
+   "w": "Town",
+   "s": 4.985,
+   "e": 5.525,
+   "line": 1
+  },
+  {
+   "w": "play",
+   "s": 5.525,
+   "e": 5.645,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "s": 5.645,
+   "e": 5.805,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "s": 5.805,
+   "e": 5.905,
+   "line": 1
+  },
+  {
+   "w": "seventh",
+   "s": 5.905,
+   "e": 6.165,
+   "line": 1
+  },
+  {
+   "w": "tier,",
+   "s": 6.165,
+   "e": 6.525,
+   "line": 1
+  },
+  {
+   "w": "fifty-seven",
+   "s": 6.905,
+   "e": 7.245,
+   "line": 1
+  },
+  {
+   "w": "places",
+   "s": 7.245,
+   "e": 7.765,
+   "line": 1
+  },
+  {
+   "w": "below",
+   "s": 7.765,
+   "e": 8.105,
+   "line": 1
+  },
+  {
+   "w": "Crawley,",
+   "s": 8.105,
+   "e": 8.585,
+   "line": 1
+  },
+  {
+   "w": "bottom",
+   "s": 8.905,
+   "e": 9.065,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "s": 9.065,
+   "e": 9.245,
+   "line": 1
+  },
+  {
+   "w": "League",
+   "s": 9.245,
+   "e": 9.385,
+   "line": 1
+  },
+  {
+   "w": "Two.",
+   "s": 9.385,
+   "e": 9.685,
+   "line": 1
+  },
+  {
+   "w": "Then,",
+   "s": 10.177,
+   "e": 10.325,
+   "line": 2
+  },
+  {
+   "w": "after",
+   "s": 10.325,
+   "e": 10.625,
+   "line": 2
+  },
+  {
+   "w": "nine",
+   "s": 10.625,
+   "e": 10.865,
+   "line": 2
+  },
+  {
+   "w": "minutes,",
+   "s": 10.865,
+   "e": 11.265,
+   "line": 2
+  },
+  {
+   "w": "Yang",
+   "s": 11.645,
+   "e": 11.765,
+   "line": 2
+  },
+  {
+   "w": "Seung-woo",
+   "s": 11.765,
+   "e": 12.285,
+   "line": 2
+  },
+  {
+   "w": "scored,",
+   "s": 12.285,
+   "e": 12.645,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "s": 12.645,
+   "e": 13.225,
+   "line": 2
+  },
+  {
+   "w": "that",
+   "s": 13.225,
+   "e": 13.365,
+   "line": 2
+  },
+  {
+   "w": "tall",
+   "s": 13.365,
+   "e": 13.625,
+   "line": 2
+  },
+  {
+   "w": "ladder",
+   "s": 13.625,
+   "e": 13.825,
+   "line": 2
+  },
+  {
+   "w": "started",
+   "s": 13.825,
+   "e": 14.245,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "s": 14.245,
+   "e": 14.445,
+   "line": 2
+  },
+  {
+   "w": "wobble.",
+   "s": 14.445,
+   "e": 14.705,
+   "line": 2
+  },
+  {
+   "w": "But",
+   "s": 14.819,
+   "e": 14.879,
+   "line": 4
+  },
+  {
+   "w": "about",
+   "s": 14.87,
+   "e": 15.09,
+   "line": 4
+  },
+  {
+   "w": "eleven",
+   "s": 15.09,
+   "e": 15.39,
+   "line": 4
+  },
+  {
+   "w": "minutes",
+   "s": 15.39,
+   "e": 15.67,
+   "line": 4
+  },
+  {
+   "w": "from",
+   "s": 15.67,
+   "e": 15.91,
+   "line": 4
+  },
+  {
+   "w": "time,",
+   "s": 15.91,
+   "e": 16.23,
+   "line": 4
+  },
+  {
+   "w": "Jackson",
+   "s": 16.61,
+   "e": 16.81,
+   "line": 4
+  },
+  {
+   "w": "King's",
+   "s": 16.81,
+   "e": 17.39,
+   "line": 4
+  },
+  {
+   "w": "shot",
+   "s": 17.39,
+   "e": 17.55,
+   "line": 4
+  },
+  {
+   "w": "went",
+   "s": 17.55,
+   "e": 17.75,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "s": 17.75,
+   "e": 17.87,
+   "line": 4
+  },
+  {
+   "w": "off",
+   "s": 17.87,
+   "e": 18.01,
+   "line": 4
+  },
+  {
+   "w": "Cameron",
+   "s": 18.01,
+   "e": 18.33,
+   "line": 4
+  },
+  {
+   "w": "Munn:",
+   "s": 18.33,
+   "e": 18.93,
+   "line": 4
+  },
+  {
+   "w": "two-nil.",
+   "s": 19.0,
+   "e": 19.459,
+   "line": 4
+  },
+  {
+   "w": "Their",
+   "s": 19.545,
+   "e": 19.605,
+   "line": 6
+  },
+  {
+   "w": "reward:",
+   "s": 19.605,
+   "e": 19.965,
+   "line": 6
+  },
+  {
+   "w": "a",
+   "s": 20.325,
+   "e": 20.405,
+   "line": 6
+  },
+  {
+   "w": "round-two",
+   "s": 20.413,
+   "e": 20.966,
+   "line": 6
+  },
+  {
+   "w": "tie",
+   "s": 20.885,
+   "e": 21.145,
+   "line": 6
+  },
+  {
+   "w": "with",
+   "s": 21.145,
+   "e": 21.345,
+   "line": 6
+  },
+  {
+   "w": "League",
+   "s": 21.345,
+   "e": 21.525,
+   "line": 6
+  },
+  {
+   "w": "One",
+   "s": 21.525,
+   "e": 21.785,
+   "line": 6
+  },
+  {
+   "w": "Bradford",
+   "s": 21.785,
+   "e": 22.185,
+   "line": 6
+  },
+  {
+   "w": "City.",
+   "s": 22.185,
+   "e": 22.505,
+   "line": 6
+  },
+  {
+   "w": "Not",
+   "s": 22.945,
+   "e": 23.065,
+   "line": 6
+  },
+  {
+   "w": "bad",
+   "s": 23.065,
+   "e": 23.345,
+   "line": 6
+  },
+  {
+   "w": "for",
+   "s": 23.345,
+   "e": 23.545,
+   "line": 6
+  },
+  {
+   "w": "part-timers.",
+   "s": 23.564,
+   "e": 24.282,
+   "line": 6
+  },
+  {
+   "w": "Football",
+   "s": 24.412,
+   "e": 24.535,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 24.535,
+   "e": 24.955,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 25.355,
+   "e": 25.495,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 25.495,
+   "e": 25.855,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 25.855,
+   "e": 26.255,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 26.255,
+   "e": 26.655,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 26.655,
+   "e": 27.035,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 27.035,
+   "e": 27.675,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 27.978,
+   "e": 28.216,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 27.998,
+   "e": 28.195,
+   "line": 7
+  }
+ ]
+}

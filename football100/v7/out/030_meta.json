@@ -1,0 +1,113 @@
+{
+ "no": 30,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/030_harry_kane.mp4",
+ "total": 57.3,
+ "outro_start": 52.23,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 8.833333333333334,
+   "end": 11.333333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s02.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 13.466666666666667,
+   "end": 15.733333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s03.mp4",
+   "clip_dur": 2.266,
+   "frames": 54
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 18.4,
+   "end": 20.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s04.mp4",
+   "clip_dur": 2.266,
+   "frames": 54
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 26.733333333333334,
+   "end": 28.733333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 35.96666666666667,
+   "end": 38.233333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s06.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 44.9,
+   "end": 46.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 49.9,
+   "end": 51.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/030/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Still chasing a trophy",
+   "a": 4.166666666666667,
+   "b": 6.366666666666666
+  },
+  {
+   "text": "Sir Harry?",
+   "a": 28.866666666666667,
+   "b": 30.566666666666666
+  },
+  {
+   "text": "Fifth in top ten",
+   "a": 43.6,
+   "b": 44.733333333333334
+  }
+ ],
+ "caption_sprites": 149,
+ "whoosh": [
+  0.0,
+  8.683333333333334,
+  13.316666666666666,
+  18.25,
+  26.583333333333336,
+  35.81666666666667,
+  44.75,
+  49.75,
+  52.13
+ ],
+ "shots": 18
+}

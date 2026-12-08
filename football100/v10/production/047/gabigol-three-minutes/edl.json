@@ -1,0 +1,323 @@
+{
+  "fps": 24,
+  "total_frames": 706,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 34,
+      "source_id": "rolim",
+      "source_start_seconds": 17.1,
+      "source_end_seconds": 18.5166667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Supporters wave at the Rolim de Moura camera"
+    },
+    {
+      "start_frame": 34,
+      "end_frame": 69,
+      "source_id": "mega",
+      "source_start_seconds": 443.6,
+      "source_end_seconds": 445.0583333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The same-night crowd lights up as people shout"
+    },
+    {
+      "start_frame": 69,
+      "end_frame": 107,
+      "source_id": "rolim",
+      "source_start_seconds": 48.45,
+      "source_end_seconds": 50.0333333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A supporter in a black-and-red shirt lifts his arms"
+    },
+    {
+      "start_frame": 107,
+      "end_frame": 145,
+      "source_id": "mega",
+      "source_start_seconds": 131.5,
+      "source_end_seconds": 133.0833333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The reporter swings toward close street supporters"
+    },
+    {
+      "start_frame": 145,
+      "end_frame": 174,
+      "source_id": "mega",
+      "source_start_seconds": 113.0,
+      "source_end_seconds": 114.2083333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The same-night crowd gathers behind the original street reporter"
+    },
+    {
+      "start_frame": 174,
+      "end_frame": 208,
+      "source_id": "mega",
+      "source_start_seconds": 124.9,
+      "source_end_seconds": 126.3166667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The close crowd turns toward the original camera"
+    },
+    {
+      "start_frame": 208,
+      "end_frame": 242,
+      "source_id": "rolim",
+      "source_start_seconds": 33.65,
+      "source_end_seconds": 35.0666667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Rain glints off the street as the red-clad crowd emerges"
+    },
+    {
+      "start_frame": 242,
+      "end_frame": 278,
+      "source_id": "mega",
+      "source_start_seconds": 482.2,
+      "source_end_seconds": 483.7,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The street becomes crowded with groups of Flamengo supporters"
+    },
+    {
+      "start_frame": 278,
+      "end_frame": 313,
+      "source_id": "farias",
+      "source_start_seconds": 312.4,
+      "source_end_seconds": 313.8583333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Raised camera shows the crowd packing the streets in Maranh\u00e3o"
+    },
+    {
+      "start_frame": 313,
+      "end_frame": 350,
+      "source_id": "mega",
+      "source_start_seconds": 133.6,
+      "source_end_seconds": 135.1416667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The exact-match-night crowd closes around the street camera"
+    },
+    {
+      "start_frame": 350,
+      "end_frame": 385,
+      "source_id": "mega",
+      "source_start_seconds": 490.65,
+      "source_end_seconds": 492.1083333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "A supporter in a number ten shirt passes through the street crowd"
+    },
+    {
+      "start_frame": 385,
+      "end_frame": 422,
+      "source_id": "rolim",
+      "source_start_seconds": 45.9,
+      "source_end_seconds": 47.4416667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "An adult and young supporter celebrate side by side"
+    },
+    {
+      "start_frame": 422,
+      "end_frame": 457,
+      "source_id": "mega",
+      "source_start_seconds": 450.9,
+      "source_end_seconds": 452.3583333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "A supporter holds an arm high at the camera"
+    },
+    {
+      "start_frame": 457,
+      "end_frame": 489,
+      "source_id": "mega",
+      "source_start_seconds": 583.6,
+      "source_end_seconds": 584.9333333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The camera follows two supporters stepping forward and cheering"
+    },
+    {
+      "start_frame": 489,
+      "end_frame": 529,
+      "source_id": "mega",
+      "source_start_seconds": 623.8,
+      "source_end_seconds": 625.4666667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "A supporter calls into the reporter\u2019s microphone"
+    },
+    {
+      "start_frame": 529,
+      "end_frame": 567,
+      "source_id": "rolim",
+      "source_start_seconds": 57.4,
+      "source_end_seconds": 58.9833333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Local supporters travel in cars under the rain"
+    },
+    {
+      "start_frame": 567,
+      "end_frame": 601,
+      "source_id": "mega",
+      "source_start_seconds": 967.0,
+      "source_end_seconds": 968.4166667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "More exact-match-night supporters gather at the reporter\u2019s curbside camera"
+    },
+    {
+      "start_frame": 601,
+      "end_frame": 634,
+      "source_id": "mega",
+      "source_start_seconds": 65.2,
+      "source_end_seconds": 66.575,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "The reporter camera follows red tail lights and moving street traffic"
+    },
+    {
+      "start_frame": 634,
+      "end_frame": 668,
+      "source_id": "mega",
+      "source_start_seconds": 516.0,
+      "source_end_seconds": 517.4166667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 59.94005994005994,
+      "content": "Red shirts continue to fill the public street"
+    },
+    {
+      "start_frame": 668,
+      "end_frame": 706,
+      "source_id": "rolim",
+      "source_start_seconds": 21.3,
+      "source_end_seconds": 22.8833333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A crowd closes in and raises red scarves on a clean payoff"
+    }
+  ],
+  "clean_thumbnail_time": 28.916666666666668,
+  "photo_inset": {
+    "start_frame": 0,
+    "end_frame": 30,
+    "licence": "CC0 1.0"
+  },
+  "art_overlay": {
+    "start_frame": 418,
+    "end_frame": 444,
+    "box": [
+      70,
+      1480,
+      1020,
+      1820
+    ],
+    "description": "Two comic supporter poses and separate football and trophy props."
+  }
+}

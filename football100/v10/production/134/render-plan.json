@@ -1,0 +1,215 @@
+{
+  "id": "134",
+  "event_key": "2025-07-09-yamal-shanghai-school-football-finals",
+  "duration": 46.416666666666664,
+  "frames": 1114,
+  "fps": 24,
+  "source_mode_counts": {
+    "actual_finals_motion": 776,
+    "real_finals_photo": 219,
+    "illustration": 119
+  },
+  "shots": [
+    {
+      "beat": 1,
+      "kind": "poster",
+      "mode": "real_finals_photo",
+      "scene_role": "hook",
+      "first_frame": 0,
+      "end_frame_exclusive": 18,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-00.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 1,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "hook",
+      "first_frame": 18,
+      "end_frame_exclusive": 117,
+      "source_offset_seconds": 23,
+      "segment": "frames/shot-01.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 1,
+      "kind": "yamal",
+      "mode": "real_finals_photo",
+      "scene_role": "hook",
+      "first_frame": 117,
+      "end_frame_exclusive": 166,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-02.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 2,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "place",
+      "first_frame": 166,
+      "end_frame_exclusive": 303,
+      "source_offset_seconds": 13,
+      "segment": "frames/shot-03.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 2,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "place",
+      "first_frame": 303,
+      "end_frame_exclusive": 356,
+      "source_offset_seconds": 7,
+      "segment": "frames/shot-04.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 3,
+      "kind": "shirt",
+      "mode": "illustration",
+      "scene_role": "jersey swap",
+      "first_frame": 356,
+      "end_frame_exclusive": 399,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-05.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 3,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "jersey swap",
+      "first_frame": 399,
+      "end_frame_exclusive": 467,
+      "source_offset_seconds": 130,
+      "segment": "frames/shot-06.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 4,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "the challenge",
+      "first_frame": 467,
+      "end_frame_exclusive": 542,
+      "source_offset_seconds": 82,
+      "segment": "frames/shot-07.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 4,
+      "kind": "drill",
+      "mode": "illustration",
+      "scene_role": "the challenge",
+      "first_frame": 542,
+      "end_frame_exclusive": 580,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-08.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 4,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "the challenge",
+      "first_frame": 580,
+      "end_frame_exclusive": 593,
+      "source_offset_seconds": 86,
+      "segment": "frames/shot-09.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 5,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "save",
+      "first_frame": 593,
+      "end_frame_exclusive": 658,
+      "source_offset_seconds": 92,
+      "segment": "frames/shot-10.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 5,
+      "kind": "wang",
+      "mode": "real_finals_photo",
+      "scene_role": "save",
+      "first_frame": 658,
+      "end_frame_exclusive": 699,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-11.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 6,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "record",
+      "first_frame": 699,
+      "end_frame_exclusive": 792,
+      "source_offset_seconds": 53,
+      "segment": "frames/shot-12.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 6,
+      "kind": "ledger",
+      "mode": "illustration",
+      "scene_role": "record",
+      "first_frame": 792,
+      "end_frame_exclusive": 830,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-13.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 6,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "record",
+      "first_frame": 830,
+      "end_frame_exclusive": 909,
+      "source_offset_seconds": 88.48,
+      "segment": "frames/shot-14.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 7,
+      "kind": "cns",
+      "mode": "actual_finals_motion",
+      "scene_role": "close",
+      "first_frame": 909,
+      "end_frame_exclusive": 1003,
+      "source_offset_seconds": 1.1,
+      "segment": "frames/shot-15.mp4",
+      "visible_credit": "China News Service / 9 July 2025 / CC BY 3.0"
+    },
+    {
+      "beat": 7,
+      "kind": "pair",
+      "mode": "real_finals_photo",
+      "scene_role": "close",
+      "first_frame": 1003,
+      "end_frame_exclusive": 1035,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-16.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 7,
+      "kind": "poster",
+      "mode": "real_finals_photo",
+      "scene_role": "close",
+      "first_frame": 1035,
+      "end_frame_exclusive": 1114,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-17.mp4",
+      "visible_credit": null
+    }
+  ],
+  "keeper_save_verified": true,
+  "original_source_offset_seconds": 0,
+  "field_of_view": "Complete 1920 × 1080 CNS image including source marks"
+}

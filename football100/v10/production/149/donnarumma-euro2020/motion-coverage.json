@@ -1,0 +1,26 @@
+{
+  "master": "149-donnarumma-last-penalty.mp4",
+  "sha256": "635dcc99c5ec96cf8e7c252d98c1bec64b9b446e05a0853a4ed7784d24944ab4",
+  "fps": 24,
+  "frames": 852,
+  "real_motion_ranges": [
+    [
+      33,
+      487
+    ],
+    [
+      522,
+      852
+    ]
+  ],
+  "generated_ranges": [
+    [
+      487,
+      522
+    ]
+  ],
+  "real_motion_frames": 784,
+  "generated_frames": 35,
+  "real_motion_pct": 92.0188,
+  "generated_pct": 4.108
+}

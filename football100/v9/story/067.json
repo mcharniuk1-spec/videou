@@ -1,0 +1,550 @@
+{
+ "no": 67,
+ "title": "ESPN says Yamal is best. Kane is fifth.",
+ "logline": "The Ballon d'Or winner climbs ESPN's ranking stairs expecting the top chair and ends up fifth, borrowing the number one's notebook.",
+ "recurring_prop": "a small blue notebook waiting on the number one chair",
+ "cast": [
+  {
+   "id": "kane",
+   "name": "Harry Kane",
+   "real_person": true,
+   "role": "reigning Ballon d'Or winner",
+   "look": "yellow-sitcom skin with soft ochre shading; short light-brown hair with a neat side parting; long face, strong jaw; light stubble; tall broad build",
+   "outfit": "plain white shirt with red trim, white shorts, no crest",
+   "signature_prop": "golden ball trophy on a small stand"
+  },
+  {
+   "id": "yamal",
+   "name": "Lamine Yamal",
+   "real_person": true,
+   "role": "ESPN's number one",
+   "look": "yellow-sitcom skin with warm brown shading; short dark curly hair, fuller on top; narrow face; slim wiry build; clearly an adult man with adult proportions",
+   "outfit": "plain blue-and-garnet striped shirt, dark shorts, no crest",
+   "signature_prop": "small blue notebook with an elastic band"
+  },
+  {
+   "id": "raphinha",
+   "name": "Raphinha",
+   "real_person": true,
+   "role": "fourth despite his goals",
+   "look": "yellow-sitcom skin with tan shading; short dark hair; angular face; light facial hair; lean build",
+   "outfit": "plain blue-and-garnet striped shirt, dark shorts, no crest",
+   "signature_prop": "net bag stuffed with footballs"
+  },
+  {
+   "id": "olise",
+   "name": "Michael Olise",
+   "real_person": true,
+   "role": "climber from fifth to third",
+   "look": "yellow-sitcom skin with deep brown shading; short dark hair; calm oval face, relaxed heavy eyelids; light facial hair; slim build",
+   "outfit": "plain red shirt, red shorts, no crest",
+   "signature_prop": "a single ball tucked under the arm"
+  },
+  {
+   "id": "steward",
+   "name": "Mrs Quill",
+   "real_person": false,
+   "role": "original character: keeper of the ranking stairs",
+   "look": "tiny, sharp chin, tall silver beehive, huge half-moon glasses",
+   "outfit": "bottle-green usher's jacket with brass buttons, no logo",
+   "signature_prop": "velvet rope and a stack of numbered plaques"
+  }
+ ],
+ "locations": [
+  {
+   "id": "foyer",
+   "desc": "grand evening foyer with marble floor, camera flashes and the foot of a wide red staircase"
+  },
+  {
+   "id": "lower_steps",
+   "desc": "lower flight of the staircase, each landing holding a numbered chair with a name plate, ten down to six"
+  },
+  {
+   "id": "middle_landing",
+   "desc": "wide landing with chairs numbered five and four and a tall mirror"
+  },
+  {
+   "id": "upper_steps",
+   "desc": "upper flight with chairs three and two under hanging lamps"
+  },
+  {
+   "id": "summit",
+   "desc": "top platform with one spotlit chair numbered one in front of a night-blue curtain"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "ESPN picked the best player in the world, and it is not the Ballon d'Or winner.",
+   "card": "Not the winner",
+   "link_from_previous": "Opening image: the golden ball arrives at the foot of the stairs.",
+   "scene": {
+    "location": "foyer",
+    "summary": "Kane strides in sure of the top chair; the steward stops him with a rope.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "low-angle",
+      "chars": [
+       "kane"
+      ],
+      "action_start": "The golden ball trophy glints in Kane's arms",
+      "action_mid": "He marches across the marble as flashes pop",
+      "action_end": "He stops at the first stair and looks up to a spotlit chair far above",
+      "expression": "proud and expectant",
+      "camera": "tilt from trophy to face",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "kane",
+       "steward"
+      ],
+      "action_start": "Kane lifts one foot to climb",
+      "action_mid": "Mrs Quill snaps a velvet rope across his shins",
+      "action_end": "His foot hangs in mid-air and the trophy wobbles",
+      "expression": "Kane puzzled, Quill unmoved",
+      "camera": "quick push-in",
+      "on_screen_text": "Not the winner"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "steward"
+      ],
+      "action_start": "The distant top chair under its spotlight",
+      "action_mid": "A small blue notebook lies on the seat and its elastic band flicks",
+      "action_end": "The spotlight narrows onto the notebook",
+      "expression": "no face",
+      "camera": "long zoom up the staircase",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "Harry Kane won that trophy less than a month earlier, after seventy-three goals last season for club and country.",
+   "card": "73 goals",
+   "link_from_previous": "Behind the rope, Kane holds up the trophy to argue his case.",
+   "scene": {
+    "location": "foyer",
+    "summary": "Kane presents his evidence: the trophy and a mountain of goals.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "kane",
+       "steward"
+      ],
+      "action_start": "Kane taps the golden ball",
+      "action_mid": "He holds it under Quill's glasses and polishes it with his shirt hem",
+      "action_end": "She peers, unimpressed, and licks her thumb to leaf through plaques",
+      "expression": "earnest versus bored",
+      "camera": "over a slow arc",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "kane"
+      ],
+      "action_start": "A small rolling goal net sits beside him",
+      "action_mid": "Balls pour into it in a long stream",
+      "action_end": "The net bulges and a counter above spins to 73",
+      "expression": "satisfied nod",
+      "camera": "pull back as balls pile up",
+      "on_screen_text": "73 goals"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "kane"
+      ],
+      "action_start": "He hugs the trophy",
+      "action_mid": "He raises his eyebrows towards the top chair",
+      "action_end": "His smile holds, waiting",
+      "expression": "hopeful",
+      "camera": "slow push-in",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "In ESPN's November top ten, he does rank above Pedri, ninth, and Kylian Mbappe, sixth.",
+   "card": "Pedri 9th, Mbappe 6th",
+   "link_from_previous": "Quill unhooks the rope and leads Kane up the lower flight past the numbered chairs.",
+   "scene": {
+    "location": "lower_steps",
+    "summary": "Walking up, Kane passes chair nine and chair six, each with a name plate.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "steward",
+       "kane"
+      ],
+      "action_start": "Quill and Kane start up the red stairs",
+      "action_mid": "They climb past chair ten, its plate turned away",
+      "action_end": "Kane quickens, trophy bouncing",
+      "expression": "Kane eager",
+      "camera": "side tracking up the steps",
+      "on_screen_text": "top ten"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "steward"
+      ],
+      "action_start": "Chair nine has a blank brass plate",
+      "action_mid": "Quill slots in a plaque and thumps it",
+      "action_end": "The plate reads Pedri 9",
+      "expression": "only her gloved hand",
+      "camera": "snap zoom",
+      "on_screen_text": "Pedri 9th"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "kane",
+       "steward"
+      ],
+      "action_start": "They reach chair six",
+      "action_mid": "Quill slides in the next plaque as Kane cranes to read it",
+      "action_end": "The plate reads Mbappe 6 and Kane grins, still climbing",
+      "expression": "relief",
+      "camera": "orbit round the chair",
+      "on_screen_text": "Mbappe 6th"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "But he stops at fifth. He has slipped from fourth, with ESPN noting a finishing slump.",
+   "card": "Kane is 5th",
+   "link_from_previous": "Right after chair six, the next landing is where Quill stops him.",
+   "scene": {
+    "location": "middle_landing",
+    "summary": "Kane tries for chair four, is moved down to five and misses an easy tap-in.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "kane",
+       "steward"
+      ],
+      "action_start": "Kane lowers himself towards chair four",
+      "action_mid": "Mrs Quill raises her plaque marked five like a stop sign and steers him one chair along with a pointed finger",
+      "action_end": "He drops onto chair five, trophy in lap",
+      "expression": "surprised",
+      "camera": "follow the side step",
+      "on_screen_text": "Kane is 5th"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "kane"
+      ],
+      "action_start": "A ball sits one step from the open rolling net",
+      "action_mid": "He rises and side-foots it",
+      "action_end": "The ball clips the post and bounces back to his feet",
+      "expression": "hopeful then flat",
+      "camera": "low side view",
+      "on_screen_text": "finishing slump"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "kane"
+      ],
+      "action_start": "He looks at the ball",
+      "action_mid": "He looks at the trophy",
+      "action_end": "He slowly sits back down on chair five",
+      "expression": "glum, dry",
+      "camera": "static hold",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "ball_kick",
+      "shot": 2
+     },
+     {
+      "name": "post_hit",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "Just above sits Raphinha, scoring heavily up front, yet below Yamal partly because other contributions dipped.",
+   "card": "Raphinha is fourth",
+   "link_from_previous": "Raphinha arrives on the same landing and takes the chair Kane wanted next door.",
+   "scene": {
+    "location": "middle_landing",
+    "summary": "Raphinha dumps a bag of goals on the steward and still gets chair four.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "raphinha",
+       "kane"
+      ],
+      "action_start": "Raphinha bounds up with a bulging net bag of balls",
+      "action_mid": "He swings it down beside Kane's chair",
+      "action_end": "Balls spill round Kane's boots",
+      "expression": "confident; Kane envious",
+      "camera": "handheld follow",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "raphinha",
+       "steward"
+      ],
+      "action_start": "He points at the higher chairs",
+      "action_mid": "Quill holds a small balance scale: a heap of balls on one pan, only a few loose boot laces on the other",
+      "action_end": "The pans tilt unevenly and she points down to chair four",
+      "expression": "Raphinha arguing, Quill firm",
+      "camera": "tilt with the scale",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "raphinha",
+       "kane"
+      ],
+      "action_start": "He drops onto chair four, bag on knees",
+      "action_mid": "Kane leans across and offers a sympathetic shrug",
+      "action_end": "Raphinha folds his arms",
+      "expression": "two matching pouts",
+      "camera": "two-shot slow push",
+      "on_screen_text": "Raphinha is fourth"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "Higher still, Michael Olise has climbed from fifth to third, and Jude Bellingham sits second.",
+   "card": "Olise third, Bellingham second",
+   "link_from_previous": "Olise skips past the two seated men and heads up the upper flight.",
+   "scene": {
+    "location": "upper_steps",
+    "summary": "Olise climbs to chair three, Bellingham's plate takes chair two, and only the summit is left.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "olise",
+       "kane",
+       "raphinha"
+      ],
+      "action_start": "Olise appears below with a ball under his arm",
+      "action_mid": "He steps over Raphinha's spilled balls and springs up two stairs",
+      "action_end": "Kane and Raphinha swivel their heads to watch him pass",
+      "expression": "Olise cool",
+      "camera": "rising crane",
+      "on_screen_text": "5th to 3rd"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "olise",
+       "steward"
+      ],
+      "action_start": "He reaches chair three",
+      "action_mid": "Quill slides in his plaque",
+      "action_end": "He sits and spins the ball on one finger",
+      "expression": "quiet satisfaction",
+      "camera": "half orbit",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "steward"
+      ],
+      "action_start": "Chair two is empty beside him",
+      "action_mid": "Quill screws in a plate and breathes on it",
+      "action_end": "It shines: Bellingham 2",
+      "expression": "only hands",
+      "camera": "macro slide",
+      "on_screen_text": "Bellingham 2nd"
+     },
+     {
+      "k": 4,
+      "framing": "low-angle",
+      "chars": [
+       "olise",
+       "steward"
+      ],
+      "action_start": "Quill turns and looks up",
+      "action_mid": "The remaining spotlight above grows brighter",
+      "action_end": "Quill, Olise and the others below all tip their heads towards chair one",
+      "expression": "anticipation",
+      "camera": "slow tilt to the summit",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "The top spot goes to Lamine Yamal, whose shot quality ESPN says improved. Kane could borrow his notebook.",
+   "card": "Yamal is number one",
+   "link_from_previous": "From chair two's gleam the camera rises to the notebook seen in the first scene.",
+   "scene": {
+    "location": "summit",
+    "summary": "Yamal collects his notebook, takes chair one and lends it down to Kane.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "yamal"
+      ],
+      "action_start": "The blue notebook waits on chair one",
+      "action_mid": "Yamal strolls into the spotlight, picks it up and flips to a drawn diagram of a shot",
+      "action_end": "He sits and closes it with a snap",
+      "expression": "easy grin",
+      "camera": "descending push-in",
+      "on_screen_text": "Yamal number one"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "yamal"
+      ],
+      "action_start": "A ball rests on the platform before a small goal",
+      "action_mid": "He glances at the notebook and curls the ball",
+      "action_end": "It rolls cleanly into the top corner and the net ripples",
+      "expression": "relaxed focus",
+      "camera": "behind the ball",
+      "on_screen_text": "shot quality"
+     },
+     {
+      "k": 3,
+      "framing": "over-shoulder",
+      "chars": [
+       "yamal",
+       "kane",
+       "steward"
+      ],
+      "action_start": "Kane peers up from chair five with the golden ball",
+      "action_mid": "Yamal lowers the notebook on Quill's velvet rope",
+      "action_end": "Kane sets the trophy aside, opens the notebook and studies it hard",
+      "expression": "Kane sheepish, Yamal amused",
+      "camera": "follow the notebook down the stairs",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ESPN's November top ten puts Yamal first, Bellingham second, Olise third, Raphinha fourth, Kane fifth, Mbappe sixth, Pedri ninth",
+   "source": "news id 44"
+  },
+  {
+   "claim": "Olise is up from fifth to third; Kane is down from fourth to fifth",
+   "source": "news id 44"
+  },
+  {
+   "claim": "Kane is the reigning Ballon d'Or winner, won less than a month before the list, after 73 goals for club and country",
+   "source": "news id 44 background"
+  },
+  {
+   "claim": "ESPN notes a finishing slump for Kane",
+   "source": "news id 44"
+  },
+  {
+   "claim": "Raphinha ranks below Yamal partly because other contributions dipped despite heavy scoring as a centre-forward",
+   "source": "news id 44"
+  },
+  {
+   "claim": "ESPN's writer says Yamal improved his shot quality this season",
+   "source": "news id 44"
+  }
+ ],
+ "dropped_or_changed": [
+  "Dropped 'No Dortmund player makes the list': it does not connect to the story.",
+  "Dropped 'Barcelona have three players in the top ten': club membership is not stated in the news item.",
+  "Rice, Haaland and Vitinha (seventh, eighth, tenth) are not mentioned.",
+  "The stairs, scales and notebook are comic devices, not claims; 'Kane could borrow his notebook' is a joke from the shot-quality fact.",
+  "Fact check: removed 'So' before the Olise and Bellingham line and 'goals are not everything'; neither causality is in the source.",
+  "Raphinha's dipped contributions are now tied to ranking below Yamal, as the source states.",
+  "Added 'last season' to the seventy-three goals.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

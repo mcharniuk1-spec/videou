@@ -1,0 +1,229 @@
+{
+  "total_frames": 751,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 2.883129,
+      "spoken": "Ashraf Haakimi arrived on a knee scooter."
+    },
+    {
+      "start": 3.2083333333333335,
+      "end": 7.639422,
+      "spoken": "Two weeks earlier, the Paris Rightback had suffered a serious ankle sprain."
+    },
+    {
+      "start": 7.958333333333333,
+      "end": 12.88568,
+      "spoken": "Now he was in Rabat, with his mum up against Mo Salah and Viktor Orsimen."
+    },
+    {
+      "start": 13.375,
+      "end": 19.133753,
+      "spoken": "The votes, 533 points for Haikimi, 317 for Sala."
+    },
+    {
+      "start": 19.458333333333332,
+      "end": 24.594796,
+      "spoken": "Morocco hadn't had a men's winner since Mustafa Ahadji in 1998."
+    },
+    {
+      "start": 24.916666666666668,
+      "end": 29.320771,
+      "spoken": "He rolled up to the awards. He left as Africa's men's player of the year."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.94,
+      "text": "ACHRAF HAKIMI",
+      "beat": 0
+    },
+    {
+      "start": 0.94,
+      "end": 1.56,
+      "text": "ARRIVED",
+      "beat": 0
+    },
+    {
+      "start": 1.56,
+      "end": 2.08,
+      "text": "ON A",
+      "beat": 0
+    },
+    {
+      "start": 2.08,
+      "end": 2.8831,
+      "text": "KNEE SCOOTER.",
+      "beat": 0
+    },
+    {
+      "start": 3.2083,
+      "end": 4.3683,
+      "text": "TWO WEEKS EARLIER,",
+      "beat": 1
+    },
+    {
+      "start": 4.3683,
+      "end": 4.7683,
+      "text": "THE PARIS",
+      "beat": 1
+    },
+    {
+      "start": 4.7683,
+      "end": 5.2683,
+      "text": "RIGHT-BACK",
+      "beat": 1
+    },
+    {
+      "start": 5.2683,
+      "end": 5.8683,
+      "text": "HAD SUFFERED",
+      "beat": 1
+    },
+    {
+      "start": 5.8683,
+      "end": 6.4883,
+      "text": "A SERIOUS",
+      "beat": 1
+    },
+    {
+      "start": 6.4883,
+      "end": 7.6394,
+      "text": "ANKLE SPRAIN.",
+      "beat": 1
+    },
+    {
+      "start": 7.9583,
+      "end": 8.4783,
+      "text": "NOW HE WAS",
+      "beat": 2
+    },
+    {
+      "start": 8.4783,
+      "end": 9.3783,
+      "text": "IN RABAT,",
+      "beat": 2
+    },
+    {
+      "start": 9.3783,
+      "end": 10.0783,
+      "text": "WITH HIS MUM,",
+      "beat": 2
+    },
+    {
+      "start": 10.0783,
+      "end": 10.8583,
+      "text": "UP AGAINST",
+      "beat": 2
+    },
+    {
+      "start": 10.8583,
+      "end": 11.6983,
+      "text": "MO SALAH",
+      "beat": 2
+    },
+    {
+      "start": 11.6983,
+      "end": 12.382,
+      "text": "AND VICTOR",
+      "beat": 2
+    },
+    {
+      "start": 12.382,
+      "end": 12.8857,
+      "text": "OSIMHEN.",
+      "beat": 2
+    },
+    {
+      "start": 13.375,
+      "end": 14.095,
+      "text": "THE VOTES?",
+      "beat": 3
+    },
+    {
+      "start": 14.095,
+      "end": 15.695,
+      "text": "533 POINTS",
+      "beat": 3
+    },
+    {
+      "start": 15.695,
+      "end": 16.343,
+      "text": "FOR HAKIMI.",
+      "beat": 3
+    },
+    {
+      "start": 16.343,
+      "end": 18.055,
+      "text": "317",
+      "beat": 3
+    },
+    {
+      "start": 18.055,
+      "end": 19.1338,
+      "text": "FOR SALAH.",
+      "beat": 3
+    },
+    {
+      "start": 19.4583,
+      "end": 20.4783,
+      "text": "MOROCCO HADN’T HAD",
+      "beat": 4
+    },
+    {
+      "start": 20.4783,
+      "end": 21.2583,
+      "text": "A MEN’S WINNER",
+      "beat": 4
+    },
+    {
+      "start": 21.2583,
+      "end": 22.9383,
+      "text": "SINCE MUSTAPHA HADJI",
+      "beat": 4
+    },
+    {
+      "start": 22.9383,
+      "end": 24.5948,
+      "text": "IN 1998.",
+      "beat": 4
+    },
+    {
+      "start": 24.9167,
+      "end": 25.4767,
+      "text": "HE ROLLED UP",
+      "beat": 5
+    },
+    {
+      "start": 25.4767,
+      "end": 26.6367,
+      "text": "TO THE AWARDS.",
+      "beat": 5
+    },
+    {
+      "start": 26.6367,
+      "end": 27.1967,
+      "text": "HE LEFT AS",
+      "beat": 5
+    },
+    {
+      "start": 27.1967,
+      "end": 28.1767,
+      "text": "AFRICA’S MEN’S",
+      "beat": 5
+    },
+    {
+      "start": 28.1767,
+      "end": 28.4767,
+      "text": "PLAYER",
+      "beat": 5
+    },
+    {
+      "start": 28.4767,
+      "end": 29.3208,
+      "text": "OF THE YEAR.",
+      "beat": 5
+    }
+  ]
+}

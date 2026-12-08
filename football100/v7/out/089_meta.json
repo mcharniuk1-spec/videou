@@ -1,0 +1,108 @@
+{
+ "no": 89,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/089_iraola_goes_viral_after_visiting_a_g.mp4",
+ "total": 37.6,
+ "outro_start": 32.31,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.533333333333333,
+   "end": 5.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.133333333333333,
+   "end": 9.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 12.0,
+   "end": 14.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC3",
+   "start": 16.433333333333334,
+   "end": 18.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 21.0,
+   "end": 22.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 25.3,
+   "end": 27.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 30.166666666666668,
+   "end": 31.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/089/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Junior match visit",
+   "a": 5.666666666666667,
+   "b": 6.7
+  },
+  {
+   "text": "Assistant referee",
+   "a": 18.6,
+   "b": 19.6
+  }
+ ],
+ "caption_sprites": 102,
+ "whoosh": [
+  0.0,
+  3.3833333333333333,
+  7.9833333333333325,
+  11.85,
+  16.283333333333335,
+  20.85,
+  25.150000000000002,
+  30.01666666666667,
+  32.21
+ ],
+ "shots": 12
+}

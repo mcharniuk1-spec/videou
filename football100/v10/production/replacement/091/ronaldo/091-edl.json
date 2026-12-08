@@ -1,0 +1,257 @@
+{
+  "fps": 24,
+  "total_frames": 1157,
+  "shots": [
+    {
+      "first": 0,
+      "end": 14,
+      "beat": 1,
+      "visual": "poster",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 14,
+      "end": 53,
+      "beat": 1,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 71.25,
+      "source_out": 72.875,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "RONALDO AFTER THE PRESENTATION",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 53,
+      "end": 131,
+      "beat": 1,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 151.25,
+      "source_out": 154.5,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "RONALDO WEARING THE INSIGNIA",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 131,
+      "end": 209,
+      "beat": 2,
+      "visual": "awards",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 209,
+      "end": 271,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 3.3,
+      "source_out": 5.8833,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "RONALDO AT BEL\u00c9M, ONE WEEK LATER",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 271,
+      "end": 332,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 159.8,
+      "source_out": 162.3417,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "BEL\u00c9M INSIGNIA, 20 JAN 2014",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 332,
+      "end": 412,
+      "beat": 3,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 6.4,
+      "source_out": 9.7333,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "CAVACO SILVA PLACES THE INSIGNIA",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 412,
+      "end": 490,
+      "beat": 3,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 12.6,
+      "source_out": 15.85,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "RONALDO AND PRESIDENT CAVACO SILVA",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 490,
+      "end": 565,
+      "beat": 3,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 87.1,
+      "source_out": 90.225,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "PRESIDENT CAVACO SILVA AT BEL\u00c9M",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 565,
+      "end": 644,
+      "beat": 4,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 19.5,
+      "source_out": 22.7917,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "RONALDO\u2019S ORIGINAL PORTUGUESE AUDIO",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 644,
+      "end": 724,
+      "beat": 5,
+      "visual": "winner",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 724,
+      "end": 795,
+      "beat": 5,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 59.3,
+      "source_out": 62.2583,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "JANUARY ARCHIVE / RONALDO AT BEL\u00c9M",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 795,
+      "end": 872,
+      "beat": 5,
+      "visual": "table",
+      "source_type": "score_graphic"
+    },
+    {
+      "first": 872,
+      "end": 949,
+      "beat": 5,
+      "visual": "debt",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 949,
+      "end": 1024,
+      "beat": 5,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 78.8,
+      "source_out": 81.925,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "JANUARY ARCHIVE / BEL\u00c9M CEREMONY",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 1024,
+      "end": 1080,
+      "beat": 6,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "clip": "lusa",
+      "source_file": "media/lusa-belem.webm",
+      "source_in": 155.15,
+      "source_out": 157.4833,
+      "source_box": [
+        44,
+        610,
+        992,
+        546
+      ],
+      "label": "RONALDO AT BEL\u00c9M / 20 JAN 2014",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "first": 1080,
+      "end": 1157,
+      "beat": 6,
+      "visual": "cover",
+      "source_type": "real_photo"
+    }
+  ]
+}

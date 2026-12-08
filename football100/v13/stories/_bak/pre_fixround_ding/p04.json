@@ -1,0 +1,930 @@
+{
+  "id": "p04",
+  "title": "Wirtz scored or assisted 7 games in a row. Then Chelsea",
+  "topic": "WIRTZ RUN",
+  "hook": "WIRTZ: A GOAL OR ASSIST IN SEVEN STRAIGHT GAMES.",
+  "status": {
+    "tag": "CONFIRMED",
+    "color": "#2ECC71"
+  },
+  "news_date": "2026-12-05",
+  "voice": {
+    "name": "bm_george",
+    "speed": 1.04
+  },
+  "music": {
+    "track": "dot-swish-swed",
+    "start_s": 27.975,
+    "level": 0
+  },
+  "style": {
+    "renderer": "dot",
+    "drift": 0.03
+  },
+  "hook_props": {
+    "date": "2 Dec 2026",
+    "avoid": {
+      "x": 340,
+      "y": 280,
+      "w": 380,
+      "h": 340
+    }
+  },
+  "quiz": {
+    "type": "outcome",
+    "question": "LIVERPOOL AT CHELSEA: THE SCORE?",
+    "question_short": "LIVERPOOL AT CHELSEA?",
+    "options": [
+      {
+        "key": "A",
+        "text": "LIVERPOOL 2-1"
+      },
+      {
+        "key": "B",
+        "text": "CHELSEA 1-0"
+      },
+      {
+        "key": "C",
+        "text": "CHELSEA 3-0"
+      }
+    ],
+    "correct": "C",
+    "answer_text": "CHELSEA 3-0",
+    "answer_source": "Sky Sports and Al Jazeera, 5 Dec 2026",
+    "trigger_words": {
+      "card": "Chelsea",
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "think_s": 2.5
+  },
+  "lines": [
+    {
+      "role": "claim",
+      "beat": 1,
+      "vo": "Florian Wirtz scored or assisted in seven straight games.",
+      "lead_s": 0.1,
+      "gap_s": 0.15,
+      "shots": [
+        {
+          "clip": "01"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "at_word": "seven",
+          "len": 1.7,
+          "props": {
+            "name": "7 GOALS · 3 ASSISTS · 7 GAMES",
+            "role": "Club and country · Sports Mole · 2 Dec 2026"
+          }
+        }
+      ]
+    },
+    {
+      "role": "quiz_q",
+      "beat": 1,
+      "vo": "Liverpool at Chelsea. The score? A, Liverpool two-one. B, Chelsea one-nil. C, Chelsea three-nil.",
+      "lead_s": 0.05,
+      "gap_s": 0.75,
+      "shots": [
+        {
+          "clip": "02",
+          "rate": 0.66
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "t_offset": 0.5,
+          "len": 3.0,
+          "props": {
+            "name": "ARCHIVE · LIV 2-1 SUN",
+            "role": "Wirtz goal · 2 Dec 2026"
+          }
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 2,
+      "vo": "Wirtz: a hundred-million-pound signing, then fifteen league games without a goal or assist.",
+      "gap_s": 0.15,
+      "shots": [
+        {
+          "clip": "03"
+        }
+      ],
+      "items": [
+        {
+          "type": "ball_marker",
+          "at_word": 0,
+          "len": 2.0,
+          "props": {
+            "track": "clip:03",
+            "label": "FLORIAN WIRTZ",
+            "sublabel": "£100M SIGNING · JUN 2025"
+          }
+        },
+        {
+          "type": "lower_third",
+          "at_word": "league",
+          "len": 2.0,
+          "props": {
+            "name": "ARCHIVE · LIV 4-0 MUN",
+            "role": "22 Nov 2026"
+          }
+        }
+      ],
+      "hero": {
+        "kicker": "Zero goals in",
+        "word": "15 games",
+        "sub": "premierleague.com · 27 Dec 2025",
+        "dot": "none",
+        "trigger_word": "fifteen",
+        "len": 2.4,
+        "pos": "upper"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 3,
+      "vo": "TNT Sports, four December: Liverpool, evens to win. Chelsea were ninth, five injured.",
+      "gap_s": 0.3,
+      "shots": [
+        {
+          "clip": "04",
+          "dur_s": 4.4
+        },
+        {
+          "clip": "06",
+          "rate": 0.72
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "t_offset": 0.9,
+          "len": 2.0,
+          "props": {
+            "name": "ARCHIVE · LIV 4-0 MUN",
+            "role": "22 Nov 2026"
+          }
+        },
+        {
+          "type": "lower_third",
+          "at_word": "ninth",
+          "len": 1.2,
+          "props": {
+            "name": "CHELSEA · 9TH · 19 POINTS",
+            "role": "Five injured · TNT Sports · 4 Dec 2026"
+          },
+          "t_offset": 0.3
+        }
+      ],
+      "hero": {
+        "kicker": "Priced at",
+        "word": "2.00",
+        "sub": "market snapshot · TNT Sports · 4 Dec 2026",
+        "dot": "none",
+        "trigger_word": "evens",
+        "len": 1.8,
+        "pos": "upper"
+      },
+      "transition_in": {
+        "kind": "halftone",
+        "anchor": {
+          "x": 540,
+          "y": 960
+        },
+        "theme": "ink"
+      },
+      "lead_s": 0.4
+    },
+    {
+      "role": "story",
+      "beat": 4,
+      "vo": "Sixty minutes in, Liverpool's summer signing Barcola was sent off.",
+      "lead_s": 0.2,
+      "gap_s": 0.2,
+      "hi": [
+        "Barcola"
+      ],
+      "shots": [
+        {
+          "clip": "07",
+          "dur_s": 2.4,
+          "rate": 0.55
+        },
+        {
+          "clip": "08"
+        }
+      ],
+      "transition_in": {
+        "kind": "dot_wipe",
+        "anchor": {
+          "x": 540,
+          "y": 900
+        },
+        "anchor_out": {
+          "x": 540,
+          "y": 900
+        },
+        "theme": "ink"
+      },
+      "hero": {
+        "kicker": "At Stamford Bridge",
+        "word": "RED CARD",
+        "sub": "60' · Sky Sports · 5 Dec 2026",
+        "dot": "none",
+        "trigger_word": "sent",
+        "len": 2.2,
+        "pos": "upper"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 5,
+      "vo": "Two yellows: kicking the ball away, then fouling Pep Chavarria.",
+      "gap_s": 0.15,
+      "shots": [
+        {
+          "clip": "19",
+          "dur_s": 2.3,
+          "rate": 0.7
+        },
+        {
+          "clip": "09",
+          "rate": 0.6
+        }
+      ],
+      "items": [
+        {
+          "type": "ball_marker",
+          "at_word": "fouling",
+          "len": 1.6,
+          "props": {
+            "track": "clip:09",
+            "label": "BARCOLA",
+            "sublabel": "SUMMER 2026 SIGNING · £106M+"
+          }
+        }
+      ]
+    },
+    {
+      "role": "story",
+      "beat": 6,
+      "vo": "Nine-to-two for the title, same day.",
+      "lead_s": 0.15,
+      "gap_s": 0.3,
+      "shots": [
+        {
+          "clip": "10"
+        }
+      ],
+      "hero": {
+        "kicker": "Title market",
+        "word": "9/2",
+        "sub": "snapshot · bet365 via TNT Sports · 4 Dec 2026",
+        "dot": "none",
+        "trigger_word": "nine-to-two",
+        "len": 2.0,
+        "pos": "upper"
+      }
+    },
+    {
+      "role": "story",
+      "beat": 7,
+      "vo": "Five points behind Arsenal. My read: still a race, if Wirtz keeps creating.",
+      "lead_s": 0.45,
+      "gap_s": 0.2,
+      "hi": [
+        "Wirtz"
+      ],
+      "shots": [
+        {
+          "clip": "11",
+          "in_s": 0.0,
+          "rate": 0.72,
+          "anchor": "strike"
+        }
+      ],
+      "transition_in": {
+        "kind": "hourglass",
+        "theme": "ink"
+      },
+      "hero": {
+        "kicker": "Liverpool are",
+        "word": "5 POINTS",
+        "sub": "behind Arsenal · Al Jazeera · 5 Dec 2026",
+        "dot": "none",
+        "trigger_word": "five",
+        "len": 2.2,
+        "pos": "upper"
+      },
+      "items": [
+        {
+          "type": "lower_third",
+          "at_word": "Wirtz",
+          "len": 1.5,
+          "props": {
+            "name": "ARCHIVE · LIV 4-0 MUN",
+            "role": "Wirtz volley · 22 Nov 2026"
+          }
+        }
+      ]
+    },
+    {
+      "role": "lock_in",
+      "beat": 8,
+      "vo": "Lock in your answer.",
+      "gap_s": 0.2,
+      "shots": [
+        {
+          "clip": "12"
+        }
+      ]
+    },
+    {
+      "role": "think",
+      "beat": 8,
+      "vo": "",
+      "hold_s": 2.5,
+      "shots": [
+        {
+          "clip": "13",
+          "dur_s": 2.5,
+          "hold": "freeze_last_s"
+        }
+      ]
+    },
+    {
+      "role": "reveal",
+      "beat": 8,
+      "vo": "It's C. Chelsea three-nil: Caicedo, Emegha, Estevao.",
+      "lead_s": 0.05,
+      "gap_s": 0.15,
+      "hi": [
+        "C"
+      ],
+      "shots": [
+        {
+          "clip": "14",
+          "dur_s": 2.15
+        },
+        {
+          "clip": "20",
+          "dur_s": 0.7
+        },
+        {
+          "clip": "15",
+          "dur_s": 0.5,
+          "rate": 1.4
+        },
+        {
+          "clip": "16"
+        }
+      ],
+      "sfx": [
+        {
+          "name": "ding",
+          "at_word": "It's",
+          "gain": -6
+        }
+      ]
+    },
+    {
+      "role": "closer",
+      "beat": 8,
+      "vo": "Wirtz's run ended at seven games. Did you pick C?",
+      "lead_s": 0.1,
+      "shots": [
+        {
+          "clip": "17",
+          "dur_s": 2.6
+        },
+        {
+          "clip": "18",
+          "hold": "freeze_last_s"
+        }
+      ],
+      "items": [
+        {
+          "type": "lower_third",
+          "t_offset": 0.2,
+          "len": 1.8,
+          "props": {
+            "name": "ARCHIVE · LIV AT BRUGGE",
+            "role": "Nov 2026"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Wirtz scored or assisted in each of his past seven games for Germany and Liverpool (7 goals, 3 assists)",
+      "url": "https://www.sportsmole.co.uk/football/liverpool/news/wirtz-silences-carragher-watch-as-german-scores-yet-again-for-reds-at-anfield_610360.html",
+      "name": "Sports Mole",
+      "date": "2026-12-02"
+    },
+    {
+      "claim": "10 goal involvements in his last seven games for club and country (4 goals + 3 assists in his last 5 Liverpool games; 3 goals in 2 Germany games)",
+      "url": "https://theanalyst.com/?p=271376",
+      "name": "Opta Analyst",
+      "date": "2026-12-03"
+    },
+    {
+      "claim": "Liverpool beat Man United 4-0 at Anfield on 22 Nov 2026 (archive label); Wirtz created 10 chances, most in a Premier League match since David Silva's 11 in March 2015 (not spoken in the video)",
+      "url": "https://www.sportsmole.co.uk/football/liverpool/news/wirtz-proves-his-class-as-brilliant-stat-emerges-after-liverpool-win-vs-man-utd_609641.html",
+      "name": "Sports Mole (Opta Joe)",
+      "date": "2026-11-22"
+    },
+    {
+      "claim": "Liverpool 2-1 Sunderland on 2 Dec 2026: Wirtz 9', Barcola 90+5' winner (archive label; shows Barcola is a Liverpool player)",
+      "url": "https://www.sportsmole.co.uk/football/liverpool/news/wirtz-silences-carragher-watch-as-german-scores-yet-again-for-reds-at-anfield_610360.html",
+      "name": "Sports Mole",
+      "date": "2026-12-02"
+    },
+    {
+      "claim": "No goal or assist in his first 15 Premier League appearances for Liverpool; first goal 27 Dec 2025",
+      "url": "https://www.premierleague.com/en/news/4517748/liverpool-2-1-wolverhampton-wanderers-match-report-27-december-2025",
+      "name": "Premier League",
+      "date": "2025-12-27"
+    },
+    {
+      "claim": "Wirtz signed in June 2025 for 100m pounds guaranteed (up to 116m with add-ons); then a club record, since passed by Isak (125m, Sep 2025)",
+      "url": "https://www.aljazeera.com/sports/2025/6/20/liverpool-sign-wirtz-shattering-club-record-transfer-fee",
+      "name": "Al Jazeera",
+      "date": "2025-06-20"
+    },
+    {
+      "claim": "Isak joined Liverpool from Newcastle for 125m pounds (British record), deal agreed 1 Sep 2025; this passed Wirtz's fee as the Liverpool record",
+      "url": "https://www.skysports.com/football/news/11661/13422894/alexander-isak-joins-liverpool-newcastle-striker-leaves-in-british-record-125m-deal-on-transfer-deadline-day",
+      "name": "Sky Sports",
+      "date": "2025-09-01"
+    },
+    {
+      "claim": "Pre-match (market snapshot 4 Dec 2026, 17:15 GMT): Liverpool 2.00 (evens) to win at Chelsea; Chelsea 9th with 19 points from 13 games, five players injured (James, Pedro, Lacroix, Hato, Anselmino); Liverpool 3rd, 25 points, unbeaten away. Page tips Chelsea 1-3 Liverpool (not used)",
+      "url": "https://www.tntsports.co.uk/betting/tips/chelsea-vs-liverpool-prediction-tips-and-odds-premier-league-05-12-26/",
+      "name": "TNT Sports betting preview",
+      "date": "2026-12-04",
+      "show": true
+    },
+    {
+      "claim": "Title market snapshot 4 Dec 16:10 BST: Liverpool 9/2 (bet365), Arsenal 1/3",
+      "url": "https://www.tntsports.co.uk/betting/tips/premier-league-outright-winner-odds/",
+      "name": "TNT Sports outright odds",
+      "date": "2026-12-04"
+    },
+    {
+      "claim": "Chelsea 3-0 Liverpool: Caicedo 17', Emegha 82', Estevao 87'; Barcola booked about 52' for kicking a ball away, then sent off 60' (second yellow, foul on Pep Chavarria); Wirtz's only notable moment a first-minute chance saved by Martinez; Liverpool 'missed the chance to close the gap to two' on Arsenal",
+      "url": "https://www.skysports.com/football/news/13618809/chelsea-3-0-liverpool-moises-caicedo-emmanuel-emegha-and-estevao-on-target-as-blues-beat-10-man-visitors",
+      "name": "Sky Sports",
+      "date": "2026-12-05",
+      "show": true
+    },
+    {
+      "claim": "Same result and scorers; Barcola's first booking for kicking the ball away, second 'after an hour' for fouling Chavarria; Liverpool third, five points behind leaders Arsenal; Chelsea sixth; Arsenal play Tottenham on Sunday 6 Dec",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds",
+      "name": "Al Jazeera",
+      "date": "2026-12-05"
+    },
+    {
+      "claim": "Barcola set to join Liverpool from PSG (agreement in principle 29 Aug 2026): 106m pounds guaranteed, up to 123m with add-ons, contract to 2031; Liverpool's second most expensive signing after Isak",
+      "url": "https://skysports.com/football/news/12040/13578446/bradley-barcola-set-to-sign-liverpool-contract-to-2031-after-psg-agree-transfer-worth-up-to-123m",
+      "name": "Sky Sports",
+      "date": "2026-08-29"
+    }
+  ],
+  "footage_credits": [
+    "Liverpool FC (YouTube), 'Extended Highlights: Liverpool 2-1 Sunderland', 2026-12-03: m02 (clips 01, 12, 13, 18)",
+    "Liverpool FC (YouTube), 'Inside Anfield: Liverpool 2-1 Sunderland', 2026-12-04: m01 (clip 02)",
+    "Liverpool FC (YouTube), 'Extended Highlights: Liverpool 4-0 Man Utd', 2026-11-24: m05 (clip 03)",
+    "Liverpool FC (YouTube), 'Highlights: Liverpool 4-0 Man Utd', 2026-11-22: m04, m03 (clips 04, 11)",
+    "Liverpool FC (YouTube), 'Highlights: Club Brugge 0-3 Liverpool', 2026-11-26: m07 (clip 17)",
+    "Liverpool FC (YouTube), 'Highlights: Chelsea 3-0 Liverpool', 2026-12-05: m08, m11, m12, m09, m10 (clips 06, 07, 08, 09, 19, 10, 14, 20)",
+    "Chelsea Football Club (YouTube), 'Chelsea 3-0 Liverpool | HIGHLIGHTS', 2026-12-05: m14, m13 (clips 15, 16)",
+    "Rights: uncleared third-party broadcast footage, used for commentary/news reporting; needs clearance or counsel decision. Music: 'Swish Swed' by Arulo, Mixkit Stock Music Free License (no attribution required)."
+  ],
+  "publish": {
+    "title": "Wirtz scored or assisted 7 games in a row. Then Chelsea",
+    "description": "Florian Wirtz scored or assisted in seven straight games. Then Liverpool went to Chelsea. Can you pick the score? A, B or C - the answer is in the video.\n\nFacts: Wirtz had 7 goals and 3 assists in his last 7 games for club and country (Sports Mole, 2 Dec 2026; Opta Analyst, 3 Dec 2026). Barcola scored a stoppage-time winner for Liverpool against Sunderland on 2 Dec (Sports Mole). Market snapshot per TNT Sports, 4 Dec 2026: Liverpool 2.00 (evens) to win at Chelsea, Liverpool 9/2 for the title (bet365). Chelsea were ninth with five players injured (TNT Sports, 4 Dec 2026). Result and scorers are in the video (Sky Sports and Al Jazeera, 5 Dec 2026).\n\nWould you have trusted the market?\n\nPrices and odds are bookmaker/market snapshots for information only, with the source and date shown. They are not betting advice.\nFootage: Liverpool FC and Chelsea FC official YouTube channels, used for commentary/news reporting; credits and takedown/clearance on request. Narration is AI-generated (synthetic voice).\nMusic: \"Swish Swed\" - Arulo, Mixkit.\n\nMore football news and stories: https://aboutfootball.uk\n#Shorts #Wirtz #Liverpool",
+    "tags": [
+      "Florian Wirtz",
+      "Wirtz",
+      "Liverpool",
+      "Chelsea",
+      "Premier League",
+      "Barcola",
+      "football quiz",
+      "football shorts",
+      "Liverpool v Chelsea"
+    ],
+    "pinned_comment": "Did you pick C? Drop your pick - A, B or C - and why. The score and scorers are at the end of the video (Sky Sports and Al Jazeera, 5 Dec 2026).",
+    "category": "Sports"
+  },
+  "clips_plan": [
+    {
+      "clip": "01",
+      "moment": "m02",
+      "in_s": 1.0,
+      "out_s": 4.6,
+      "subject_t": 1.2,
+      "subject_box": [
+        0.6312,
+        0.2056,
+        0.1568,
+        0.7676
+      ],
+      "event_t": 3.0,
+      "event_kind": "celebration",
+      "zoom_punch": 1.2,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Line 1 'Florian Wirtz scored seven goals': Wirtz #7 (shirt number and face, hug with Munoz #23 in same clip) running toward camera, arms-out celebration of his 2 Dec goal (one of the seven). First frame = tight hero frame = cover.",
+      "subject": "wirtz"
+    },
+    {
+      "clip": "02",
+      "moment": "m01",
+      "in_s": 2.0,
+      "out_s": 5.9,
+      "subject_t": 2.2,
+      "subject_box": [
+        0.52,
+        0.37,
+        0.08,
+        0.35
+      ],
+      "event_t": 3.4,
+      "event_kind": "strike",
+      "zoom_punch": 1.2,
+      "slowmo": "2.6:4.4:0.45",
+      "blur": 0.5,
+      "why": "Quiz question under the card (L2 'Liverpool at Chelsea ... score'): Wirtz's chip over keeper Roefs, the 2 Dec goal v Sunderland (strike 3.4 s). Wirtz partly occluded by defender #4 at contact: subject box hand-estimated, blur kept low. NOT the Chelsea match: the HUD lower_third 'ARCHIVE · LIV 2-1 SUN / Wirtz goal · 2 Dec 2026' labels it. Picture supports 'Wirtz scores', not the Chelsea words.",
+      "subject": "wirtz",
+      "waypoints": "2.8:0.55,0.40,0.12,0.33;3.4:0.5,0.44,0.1,0.36;3.9:0.615,0.40,0.09,0.40;4.3:0.5,0.38,0.09,0.32;4.8:0.27,0.25,0.3,0.5;5.4:0.33,0.1,0.25,0.86"
+    },
+    {
+      "clip": "03",
+      "moment": "m05",
+      "in_s": 1.95,
+      "out_s": 4.5,
+      "subject_t": 2.4,
+      "subject_box": [
+        0.41,
+        0.36,
+        0.22,
+        0.52
+      ],
+      "event_t": 2.4,
+      "event_kind": "dribble",
+      "zoom_punch": 1.1,
+      "slowmo": "2.0:4.0:0.5",
+      "blur": 1.0,
+      "why": "Beat 2 'hundred-million-pound signing / fifteen league games': Wirtz #7 (WIRTZ on shirt) beats Mainoo #37 and #4 on the touchline (22 Nov). in_s 0.5 because m05 0.0-0.4 is a wide shot with Wirtz tiny (peek at 0.1: no box): the ball_marker would not find him. Archive lower_third 'ARCHIVE · LIV 4-0 MUN / 22 Nov 2026' at 'league'. 25 fps source: frame-blend if slowed.",
+      "subject": "wirtz"
+    },
+    {
+      "clip": "04",
+      "moment": "m04",
+      "in_s": 0.55,
+      "out_s": 2.7,
+      "subject_t": 1.25,
+      "subject_box": [
+        0.3875,
+        0.0556,
+        0.1318,
+        0.6565
+      ],
+      "event_t": 2.25,
+      "event_kind": "strike",
+      "zoom_punch": 1.15,
+      "slowmo": "1.7:2.7:0.5",
+      "blur": 1.0,
+      "why": "L4 first half 'TNT Sports, four December: Liverpool, evens to win': Liverpool attack v Man United (22 Nov), Wirtz #7 on the ball at 0.9 s, pass for Munoz's goal, Munoz shot 2.3 s. in_s 0.55 because m04 0.0-0.4 is a scramble without Wirtz (peek at 0.1). Mood shot, no claim depends on it: labelled by lower_third 'ARCHIVE · LIV 4-0 MUN / 22 Nov 2026'. Slot 4.4 s: auto slow-mo about 0.83 (50 fps, clean). Cut to clip 06 lands on 'Chelsea' (about 4.4 s into the line).",
+      "subject": "wirtz",
+      "waypoints": "1.5:0.55,0.15,0.3,0.6;1.8:0.88,0.05,0.12,0.55;2.0:0.6969,0.0778,0.1411,0.5287;2.25:0.46,0.08,0.2,0.62;2.5:0.2656,0.2222,0.1849,0.5009"
+    },
+    {
+      "clip": "06",
+      "moment": "m08",
+      "in_s": 0.0,
+      "out_s": 2.0,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.33,
+        0.3,
+        0.2,
+        0.28
+      ],
+      "event_t": null,
+      "event_kind": "set_piece",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.6,
+      "why": "L4 second half 'Chelsea were ninth, five injured': Chelsea corner build-up at Stamford Bridge (scorebug CHE 0-0 LIV, LINGLONG TIRE boards), cut before the header at about 2.3 s so no goal or score is shown. Wide = players small and soft: play at rate 0.72 (50 fps, slot about 2.5 s). The lower_third 'CHELSEA · 9TH · 19 POINTS / Five injured · TNT Sports · 4 Dec 2026' carries the claim. Do not caption any player."
+    },
+    {
+      "clip": "07",
+      "moment": "m11",
+      "in_s": 0.32,
+      "out_s": 1.62,
+      "subject_t": 0.8,
+      "subject_box": [
+        0.25,
+        0.1167,
+        0.4786,
+        0.8731
+      ],
+      "event_t": null,
+      "event_kind": "reaction",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Beat 4 'Barcola' (spoken at ~2.2 s): close-up of Barcola protesting, face and braids identical to m09/m10 (BARCOLA 29 readable there). Shot at rate 0.6 (50 fps source, clean slow-mo). No shirt number in this frame: no name caption.",
+      "subject": "barcola"
+    },
+    {
+      "clip": "08",
+      "moment": "m12",
+      "in_s": 0.5,
+      "out_s": 2.5,
+      "subject_t": 1.2,
+      "subject_box": [
+        0.4062,
+        0.2667,
+        0.2818,
+        0.7231
+      ],
+      "event_t": 1.2,
+      "event_kind": "card",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Beat 4 'was sent off': yellow then RED card raised in the Liverpool group (Araujo 33, Van Dijk 4, Mac Allister 10, Jacquet/Konate 5 readable; #29 at edge). Recipient is inferred from the match report: NO name caption on this frame; the box is framing only."
+    },
+    {
+      "clip": "19",
+      "moment": "m09",
+      "in_s": 2.2,
+      "out_s": 3.8,
+      "subject_t": 2.2,
+      "subject_box": [
+        0.67,
+        0.08,
+        0.17,
+        0.45
+      ],
+      "event_t": 2.6,
+      "event_kind": "kick/clearance",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 8.0,
+      "why": "L6 'Two yellows: kicking the ball away': same take as clip 09, the next 1.6 s: Barcola (A. BARCOLA 29 readable at 2.6 s) kicks at the ball beside the linesman's raised flag, then protests. Rate 0.7, slot 2.3 s, covers 'Two yellows ... away'. Picture order in the raw take is contact then kick; the cut shows kick then contact to follow the report (Sky: kicking the ball away first, about 52', foul on Chavarria 60'). Which incident each booking was is NOT established by the picture.",
+      "subject": "barcola",
+      "waypoints": "2.6:0.58,0.1,0.16,0.5;2.9:0.4281,0.1333,0.1255,0.5620;3.2:0.425,0.0889,0.1661,0.6454;3.5:0.4437,0.0944,0.1318,0.6343"
+    },
+    {
+      "clip": "09",
+      "moment": "m09",
+      "in_s": 1.1,
+      "out_s": 2.2,
+      "subject_t": 1.3,
+      "subject_box": [
+        0.75,
+        0.2833,
+        0.0911,
+        0.2954
+      ],
+      "event_t": 1.6,
+      "event_kind": "contact/foul",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 8.0,
+      "why": "L6 'then fouling Pep Chavarria' (starts about 2.3 s into the line, spoken at 'fouling'): BARCOLA 29 and Chelsea's PEP CHAVARRIA 29 (name readable) chase on the touchline, contact at about 1.4-2.0 s. Rate 0.6 (50 fps), slot about 1.65 s. Whether the contact is the booked foul is not unambiguous from the picture (the report says so); no claim beyond 'Barcola and Chavarria in contact'. ball_marker 'BARCOLA' at 'fouling' (BARCOLA 29 readable). Betway board is stadium advertising.",
+      "subject": "barcola"
+    },
+    {
+      "clip": "10",
+      "moment": "m10",
+      "in_s": 1.2,
+      "out_s": 3.8,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.4344,
+        0.0,
+        0.313,
+        0.9565
+      ],
+      "event_t": null,
+      "event_kind": "reaction",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 8.0,
+      "why": "L7 title-price line: neutral Liverpool cutaway, Barcola (face, braids, 29) walking the touchline. Mood shot only; the voice makes no claim about it (still a weak match for 'nine-to-two for the title': listed as an open issue). Hero 9/2 overlays the upper body.",
+      "subject": "barcola"
+    },
+    {
+      "clip": "11",
+      "moment": "m03",
+      "in_s": 2.8,
+      "out_s": 7.7,
+      "subject_t": 6.0,
+      "subject_box": [
+        0.47,
+        0.26,
+        0.12,
+        0.4
+      ],
+      "event_t": 6.0,
+      "event_kind": "strike",
+      "zoom_punch": 1.3,
+      "slowmo": null,
+      "blur": 0.6,
+      "why": "Beat 7 'if Wirtz keeps creating' (starts about 4.5 s into the line): Wirtz #7 volleys the 13' goal v Man United (22 Nov). Play at rate 0.72 so the strike lands about 4.4 s into the shot, on 'Wirtz'. Archive lower_third 'ARCHIVE · LIV 4-0 MUN / Wirtz volley · 22 Nov 2026' at that word. Subject box hand-estimated (peek merged him with a defender).",
+      "subject": "wirtz"
+    },
+    {
+      "clip": "12",
+      "moment": "m02",
+      "in_s": 2.2,
+      "out_s": 3.9,
+      "subject_t": 3.2,
+      "subject_box": [
+        0.4031,
+        0.1667,
+        0.2693,
+        0.8231
+      ],
+      "event_t": 3.0,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Beat 8 'Lock in your answer': Wirtz arms-out frame, picture matches the hero of frame 1.",
+      "subject": "wirtz"
+    },
+    {
+      "clip": "13",
+      "moment": "m02",
+      "in_s": 3.9,
+      "out_s": 4.3,
+      "subject_t": 4.0,
+      "subject_box": [
+        0.4031,
+        0.1667,
+        0.2693,
+        0.8231
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Think pause: 0.4 s then FREEZE on the arms-out frame (hold freeze_last_s, 2.5 s, slow drift push-in) under the hourglass window.",
+      "subject": "wirtz"
+    },
+    {
+      "clip": "14",
+      "moment": "m08",
+      "in_s": 4.2,
+      "out_s": 5.9,
+      "subject_t": 4.5,
+      "subject_box": [
+        0.35,
+        0.3,
+        0.4,
+        0.65
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Reveal 'It's C. Chelsea three-nil' (first 2.15 s, under the large reveal card): Chelsea players celebrating Caicedo's 17' goal (scorebug CHE 1-0, cropped). Generic Chelsea celebration, no name caption. Rate about 0.74 to fill 2.15 s."
+    },
+    {
+      "clip": "20",
+      "moment": "m08",
+      "in_s": 3.25,
+      "out_s": 3.95,
+      "subject_t": 3.5,
+      "subject_box": [
+        0.27,
+        0.12,
+        0.32,
+        0.85
+      ],
+      "event_t": 3.0,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.6,
+      "why": "Reveal 'Caicedo' (cut at about 2.15 s into the line, name spoken at about 2.3 s): CAICEDO 25 readable on the shirt back at 3.0-3.6 s as he celebrates the 17' goal. A blurred Liverpool player crosses the foreground at 3.2 s: blur kept 0.6. Slot 0.7 s.",
+      "subject": "caicedo"
+    },
+    {
+      "clip": "15",
+      "moment": "m14",
+      "in_s": 2.0,
+      "out_s": 2.7,
+      "subject_t": 2.3,
+      "subject_box": [
+        0.5,
+        0.2,
+        0.14,
+        0.4
+      ],
+      "event_t": 2.4,
+      "event_kind": "goal (wide)",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 0.6,
+      "why": "Reveal 'Emegha' (about 2.85-3.35 s into the line): Chelsea's second goal, wide: the finish at about 2.2-2.4 s and the scorebug flip 1-0 to 2-0 at about 2.5 s (frames checked: 1-0 until 2.4, 2-0 from 2.6; the old plan's 0.7 s was wrong). Rate 1.4, slot 0.5 s. Scorer not identifiable: no name caption. Soft because wide; 25 fps."
+    },
+    {
+      "clip": "16",
+      "moment": "m13",
+      "in_s": 5.2,
+      "out_s": 6.4,
+      "subject_t": 5.9,
+      "subject_box": [
+        0.528,
+        0.244,
+        0.097,
+        0.501
+      ],
+      "event_t": 6.1,
+      "event_kind": "strike",
+      "zoom_punch": 1.25,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Reveal 'Estevao' (from about 3.35 s into the line, to the end of the line): ESTEVAO 41 (name readable on the shirt back) runs at the Liverpool defence and shoots at about 6.0-6.3 s. Window now ends at 6.4 s so the strike is included (the old out_s 5.95 stopped before it). Replay footage, 25 fps.",
+      "subject": "estevao"
+    },
+    {
+      "clip": "17",
+      "moment": "m07",
+      "in_s": 0.0,
+      "out_s": 2.3,
+      "subject_t": 0.5,
+      "subject_box": [
+        0.3281,
+        0.1722,
+        0.2943,
+        0.812
+      ],
+      "event_t": null,
+      "event_kind": "celebration",
+      "zoom_punch": 1.0,
+      "slowmo": null,
+      "blur": 3.0,
+      "why": "Closer 'Wirtz's run ended at seven games': WIRTZ 7 back view, ear-cup salute at Club Brugge (Nov 2026). Replaces the second pass over m13 (clip 17 before). Nameplate readable; HUD lower_third 'ARCHIVE · LIV AT BRUGGE / Nov 2026'. 25 fps: frame-blend for the 2.6 s slot.",
+      "subject": "wirtz"
+    },
+    {
+      "clip": "18",
+      "moment": "m02",
+      "in_s": 0.8,
+      "out_s": 1.0,
+      "subject_t": 1.0,
+      "subject_box": [
+        0.6,
+        0.1722,
+        0.1536,
+        0.7676
+      ],
+      "event_t": null,
+      "event_kind": null,
+      "zoom_punch": 1.2,
+      "slowmo": null,
+      "blur": 1.0,
+      "why": "Loop frame: identical crop and zoom as clip 01 so the last frame (frozen, under the end card) echoes frame 1.",
+      "subject": "wirtz"
+    }
+  ],
+  "clips_log": [
+    "clip 02: in_s: 0.0 -> 2.0; out_s: 6.4 -> 5.9; subject_t: 3.4 -> 2.2; subject_box: [0.5, 0.44, 0.1, 0.36] -> [0.52, 0.37, 0.08, 0.35]; slowmo: None -> '2.6:4.4:0.45'; waypoints: None -> '2.8:0.55,0.40,0.12,0.33;3.4:0.5,0.44,0.1,0.36;3.9:0.615,0.40,0.09,0.40;4.3:0.5,0.38,0.09,0.32;4.8:0.27,0.25,0.3,0.5;5.4:0.33,0.1,0.25,0.86'",
+    "clip 01: out_s: 3.6 -> 4.6",
+    "clip 03: in_s: 0.5 -> 1.95; out_s: 5.0 -> 4.5; slowmo: None -> '2.0:4.0:0.5'",
+    "clip 04: out_s: 4.2 -> 2.7; subject_t: 0.9 -> 1.25; subject_box: [0.3438, 0.15, 0.2193, 0.6454] -> [0.3875, 0.0556, 0.1318, 0.6565]; waypoints: None -> '1.5:0.55,0.15,0.3,0.6;1.8:0.88,0.05,0.12,0.55;2.0:0.6969,0.0778,0.1411,0.5287;2.25:0.46,0.08,0.2,0.62;2.5:0.2656,0.2222,0.1849,0.5009'; slowmo: None -> '1.7:2.7:0.5'; event_t: 0.9 -> 2.25; event_kind: 'pass/assist' -> 'strike'",
+    "clip 06: subject_box: [0.18, 0.28, 0.28, 0.3] -> [0.33, 0.3, 0.2, 0.28]",
+    "clip 07: in_s: 0.3 -> 0.32; out_s: 1.7 -> 1.62",
+    "clip 09: in_s: 1.2 -> 1.1; blur: 0.8 -> 8.0",
+    "clip 10: in_s: 0.0 -> 1.2; blur: 1.0 -> 8.0",
+    "clip 19: blur: 0.8 -> 8.0; subject_t: 2.6 -> 2.2; subject_box: [0.585, 0.12, 0.14, 0.56] -> [0.67, 0.08, 0.17, 0.45]; waypoints: None -> '2.6:0.58,0.1,0.16,0.5;2.9:0.4281,0.1333,0.1255,0.5620;3.2:0.425,0.0889,0.1661,0.6454;3.5:0.4437,0.0944,0.1318,0.6343'",
+    "clip 14: in_s: 4.0 -> 4.2; out_s: 5.6 -> 5.9",
+    "clip 20: in_s: 3.0 -> 3.25; out_s: 3.7 -> 3.95",
+    "clip 18: in_s: 1.0 -> 0.8; out_s: 1.2 -> 1.0; subject_t: 1.2 -> 1.0; subject_box: [0.6312, 0.2056, 0.1568, 0.7676] -> [0.6, 0.1722, 0.1536, 0.7676]",
+    "clip 13: in_s: 3.7 -> 3.9; out_s: 4.1 -> 4.3; subject_t: 3.8 -> 4.0",
+    "clip 17: blur: 1.0 -> 3.0",
+    "shot clip 07: rate 0.6 -> 0.55 (clip is 1.3 s, slot 2.4 s)",
+    "Boards: Ladbrokes avoided by window (clip 03 in_s 1.95); Betway LED (clips 09, 10, 19) fills the background of those takes and is only blurred (blur 8.0), not cropped; Expedia partly visible at the top of clip 03 (3.2-3.8 s), non-gambling.",
+    "Footage is uncleared third-party broadcast footage (rights: uncleared). Not licensed. No downloads were made.",
+    "Known soft spots: clip 02 first ~1.5 s Wirtz hidden behind #4, tail is the net; clip 04 ~0.4 s whip-pan blur; clip 19 box on referee near 0.8 s; clip 15 soft (2.84x upscale, 25 fps)."
+  ]
+}

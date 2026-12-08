@@ -1,0 +1,101 @@
+{
+  "fps": 24,
+  "frames": 741,
+  "shots": [
+    {
+      "first": 0,
+      "end": 45,
+      "source_in": 9.4,
+      "source_out": 11.275
+    },
+    {
+      "first": 45,
+      "end": 96,
+      "source_in": 2.26,
+      "source_out": 4.385
+    },
+    {
+      "first": 96,
+      "end": 149,
+      "source_in": 24.0,
+      "source_out": 26.208333
+    },
+    {
+      "first": 149,
+      "end": 204,
+      "source_in": 37.1,
+      "source_out": 39.391667
+    },
+    {
+      "first": 204,
+      "end": 259,
+      "source_in": 46.9,
+      "source_out": 49.191667
+    },
+    {
+      "first": 259,
+      "end": 313,
+      "source_in": 57.6,
+      "source_out": 59.85
+    },
+    {
+      "first": 313,
+      "end": 368,
+      "source_in": 76.5,
+      "source_out": 78.791667
+    },
+    {
+      "first": 368,
+      "end": 425,
+      "source_in": 80.2,
+      "source_out": 82.575
+    },
+    {
+      "first": 425,
+      "end": 481,
+      "source_in": 91.7,
+      "source_out": 94.033333
+    },
+    {
+      "first": 481,
+      "end": 558,
+      "source_in": 121.9,
+      "source_out": 125.108333
+    },
+    {
+      "first": 558,
+      "end": 622,
+      "source_in": 132.0,
+      "source_out": 134.666667
+    },
+    {
+      "first": 622,
+      "end": 684,
+      "source_in": 145.9,
+      "source_out": 148.483333
+    },
+    {
+      "first": 684,
+      "end": 741,
+      "source_in": 182.0,
+      "source_out": 184.375
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "hero",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic",
+      "first": 362,
+      "end": 392
+    },
+    {
+      "layer": "bus",
+      "first": 590,
+      "end": 611
+    }
+  ]
+}

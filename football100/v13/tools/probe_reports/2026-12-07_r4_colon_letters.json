@@ -1,0 +1,221 @@
+{
+ "voice": "bm_george",
+ "speed": 1.1,
+ "models": [
+  "base.en",
+  "small.en"
+ ],
+ "threshold": 0.6,
+ "cases": [
+  {
+   "id": "A<-It's: A",
+   "target": "A",
+   "tts_text": "It's: A. Ten league goals in fourteen games.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's Ray, 10 League goals in 14 games.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's Reii, 10 league goals in 14 games.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "B<-It's: B",
+   "target": "B",
+   "tts_text": "It's: B. One win: three-one, November twenty sixteen.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's B, 1 Win 3 -1 November 2016.",
+     "matched": "B,",
+     "prob": 0.913,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's B. One win, three won, November 2016.",
+     "matched": "B.",
+     "prob": 0.511,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "C<-It's: C",
+   "target": "C",
+   "tts_text": "It's: C. Chelsea three-nil: Caicedo, Emegha, Estevao.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's a C, Chelsea 3 -0, Casito and Mega Esteva.",
+     "matched": "C,",
+     "prob": 0.232,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's a scene. Chelsea 3 -0. Que cido. Omega Esteva.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "B<-It's: B (t03)",
+   "target": "B",
+   "tts_text": "It's: B: next summer. Ornstein says summer is more likely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's B next summer. Onstein says summer is more likely.",
+     "matched": "B",
+     "prob": 0.872,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's B next summer. Ornstein says summer is more likely.",
+     "matched": "B",
+     "prob": 0.492,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "C<-It's: C (t06)",
+   "target": "C",
+   "tts_text": "It's: C: Calvert-Lewin, eight goals.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's C, Calvert Lewin, eight goals.",
+     "matched": "C,",
+     "prob": 0.9,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's C, Calvert -Lewin, 8 goals.",
+     "matched": "C,",
+     "prob": 0.493,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "A<-It's A (orig)",
+   "target": "A",
+   "tts_text": "It's A. Thirty-eight. Unlikely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's a .38. Unlikely.",
+     "matched": "a",
+     "prob": 0.383,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's A, 38, unlikely.",
+     "matched": "A,",
+     "prob": 0.579,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "A<-It's: A (t05)",
+   "target": "A",
+   "tts_text": "It's: A. Thirty-eight. Unlikely.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's Ray, 38, unlikely.",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "It's a 38, unlikely.",
+     "matched": "a",
+     "prob": 0.729,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "C<-It's: C (t04)",
+   "target": "C",
+   "tts_text": "It's: C. Eight to one.",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "It's C, H2 -1.",
+     "matched": "C,",
+     "prob": 0.619,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "It's a C, 8 to 1.",
+     "matched": "C,",
+     "prob": 0.905,
+     "hit": true
+    }
+   },
+   "hit_all": true
+  },
+  {
+   "id": "A<-Did you pick A?",
+   "target": "A",
+   "tts_text": "Did you pick A?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you pick a...",
+     "matched": "a...",
+     "prob": 0.72,
+     "hit": true
+    },
+    "small.en": {
+     "transcript": "Did you pick a...",
+     "matched": "a...",
+     "prob": 0.584,
+     "hit": false
+    }
+   },
+   "hit_all": false
+  },
+  {
+   "id": "B<-Did you pick B?",
+   "target": "B",
+   "tts_text": "Did you pick B?",
+   "wav": "<TMP>",
+   "models": {
+    "base.en": {
+     "transcript": "Did you pick me?",
+     "matched": null,
+     "prob": 0.0,
+     "hit": false
+    },
+    "small.en": {
+     "transcript": "Did you pick B?",
+     "matched": "B?",
+     "prob": 0.895,
+     "hit": true
+    }
+   },
+   "hit_all": false
+  }
+ ]
+}

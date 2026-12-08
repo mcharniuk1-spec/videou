@@ -1,0 +1,932 @@
+{
+ "id": "p02",
+ "title": "Salah: seven league goals at Liverpool, how many in Turkey?",
+ "hook": {
+  "text": "SEVEN LEAGUE GOALS. THEN SALAH LEFT LIVERPOOL FOR FREE.",
+  "source": "The Analyst (Opta)",
+  "date": "2026-05-24"
+ },
+ "topic": "SALAH IN TURKEY",
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-06",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.1
+ },
+ "lead_s": 0.05,
+ "gap_s": 0.12,
+ "music": {
+  "track": "dot-loner",
+  "start_s": 2.78,
+  "level": 0
+ },
+ "style": {
+  "renderer": "dot",
+  "drift": 0.03
+ },
+ "quiz": {
+  "type": "number",
+  "question": "SALAH'S LEAGUE GOALS AFTER 14?",
+  "question_short": "GOALS AFTER 14 GAMES?",
+  "options": [
+   {
+    "key": "A",
+    "text": "10 GOALS"
+   },
+   {
+    "key": "B",
+    "text": "7 GOALS"
+   },
+   {
+    "key": "C",
+    "text": "12 GOALS"
+   }
+  ],
+  "correct": "A",
+  "answer_text": "10 GOALS",
+  "answer_source": "TopScorersFootball, 6 Dec 2026 (Süper Lig, after 14 games)",
+  "trigger_words": {
+   "card": "Turkey",
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "answer_sub": "After 14 games · 6 Dec 2026"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Seven league goals last season. Then Salah left Liverpool for free.",
+   "hi": [
+    "Seven"
+   ],
+   "shots": [
+    {
+     "clip": "01",
+     "dur_s": 3.3
+    },
+    {
+     "clip": "02"
+    }
+   ],
+   "items": [
+    {
+     "type": "ball_marker",
+     "at_word": "Salah",
+     "len": 0.6,
+     "props": {
+      "track": "clip:01",
+      "label": "MOHAMED SALAH",
+      "sublabel": "TRABZONSPOR · No. 10"
+     }
+    },
+    {
+     "type": "ball_marker",
+     "at_word": "Liverpool",
+     "len": 0.9,
+     "props": {
+      "track": "clip:02",
+      "label": "ARCHIVE",
+      "sublabel": "SALAH AT LIVERPOOL"
+     }
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 1,
+   "vo": "In Turkey, after fourteen league games, how many goals? A, ten. B, seven. C, twelve.",
+   "shots": [
+    {
+     "clip": "03",
+     "dur_s": 1.0
+    },
+    {
+     "clip": "04"
+    }
+   ],
+   "gap_s": 1.25
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "Two hundred and fifty-seven Liverpool goals. Now Trabzonspor.",
+   "transition_in": {
+    "kind": "halftone",
+    "anchor": {
+     "x": 540,
+     "y": 900
+    },
+    "theme": "ink",
+    "hold": 0.067
+   },
+   "hero": {
+    "kicker": "HE LEFT WITH",
+    "word": "257",
+    "sub": "Liverpool goals, all competitions · The Analyst · 24 May 2026",
+    "dot": "none",
+    "trigger_word": "Two",
+    "len": 2.4,
+    "pos": "upper"
+   },
+   "shots": [
+    {
+     "clip": "05",
+     "dur_s": 3.3
+    },
+    {
+     "clip": "06"
+    }
+   ],
+   "items": [
+    {
+     "type": "lower_third",
+     "at_word": "Trabzonspor",
+     "len": 1.7,
+     "props": {
+      "name": "Mohamed Salah",
+      "role": "Trabzonspor · ex-Liverpool · age 34"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "Club figure: seventeen million euros a year.",
+   "hero": {
+    "kicker": "FREE, NOT CHEAP",
+    "word": "€17M",
+    "sub": "Per year, Turkish league record, club says · NST · 6 Aug 2026",
+    "dot": "none",
+    "trigger_word": "seventeen",
+    "len": 2.4,
+    "pos": "upper"
+   },
+   "shots": [
+    {
+     "clip": "07"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Unbeaten champions Galatasaray came to town.",
+   "transition_in": {
+    "kind": "dot_wipe",
+    "anchor": {
+     "x": 540,
+     "y": 1000
+    },
+    "theme": "ink"
+   },
+   "shots": [
+    {
+     "clip": "08"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Salah scored three. Four-nil.",
+   "hero": {
+    "kicker": "UNBEATEN, UNTIL THEN",
+    "word": "HAT-TRICK",
+    "sub": "4', 44', 80' · 4-0 v Galatasaray · Al Jazeera · 19 Sep 2026",
+    "dot": "letter:6",
+    "trigger_word": "Four-nil",
+    "len": 2.4,
+    "pos": "upper",
+    "t_offset": 0.13
+   },
+   "shots": [
+    {
+     "clip": "09",
+     "dur_s": 1.3
+    },
+    {
+     "clip": "10"
+    }
+   ],
+   "show": "SALAH SCORED THREE. FOUR NIL."
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Why so good? A goal every hundred and sixteen minutes.",
+   "hero": {
+    "kicker": "A GOAL EVERY",
+    "word": "116 MIN",
+    "sub": "Süper Lig · TopScorersFootball · 6 Dec 2026",
+    "dot": "none",
+    "trigger_word": "every",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "shots": [
+    {
+     "clip": "11"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "Nine straight league wins. One point behind Galatasaray.",
+   "hero": {
+    "kicker": "NINE WINS RUNNING",
+    "word": "1 POINT",
+    "sub": "Süper Lig table · ESPN · 6 Dec 2026 · 14 games each",
+    "dot": "none",
+    "trigger_word": "one",
+    "len": 2.1,
+    "pos": "upper"
+   },
+   "shots": [
+    {
+     "clip": "12"
+    }
+   ],
+   "gap_s": 0.3
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "Stats Ultra's title model: Galatasaray seventy-four, Trabzonspor twelve and a half percent.",
+   "hi": [
+    "seventy-four"
+   ],
+   "transition_in": {
+    "kind": "hourglass",
+    "hold": 0.067
+   },
+   "hero": {
+    "kicker": "TITLE MODEL",
+    "word": "12.5 %",
+    "sub": "Title chance · Galatasaray 74 % · StatsUltra · 7 Dec 2026",
+    "dot": "none",
+    "trigger_word": "Trabzonspor",
+    "len": 2.4,
+    "pos": "upper",
+    "t_offset": -0.1
+   },
+   "shots": [
+    {
+     "clip": "13",
+     "dur_s": 2.9
+    },
+    {
+     "clip": "14"
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "My read: one point is one bad weekend.",
+   "shots": [
+    {
+     "clip": "15"
+    }
+   ]
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "shots": [
+    {
+     "clip": "16",
+     "dur_s": 1.6,
+     "hold": "freeze_last_s"
+    }
+   ]
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "hold_s": 2.5,
+   "shots": [
+    {
+     "clip": "17",
+     "dur_s": 2.5,
+     "hold": "freeze_last_s"
+    }
+   ]
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "It's A. Ten league goals in fourteen games.",
+   "shots": [
+    {
+     "clip": "18"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "ding",
+     "at_word": "It's",
+     "gain": -16
+    }
+   ],
+   "show": ""
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Three more than his last Liverpool season. Did you pick A?",
+   "gap_s": 1.2,
+   "shots": [
+    {
+     "clip": "19",
+     "dur_s": 3.0
+    },
+    {
+     "clip": "20",
+     "hold": "freeze_last_s"
+    }
+   ],
+   "items": [
+    {
+     "type": "ball_marker",
+     "at_word": "Liverpool",
+     "len": 1.0,
+     "props": {
+      "track": "clip:19",
+      "label": "ARCHIVE",
+      "sublabel": "SALAH AT LIVERPOOL"
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Salah 2025-26 at Liverpool: 7 Premier League goals in 27 apps; 257 goals for Liverpool in all competitions, third in club history",
+   "url": "https://theanalyst.com/articles/mohamed-salah-andy-robertson-depart-liverpool",
+   "name": "The Analyst (Opta)",
+   "date": "2026-05-24",
+   "show": false,
+   "hook": true
+  },
+  {
+   "claim": "257 goals in 442 apps for Liverpool; seven league goals last season; club says EUR 17m a year is a Turkish league record (NST also mentions bonuses); No. 10 shirt",
+   "url": "https://www.nst.com.my/amp/sports/football/2026/08/1505664/salah-completes-move-turkiyes-trabzonspor",
+   "name": "New Straits Times",
+   "date": "2026-08-06",
+   "show": false
+  },
+  {
+   "claim": "Two-year deal with Trabzonspor after leaving Liverpool as a free agent (no fee stated); Salah is 34",
+   "url": "https://www.aljazeera.com/sports/2026/8/6/mohamed-salah-signs-two-year-deal-with-trabzonspor-after-liverpool-exit",
+   "name": "Al Jazeera",
+   "date": "2026-08-06",
+   "show": false
+  },
+  {
+   "claim": "Trabzonspor 4-0 Galatasaray, match 19 Sep 2026: Salah 4', 44', 80'; Galatasaray champions, first league defeat of the season",
+   "url": "https://www.aljazeera.com/sports/2026/9/20/salah-scores-hat-trick-as-trabzonspor-beat-galatasaray-in-turkish-league",
+   "name": "Al Jazeera (article 20 Sep 2026)",
+   "date": "2026-09-20",
+   "show": false
+  },
+  {
+   "claim": "Salah's first two Trabzonspor goals came in his first league start (his league debut was as a substitute v Kasimpasa); Trabzonspor 2-1 Basaksehir, 23 Aug 2026 (footage context only, not spoken)",
+   "url": "https://www.aljazeera.com/sports/2026/8/24/salah-scores-two-goals-has-two-disallowed-in-first-start-for-trabzonspor",
+   "name": "Al Jazeera",
+   "date": "2026-08-24",
+   "show": false
+  },
+  {
+   "claim": "Goztepe 0-1 Trabzonspor, 30 Nov 2026: Muci 47' from a Salah cross; Trabzonspor's eighth consecutive league win (footage context for the streak)",
+   "url": "https://www.goal.com/en/news/mohamed-salah-leads-trabzonspor-to-the-summit-the-egyptian-king-makes-the-difference-again-against-goztepe/blt673c9209aa75166a",
+   "name": "Goal.com",
+   "date": "2026-11-30",
+   "show": false
+  },
+  {
+   "claim": "Trabzonspor 3-0 Corum, 6 Dec 2026 (Salah 10', Habesoglu 24', Onuachu 90+1'): Trabzonspor's 9th straight league win under Thomas Reis, 34 points, one point behind leaders Galatasaray",
+   "url": "https://www.cumhuriyet.com.tr/spor/canli-anlatim-trabzonspor-corum-fk-super-lig-14-hafta-mucadelesi-2562499",
+   "name": "Cumhuriyet (live report, Turkish)",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Second source for 3-0 v Corum, Salah's opening goal and Trabzonspor on 34 points, one point behind the leader",
+   "url": "https://hurriyet.com.tr/sporarena/trabzonspor-3-0-corum-fk-super-lig-maci-ozeti-43403857",
+   "name": "Hurriyet (match summary, Turkish; page 20:51 EET)",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Salah 10 league goals and 4 assists in 14 league matches; Trabzonspor had won all eight previous league matches before Corum (so Corum = ninth)",
+   "url": "https://www.goal.com/en/news/superb-salah-scores-again-for-trabzonspor-and-closes-in-on-top-spot-in-the-turkish-league-scoring-charts/blt8d9255e31b22a09d",
+   "name": "Goal.com (page updated 6 Dec 2026, 18:45)",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Salah opened the scoring v Corum in the 10th minute, 10 league goals in 14 matches (third source for the answer)",
+   "url": "https://www.beinsports.com/fr-fr/football/sper-lig/articles-video/s%C3%BCper-lig-salah-buteur-trabzonspor-enchaine-contre-corum-2026-12-06",
+   "name": "beIN SPORTS (FR)",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Süper Lig table after matchday 14: Galatasaray 35 pts (14 games), Trabzonspor 34 pts (14 games). Page shows no as-of date; fetched 6 Dec 2026 about 21:05 EET",
+   "url": "https://www.espn.com/soccer/table/_/league/TUR.1",
+   "name": "ESPN Turkish Super Lig table (fetched 6 Dec 2026)",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "claim": "Salah 10 Süper Lig goals, 4 assists, one goal every 116 minutes (as of 6 Dec 2026, 18:50 CET, after the Corum match); Vlahovic 13, Orban 12; re-fetched 7 Dec 2026 (page 01:30 CET): unchanged, 10 goals, 4 assists, 116 min per goal",
+   "url": "https://www.topscorersfootball.com/super-lig/season-2026/2027",
+   "name": "TopScorersFootball (as of 6 Dec 2026, 18:50 CET)",
+   "date": "2026-12-06",
+   "show": true
+  },
+  {
+   "claim": "Title probability model, 15,000 simulated seasons, after Trabzonspor 3-0 Corum (listed as played): Galatasaray 74.4 %, Trabzonspor 12.5 %, Besiktas 9.5 % (re-fetched 7 Dec 2026; the pre-match snapshot of 6 Dec 18:35 UTC read 75.1 / 10.9 and is no longer used)",
+   "url": "https://statsultra.com/forecasts/super-lig/",
+   "name": "StatsUltra (model, not a bookmaker; page stamp 7 Dec 2026, 01:35 UTC)",
+   "date": "2026-12-07",
+   "show": true
+  }
+ ],
+ "footage_credits": [
+  "beIN SPORTS Türkiye (YouTube), uploads 2026-08-23, 2026-09-19, 2026-10-19, 2026-11-30, 2026-12-06: Trabzonspor v Basaksehir (-xOTEPSYDFg); Trabzonspor v Galatasaray (ROGrIc015To) m01, m02, m03, m05; Trabzonspor v Besiktas (9eNepSg6YO8) m08, m09, m12; Goztepe v Trabzonspor (0XlMUgJc-ao) m06 and highlights (sK6wKmGCRLE) m07; Trabzonspor v Corum (rVjxSFgVq8E, 6 Dec 2026) m18 (Salah's goal celebration, reveal shot).",
+  "Liverpool FC (YouTube), upload 2026-05-20: 'Mo Salah: Top 10 Liverpool Goals' (DvEMr0reE7Y) moments m17, m19, m20: ARCHIVE shots of Salah in Liverpool kit from earlier seasons, labelled on screen where the voice names his Liverpool past.",
+  "Rights: uncleared third-party broadcast footage; needs clearance or counsel decision. Not licensed to us. Credit and takedown on request. Stand-ins are marked in script_notes.md."
+ ],
+ "publish": {
+  "title": "SALAH: 7 LEAGUE GOALS AT LIVERPOOL. HOW MANY IN TURKEY?",
+  "description": "Salah scored 7 league goals last season, then left Liverpool for free. How many does he have in Turkey after 14 games? A, B or C: the answer is in the video.\n\nTrabzonspor beat Galatasaray 4-0 on 19 Sep 2026 with a Salah hat-trick (Al Jazeera, 20 Sep 2026). After matchday 14 the Süper Lig table reads Galatasaray 35 points, Trabzonspor 34, both with 14 games (ESPN, 6 Dec 2026). Title-chance model after the 3-0 win over Corum: Galatasaray 74 %, Trabzonspor 12.5 % (StatsUltra, 7 Dec 2026).\n\nWhich letter did you lock in?\n\nProbabilities are model snapshots with source and date shown in the video, not betting advice.\nMatch footage: beIN SPORTS Türkiye and Liverpool FC, uncleared third-party footage (not licensed to us; credit and takedown on request). Narration is AI-generated (synthetic voice).\nStand-in footage: Liverpool-kit shots of Salah are archive clips from earlier seasons (labelled ARCHIVE), not from 2025-26; some Trabzonspor shots come from other 2026-27 matches (Galatasaray, Besiktas, Goztepe, Basaksehir), not from the match named in the voice.\nMusic: \"Loner\" by Arulo, Mixkit.\n\nMore football stories: https://aboutfootball.uk\n#Shorts #Salah #Trabzonspor",
+  "tags": [
+   "Salah",
+   "Mohamed Salah",
+   "Trabzonspor",
+   "Super Lig",
+   "Galatasaray",
+   "Liverpool",
+   "football quiz",
+   "football shorts"
+  ],
+  "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+  "category": "Sports",
+  "standins": "Stand-in footage: Liverpool-kit shots of Salah are archive clips from earlier seasons (labelled ARCHIVE), not from 2025-26; some Trabzonspor shots come from other 2026-27 matches (Galatasaray, Besiktas, Goztepe, Basaksehir), not from the match named in the voice."
+ },
+ "clips_plan": [
+  {
+   "clip": "01",
+   "moment": "m09",
+   "in_s": 0.7,
+   "out_s": 3.0,
+   "subject_t": 1.4,
+   "subject_box": [
+    0.4156,
+    0.2667,
+    0.438,
+    0.7287
+   ],
+   "event_t": 1.4,
+   "event_kind": "celebration",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "Frame 1 hero: Salah close-up, finger to temple, Trabzonspor No. 10 shirt (peek m09 t1.4). Shown while 'Seven league goals last season. Then Salah': he is now at Trabzonspor. Slowed to rate 0.72 with a short freeze to fill the first 3.4 s of line 1. Before 1.0 s the source is a dissolve.",
+   "in_s_planned": 1.0,
+   "out_s_planned": 3.0,
+   "clips_lane_log": "CLIPS lane 2026-12-06: in 0.7 (plan 1.0): longer play-in; builder slows/freezes to fill 3.6 s"
+  },
+  {
+   "clip": "02",
+   "moment": "m17",
+   "in_s": 56.48,
+   "out_s": 58.08,
+   "subject_t": 56.8,
+   "subject_box": [
+    0.2125,
+    0.1833,
+    0.5193,
+    0.8065
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.4,
+   "why": "ARCHIVE: Salah in Liverpool kit, back view 'M.SALAH 11', hands raised (Liverpool FC upload DvEMr0reE7Y), under 'left Liverpool for free'; replaces the unnamed Isak stand-in (QA r1). Ball_marker label ARCHIVE.",
+   "in_s_planned": 6.0,
+   "out_s_planned": 7.6,
+   "clips_lane_log": "story lane r1 2026-12-07: new source (Liverpool FC official)",
+   "log": "r2: in 56.40->56.48 / out 58.08 (source scene cut at ~56.42 put a wide goal shot on frame 0)."
+  },
+  {
+   "clip": "03",
+   "moment": "m08",
+   "in_s": 0.5,
+   "out_s": 3.2,
+   "subject_t": 1.0,
+   "subject_box": [
+    0.3812,
+    0.1667,
+    0.2318,
+    0.612
+   ],
+   "event_t": 1.1,
+   "event_kind": "strike",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 1.0,
+   "why": "Quiz question 'how many goals': Salah (#10) finishing past the keeper v Besiktas, 19 Oct (live angle, ball in net by 2.4). A clear goal replaces the old scramble (m10).",
+   "in_s_planned": 0.5,
+   "out_s_planned": 3.4,
+   "clips_lane_log": "CLIPS lane 2026-12-06: out 3.2 (plan 3.4): clip 2.7 s, slot 3.3 s => builder slow x0.82; story lane r2 2026-12-07: shot dur_s 1.4 -> 1.0 (clip frames after 1.0 s are empty grass/keeper, subject leaves the crop)"
+  },
+  {
+   "clip": "04",
+   "moment": "m01",
+   "in_s": 1.0,
+   "out_s": 6.4,
+   "subject_t": 3.2,
+   "subject_box": [
+    0.2656,
+    0.2778,
+    0.1255,
+    0.7065
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.8,
+   "why": "Quiz question: tight tracking-cam run of Salah (shirt back 10 / SALAH) toward goal; subject box peek-verified at 3.2 and 4.2 (box 0.2781,0.2167,0.1474,0.6787). Stops before the strike so goal 3 is first shown on line 6. r1: extended to 5.8 (waypoints 4.2, 5.8) so it carries the rest of the ask after clip 03 was cut to 1.4 s.",
+   "in_s_planned": 1.0,
+   "out_s_planned": 4.1,
+   "clips_lane_log": "story lane r1 2026-12-07: window 1.0-5.8, waypoints from peek 4.2/5.8; story lane r2 2026-12-07: out 5.8 -> 6.4 (waypoints 4.2/5.8/6.4 from peek), still before the 6.7 strike used by clip 10; fills the longer quiz slot without a freeze"
+  },
+  {
+   "clip": "05",
+   "moment": "m19",
+   "in_s": 79.5,
+   "out_s": 81.6,
+   "subject_t": 79.6,
+   "subject_box": [
+    0.2656,
+    0.1167,
+    0.6161,
+    0.8731
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "ARCHIVE: Salah arms-wide celebration in Liverpool kit (Liverpool FC upload DvEMr0reE7Y) under 'Two hundred and fifty-seven Liverpool goals'; replaces the Trabzonspor-shirt stand-in (QA r1). Ends before his head leaves the top edge.",
+   "in_s_planned": 3.0,
+   "out_s_planned": 5.4,
+   "clips_lane_log": "story lane r1 2026-12-07; story lane r2 2026-12-07: in 79.3 -> 79.5, the first 0.17 s of the old window was a Man City/Lay's shot (Mane #19) before the source cut"
+  },
+  {
+   "clip": "06",
+   "moment": "m07",
+   "in_s": 1.25,
+   "out_s": 2.05,
+   "subject_t": 1.2,
+   "subject_box": [
+    0.2906,
+    0.0389,
+    0.5411,
+    0.9509
+   ],
+   "event_t": 1.2,
+   "event_kind": "celebration",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.4,
+   "why": "'Now Trabzonspor': clean smiling close-up of Salah post-match (30 Nov). Stop at 1.9: the beIN full-time scorebug digits start at 2.0. Only 0.9 s native; the builder slows to 0.72 and freezes at most 0.3 s.",
+   "in_s_planned": 1.0,
+   "out_s_planned": 1.9,
+   "clips_lane_log": "CLIPS lane 2026-12-06: window 1.25-2.05, zoom_base 1.34 (plan 1.0-1.9, zoom 1.0): the full-time scoreboard digits '0 1' appear in the lower third from src 1.65 and the coach enters at 2.2, so a tighter crop (top anchored, y<0.80 of the source) removes the digits; face-only close-up, upscale x2.38 (soft); 0.8 s native, builder slows to 0.72 and freezes ~0.35 s"
+  },
+  {
+   "clip": "07",
+   "moment": "m12",
+   "in_s": 0.0,
+   "out_s": 2.35,
+   "subject_t": 1.5,
+   "subject_box": [
+    0.37,
+    0.12,
+    0.5,
+    0.88
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.0,
+   "why": "'Club figure: seventeen million euros a year': Trabzonspor fans with the Salah banner (subject = banner, no tag). Mood only: the euro figure comes from the hero card (kicker 'Free, not cheap').",
+   "in_s_planned": 0.0,
+   "out_s_planned": 3.0,
+   "clips_lane_log": "CLIPS lane 2026-12-06: out 2.35 (plan 3.0): clip 2.37 s, slot 2.95 s => slow x0.8"
+  },
+  {
+   "clip": "08",
+   "moment": "m05",
+   "in_s": 0.0,
+   "out_s": 2.8,
+   "subject_t": null,
+   "subject_box": null,
+   "event_t": 0.7,
+   "event_kind": "strike",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.0,
+   "why": "'Unbeaten champions Galatasaray came to town': wide broadcast shot of the 19 Sep match (Trabzonspor v Galatasaray; later frames of m05 carry the TS 0-0 GS scoreboard). Players about 25 px tall: no zoom, no tag.",
+   "in_s_planned": 0.0,
+   "out_s_planned": 2.8,
+   "clips_lane_log": "CLIPS lane 2026-12-06: manual pan track (no subject, blur 0), window 0.0-2.8; crop centre path 0.70 -> 0.50 of source width follows the build-up; scoreboard TS 0-0 GS and beIN logo are outside the crop; 4' goal build-up (the strike/ball in net is NOT in the window)"
+  },
+  {
+   "clip": "09",
+   "moment": "m03",
+   "in_s": 2.8,
+   "out_s": 3.7,
+   "subject_t": 2.4,
+   "subject_box": [
+    0.5875,
+    0.2833,
+    0.128,
+    0.528
+   ],
+   "event_t": 3.3,
+   "event_kind": "strike",
+   "zoom_punch": 0.12,
+   "slowmo": "3.3:3.7:0.5",
+   "blur": 1.0,
+   "why": "'Salah scored three': goal 2 (44') beats the sliding keeper, Salah #10 centre-right (peek m03 t2.4). Strike at 3.3. Window 3.0-3.9 with 0.5x on 3.3-3.7 = about 1.3 s, the slot of line 6 shot 1 (dur_s 1.3). Drop the slow-mo if timeline.json shows it overflowing.",
+   "in_s_planned": 3.0,
+   "out_s_planned": 3.9,
+   "clips_lane_log": "CLIPS lane 2026-12-06: window 2.8-3.7, slow-mo 3.1:3.6 (plan 3.0-3.9, 3.3:3.7) so the strike lands inside 1.27 s"
+  },
+  {
+   "clip": "10",
+   "moment": "m01",
+   "in_s": 6.7,
+   "out_s": 7.35,
+   "subject_t": 6.9,
+   "subject_box": [
+    0.4469,
+    0.4389,
+    0.2568,
+    0.512
+   ],
+   "event_t": 7.0,
+   "event_kind": "strike",
+   "zoom_punch": 0.15,
+   "slowmo": "7.0:7.3:0.5",
+   "blur": 1.0,
+   "why": "'Four-nil': goal 3 (80'): Salah (#10, shirt back SALAH) round defender 42 and the keeper, strike at 7.0 (the ball reaches the net at 8.0 but the slot is only about 1.2 s, so the shot ends at 7.6 on the follow-through). Window 6.8-7.6 with 0.5x on 7.0-7.3 = about 1.1 s. Subject box re-measured with peek.py at 6.9 (id 3, shirt back reads 10 / SALAH).",
+   "in_s_planned": 6.8,
+   "out_s_planned": 7.6,
+   "clips_lane_log": "CLIPS lane 2026-12-06: window 6.7-7.35 (plan 6.8-7.6): after 7.4 Salah is swallowed by two defenders and the tracker jumps to the keeper (tried 7.55, rejected)"
+  },
+  {
+   "clip": "11",
+   "moment": "m08",
+   "in_s": 4.8,
+   "out_s": 8.6,
+   "subject_t": 5.0,
+   "subject_box": [
+    0.4188,
+    0.2167,
+    0.1318,
+    0.6676
+   ],
+   "event_t": 8.2,
+   "event_kind": "strike",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.6,
+   "why": "'Why? A goal every hundred and sixteen minutes': replay angle of Salah's solo run-in and finish v Besiktas (box re-checked at 4.8: 0.4219,0.3,0.1286,0.6231). Another goal of his, no claim about the opponent.",
+   "in_s_planned": 4.8,
+   "out_s_planned": 8.6
+  },
+  {
+   "clip": "12",
+   "moment": "m02",
+   "in_s": 0.2,
+   "out_s": 4.2,
+   "subject_t": 2.9,
+   "subject_box": [
+    0.3531,
+    0.3778,
+    0.2286,
+    0.612
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.6,
+   "why": "'Nine straight league wins': stand-in, Trabzonspor bench and crowd running in after goal 3 v Galatasaray (19 Sep). Not Sunday's game. Shirt-off at 0.5-1.4 s (a yellow-card moment, not mentioned in the voice): window may start at 1.6 if needed (frames at 1.6-2.0 show the shirt over his head).",
+   "in_s_planned": 0.2,
+   "out_s_planned": 4.2
+  },
+  {
+   "clip": "13",
+   "moment": "m03",
+   "in_s": 0.0,
+   "out_s": 2.9,
+   "subject_t": null,
+   "subject_box": null,
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.0,
+   "why": "Title-model line: Galatasaray v Trabzonspor fixture (19 Sep), the lead-up to Salah's second goal. Both named clubs are in the picture. Wide-ish, no tag.",
+   "in_s_planned": 0.0,
+   "out_s_planned": 2.6,
+   "clips_lane_log": "CLIPS lane 2026-12-06: window 0.0-2.9 (plan 2.6) so the clip fills the 2.9 s shot at speed 1.0; tracked on Salah (id3, blur 0): Galatasaray players in white are in frame from 1.2 s; the strike (3.3) is not included"
+  },
+  {
+   "clip": "14",
+   "moment": "m05",
+   "in_s": 3.2,
+   "out_s": 5.25,
+   "subject_t": 3.5,
+   "subject_box": [
+    0.4469,
+    0.1722,
+    0.1943,
+    0.7954
+   ],
+   "event_t": 3.5,
+   "event_kind": "celebration",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.6,
+   "why": "Title-model line, second shot: close celebration; the broadcast scoreboard in frame reads TS 0-0 GS (the fixture of the two clubs named). Window ends 5.8 because the hug at 6.5 hides his face.",
+   "in_s_planned": 3.3,
+   "out_s_planned": 6.0,
+   "clips_lane_log": "CLIPS lane 2026-12-06: window 3.2-5.25 (plan 3.3-6.0): teammate No.7 hugs Salah from src 5.3 and hides his face, so the window ends before; clip 2.07 s, builder slows to 0.72 and freezes ~0.5 s; head leaves the top edge briefly at ~1.5 s (source framing)"
+  },
+  {
+   "clip": "15",
+   "moment": "m06",
+   "in_s": 4.6,
+   "out_s": 7.6,
+   "subject_t": null,
+   "subject_box": null,
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.0,
+   "why": "'My read: one point is one bad weekend': opinion line over a calm wide shot (Goztepe 0-1 Trabzonspor build-up, 30 Nov). Mood only, no claim; no tag, no tracking.",
+   "in_s_planned": 4.6,
+   "out_s_planned": 7.6,
+   "clips_lane_log": "CLIPS lane 2026-12-06: manual pan track (no subject, blur 0), centre path 0.52 -> 0.64 of source width; GOZ 0-0 TS scoreboard outside the crop; goal board is a bank/sports-media ad, no betting boards"
+  },
+  {
+   "clip": "16",
+   "moment": "m09",
+   "in_s": 2.6,
+   "out_s": 3.95,
+   "subject_t": 3.9,
+   "subject_box": [
+    0.4094,
+    0.2444,
+    0.5755,
+    0.7454
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "'Lock in your answer': Salah ear-cup to arms-wide pose; ends on the arms-wide frame that the think shot freezes.",
+   "in_s_planned": 3.0,
+   "out_s_planned": 3.9,
+   "clips_lane_log": "CLIPS lane 2026-12-06: window 2.6-3.95 (plan 3.0-3.9): includes the ear-cup start"
+  },
+  {
+   "clip": "17",
+   "moment": "m09",
+   "in_s": 3.85,
+   "out_s": 3.95,
+   "subject_t": 3.9,
+   "subject_box": [
+    0.4094,
+    0.2444,
+    0.5755,
+    0.7454
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "THINK: freeze of the arms-wide hero frame (m09 t3.9), slow push-in, 2.5 s hold. The prepped clip may be 0.1 s long: the hold is done by freeze_last_s.",
+   "in_s_planned": 3.85,
+   "out_s_planned": 3.95
+  },
+  {
+   "clip": "18",
+   "moment": "m18",
+   "in_s": 15.6,
+   "out_s": 18.4,
+   "subject_t": 17.3,
+   "subject_box": [
+    0.4688,
+    0.2111,
+    0.1599,
+    0.7676
+   ],
+   "event_t": null,
+   "event_kind": "celebration",
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "REVEAL 'ten league goals': Salah (#10, back 'M.SALAH') runs off and is hugged by No. 11 after his 10' goal v Corum, 6 Dec 2026 = his 10th league goal (beIN SPORTS Türkiye rVjxSFgVq8E). Scorebug top-left is outside the crop.",
+   "in_s_planned": 1.0,
+   "out_s_planned": 3.45,
+   "clips_lane_log": "story lane r1 2026-12-07: new source, waypoint 16.0"
+  },
+  {
+   "clip": "19",
+   "moment": "m20",
+   "in_s": 202.6,
+   "out_s": 205.2,
+   "subject_t": 203.2,
+   "subject_box": [
+    0.4344,
+    0.1611,
+    0.2099,
+    0.8065
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.6,
+   "why": "CLOSER 'Three more than his last Liverpool season': ARCHIVE Salah (M.SALAH 11) dribbling past Man City players at Anfield (Liverpool FC upload DvEMr0reE7Y); ball_marker label ARCHIVE. AXA boards only.",
+   "in_s_planned": 4.2,
+   "out_s_planned": 6.6,
+   "clips_lane_log": "story lane r1 2026-12-07"
+  },
+  {
+   "clip": "20",
+   "moment": "m09",
+   "in_s": 3.9,
+   "out_s": 4.08,
+   "subject_t": 3.9,
+   "subject_box": [
+    0.4094,
+    0.2444,
+    0.5755,
+    0.7454
+   ],
+   "event_t": null,
+   "event_kind": null,
+   "zoom_punch": 0,
+   "slowmo": null,
+   "blur": 0.5,
+   "why": "CLOSER last shot: arms-wide hero frame, played once then held (hold freeze_last_s, about 2 s freeze with the 3 % drift) to echo frame 1 for the loop; the end card follows.",
+   "in_s_planned": 3.9,
+   "out_s_planned": 4.9,
+   "clips_lane_log": "CLIPS lane 2026-12-06: window 3.9-4.08 (plan 3.9-4.9): m09 dissolves into a crowd shot at 4.6 and a white broadcast wipe bar enters at the top from ~4.15, so only the arms-wide opening frames are clean; clip 0.2 s then freeze_last_s (as planned)"
+  }
+ ],
+ "build_lane_log": [
+  "build lane 2026-12-07: lines[1] (quiz_q) gap_s 0.12 -> 0.77 so rows A+B+C stay readable 2.2 s before the pill (validator warning, hold 1.58 s)",
+  "build lane 2026-12-07: lines[7] gap_s 0.12 -> 0.52 and hero 1 POINT trigger_word 'point' -> 'one' so the hero ends before the hourglass cut (validator warning: hero spanning a cut)",
+  "build lane 2026-12-07: lines[3].hero.sub shortened (it was clipped at the right frame edge): 'Per year, a Turkish league record, club says · New Straits Times · 6 Aug 2026' -> 'Per year, Turkish league record, club says · NST · 6 Aug 2026' (NST = New Straits Times, same source and date)",
+  "build lane 2026-12-07: lines[5].hero.sub shortened (ran past the safe zone, x ~1064): '4', 44', 80' · Trabzonspor 4-0 Galatasaray · Al Jazeera · 19 Sep 2026' -> '4', 44', 80' · 4-0 v Galatasaray · Al Jazeera · 19 Sep 2026'",
+  "build lane 2026-12-07: lines[5].hero t_offset +0.13 s: HAT-TRICK appeared 0.18 s before the spoken 'four' (Whisper mangled 'Four-nil')",
+  "build lane 2026-12-07: lines[5].show override 'SALAH SCORED THREE. FOUR NIL.' (5 tokens so the builder splits it into two cards) (Whisper heard 'Salus Gord 3. 4 -0.', caption was one 4-word card for 2.2 s)",
+  "build lane 2026-12-07: lines[12] (reveal).show = '' : the reveal card is the text; the tail caption 'IN FOURTEEN GAMES' otherwise appeared 0.3 s after the voice stopped, when the large card collapsed",
+  "build lane 2026-12-07: lines[2].transition_in (halftone) and lines[8].transition_in (hourglass) hold 0.1 -> 0.067 (2 cover frames) to shorten the ink-cover interval measured by blackdetect"
+ ],
+ "story_lane_log": [
+  "story lane r1 2026-12-07: hook {source The Analyst, 24 May 2026}; StatsUltra refreshed to post-match 74.4/12.5 (7 Dec); Liverpool-kit archive shots (02, 05, 19) from Liverpool FC official upload; reveal shot = Corum goal celebration (18); clip 03 cut to 1.4 s, clip 04 extended; quiz.answer_sub; pinned comment without the answer.",
+  "story lane r2 2026-12-07: freshness re-check 7 Dec (StatsUltra 74.4/12.5 stamp 7 Dec 01:35 UTC, TopScorersFootball 10 goals/116 min stamp 7 Dec 01:30 CET, Hurriyet 3-0 Corum, ESPN 35 v 34 after 14 each: unchanged); clip 05 re-prepped from 79.5 (no Man City/Lay's frames under the halftone); clip 03 shot 1.4 -> 1.0 s (no empty-grass tail); line 6 'Why?' -> 'Why so good?' (Whisper heard 'Wise' in both models; probe 'Why so good?' 0.76/0.84); hero 116 MIN trigger 'every' (2.5 s after HAT-TRICK) and hero 12.5 % trigger 'Trabzonspor' t_offset -0.1 (builder forces len >= 2.4) so neither hero runs into the next line; lines[1].gap_s 0.77 -> 1.25 (re-voiced C lands at +6.12 s, rows need 2.2 s before the pill) and lines[7].gap_s 0.52 -> 0.30 to stay under 58 s; clip 04 re-prepped 1.0-6.4 (was 5.8) so the quiz-ask shot plays without a 1 s freeze; publish.standins as one string placed inside the description before the hashtags (the builder appended it after the hashtags with '.;')",
+  {
+   "round": "r2b",
+   "date": "2026-12-07",
+   "edit": "clip 02 re-prepped 56.48-58.08 to drop a 1-frame foreign scene at its head"
+  }
+ ]
+}

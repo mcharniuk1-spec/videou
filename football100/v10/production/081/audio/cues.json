@@ -1,0 +1,42 @@
+{
+  "bpm": 112,
+  "copyright": "Original procedural About Football arrangement, no third-party samples",
+  "cues": [
+    {
+      "time": 0.12,
+      "label": "scoreboard ident"
+    },
+    {
+      "time": 3.23,
+      "label": "award scene crowd swell"
+    },
+    {
+      "time": 11.458,
+      "label": "football boot tap"
+    },
+    {
+      "time": 12.578,
+      "label": "interception contact"
+    },
+    {
+      "time": 17.467,
+      "label": "full-time whistle"
+    },
+    {
+      "time": 24.698,
+      "label": "jury card click"
+    },
+    {
+      "time": 27.128,
+      "label": "475 tally complete"
+    },
+    {
+      "time": 33.66,
+      "label": "defending era transition"
+    },
+    {
+      "time": 45.619,
+      "label": "site ident"
+    }
+  ]
+}

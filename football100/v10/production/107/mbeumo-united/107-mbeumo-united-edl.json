@@ -1,0 +1,750 @@
+{
+  "fps": 24,
+  "frames": 680,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Genuine Mbeumo cover",
+      "original_upload_in": null,
+      "native_band": null,
+      "main_crop": null
+    },
+    {
+      "first": 10,
+      "end": 38,
+      "camera": "zack-transfer.mkv",
+      "source_in": 163.8,
+      "source_out": 164.9666667,
+      "context": "Mbeumo smiles and lifts his hand",
+      "original_upload_in": 4693.821,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        566,
+        4,
+        1019,
+        542
+      ]
+    },
+    {
+      "first": 38,
+      "end": 65,
+      "camera": "zack-transfer.mkv",
+      "source_in": 30.0,
+      "source_out": 31.125,
+      "context": "Mbeumo leans toward his interviewer",
+      "original_upload_in": 4560.021,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        614,
+        21,
+        1002,
+        482
+      ]
+    },
+    {
+      "first": 65,
+      "end": 90,
+      "camera": "zack-transfer.mkv",
+      "source_in": 38.4,
+      "source_out": 39.4416667,
+      "context": "Original guest camera introduces his finished season",
+      "original_upload_in": 4568.421,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        325,
+        0,
+        771,
+        530
+      ]
+    },
+    {
+      "first": 90,
+      "end": 119,
+      "camera": "zack-transfer.mkv",
+      "source_in": 120.8,
+      "source_out": 122.0083333,
+      "context": "Mbeumo punctuates the league finish",
+      "original_upload_in": 4650.821,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        349,
+        18,
+        713,
+        452
+      ]
+    },
+    {
+      "first": 119,
+      "end": 145,
+      "camera": "mylo-kaye-old-trafford-2023.mp4",
+      "source_in": 0.75,
+      "source_out": 1.8333333,
+      "context": "Independent 2023 Old Trafford forecourt and façade",
+      "original_upload_in": 0.75,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        254,
+        1,
+        736,
+        575
+      ]
+    },
+    {
+      "first": 145,
+      "end": 168,
+      "camera": "zack-transfer.mkv",
+      "source_in": 45.4,
+      "source_out": 46.3583333,
+      "context": "Mbeumo squares his shoulders and gestures",
+      "original_upload_in": 4575.421,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        342,
+        83,
+        785,
+        608
+      ]
+    },
+    {
+      "first": 168,
+      "end": 194,
+      "camera": "zack-transfer.mkv",
+      "source_in": 28.1,
+      "source_out": 29.1833333,
+      "context": "Native two-camera edit on Brentford",
+      "original_upload_in": 4558.121,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        566,
+        4,
+        1019,
+        542
+      ]
+    },
+    {
+      "first": 194,
+      "end": 221,
+      "camera": "zack-transfer.mkv",
+      "source_in": 190.0,
+      "source_out": 191.125,
+      "context": "Mbeumo opens one palm while discussing United",
+      "original_upload_in": 4720.021,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        349,
+        18,
+        713,
+        452
+      ]
+    },
+    {
+      "first": 221,
+      "end": 251,
+      "camera": "zack-transfer.mkv",
+      "source_in": 126.45,
+      "source_out": 127.7,
+      "context": "Native room-wide camera, both interview participants",
+      "original_upload_in": 4656.471,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        685,
+        53,
+        1073,
+        514
+      ]
+    },
+    {
+      "first": 251,
+      "end": 281,
+      "camera": "zack-transfer.mkv",
+      "source_in": 141.3,
+      "source_out": 142.55,
+      "context": "ZACK asks about the European absence on original camera",
+      "original_upload_in": 4671.321,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        85,
+        8,
+        519,
+        524
+      ]
+    },
+    {
+      "first": 281,
+      "end": 310,
+      "camera": "zack-transfer.mkv",
+      "source_in": 169.1,
+      "source_out": 170.3083333,
+      "context": "Mbeumo starts to explain the meeting",
+      "original_upload_in": 4699.121,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        614,
+        21,
+        1002,
+        482
+      ]
+    },
+    {
+      "first": 310,
+      "end": 343,
+      "camera": "zack-transfer.mkv",
+      "source_in": 150.4,
+      "source_out": 151.775,
+      "context": "Native split composition, Mbeumo listens before his answer",
+      "original_upload_in": 4680.421,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        566,
+        4,
+        1019,
+        542
+      ]
+    },
+    {
+      "first": 343,
+      "end": 353,
+      "camera": "zack-transfer.mkv",
+      "source_in": 173.24,
+      "source_out": 173.6566667,
+      "context": "Original French speech on native split guest angle",
+      "original_upload_in": 4703.261,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        566,
+        4,
+        1019,
+        542
+      ]
+    },
+    {
+      "first": 353,
+      "end": 418,
+      "camera": "zack-transfer.mkv",
+      "source_in": 173.65666666666667,
+      "source_out": 176.365,
+      "context": "Original French speech continues on the same actor",
+      "original_upload_in": 4703.677667,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        349,
+        18,
+        713,
+        452
+      ]
+    },
+    {
+      "first": 418,
+      "end": 443,
+      "camera": "zack-transfer.mkv",
+      "source_in": 181.4,
+      "source_out": 182.4416667,
+      "context": "Mbeumo picks up the decision in the interview",
+      "original_upload_in": 4711.421,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        342,
+        83,
+        785,
+        608
+      ]
+    },
+    {
+      "first": 443,
+      "end": 472,
+      "camera": "zack-transfer.mkv",
+      "source_in": 201.75,
+      "source_out": 202.9583333,
+      "context": "Native host-and-guest reaction",
+      "original_upload_in": 4731.771,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        566,
+        4,
+        1019,
+        542
+      ]
+    },
+    {
+      "first": 472,
+      "end": 500,
+      "camera": "zack-transfer.mkv",
+      "source_in": 210.5,
+      "source_out": 211.6666667,
+      "context": "Mbeumo smiles during the transfer discussion",
+      "original_upload_in": 4740.521,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        614,
+        21,
+        1002,
+        482
+      ]
+    },
+    {
+      "first": 500,
+      "end": 526,
+      "camera": "mylo-kaye-old-trafford-2023.mp4",
+      "source_in": 14.45,
+      "source_out": 15.5333333,
+      "context": "Independent archive view over Old Trafford’s roof",
+      "original_upload_in": 14.45,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        300,
+        6,
+        780,
+        577
+      ]
+    },
+    {
+      "first": 526,
+      "end": 555,
+      "camera": "zack-transfer.mkv",
+      "source_in": 274.25,
+      "source_out": 275.4583333,
+      "context": "Native reverse wide interview moment",
+      "original_upload_in": 4804.271,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        685,
+        53,
+        1073,
+        514
+      ]
+    },
+    {
+      "first": 555,
+      "end": 581,
+      "camera": "zack-transfer.mkv",
+      "source_in": 226.65,
+      "source_out": 227.7333333,
+      "context": "Mbeumo settles back, marking the May result",
+      "original_upload_in": 4756.671,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        349,
+        18,
+        713,
+        452
+      ]
+    },
+    {
+      "first": 581,
+      "end": 608,
+      "camera": "mylo-kaye-old-trafford-2023.mp4",
+      "source_in": 6.7,
+      "source_out": 7.825,
+      "context": "Independent overhead of the empty Old Trafford pitch",
+      "original_upload_in": 6.7,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        300,
+        6,
+        780,
+        577
+      ]
+    },
+    {
+      "first": 608,
+      "end": 634,
+      "camera": "zack-transfer.mkv",
+      "source_in": 187.4,
+      "source_out": 188.4833333,
+      "context": "Genuine athlete camera returns for his Champions League payoff",
+      "original_upload_in": 4717.421,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        325,
+        0,
+        771,
+        530
+      ]
+    },
+    {
+      "first": 634,
+      "end": 660,
+      "camera": "zack-transfer.mkv",
+      "source_in": 231.0,
+      "source_out": 232.0833333,
+      "context": "Mbeumo gestures during the Champions League payoff",
+      "original_upload_in": 4761.021,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        342,
+        83,
+        785,
+        608
+      ]
+    },
+    {
+      "first": 660,
+      "end": 680,
+      "camera": "zack-transfer.mkv",
+      "source_in": 260.5,
+      "source_out": 261.3333333,
+      "context": "Genuine Mbeumo close for the closing thought",
+      "original_upload_in": 4790.521,
+      "native_band": [
+        0,
+        1312,
+        1080,
+        608
+      ],
+      "main_crop": [
+        349,
+        18,
+        713,
+        452
+      ]
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      27,
+      "CHAMPIONS LEAGUE"
+    ],
+    [
+      27,
+      46,
+      "CLUBS WANTED"
+    ],
+    [
+      46,
+      71,
+      "BRYAN MBEUMO"
+    ],
+    [
+      79,
+      92,
+      "HE PICKED"
+    ],
+    [
+      92,
+      111,
+      "15TH PLACE"
+    ],
+    [
+      111,
+      123,
+      "UNITED"
+    ],
+    [
+      135,
+      141,
+      "20"
+    ],
+    [
+      141,
+      156,
+      "LEAGUE GOALS"
+    ],
+    [
+      156,
+      176,
+      "FOR BRENTFORD"
+    ],
+    [
+      186,
+      202,
+      "UNITED HAD"
+    ],
+    [
+      202,
+      214,
+      "JUST LOST"
+    ],
+    [
+      214,
+      227,
+      "THE EUROPA"
+    ],
+    [
+      227,
+      249,
+      "LEAGUE FINAL"
+    ],
+    [
+      254,
+      266,
+      "BUT A MEETING"
+    ],
+    [
+      266,
+      291,
+      "WITH UNITED’S"
+    ],
+    [
+      291,
+      302,
+      "DIRECTORS"
+    ],
+    [
+      302,
+      322,
+      "MADE UP"
+    ],
+    [
+      322,
+      338,
+      "HIS MIND"
+    ],
+    [
+      343,
+      363,
+      "I TOLD MYSELF"
+    ],
+    [
+      368,
+      406,
+      "TAKE ME THERE"
+    ],
+    [
+      406,
+      419,
+      "RIGHT NOW"
+    ],
+    [
+      424,
+      433,
+      "IT WAS THE"
+    ],
+    [
+      433,
+      451,
+      "SHIRT HE WORE"
+    ],
+    [
+      451,
+      470,
+      "GROWING UP"
+    ],
+    [
+      478,
+      491,
+      "BRENTFORD’S"
+    ],
+    [
+      491,
+      513,
+      "RECORD SALE"
+    ],
+    [
+      519,
+      529,
+      "BY THE NEXT"
+    ],
+    [
+      529,
+      539,
+      "MAY"
+    ],
+    [
+      546,
+      565,
+      "UNITED BEAT"
+    ],
+    [
+      565,
+      576,
+      "LIVERPOOL"
+    ],
+    [
+      576,
+      591,
+      "3–2"
+    ],
+    [
+      591,
+      605,
+      "MBEUMO"
+    ],
+    [
+      613,
+      629,
+      "WAS GOING TO"
+    ],
+    [
+      629,
+      650,
+      "THE CHAMPIONS LEAGUE"
+    ],
+    [
+      650,
+      670,
+      "AFTER ALL"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 79,
+    "end": 99,
+    "asset": "art/crossroads.png",
+    "region": "illustrated road sign briefly over genuine camera, separated from captions and source mark"
+  },
+  "original_audio": [
+    {
+      "first": 343,
+      "end": 418,
+      "camera": "zack-transfer.mkv",
+      "source_in": 173.24,
+      "source_out": 176.38,
+      "speaker": "Bryan Mbeumo",
+      "language": "fr",
+      "original_upload_in": 4703.2609999999995,
+      "original_upload_out": 4706.401
+    }
+  ],
+  "confirmed_context_cues": [
+    [
+      10,
+      38,
+      "MBEUMO · MAR 2026"
+    ],
+    [
+      38,
+      65,
+      "MBEUMO · MAR 2026"
+    ],
+    [
+      119,
+      145,
+      "OLD TRAFFORD · 2023"
+    ],
+    [
+      343,
+      353,
+      "MBEUMO · MAR 2026"
+    ],
+    [
+      500,
+      526,
+      "OLD TRAFFORD · 2023"
+    ],
+    [
+      581,
+      608,
+      "OLD TRAFFORD · 2023"
+    ]
+  ],
+  "documentary_stills_overlay": []
+}

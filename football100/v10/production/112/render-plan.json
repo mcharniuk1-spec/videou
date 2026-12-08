@@ -1,0 +1,199 @@
+{
+  "fps": 24,
+  "total_frames": 1307,
+  "duration": 54.458333333333336,
+  "frames_by_kind": {
+    "poster": 14,
+    "photo": 982,
+    "comic": 250,
+    "diagram": 61
+  },
+  "exact_match_frames": 0,
+  "timeline": [
+    {
+      "first_frame": 0,
+      "end_frame": 14,
+      "kind": "poster",
+      "asset": "poster-1080x1920",
+      "overlay": "",
+      "detail": ""
+    },
+    {
+      "first_frame": 14,
+      "end_frame": 89,
+      "kind": "photo",
+      "asset": "maddison",
+      "overlay": "STRAIGHT FROM THE CORNER",
+      "detail": "JAMES MADDISON"
+    },
+    {
+      "first_frame": 89,
+      "end_frame": 148,
+      "kind": "photo",
+      "asset": "maddison-warmup",
+      "overlay": "ONE PLAYER. TWO GOALS.",
+      "detail": "35′ / 70′"
+    },
+    {
+      "first_frame": 148,
+      "end_frame": 226,
+      "kind": "photo",
+      "asset": "robertson",
+      "overlay": "35′ · ROBERTSON",
+      "detail": "CUTBACK"
+    },
+    {
+      "first_frame": 226,
+      "end_frame": 296,
+      "kind": "comic",
+      "asset": "flick",
+      "overlay": "35′ · MADDISON",
+      "detail": "NEAR-POST FLICK"
+    },
+    {
+      "first_frame": 296,
+      "end_frame": 345,
+      "kind": "photo",
+      "asset": "maddison",
+      "overlay": "SUNDERLAND 0–1 SPURS",
+      "detail": "35′ · MADDISON"
+    },
+    {
+      "first_frame": 345,
+      "end_frame": 410,
+      "kind": "photo",
+      "asset": "stadium",
+      "overlay": "STADIUM OF LIGHT",
+      "detail": "29 NOV 2026 · MATCH CONTEXT"
+    },
+    {
+      "first_frame": 410,
+      "end_frame": 472,
+      "kind": "photo",
+      "asset": "maddison-warmup",
+      "overlay": "70′ · A SPURS CORNER",
+      "detail": "SUNDERLAND 0–1 SPURS"
+    },
+    {
+      "first_frame": 472,
+      "end_frame": 510,
+      "kind": "comic",
+      "asset": "corner",
+      "overlay": "70′ · THE CORNER",
+      "detail": "RIGHT-FOOTED"
+    },
+    {
+      "first_frame": 510,
+      "end_frame": 585,
+      "kind": "photo",
+      "asset": "roefs",
+      "overlay": "WATCH THE FAR POST",
+      "detail": "ROBIN ROEFS"
+    },
+    {
+      "first_frame": 585,
+      "end_frame": 646,
+      "kind": "diagram",
+      "asset": "flight",
+      "overlay": "70′ · INSWINGING CORNER",
+      "detail": "SCHEMATIC FLIGHT PATH"
+    },
+    {
+      "first_frame": 646,
+      "end_frame": 726,
+      "kind": "comic",
+      "asset": "over",
+      "overlay": "OVER THE KEEPER",
+      "detail": "70′ · ROBIN ROEFS",
+      "key_order": [
+        "flight-0",
+        "flight-1",
+        "flight-2"
+      ]
+    },
+    {
+      "first_frame": 726,
+      "end_frame": 773,
+      "kind": "photo",
+      "asset": "roefs",
+      "overlay": "NO OTHER TOUCH",
+      "detail": "THE BALL KEEPS CURLING"
+    },
+    {
+      "first_frame": 773,
+      "end_frame": 835,
+      "kind": "comic",
+      "asset": "post",
+      "overlay": "IN OFF THE FAR POST",
+      "detail": "70′ · NO OTHER TOUCH",
+      "key_order": [
+        "post",
+        "flight-3"
+      ]
+    },
+    {
+      "first_frame": 835,
+      "end_frame": 882,
+      "kind": "photo",
+      "asset": "maddison",
+      "overlay": "35′ · A TEAM-MATE’S PASS",
+      "detail": "70′ · DIRECT FROM A CORNER"
+    },
+    {
+      "first_frame": 882,
+      "end_frame": 917,
+      "kind": "photo",
+      "asset": "robertson",
+      "overlay": "35′ · ALONG THE GRASS",
+      "detail": "ROBERTSON → MADDISON"
+    },
+    {
+      "first_frame": 917,
+      "end_frame": 970,
+      "kind": "photo",
+      "asset": "roefs",
+      "overlay": "70′ · OVER EVERYONE",
+      "detail": "NO OTHER TOUCH"
+    },
+    {
+      "first_frame": 970,
+      "end_frame": 1034,
+      "kind": "photo",
+      "asset": "maddison-warmup",
+      "overlay": "A SPURS FIRST",
+      "detail": "PREMIER LEAGUE"
+    },
+    {
+      "first_frame": 1034,
+      "end_frame": 1116,
+      "kind": "photo",
+      "asset": "stadium",
+      "overlay": "SUNDERLAND 0–2 TOTTENHAM",
+      "detail": "FULL TIME · 29 NOV 2026"
+    },
+    {
+      "first_frame": 1116,
+      "end_frame": 1193,
+      "kind": "photo",
+      "asset": "roefs",
+      "overlay": "COME OUT OR STAY BACK?",
+      "detail": "WHAT WOULD YOU DO?"
+    },
+    {
+      "first_frame": 1193,
+      "end_frame": 1261,
+      "kind": "photo",
+      "asset": "maddison",
+      "overlay": "ABOUTFOOTBALL.UK",
+      "detail": "SEE THE FULL NUMBERS"
+    },
+    {
+      "first_frame": 1261,
+      "end_frame": 1307,
+      "kind": "photo",
+      "asset": "maddison-warmup",
+      "overlay": "ABOUTFOOTBALL.UK",
+      "detail": "SEE THE FULL NUMBERS"
+    }
+  ]
+}

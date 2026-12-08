@@ -1,0 +1,48 @@
+[
+ {
+  "file": "wm/w03.jpg",
+  "at": 0.5833333333333334,
+  "dur": 2.7916666666666665,
+  "ss": 0,
+  "line": 1,
+  "credit": "Photo: Timmy96 / CC0",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fabian_H%C3%BCrzeler_24012026_(2).jpg"
+ },
+ {
+  "file": "c2.mp4",
+  "at": 6.208333333333333,
+  "dur": 2.4166666666666665,
+  "ss": 2.5,
+  "line": 2,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/061/c2.mp4 (v7 excerpt, original URL not logged)"
+ },
+ {
+  "file": "c0.mp4",
+  "at": 11.958333333333334,
+  "dur": 3.0,
+  "ss": 0.0,
+  "line": 3,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/061/c0.mp4 (v7 excerpt, original URL not logged)"
+ },
+ {
+  "file": "c0.mp4",
+  "at": 18.583333333333332,
+  "dur": 3.0,
+  "ss": 9.0,
+  "line": 4,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/061/c0.mp4 (v7 excerpt, original URL not logged)"
+ }
+]

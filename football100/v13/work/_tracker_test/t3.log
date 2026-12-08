@@ -1,0 +1,22 @@
+[prep] tracking ...
+[track] seed frame pts=50.216833333333334 size=1920x1080 fps=23.976022720336914
+[track fwd] frames=17 tracked=17 det=0 hold=0
+[track bwd] frames=20 tracked=19 det=1 hold=0
+[track] seed frame pts=51.59320833333334 size=1920x1080 fps=23.976022720336914
+[track fwd] frames=14 tracked=14 det=0 hold=0
+[track bwd] frames=17 tracked=16 det=1 hold=0
+[track] seed frame pts=52.761041666666664 size=1920x1080 fps=23.976022720336914
+[track fwd] frames=13 tracked=13 det=0 hold=0
+[track bwd] frames=15 tracked=14 det=1 hold=0
+[track] seed frame pts=53.80375 size=1920x1080 fps=23.976022720336914
+[track fwd] frames=20 tracked=20 det=0 hold=0
+[track bwd] frames=13 tracked=12 det=1 hold=0
+[prep] tracking took 4.7s
+[prep] output 158 frames = 5.27s (source 4.00s)
+[render] 30/158  3.2s
+[render] 60/158  5.4s
+[render] 90/158  7.5s
+[render] 120/158  9.6s
+[render] 150/158  12.3s
+[render] done 158 frames in 12.9s (mask hits 158, fails 0, vt used 150, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v13/work/_tracker_test/t3_strike_slowmo.mp4  (5.27s, 21.3s total, 4.0 s/out-s, upscale x1.01)

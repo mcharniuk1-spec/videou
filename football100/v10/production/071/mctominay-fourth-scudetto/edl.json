@@ -1,0 +1,338 @@
+{
+  "fps": 24,
+  "total_frames": 755,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 36,
+      "source_id": "tvcity",
+      "source_start_seconds": 37.2,
+      "source_end_seconds": 38.7,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Flares and flags fill the original opening street camera"
+    },
+    {
+      "start_frame": 36,
+      "end_frame": 72,
+      "source_id": "licos",
+      "source_start_seconds": 416.5,
+      "source_end_seconds": 418.0,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "The first-person camera is surrounded by moving supporters"
+    },
+    {
+      "start_frame": 72,
+      "end_frame": 109,
+      "source_id": "tvcity",
+      "source_start_seconds": 383.3,
+      "source_end_seconds": 384.8416667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A supporter throws their arms into the air"
+    },
+    {
+      "start_frame": 109,
+      "end_frame": 146,
+      "source_id": "tvcity",
+      "source_start_seconds": 236.2,
+      "source_end_seconds": 237.7416667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Blue shirts and Italian colours cross the camera in close-up"
+    },
+    {
+      "start_frame": 146,
+      "end_frame": 182,
+      "source_id": "licos",
+      "source_start_seconds": 441.1,
+      "source_end_seconds": 442.6,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "The camera tilts up to an enormous blue flag"
+    },
+    {
+      "start_frame": 182,
+      "end_frame": 222,
+      "source_id": "tvcity",
+      "source_start_seconds": 105.0,
+      "source_end_seconds": 106.6666667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A supporter spreads both arms in the open street"
+    },
+    {
+      "start_frame": 222,
+      "end_frame": 258,
+      "source_id": "tvcity",
+      "source_start_seconds": 26.4,
+      "source_end_seconds": 27.9,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Blue Forza Napoli decorations and flags pass the audience"
+    },
+    {
+      "start_frame": 258,
+      "end_frame": 296,
+      "source_id": "tvcity",
+      "source_start_seconds": 174.35,
+      "source_end_seconds": 175.9333333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Supporters walk to the centre of Piazza Luigi Palomba"
+    },
+    {
+      "start_frame": 296,
+      "end_frame": 334,
+      "source_id": "tvcity",
+      "source_start_seconds": 328.45,
+      "source_end_seconds": 330.0333333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A flag rises towards the church frontage"
+    },
+    {
+      "start_frame": 334,
+      "end_frame": 371,
+      "source_id": "licos",
+      "source_start_seconds": 402.3,
+      "source_end_seconds": 403.8416667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Blue flags wave as haze fills the side street"
+    },
+    {
+      "start_frame": 371,
+      "end_frame": 410,
+      "source_id": "tvcity",
+      "source_start_seconds": 269.1,
+      "source_end_seconds": 270.725,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A cluster of supporters populates the frame from all sides"
+    },
+    {
+      "start_frame": 410,
+      "end_frame": 447,
+      "source_id": "tvcity",
+      "source_start_seconds": 290.0,
+      "source_end_seconds": 291.5416667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "The original handheld camera turns toward more cheers"
+    },
+    {
+      "start_frame": 447,
+      "end_frame": 484,
+      "source_id": "tvcity",
+      "source_start_seconds": 425.1,
+      "source_end_seconds": 426.6416667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Pink flares light up supporters\u2019 moving faces"
+    },
+    {
+      "start_frame": 484,
+      "end_frame": 522,
+      "source_id": "licos",
+      "source_start_seconds": 425.0,
+      "source_end_seconds": 426.5833333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Naples supporters press forward and wave into the lens"
+    },
+    {
+      "start_frame": 522,
+      "end_frame": 558,
+      "source_id": "tvcity",
+      "source_start_seconds": 44.65,
+      "source_end_seconds": 46.15,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "The broad view reveals a crowd spanning the whole street"
+    },
+    {
+      "start_frame": 558,
+      "end_frame": 594,
+      "source_id": "tvcity",
+      "source_start_seconds": 473.3,
+      "source_end_seconds": 474.8,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Flags rise above the moving spectators near a red flare"
+    },
+    {
+      "start_frame": 594,
+      "end_frame": 631,
+      "source_id": "tvcity",
+      "source_start_seconds": 461.15,
+      "source_end_seconds": 462.6916667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A supporter holds his arms high as others pass"
+    },
+    {
+      "start_frame": 631,
+      "end_frame": 666,
+      "source_id": "licos",
+      "source_start_seconds": 409.1,
+      "source_end_seconds": 410.5583333,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "The original first-person camera pans across another group"
+    },
+    {
+      "start_frame": 666,
+      "end_frame": 706,
+      "source_id": "tvcity",
+      "source_start_seconds": 87.5,
+      "source_end_seconds": 89.1666667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "Supporters in blue come forward directly towards the camera"
+    },
+    {
+      "start_frame": 706,
+      "end_frame": 737,
+      "source_id": "tvcity",
+      "source_start_seconds": 489.0,
+      "source_end_seconds": 490.2916667,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "A wider final glimpse of the moving vehicle and street party"
+    },
+    {
+      "start_frame": 737,
+      "end_frame": 755,
+      "source_id": "tvcity",
+      "source_start_seconds": 509.5,
+      "source_end_seconds": 510.25,
+      "source_rectangle": [
+        0,
+        603,
+        1080,
+        608
+      ],
+      "native_fps": 25,
+      "content": "The camera tilts above the midnight streets"
+    }
+  ],
+  "clean_thumbnail_time": 30.958333333333332,
+  "photo_inset": {
+    "start_frame": 0,
+    "end_frame": 30,
+    "licence": "CC BY 4.0"
+  },
+  "art_overlay": {
+    "start_frame": 373,
+    "end_frame": 399,
+    "box": [
+      70,
+      1480,
+      1020,
+      1820
+    ],
+    "description": "Two original neo-synthwave volley poses, football and title-shield props."
+  }
+}

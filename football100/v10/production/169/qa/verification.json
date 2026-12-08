@@ -1,0 +1,178 @@
+{
+  "master_sha256": "f6d5e5991527ebc76dc636c9de9dd6bfef6d6522f8baca09ae68f197e62006f4",
+  "source_sha256": "96a17495ee2623a0d3b41e7611475d61a60cc2c8f6cd1257f579e75436ef63e2",
+  "duration": 32,
+  "frames_at_24fps": 768,
+  "full_decoded": true,
+  "caps_caption_count": 21,
+  "uncaptioned_source_rectangle_verified": [
+    {
+      "window": [
+        0,
+        64
+      ],
+      "source_start_seconds": 4.67,
+      "max_mark_mean_delta": 2.169,
+      "max_uncaptioned_mean_delta": 1.6625,
+      "visibly_different_internal_step_count": 63
+    },
+    {
+      "window": [
+        64,
+        119
+      ],
+      "source_start_seconds": 8.85,
+      "max_mark_mean_delta": 2.1551,
+      "max_uncaptioned_mean_delta": 1.6397,
+      "visibly_different_internal_step_count": 54
+    },
+    {
+      "window": [
+        119,
+        174
+      ],
+      "source_start_seconds": 25.9,
+      "max_mark_mean_delta": 2.8079,
+      "max_uncaptioned_mean_delta": 2.1362,
+      "visibly_different_internal_step_count": 54
+    },
+    {
+      "window": [
+        174,
+        228
+      ],
+      "source_start_seconds": 29.3,
+      "max_mark_mean_delta": 2.2037,
+      "max_uncaptioned_mean_delta": 1.8306,
+      "visibly_different_internal_step_count": 53
+    },
+    {
+      "window": [
+        228,
+        291
+      ],
+      "source_start_seconds": 13.1,
+      "max_mark_mean_delta": 1.9745,
+      "max_uncaptioned_mean_delta": 1.6753,
+      "visibly_different_internal_step_count": 62
+    },
+    {
+      "window": [
+        291,
+        351
+      ],
+      "source_start_seconds": 79.7,
+      "max_mark_mean_delta": 2.1065,
+      "max_uncaptioned_mean_delta": 1.896,
+      "visibly_different_internal_step_count": 59
+    },
+    {
+      "window": [
+        351,
+        409
+      ],
+      "source_start_seconds": 23.3,
+      "max_mark_mean_delta": 2.0116,
+      "max_uncaptioned_mean_delta": 2.1034,
+      "visibly_different_internal_step_count": 57
+    },
+    {
+      "window": [
+        409,
+        459
+      ],
+      "source_start_seconds": 45.55,
+      "max_mark_mean_delta": 3.2616,
+      "max_uncaptioned_mean_delta": 1.7741,
+      "visibly_different_internal_step_count": 49
+    },
+    {
+      "window": [
+        459,
+        512
+      ],
+      "source_start_seconds": 125.0,
+      "max_mark_mean_delta": 1.8403,
+      "max_uncaptioned_mean_delta": 1.5917,
+      "visibly_different_internal_step_count": 52
+    },
+    {
+      "window": [
+        512,
+        567
+      ],
+      "source_start_seconds": 128.3,
+      "max_mark_mean_delta": 1.7801,
+      "max_uncaptioned_mean_delta": 1.6343,
+      "visibly_different_internal_step_count": 54
+    },
+    {
+      "window": [
+        567,
+        633
+      ],
+      "source_start_seconds": 131.6,
+      "max_mark_mean_delta": 1.787,
+      "max_uncaptioned_mean_delta": 1.567,
+      "visibly_different_internal_step_count": 65
+    },
+    {
+      "window": [
+        633,
+        705
+      ],
+      "source_start_seconds": 115.5,
+      "max_mark_mean_delta": 2.4306,
+      "max_uncaptioned_mean_delta": 1.8066,
+      "visibly_different_internal_step_count": 71
+    },
+    {
+      "window": [
+        705,
+        768
+      ],
+      "source_start_seconds": 119.7,
+      "max_mark_mean_delta": 2.0278,
+      "max_uncaptioned_mean_delta": 1.5934,
+      "visibly_different_internal_step_count": 62
+    }
+  ],
+  "dedupe": {
+    "queue": {
+      "examined": 104,
+      "matching_rows": [
+        "169"
+      ]
+    },
+    "legacy": {
+      "examined": 100,
+      "matching_rows": []
+    },
+    "public channel snapshot": {
+      "examined": 50,
+      "matching_rows": []
+    },
+    "release ledger": {
+      "examined": 10,
+      "matching_rows": []
+    }
+  },
+  "native_motion_frames": 768,
+  "clean_native_motion_frames": 698,
+  "clean_native_motion_percent": 90.8854,
+  "native_motion_seconds_without_overlays": 29.083333,
+  "photo_overlay_frames": 46,
+  "illustration_overlay_frames": 24,
+  "photo_or_illustration_percent": 9.1146,
+  "closing_atmosphere_source_correlation": 0.98793,
+  "poster_sizes": [
+    [
+      1080,
+      1920
+    ],
+    [
+      2160,
+      3840
+    ]
+  ]
+}

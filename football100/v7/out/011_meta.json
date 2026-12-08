@@ -1,0 +1,103 @@
+{
+ "no": 11,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/011_lionel_messi.mp4",
+ "total": 40.4,
+ "outro_start": 34.7,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/011/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.466666666666667,
+   "end": 7.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/011/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 9.666666666666666,
+   "end": 11.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/011/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "INTERVIEW",
+   "start": 14.2,
+   "end": 15.966666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/011/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 19.0,
+   "end": 20.5,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/011/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC2",
+   "start": 23.466666666666665,
+   "end": 25.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/011/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 32.1,
+   "end": 33.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/011/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Welcome, says Scaloni",
+   "a": 12.1,
+   "b": 14.033333333333333
+  },
+  {
+   "text": "Already said no",
+   "a": 17.566666666666666,
+   "b": 18.866666666666667
+  },
+  {
+   "text": "Back-to-back Golden Boot",
+   "a": 29.333333333333332,
+   "b": 31.533333333333335
+  }
+ ],
+ "caption_sprites": 98,
+ "whoosh": [
+  0.0,
+  5.316666666666666,
+  9.516666666666666,
+  14.049999999999999,
+  18.85,
+  23.316666666666666,
+  31.950000000000003,
+  34.6
+ ],
+ "shots": 13
+}

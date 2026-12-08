@@ -1,0 +1,10 @@
+[prep] tracking ...
+[track] seed frame pts=4.2 size=1920x1080 fps=50.0
+[track fwd] frames=55 tracked=55 det=0 hold=0
+[track bwd] frames=76 tracked=74 det=0 hold=2
+[prep] tracking took 2.5s
+[prep] output 75 frames = 2.50s (source 1.40s)
+[render] 30/75  2.0s
+[render] 60/75  3.7s
+[render] done 75 frames in 5.1s (mask hits 75, fails 0, vt used 0, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v13/work/t04/clips/18.mp4  (2.50s, 12.1s total, 4.9 s/out-s, upscale x1.01)

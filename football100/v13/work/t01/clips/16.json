@@ -1,0 +1,151 @@
+{
+ "src_url": "https://www.youtube.com/watch?v=iQ2QuljtRi8",
+ "src_file": "<VIDEO_OPS>/research/football100/v13/work/t01/raw/m16_src.mp4",
+ "src_in": 4.55,
+ "src_out": 4.95,
+ "src_fps": 50.0,
+ "src_res": [
+  1920,
+  1080
+ ],
+ "speed_map": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.4,
+   1.0
+  ]
+ ],
+ "subject_track": [
+  {
+   "t": 0.0,
+   "cx": 0.3228,
+   "cy": 0.4688,
+   "w": 1.3776,
+   "h": 0.8804
+  },
+  {
+   "t": 0.0333,
+   "cx": 0.32,
+   "cy": 0.4768,
+   "w": 1.3882,
+   "h": 0.8761
+  },
+  {
+   "t": 0.0667,
+   "cx": 0.3235,
+   "cy": 0.4863,
+   "w": 1.3996,
+   "h": 0.8728
+  },
+  {
+   "t": 0.1,
+   "cx": 0.3371,
+   "cy": 0.4954,
+   "w": 1.4103,
+   "h": 0.8721
+  },
+  {
+   "t": 0.1333,
+   "cx": 0.3603,
+   "cy": 0.5026,
+   "w": 1.4187,
+   "h": 0.8754
+  },
+  {
+   "t": 0.1667,
+   "cx": 0.3915,
+   "cy": 0.507,
+   "w": 1.4239,
+   "h": 0.8831
+  },
+  {
+   "t": 0.2,
+   "cx": 0.4313,
+   "cy": 0.5083,
+   "w": 1.4258,
+   "h": 0.8948
+  },
+  {
+   "t": 0.2333,
+   "cx": 0.4812,
+   "cy": 0.5068,
+   "w": 1.4254,
+   "h": 0.9088
+  },
+  {
+   "t": 0.2667,
+   "cx": 0.5394,
+   "cy": 0.5035,
+   "w": 1.4238,
+   "h": 0.9233
+  },
+  {
+   "t": 0.3,
+   "cx": 0.5994,
+   "cy": 0.4993,
+   "w": 1.4221,
+   "h": 0.9364
+  },
+  {
+   "t": 0.3333,
+   "cx": 0.6531,
+   "cy": 0.4953,
+   "w": 1.4208,
+   "h": 0.9472
+  },
+  {
+   "t": 0.3667,
+   "cx": 0.6944,
+   "cy": 0.4922,
+   "w": 1.4202,
+   "h": 0.9553
+  }
+ ],
+ "events": [],
+ "notes": "upscaled x2.70 (max x2.70) from 1920x1080 source; slow-mo method: none; blur 1.0",
+ "prep": {
+  "tool": "prep_clip.py",
+  "out_size": [
+   1080,
+   1920
+  ],
+  "out_fps": 30,
+  "frames": 12,
+  "duration": 0.4,
+  "zoom_base": 1.52,
+  "zoom_punch": 1.0,
+  "event_t_src": null,
+  "subject_t": 4.7,
+  "subject_box": [
+   0.12,
+   0.12,
+   0.32,
+   0.5
+  ],
+  "upscale_mean": 2.702,
+  "upscale_max": 2.702,
+  "upscale_min": 2.702,
+  "crop_px_h": [
+   710.5,
+   710.5
+  ],
+  "tracker": {
+   "frames": 22,
+   "hold_frac": 0.045,
+   "det_frac": 0.0,
+   "mean_conf": 0.924
+  },
+  "blur": 1.0,
+  "blur_mode": "auto",
+  "grade": "subtle",
+  "smooth_s": 0.32,
+  "slowmo": null,
+  "slowmo_method": null,
+  "render_seconds": 4.9,
+  "total_seconds": 9.7,
+  "sec_per_out_sec": 24.25
+ }
+}

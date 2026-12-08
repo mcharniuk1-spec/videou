@@ -1,0 +1,93 @@
+{
+  "master": "165-turin-ovation-reel.mp4",
+  "sha256": "5aac380fabac90c5001d47747311df88853047c7bd078848e480e96cedfa2cf4",
+  "fps": 24,
+  "frames": 698,
+  "real_motion_ranges": [
+    [
+      0,
+      48
+    ],
+    [
+      48,
+      109
+    ],
+    [
+      109,
+      145
+    ],
+    [
+      145,
+      197
+    ],
+    [
+      197,
+      236
+    ],
+    [
+      236,
+      278
+    ],
+    [
+      278,
+      327
+    ],
+    [
+      327,
+      365
+    ],
+    [
+      365,
+      423
+    ],
+    [
+      423,
+      477
+    ],
+    [
+      477,
+      529
+    ],
+    [
+      529,
+      573
+    ],
+    [
+      573,
+      618
+    ],
+    [
+      618,
+      698
+    ]
+  ],
+  "generated_ranges": [
+    [
+      424,
+      462
+    ]
+  ],
+  "real_motion_frames": 698,
+  "generated_frames": 38,
+  "real_motion_pct": 100.0,
+  "generated_pct": 5.4441,
+  "camera_source_matches": [
+    1.79,
+    2.278,
+    7.167,
+    1.699,
+    1.691,
+    1.722,
+    1.805,
+    1.705,
+    1.755,
+    3.662,
+    1.783,
+    1.697,
+    1.77,
+    2.183
+  ],
+  "original_quote_correlation": 1.0,
+  "cuts": 14,
+  "uppercase_caption_cues": 26
+}

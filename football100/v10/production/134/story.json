@@ -1,0 +1,166 @@
+{
+  "id": "134",
+  "event_key": "2025-07-09-yamal-shanghai-school-football-finals",
+  "title": "BARÇA’S 17-YEAR-OLD STAR TURNED UP AT A SCHOOL FINAL",
+  "date": "2025-07-09",
+  "style": "comic realism",
+  "voice": "bm_george",
+  "beats": [
+    {
+      "role": "hook",
+      "overlay": "YAMAL AT A SCHOOL FINAL?",
+      "detail": "SHANGHAI  /  AGE 17",
+      "voice": [
+        "At seventeen, Lamine Yamal turned up",
+        "at a school football final.",
+        "In Shanghai."
+      ],
+      "shots": [
+        {
+          "kind": "poster",
+          "frames": 18
+        },
+        {
+          "kind": "cns",
+          "in": 23,
+          "frames": 99
+        },
+        {
+          "kind": "yamal"
+        }
+      ]
+    },
+    {
+      "role": "place",
+      "overlay": "10,000+ IN THE STANDS",
+      "detail": "FIRST CHINA VISIT  /  9 JULY 2025",
+      "voice": [
+        "It was his first visit to China.",
+        "More than ten thousand came to the finals",
+        "at Yuanshen Sports Centre."
+      ],
+      "shots": [
+        {
+          "kind": "cns",
+          "in": 13,
+          "frames": 137
+        },
+        {
+          "kind": "cns",
+          "in": 7
+        }
+      ]
+    },
+    {
+      "role": "jersey swap",
+      "overlay": "THE SHIRT SWAP",
+      "detail": "YAMAL AND SCHOOL-TEAM REPRESENTATIVES",
+      "voice": [
+        "Yamal swapped shirts with school players",
+        "around his own age."
+      ],
+      "shots": [
+        {
+          "kind": "shirt",
+          "frames": 43
+        },
+        {
+          "kind": "cns",
+          "in": 130
+        }
+      ]
+    },
+    {
+      "role": "the challenge",
+      "overlay": "ROUND THE CONES",
+      "detail": "HALF-TIME SKILLS CHALLENGE",
+      "voice": [
+        "At half-time he dribbled round the cones,",
+        "cut inside, and took a shot."
+      ],
+      "shots": [
+        {
+          "kind": "cns",
+          "in": 82,
+          "frames": 75
+        },
+        {
+          "kind": "drill",
+          "frames": 38
+        },
+        {
+          "kind": "cns",
+          "in": 86
+        }
+      ]
+    },
+    {
+      "role": "save",
+      "overlay": "WANG KEPT IT OUT",
+      "detail": "WANG DALEI  /  CHINA GOALKEEPER",
+      "voice": [
+        "China goalkeeper Wang Dalei",
+        "dived and kept it out."
+      ],
+      "shots": [
+        {
+          "kind": "cns",
+          "in": 92,
+          "frames": 65
+        },
+        {
+          "kind": "wang"
+        }
+      ]
+    },
+    {
+      "role": "record",
+      "overlay": "100 BARÇA GAMES",
+      "detail": "FIRST-TEAM DEBUT AT 15  /  100 AT 17",
+      "voice": [
+        "Yamal had made his Barcelona debut at fifteen.",
+        "He'd reached a hundred competitive games",
+        "while he was still seventeen."
+      ],
+      "shots": [
+        {
+          "kind": "cns",
+          "in": 53,
+          "frames": 93
+        },
+        {
+          "kind": "ledger",
+          "frames": 38
+        },
+        {
+          "kind": "cns",
+          "in": 88.48
+        }
+      ]
+    },
+    {
+      "role": "close",
+      "overlay": "FOUR DAYS BEFORE 18",
+      "detail": "WHAT WOULD YOU ASK HIM?",
+      "voice": [
+        "Four days before turning eighteen,",
+        "he was back on a pitch with players his age.",
+        "What would you ask him?"
+      ],
+      "shots": [
+        {
+          "kind": "cns",
+          "in": 1.1,
+          "frames": 94
+        },
+        {
+          "kind": "pair",
+          "frames": 32
+        },
+        {
+          "kind": "poster"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "fps": 24,
+  "duration": 57.333333333333336,
+  "quote_at": 4.791666666666667,
+  "shots": [
+    {
+      "scene": "poster",
+      "start_frame": 0,
+      "end_frame": 30,
+      "text": "",
+      "category": ""
+    },
+    {
+      "scene": "press",
+      "start_frame": 30,
+      "end_frame": 115,
+      "text": "CRISTIANO RONALDO",
+      "category": "THE DECISION",
+      "source_in": 120.52,
+      "source_out": 124.0617
+    },
+    {
+      "scene": "quote",
+      "start_frame": 115,
+      "end_frame": 234,
+      "text": "HE WEIGHED HIS OPTIONS",
+      "category": "ORIGINAL PORTUGUESE AUDIO",
+      "source_in": 0.0,
+      "source_out": 4.9583
+    },
+    {
+      "scene": "press",
+      "start_frame": 234,
+      "end_frame": 305,
+      "text": "MARCH 2023",
+      "category": "THE DECISION",
+      "source_in": 5.0,
+      "source_out": 7.9583
+    },
+    {
+      "scene": "training",
+      "start_frame": 305,
+      "end_frame": 409,
+      "text": "AFTER THE WORLD CUP EXIT",
+      "category": "THE DECISION",
+      "source_in": 9.5,
+      "source_out": 13.8333
+    },
+    {
+      "scene": "training",
+      "start_frame": 409,
+      "end_frame": 467,
+      "text": "HE SPOKE WITH HIS FAMILY",
+      "category": "THE DECISION",
+      "source_in": 35.9,
+      "source_out": 38.3167
+    },
+    {
+      "scene": "training",
+      "start_frame": 467,
+      "end_frame": 527,
+      "text": "HE CHOSE TO STAY",
+      "category": "THE DECISION",
+      "source_in": 50.4,
+      "source_out": 52.9
+    },
+    {
+      "scene": "martinez",
+      "start_frame": 527,
+      "end_frame": 594,
+      "text": "",
+      "category": ""
+    },
+    {
+      "scene": "training",
+      "start_frame": 594,
+      "end_frame": 642,
+      "text": "A NEW COACH, A NEW CYCLE",
+      "category": "THE RETURN",
+      "source_in": 66.2,
+      "source_out": 68.2
+    },
+    {
+      "scene": "training",
+      "start_frame": 642,
+      "end_frame": 717,
+      "text": "THE FINAL SESSION BEFORE LIECHTENSTEIN",
+      "category": "THE RETURN",
+      "source_in": 111.1,
+      "source_out": 114.225
+    },
+    {
+      "scene": "walk",
+      "start_frame": 717,
+      "end_frame": 784,
+      "text": "",
+      "category": ""
+    },
+    {
+      "scene": "training",
+      "start_frame": 784,
+      "end_frame": 870,
+      "text": "THE RECORD TO BEAT  /  196",
+      "category": "THE RETURN",
+      "source_in": 74.4,
+      "source_out": 77.9833
+    },
+    {
+      "scene": "cap",
+      "start_frame": 870,
+      "end_frame": 943,
+      "text": "",
+      "category": ""
+    },
+    {
+      "scene": "score",
+      "start_frame": 943,
+      "end_frame": 987,
+      "text": "",
+      "category": ""
+    },
+    {
+      "scene": "strike",
+      "start_frame": 987,
+      "end_frame": 1066,
+      "text": "",
+      "category": ""
+    },
+    {
+      "scene": "press",
+      "start_frame": 1066,
+      "end_frame": 1149,
+      "text": "2023 PRESS CONFERENCE",
+      "category": "CAREER CONTEXT",
+      "source_in": 124.15,
+      "source_out": 127.6083
+    },
+    {
+      "scene": "retired",
+      "start_frame": 1149,
+      "end_frame": 1263,
+      "text": "",
+      "category": ""
+    },
+    {
+      "scene": "training",
+      "start_frame": 1263,
+      "end_frame": 1309,
+      "text": "WOULD YOU HAVE STAYED?",
+      "category": "THE DECISION",
+      "source_in": 80.7,
+      "source_out": 82.6167
+    },
+    {
+      "scene": "outro",
+      "start_frame": 1309,
+      "end_frame": 1376,
+      "text": "",
+      "category": ""
+    }
+  ]
+}

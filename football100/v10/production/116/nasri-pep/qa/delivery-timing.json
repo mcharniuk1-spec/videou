@@ -1,0 +1,28 @@
+{
+  "pts_count": 673,
+  "first_pts": 0.0,
+  "last_pts": 28.0,
+  "native_audio_comparison": [
+    {
+      "inside_quote_seconds": 0.22,
+      "relative_audio_seconds": 0.0055,
+      "normalized_raw_camera_correlation": 0.5432029993595117,
+      "voice_stem_offset_seconds": 0.0,
+      "normalized_voice_stem_correlation": 0.999874887266059
+    },
+    {
+      "inside_quote_seconds": 0.62,
+      "relative_audio_seconds": 0.00525,
+      "normalized_raw_camera_correlation": 0.7798882453264854,
+      "voice_stem_offset_seconds": 0.0,
+      "normalized_voice_stem_correlation": 0.9992779165392599
+    },
+    {
+      "inside_quote_seconds": 1.23,
+      "relative_audio_seconds": -0.0015,
+      "normalized_raw_camera_correlation": 0.544840241975754,
+      "voice_stem_offset_seconds": 0.0,
+      "normalized_voice_stem_correlation": 0.9998746109762705
+    }
+  ]
+}

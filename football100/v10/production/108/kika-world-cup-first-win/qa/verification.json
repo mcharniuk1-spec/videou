@@ -1,0 +1,238 @@
+{
+  "duration_s": 29.5,
+  "total_frames": 708,
+  "cuts": 19,
+  "source_matched_frames": 708,
+  "still_only_frames": 0,
+  "all_overlay_frames": 51,
+  "clean_moving_frames": 656,
+  "clean_moving_percent": 92.65536723163842,
+  "generated_overlay_frames": 37,
+  "generated_overlay_percent": 5.2259887005649714,
+  "near_identical_clean_frames": [
+    111
+  ],
+  "srt_cues": 44,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.3,
+  "true_peak_dbfs": -1.5,
+  "media_sha256": {
+    "kika.webm": "12598cf2491a609ddbc7735272c1d5c9bc466f4c0deb06f27a8df94f940031bd",
+    "sendoff.webm": "33e37b93e5121a8896380ad2c67a235a4093f357f66fc096fd0da44ad254ef39",
+    "kika-2023.jpg": "22fd72a33548f803582872cddd6913ee2d272a535cb06bc4745c19dcba2e9411",
+    "ronaldo-2006.jpg": "e00802f739302fac9bf85979049ab402ce592fb78204d06df342e4a2c5d9b897"
+  },
+  "master_sha256": "91d18d78cda3ecc8e1f5fce180ed7102e80493d772cd01f2a4a154adb69e1073",
+  "camera_checks": [
+    {
+      "first": 0,
+      "end": 38,
+      "camera": "kika",
+      "source_in": 118.92,
+      "source_out": 120.503333,
+      "scene": "Kika smiles at LUSA on the training pitch before the tournament",
+      "compared_frames": 38,
+      "max_mae_rgb": 1.77748,
+      "mean_mae_rgb": 1.65822
+    },
+    {
+      "first": 38,
+      "end": 74,
+      "camera": "sendoff",
+      "source_in": 45.87,
+      "source_out": 47.37,
+      "scene": "The Portugal women gather on stage prior to departing for the finals",
+      "compared_frames": 36,
+      "max_mae_rgb": 1.77584,
+      "mean_mae_rgb": 1.61126
+    },
+    {
+      "first": 74,
+      "end": 110,
+      "camera": "kika",
+      "source_in": 56.72,
+      "source_out": 58.22,
+      "scene": "Kika turns back to the interviewer in the afternoon sunlight",
+      "compared_frames": 36,
+      "max_mae_rgb": 1.82613,
+      "mean_mae_rgb": 1.69979
+    },
+    {
+      "first": 110,
+      "end": 144,
+      "camera": "sendoff",
+      "source_in": 68.13,
+      "source_out": 69.546667,
+      "scene": "A Portugal captain hands over a red national shirt at Belém",
+      "compared_frames": 34,
+      "max_mae_rgb": 1.64548,
+      "mean_mae_rgb": 1.57724
+    },
+    {
+      "first": 144,
+      "end": 183,
+      "camera": "kika",
+      "source_in": 12.01,
+      "source_out": 13.635,
+      "scene": "Kika speaks near the Portugal banner",
+      "compared_frames": 39,
+      "max_mae_rgb": 1.8226,
+      "mean_mae_rgb": 1.69225
+    },
+    {
+      "first": 183,
+      "end": 220,
+      "camera": "sendoff",
+      "source_in": 74.04,
+      "source_out": 75.581667,
+      "scene": "The official first-tournament send-off presents the squad shirt",
+      "compared_frames": 37,
+      "max_mae_rgb": 1.65175,
+      "mean_mae_rgb": 1.54212
+    },
+    {
+      "first": 220,
+      "end": 257,
+      "camera": "kika",
+      "source_in": 7.79,
+      "source_out": 9.331667,
+      "scene": "Close pitchside portrait of Kika during the July camp",
+      "compared_frames": 37,
+      "max_mae_rgb": 1.83475,
+      "mean_mae_rgb": 1.72137
+    },
+    {
+      "first": 257,
+      "end": 296,
+      "camera": "sendoff",
+      "source_in": 31.32,
+      "source_out": 32.945,
+      "scene": "Wide native camera follows players filing onto the raised platform",
+      "compared_frames": 39,
+      "max_mae_rgb": 1.678,
+      "mean_mae_rgb": 1.59211
+    },
+    {
+      "first": 296,
+      "end": 330,
+      "camera": "sendoff",
+      "source_in": 48.96,
+      "source_out": 50.376667,
+      "scene": "Camera comes closer to the front line of the Portugal women",
+      "compared_frames": 34,
+      "max_mae_rgb": 1.74059,
+      "mean_mae_rgb": 1.57254
+    },
+    {
+      "first": 330,
+      "end": 371,
+      "camera": "kika",
+      "source_in": 26.72,
+      "source_out": 28.428333,
+      "scene": "Kika nods and speaks to the LUSA journalist",
+      "compared_frames": 41,
+      "max_mae_rgb": 1.81022,
+      "mean_mae_rgb": 1.71574
+    },
+    {
+      "first": 371,
+      "end": 409,
+      "camera": "sendoff",
+      "source_in": 61.94,
+      "source_out": 63.523333,
+      "scene": "Portrait perspective of a Portugal player carrying the shirt",
+      "compared_frames": 38,
+      "max_mae_rgb": 1.82648,
+      "mean_mae_rgb": 1.64871
+    },
+    {
+      "first": 409,
+      "end": 447,
+      "camera": "sendoff",
+      "source_in": 52.13,
+      "source_out": 53.713333,
+      "scene": "A close pan across the Portuguese first-team squad",
+      "compared_frames": 38,
+      "max_mae_rgb": 1.78997,
+      "mean_mae_rgb": 1.611
+    },
+    {
+      "first": 447,
+      "end": 486,
+      "camera": "kika",
+      "source_in": 97.64,
+      "source_out": 99.265,
+      "scene": "Kika faces forward during the pre-tournament interview",
+      "compared_frames": 39,
+      "max_mae_rgb": 1.74141,
+      "mean_mae_rgb": 1.66381
+    },
+    {
+      "first": 486,
+      "end": 525,
+      "camera": "sendoff",
+      "source_in": 82.96,
+      "source_out": 84.585,
+      "scene": "Players and officials handle the football and scarf at the send-off",
+      "compared_frames": 39,
+      "max_mae_rgb": 1.73919,
+      "mean_mae_rgb": 1.56597
+    },
+    {
+      "first": 525,
+      "end": 564,
+      "camera": "kika",
+      "source_in": 44.86,
+      "source_out": 46.485,
+      "scene": "Kika gestures beside the training grass",
+      "compared_frames": 39,
+      "max_mae_rgb": 1.85517,
+      "mean_mae_rgb": 1.69337
+    },
+    {
+      "first": 564,
+      "end": 600,
+      "camera": "sendoff",
+      "source_in": 55.46,
+      "source_out": 56.96,
+      "scene": "The Portugal squad in team gear as they assemble",
+      "compared_frames": 36,
+      "max_mae_rgb": 1.81075,
+      "mean_mae_rgb": 1.61557
+    },
+    {
+      "first": 600,
+      "end": 637,
+      "camera": "sendoff",
+      "source_in": 88.16,
+      "source_out": 89.701667,
+      "scene": "Native video of the send-off group, football and scarf",
+      "compared_frames": 37,
+      "max_mae_rgb": 1.70049,
+      "mean_mae_rgb": 1.60966
+    },
+    {
+      "first": 637,
+      "end": 674,
+      "camera": "kika",
+      "source_in": 106.66,
+      "source_out": 108.201667,
+      "scene": "Kika listens and answers at the edge of the training pitch",
+      "compared_frames": 37,
+      "max_mae_rgb": 1.74668,
+      "mean_mae_rgb": 1.69432
+    },
+    {
+      "first": 674,
+      "end": 708,
+      "camera": "kika",
+      "source_in": 122.62,
+      "source_out": 124.036667,
+      "scene": "Kika looks back and smiles during the build-up interview",
+      "compared_frames": 34,
+      "max_mae_rgb": 1.79663,
+      "mean_mae_rgb": 1.68734
+    }
+  ]
+}

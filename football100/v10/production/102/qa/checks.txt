@@ -1,0 +1,186 @@
+{
+  "duration_seconds": 47.583333333333336,
+  "frames": 1142,
+  "actual_review_motion_seconds": 33.083333333333336,
+  "actual_review_motion_share": 0.6952714535901926,
+  "source_mode_frame_counts": {
+    "real_match_or_archive_photo": 243,
+    "actual_review_motion": 794,
+    "illustration": 105
+  },
+  "distinct_motion_trims": [
+    [
+      0.1,
+      4.225
+    ],
+    [
+      4.6,
+      9.141666666666666
+    ],
+    [
+      10.25,
+      16.625
+    ],
+    [
+      45.7,
+      50.65833333333334
+    ],
+    [
+      54.1,
+      59.141666666666666
+    ],
+    [
+      60,
+      63.666666666666664
+    ],
+    [
+      22.0,
+      26.375
+    ]
+  ],
+  "in_stadium_replay_excluded": [
+    32,
+    45
+  ],
+  "audio_sample_rate_hz": 44100,
+  "graphic_cuts_verified": [
+    {
+      "frame": 67,
+      "at_seconds": 2.7916666666666665,
+      "window_seconds": [
+        2.0416666666666665,
+        2.0833333333333335
+      ],
+      "from": [
+        "86'",
+        "PENALTY",
+        "INITIAL CALL"
+      ],
+      "to": [
+        "88'",
+        "SECOND",
+        "YELLOW"
+      ],
+      "decoded_rail_difference": 16.824
+    },
+    {
+      "frame": 265,
+      "at_seconds": 11.041666666666666,
+      "window_seconds": [
+        2.25,
+        2.2916666666666665
+      ],
+      "from": [
+        "86'",
+        "PENALTY",
+        "AWARDED"
+      ],
+      "to": [
+        "1–2",
+        "CHANCE",
+        "TO LEVEL"
+      ],
+      "decoded_rail_difference": 24.015
+    },
+    {
+      "frame": 396,
+      "at_seconds": 16.5,
+      "window_seconds": [
+        3.1666666666666665,
+        3.2083333333333335
+      ],
+      "from": [
+        "VAR",
+        "REVIEW",
+        "CALLED"
+      ],
+      "to": [
+        "VAR",
+        "PITCHSIDE",
+        "MONITOR"
+      ],
+      "decoded_rail_difference": 15.652
+    },
+    {
+      "frame": 567,
+      "at_seconds": 23.625,
+      "window_seconds": [
+        2.4583333333333335,
+        2.5
+      ],
+      "from": [
+        "87'",
+        "NO",
+        "PENALTY"
+      ],
+      "to": [
+        "74'",
+        "EARLIER",
+        "BOOKING"
+      ],
+      "decoded_rail_difference": 19.903
+    },
+    {
+      "frame": 679,
+      "at_seconds": 28.291666666666668,
+      "window_seconds": [
+        2.1666666666666665,
+        2.875
+      ],
+      "from": [
+        "88'",
+        "REFEREE’S",
+        "DECISION"
+      ],
+      "to": [
+        "2ND",
+        "YELLOW",
+        "SENT OFF"
+      ],
+      "decoded_rail_difference": 24.653
+    },
+    {
+      "frame": 836,
+      "at_seconds": 34.833333333333336,
+      "window_seconds": [
+        1.8333333333333333,
+        1.8333333333333333
+      ],
+      "from": [
+        "CLAIM",
+        "PLAYER’S",
+        "ACCOUNT"
+      ],
+      "to": [
+        "CASE",
+        "MADRID",
+        "CHALLENGE"
+      ],
+      "decoded_rail_difference": 34.133
+    },
+    {
+      "frame": 980,
+      "at_seconds": 40.833333333333336,
+      "window_seconds": [
+        2.1666666666666665,
+        2.2083333333333335
+      ],
+      "from": [
+        "87'",
+        "NO",
+        "PENALTY"
+      ],
+      "to": [
+        "88'",
+        "SECOND",
+        "YELLOW"
+      ],
+      "decoded_rail_difference": 16.165
+    }
+  ],
+  "uppercased_cues": 14,
+  "source_hashes_verified": 3,
+  "lufs_integrated": -15.0,
+  "true_peak_dbtp": -3.8
+}
+master sha256 aac79eaca33717f2dbcdb5b2c2c6d4f0479baf90a4e1f3ad0eaedb46887b7d28

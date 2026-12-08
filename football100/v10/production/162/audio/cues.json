@@ -1,0 +1,42 @@
+{
+  "bpm": 114,
+  "copyright": "Original procedural About Football arrangement, no third-party samples",
+  "cues": [
+    {
+      "time": 0.12,
+      "label": "scoreboard ident"
+    },
+    {
+      "time": 10.783,
+      "label": "soft header impact"
+    },
+    {
+      "time": 11.263,
+      "label": "net rustle"
+    },
+    {
+      "time": 16.545,
+      "label": "interference marker"
+    },
+    {
+      "time": 24.328,
+      "label": "pitchside screen engage"
+    },
+    {
+      "time": 25.588,
+      "label": "whistle on the decision"
+    },
+    {
+      "time": 33.153,
+      "label": "Benzema goal accent"
+    },
+    {
+      "time": 33.293,
+      "label": "synthetic crowd swell"
+    },
+    {
+      "time": 46.628,
+      "label": "site ident"
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+ "patched_shots": [],
+ "video": "028",
+ "kind": "short",
+ "file": "v9/art/exports/short/028_r9_the_goals_and_the_sorry_haircut_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 547,
+ "endcard_frames": 112,
+ "total_frames": 662,
+ "duration_s": 27.5833,
+ "scenes": [
+  1,
+  2,
+  4,
+  7
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 35,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 46,
+   "out_first": 38
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 34,
+   "out_first": 84
+  },
+  {
+   "shot": "s2k1",
+   "src_first": 1,
+   "src_last": 46,
+   "out_first": 118
+  },
+  {
+   "shot": "s2k2",
+   "src_first": 1,
+   "src_last": 58,
+   "out_first": 164
+  },
+  {
+   "shot": "s2k3",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 222
+  },
+  {
+   "shot": "s4k1",
+   "src_first": 7,
+   "src_last": 35,
+   "out_first": 258
+  },
+  {
+   "shot": "s4k2",
+   "src_first": 1,
+   "src_last": 34,
+   "out_first": 287
+  },
+  {
+   "shot": "s4k3",
+   "src_first": 1,
+   "src_last": 35,
+   "out_first": 321
+  },
+  {
+   "shot": "s4k4",
+   "src_first": 1,
+   "src_last": 27,
+   "out_first": 356
+  },
+  {
+   "shot": "s7k1",
+   "src_first": 7,
+   "src_last": 58,
+   "out_first": 383
+  },
+  {
+   "shot": "s7k2",
+   "src_first": 1,
+   "src_last": 58,
+   "out_first": 435
+  },
+  {
+   "shot": "s7k3",
+   "src_first": 1,
+   "src_last": 57,
+   "out_first": 493
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 2,
+   "next_scene": 4,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 258,
+   "offset_to_beat_frames": 1.6
+  },
+  {
+   "after_scene": 4,
+   "next_scene": 7,
+   "trim_tail": 7,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 383,
+   "offset_to_beat_frames": -0.1
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 4.336,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 2,
+   "src0": 4.686,
+   "src1": 10.456,
+   "out": 4.911,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 4,
+   "src0": 17.822,
+   "src1": 22.968,
+   "out": 10.772,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 7,
+   "src0": 35.647,
+   "src1": 42.31,
+   "out": 15.98,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 8,
+   "src0": 42.66,
+   "src1": 46.72,
+   "out": 23.097,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "applause",
+   "t": 7.183
+  },
+  {
+   "name": "net_swish",
+   "t": 12.308
+  },
+  {
+   "name": "crowd_roar",
+   "t": 13.725
+  },
+  {
+   "name": "applause",
+   "t": 18.475
+  }
+ ],
+ "music": {
+  "track": "51",
+  "source_start_s": 11.042
+ },
+ "captions": [
+  {
+   "w": "One",
+   "s": 0.225,
+   "e": 0.305,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "s": 0.305,
+   "e": 0.405,
+   "line": 0
+  },
+  {
+   "w": "football's",
+   "s": 0.405,
+   "e": 0.905,
+   "line": 0
+  },
+  {
+   "w": "great",
+   "s": 0.905,
+   "e": 1.125,
+   "line": 0
+  },
+  {
+   "w": "finishers",
+   "s": 1.125,
+   "e": 1.605,
+   "line": 0
+  },
+  {
+   "w": "once",
+   "s": 1.605,
+   "e": 1.825,
+   "line": 0
+  },
+  {
+   "w": "apologised.",
+   "s": 1.825,
+   "e": 2.405,
+   "line": 0
+  },
+  {
+   "w": "Not",
+   "s": 2.905,
+   "e": 3.005,
+   "line": 0
+  },
+  {
+   "w": "for",
+   "s": 3.005,
+   "e": 3.185,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "s": 3.185,
+   "e": 3.305,
+   "line": 0
+  },
+  {
+   "w": "miss.",
+   "s": 3.305,
+   "e": 3.565,
+   "line": 0
+  },
+  {
+   "w": "For",
+   "s": 3.845,
+   "e": 3.945,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "s": 3.945,
+   "e": 4.065,
+   "line": 0
+  },
+  {
+   "w": "haircut.",
+   "s": 4.065,
+   "e": 4.325,
+   "line": 0
+  },
+  {
+   "w": "This",
+   "s": 4.931,
+   "e": 5.065,
+   "line": 1
+  },
+  {
+   "w": "is",
+   "s": 5.065,
+   "e": 5.185,
+   "line": 1
+  },
+  {
+   "w": "Brazil's",
+   "s": 5.185,
+   "e": 5.705,
+   "line": 1
+  },
+  {
+   "w": "Ronaldo,",
+   "s": 5.705,
+   "e": 6.085,
+   "line": 1
+  },
+  {
+   "w": "R",
+   "s": 6.418,
+   "e": 6.533,
+   "line": 1
+  },
+  {
+   "w": "nine,",
+   "s": 6.533,
+   "e": 6.876,
+   "line": 1
+  },
+  {
+   "w": "twice",
+   "s": 6.805,
+   "e": 7.305,
+   "line": 1
+  },
+  {
+   "w": "winner",
+   "s": 7.305,
+   "e": 7.705,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "s": 7.705,
+   "e": 7.805,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "s": 7.805,
+   "e": 7.885,
+   "line": 1
+  },
+  {
+   "w": "Ballon",
+   "s": 7.885,
+   "e": 8.185,
+   "line": 1
+  },
+  {
+   "w": "d'Or,",
+   "s": 8.42,
+   "e": 8.763,
+   "line": 1
+  },
+  {
+   "w": "football's",
+   "s": 8.765,
+   "e": 9.345,
+   "line": 1
+  },
+  {
+   "w": "top",
+   "s": 9.345,
+   "e": 9.525,
+   "line": 1
+  },
+  {
+   "w": "individual",
+   "s": 9.525,
+   "e": 10.045,
+   "line": 1
+  },
+  {
+   "w": "prize.",
+   "s": 10.045,
+   "e": 10.485,
+   "line": 1
+  },
+  {
+   "w": "That",
+   "s": 10.792,
+   "e": 10.89,
+   "line": 3
+  },
+  {
+   "w": "haircut",
+   "s": 10.89,
+   "e": 11.11,
+   "line": 3
+  },
+  {
+   "w": "appeared",
+   "s": 11.11,
+   "e": 11.47,
+   "line": 3
+  },
+  {
+   "w": "at",
+   "s": 11.47,
+   "e": 11.65,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "s": 11.65,
+   "e": 11.75,
+   "line": 3
+  },
+  {
+   "w": "two",
+   "s": 12.16,
+   "e": 12.349,
+   "line": 3
+  },
+  {
+   "w": "thousand",
+   "s": 12.349,
+   "e": 12.774,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "s": 12.774,
+   "e": 12.963,
+   "line": 3
+  },
+  {
+   "w": "two",
+   "s": 12.963,
+   "e": 13.151,
+   "line": 3
+  },
+  {
+   "w": "World",
+   "s": 12.983,
+   "e": 13.043,
+   "line": 3
+  },
+  {
+   "w": "Cup,",
+   "s": 13.003,
+   "e": 13.19,
+   "line": 3
+  },
+  {
+   "w": "where",
+   "s": 13.47,
+   "e": 13.69,
+   "line": 3
+  },
+  {
+   "w": "he",
+   "s": 13.69,
+   "e": 13.79,
+   "line": 3
+  },
+  {
+   "w": "scored",
+   "s": 13.79,
+   "e": 14.05,
+   "line": 3
+  },
+  {
+   "w": "eight",
+   "s": 14.05,
+   "e": 14.33,
+   "line": 3
+  },
+  {
+   "w": "goals,",
+   "s": 14.33,
+   "e": 14.71,
+   "line": 3
+  },
+  {
+   "w": "two",
+   "s": 14.97,
+   "e": 15.23,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "s": 15.23,
+   "e": 15.39,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "s": 15.39,
+   "e": 15.51,
+   "line": 3
+  },
+  {
+   "w": "final.",
+   "s": 15.51,
+   "e": 15.75,
+   "line": 3
+  },
+  {
+   "w": "In",
+   "s": 16.0,
+   "e": 16.06,
+   "line": 6
+  },
+  {
+   "w": "twenty",
+   "s": 16.163,
+   "e": 16.542,
+   "line": 6
+  },
+  {
+   "w": "twenty-one",
+   "s": 16.542,
+   "e": 17.138,
+   "line": 6
+  },
+  {
+   "w": "he",
+   "s": 17.113,
+   "e": 17.193,
+   "line": 6
+  },
+  {
+   "w": "called",
+   "s": 17.193,
+   "e": 17.433,
+   "line": 6
+  },
+  {
+   "w": "that",
+   "s": 17.433,
+   "e": 17.633,
+   "line": 6
+  },
+  {
+   "w": "haircut",
+   "s": 17.633,
+   "e": 18.013,
+   "line": 6
+  },
+  {
+   "w": "horrible,",
+   "s": 18.013,
+   "e": 18.473,
+   "line": 6
+  },
+  {
+   "w": "apologising",
+   "s": 18.833,
+   "e": 19.473,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "s": 19.473,
+   "e": 19.633,
+   "line": 6
+  },
+  {
+   "w": "mothers",
+   "s": 19.633,
+   "e": 19.873,
+   "line": 6
+  },
+  {
+   "w": "whose",
+   "s": 19.873,
+   "e": 20.153,
+   "line": 6
+  },
+  {
+   "w": "sons",
+   "s": 20.153,
+   "e": 20.473,
+   "line": 6
+  },
+  {
+   "w": "copied",
+   "s": 20.473,
+   "e": 20.813,
+   "line": 6
+  },
+  {
+   "w": "it.",
+   "s": 20.813,
+   "e": 21.053,
+   "line": 6
+  },
+  {
+   "w": "Defenders",
+   "s": 21.433,
+   "e": 21.853,
+   "line": 6
+  },
+  {
+   "w": "got",
+   "s": 21.853,
+   "e": 22.173,
+   "line": 6
+  },
+  {
+   "w": "nothing.",
+   "s": 22.173,
+   "e": 22.493,
+   "line": 6
+  },
+  {
+   "w": "Football",
+   "s": 23.117,
+   "e": 23.237,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 23.237,
+   "e": 23.657,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 24.037,
+   "e": 24.197,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 24.197,
+   "e": 24.557,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 24.557,
+   "e": 24.957,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 24.957,
+   "e": 25.377,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 25.377,
+   "e": 25.737,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 25.737,
+   "e": 26.377,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 26.682,
+   "e": 26.919,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 26.702,
+   "e": 26.897,
+   "line": 7
+  }
+ ]
+}

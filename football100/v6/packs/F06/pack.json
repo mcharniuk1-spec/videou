@@ -1,0 +1,621 @@
+{
+ "id": "F06",
+ "source_id": "X_ronaldo",
+ "player": "Cristiano Ronaldo",
+ "thesis": "One broken promise ended his Portugal career.",
+ "header_text": "RONALDO FILE",
+ "title": "RONALDO SAYS 30 MINUTES ENDED PORTUGAL ⏱️",
+ "poster": {
+  "headline": "30 MINUTES. GAME OVER.",
+  "badge": "234 CAPS",
+  "scene_prompt": "Full-bleed 1080x1920 comic poster. RONALDO: caricature with dark swept-up quiff, strong square jaw, huge confident grin, red Portugal-style kit with green trim and number 7 (no crest, no sponsor). Centre, waist-up, arms folded, smug, name label RONALDO on his chest strip. Carrying the claim: an oversized stopwatch prop showing 30:00 hugged under his arm, cracked glass. Left foreground: a hero fan (round glasses, red-green scarf) with jaw dropped, pointing. Background layered panels: red empty substitutes bench in the back panel, a stadium tunnel in a mid panel, thick diagonal speed lines in yellow and red behind him. Big letters: 30 MINUTES. GAME OVER. in chunky extruded comic lettering inside x=60..900 at about 25% height. Small badge 234 CAPS at lower left above the bottom 20%. No generic burst or arrow clipart."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Ronaldo says he quit Portugal over thirty minutes.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": {
+    "type": "SLAM",
+    "text": "30 MINUTES",
+    "sub": null,
+    "anchor_word": "thirty",
+    "lead_s": 0.2,
+    "hold_s": 1.6
+   },
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "One broken promise ended his Portugal career.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": null,
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "At forty-one, Portugal's record cap holder sat unused in Norway.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": {
+    "type": "NUM",
+    "text": "234 CAPS",
+    "sub": "PORTUGAL RECORD",
+    "anchor_word": "record",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c1",
+    "c2",
+    "c3"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "QUOTE",
+   "vo": "He left, saying, \"The coach had broken his word to me.\"",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": {
+    "type": "QUOTE",
+    "text": "RONALDO, 10 OCT",
+    "sub": "SKY SPORTS",
+    "anchor_word": "coach",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c4"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "THESIS",
+   "vo": "One broken promise ended his Portugal career.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": null,
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "FACT",
+   "vo": "He apologised, asked for no leniency, and was banned for thirty days.",
+   "pause_after": 0.55,
+   "scene": "S08",
+   "banner": {
+    "type": "COUNTER",
+    "text": "30 DAYS",
+    "sub": "FPF BAN",
+    "anchor_word": "thirty",
+    "lead_s": 0.2,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "TWIST",
+   "vo": "He retired from Portugal, yet this week he scored for Al Nassr.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "BREAKING",
+    "text": "SCORED AGAIN",
+    "sub": "AL NASSR 2-1, 24 NOV",
+    "anchor_word": "scored",
+    "lead_s": 0.2,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c7",
+    "c8"
+   ],
+   "extra_banners": [
+    {
+     "type": "LOWER",
+     "text": "RETIRED 5 NOV",
+     "sub": "FROM PORTUGAL",
+     "anchor_word": "retired",
+     "lead_s": 0.2,
+     "hold_s": 1.6
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "block": "THESIS",
+   "vo": "One broken promise ended his Portugal career.",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": null,
+   "claim_ids": [
+    "c10"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "PROVOCATION",
+   "vo": "Right to walk out, or should he have stayed quiet?",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 10,
+   "block": "CTA",
+   "vo": "Follow aboutfootball dot uk for more football news, analysis and forecasts.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "wide",
+   "lines": [
+    1
+   ],
+   "seconds": 0.9,
+   "motion": "shake",
+   "palette_a": "#C8102E",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "poster first frame",
+     "prompt": "Full-bleed 1080x1920 comic poster. RONALDO: caricature with dark swept-up quiff, strong square jaw, huge confident grin, red Portugal-style kit with green trim and number 7 (no crest, no sponsor). Centre, waist-up, arms folded, smug, name label RONALDO on his chest strip. Carrying the claim: an oversized stopwatch prop showing 30:00 hugged under his arm, cracked glass. Left foreground: a hero fan (round glasses, red-green scarf) with jaw dropped, pointing. Background layered panels: red empty substitutes bench in the back panel, a stadium tunnel in a mid panel, thick diagonal speed lines in yellow and red behind him. Big letters: 30 MINUTES. GAME OVER. in chunky extruded comic lettering inside x=60..900 at about 25% height. Small badge 234 CAPS at lower left above the bottom 20%. No generic burst or arrow clipart.",
+     "art_text": null,
+     "art_text_orig": "30 MINUTES. GAME OVER."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 2.73,
+   "motion": "push-in",
+   "palette_a": "#C8102E",
+   "palette_b": "#7A0B1E",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Close-up of Ronaldo caricature face, jaw set, smug half-smile, holding a stopwatch showing 30:00 beside his cheek. Red kit collar number 7 visible. Background flat bright red with white speed lines. Name label RONALDO small at mid-left. Top 12% and bottom 20% art only, no lettering.",
+     "art_text": null
+    },
+    {
+     "slot": "S02b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same close-up, eyes narrowed and brows down, jaw clenched, stopwatch hand shaking, background switches to dark crimson with black speed lines.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    2
+   ],
+   "seconds": 3.24,
+   "motion": "pull-out",
+   "palette_a": "#C8102E",
+   "palette_b": "#6B6B6B",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "start keyframe",
+     "prompt": "Medium shot of Ronaldo caricature in red kit number 7 sitting on a substitutes bench, holding a paper note that reads 30 MIN being torn in half. Flat blue-grey stadium behind, a few empty seats. Name label RONALDO at bench edge.",
+     "art_text": null,
+     "art_text_orig": "30 MIN"
+    },
+    {
+     "slot": "S03b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same shot, the two paper halves fluttering down, Ronaldo staring at his empty hands with a flat mouth, the red kit now washed to grey colour grade.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "BACKGROUND",
+   "distance": "wide",
+   "lines": [
+    3
+   ],
+   "seconds": 4.4,
+   "motion": "pan",
+   "palette_a": "#2C6FBB",
+   "palette_b": "#1B3A66",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start keyframe",
+     "prompt": "Wide flashback-look shot of a cold northern stadium: pine-covered hills behind, a long bench of nameless identical yellow-skin substitutes in bibs, Ronaldo caricature (red tracksuit top, number 7, name label RONALDO) sitting unused at the end with arms folded. Caption NORWAY in small chunky letters on the stands at mid-height.",
+     "art_text": null,
+     "art_text_orig": "NORWAY"
+    },
+    {
+     "slot": "S04b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same wide shot, cooler blue grade, the other substitutes have gone, Ronaldo alone on the bench looking at the empty pitch, tiny clock on the stand now a minute later.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "QUOTE_SCENE",
+   "distance": "medium",
+   "lines": [
+    4
+   ],
+   "seconds": 4.78,
+   "motion": "push-in",
+   "palette_a": "#F2A33A",
+   "palette_b": "#5B2A86",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Medium shot of Ronaldo caricature in red tracksuit carrying a sports bag, walking out through a training-camp gate, calm face. A white comic speech bubble beside his head containing exactly the words: \"The coach had broken his word to me.\" in clean bold lettering inside x=60..900. Warm orange dusk background.",
+     "art_text": null
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same shot, bag swung higher, head turned toward the viewer with a raised eyebrow, background grade shifts to purple dusk. The speech bubble and its words are unchanged.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "The coach had broken his word to me."
+  },
+  {
+   "id": "S06",
+   "kind": "REACTION",
+   "distance": "extreme-close",
+   "lines": [
+    5
+   ],
+   "seconds": 2.84,
+   "motion": "shake",
+   "palette_a": "#FFD90F",
+   "palette_b": "#E5483C",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Extreme close-up of the hero fan (original character: round glasses, red-green scarf, yellow skin, overbite), eyes huge, jaw dropped in a silent gasp. Flat yellow background with a few speed lines.",
+     "art_text": null
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same extreme close-up, both hands clamped over the mouth, glasses slipping, background flips to hot red.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "BLACK_BEAT",
+   "distance": "insert",
+   "lines": [
+    5
+   ],
+   "seconds": 0.4,
+   "motion": "shake",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "black beat",
+     "prompt": "Pure black 1080x1920 frame with one word centred in white chunky comic lettering with a thin red extrude: OOF. Nothing else.",
+     "art_text": null,
+     "art_text_orig": "OOF."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "STAT_SCENE",
+   "distance": "wide",
+   "lines": [
+    6
+   ],
+   "seconds": 4.17,
+   "motion": "push-in",
+   "palette_a": "#E8E3D0",
+   "palette_b": "#B23A48",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "start keyframe",
+     "prompt": "Wide shot of a plain tiled meeting room: a long table with three faceless suited officials (no logos), Ronaldo caricature in red tracksuit, number 7, standing with one hand on his chest, head bowed in apology. Giant wall calendar behind them with a big 30 DAYS heading in comic lettering centred inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "30 DAYS"
+    },
+    {
+     "slot": "S08b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same shot, a giant red rubber stamp slams down on the calendar, paper flies, Ronaldo flinches with eyes squeezed shut, grade shifts to warmer red.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "GAG",
+   "distance": "insert",
+   "lines": [
+    6
+   ],
+   "seconds": 1.0,
+   "motion": "shake",
+   "palette_a": "#FFD90F",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "one-second gag",
+     "prompt": "Insert gag: a tiny naughty-step stool in a corner holding a neatly folded red shirt number 7, with a hand-drawn sign TIME OUT stuck on the wall above it. Flat yellow background.",
+     "art_text": null,
+     "art_text_orig": "TIME OUT"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S10",
+   "kind": "REVEAL",
+   "distance": "close",
+   "lines": [
+    7
+   ],
+   "seconds": 5.17,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#1E4FA8",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe",
+     "prompt": "Close shot of Ronaldo caricature in a yellow-and-navy club kit number 7 (original design, no crest, no sponsor), ball under one arm on a penalty spot, smirking, a folded red Portugal-style kit lying on the grass behind him. Navy sky. Name label RONALDO.",
+     "art_text": null
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same shot, ball now on the spot, Ronaldo with arms spread wide, cheeks puffed in a celebration roar, background grade brighter gold.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S11",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    8
+   ],
+   "seconds": 3.24,
+   "motion": "pull-out",
+   "palette_a": "#C8102E",
+   "palette_b": "#6B6B6B",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Medium shot matching S03: same bench, now only a neatly folded red shirt number 7 and a stopwatch showing 30:00 on it. Empty stadium. Flat red-grey palette.",
+     "art_text": null
+    },
+    {
+     "slot": "S11b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same shot, stopwatch glass cracked, shirt slightly slumped, colour grade fades to dusk grey.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "QUESTION",
+   "distance": "insert",
+   "lines": [
+    9
+   ],
+   "seconds": 4.4,
+   "motion": "colour-morph",
+   "palette_a": "#FFD90F",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "question card",
+     "prompt": "Full-screen flat bold yellow card. One question in huge black extruded comic lettering centred inside x=60..900, in the middle band: WALK OUT OR STAY QUIET? Nothing else.",
+     "art_text": null,
+     "art_text_orig": "WALK OUT OR STAY QUIET?"
+    },
+    {
+     "slot": "S12b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same card inverted: black background, yellow lettering with a red extrude, identical layout and words.",
+     "art_text": null,
+     "art_text_orig": "WALK OUT OR STAY QUIET?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "wide",
+   "lines": [
+    10
+   ],
+   "seconds": 4.23,
+   "motion": "parallax",
+   "palette_a": "#2C6FBB",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start keyframe",
+     "prompt": "Wide shot: the hero fan (round glasses, red-green scarf) and a reporter (blue blazer, plain microphone) sitting on a sofa, arguing over a smartphone, a small Ronaldo caricature poster on the wall behind. The phone screen shows the text ABOUTFOOTBALL.UK clearly, inside x=60..900 in mid-frame.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    },
+    {
+     "slot": "S13b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same shot, both leaning in closer, the phone screen glows brighter, colours warmer, mouths mid-shout.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 1,
+   "type": "hit",
+   "why": "lands on the word thirty with the SLAM banner"
+  },
+  {
+   "line": 7,
+   "type": "riser",
+   "why": "builds into the twist about scoring for Al Nassr"
+  }
+ ],
+ "music_mood": "steady, building tension then a cheeky lift",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Ronaldo is 41 (Sky Sports calls him the 41-year-old).",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13597244/cristiano-ronaldo-portuguese-football-federation-provisionally-suspends-forward-after-walkout-following-disagreement-with-manager-jorge-jesus",
+   "source_date": "2026-10-10",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Ronaldo holds Portugal's record for caps (234).",
+   "type": "stat",
+   "source_url": "https://onefootball.com/en/news/cristiano-ronaldos-portugal-career-an-unforgettable-legacy-43730303",
+   "source_date": "2026-11-05",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "He was an unused substitute in Portugal's 2-1 win at Norway on 27 September and left camp.",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13597244/cristiano-ronaldo-portuguese-football-federation-provisionally-suspends-forward-after-walkout-following-disagreement-with-manager-jorge-jesus",
+   "source_date": "2026-10-10",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "The coach had broken his word to me.",
+   "type": "quote",
+   "source_url": "https://www.skysports.com/football/news/13597244/cristiano-ronaldo-portuguese-football-federation-provisionally-suspends-forward-after-walkout-following-disagreement-with-manager-jorge-jesus",
+   "source_date": "2026-10-10",
+   "verbatim": true
+  },
+  {
+   "id": "c5",
+   "text": "He apologised for his actions and asked the FPF to punish him without leniency.",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13597244/cristiano-ronaldo-portuguese-football-federation-provisionally-suspends-forward-after-walkout-following-disagreement-with-manager-jorge-jesus",
+   "source_date": "2026-10-10",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "The FPF disciplinary council banned him for 30 days.",
+   "type": "stat",
+   "source_url": "https://www.record.pt/futebol/selecoes/detalhe/cristiano-ronaldo-castigado-pela-fpf-por-30-dias",
+   "source_date": "2026-10-19",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "He scored a penalty for Al Nassr in a 2-1 win over Al Sadd on 24 November.",
+   "type": "fact",
+   "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Al-Nassr_FC_season",
+   "source_date": "2026-11-25",
+   "verbatim": false
+  },
+  {
+   "id": "c8",
+   "text": "Ronaldo announced his retirement from Portugal on 5 November 2026.",
+   "type": "fact",
+   "source_url": "https://onefootball.com/en/news/cristiano-ronaldos-portugal-career-an-unforgettable-legacy-43730303",
+   "source_date": "2026-11-05",
+   "verbatim": false
+  },
+  {
+   "id": "c9",
+   "text": "By his own account, the coach had promised him 30 minutes and broke that promise; he left camp.",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13597244/cristiano-ronaldo-portuguese-football-federation-provisionally-suspends-forward-after-walkout-following-disagreement-with-manager-jorge-jesus",
+   "source_date": "2026-10-10",
+   "verbatim": false
+  },
+  {
+   "id": "c10",
+   "text": "Thesis: by Ronaldo's own account, the broken promise led to the exit (his framing, not a claim of sole cause).",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13597244/cristiano-ronaldo-portuguese-football-federation-provisionally-suspends-forward-after-walkout-following-disagreement-with-manager-jorge-jesus",
+   "source_date": "2026-10-10",
+   "verbatim": false
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Cristiano Ronaldo (statement)",
+   "exact_words": "The coach had broken his word to me.",
+   "translated": false,
+   "outlet": "Sky Sports",
+   "date": "2026-10-06 (reported 2026-10-10)",
+   "url": "https://www.skysports.com/football/news/13597244/cristiano-ronaldo-portuguese-football-federation-provisionally-suspends-forward-after-walkout-following-disagreement-with-manager-jorge-jesus",
+   "line": 4
+  }
+ ]
+}

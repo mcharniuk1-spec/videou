@@ -1,0 +1,386 @@
+{
+  "master": "071-mctominay-fourth-scudetto.mp4",
+  "sha256": "1ddbe1fda9edd89975e4a5cbe88f2fb6ae387ec866efe8358944188570b6f8f3",
+  "event_key": "2025-05-23-mctominay-napoli-fourth-scudetto-cagliari",
+  "event_key_sha256": "4249ca7b561d31c24eac0e6b99a06afcf36a42dc5d2e03bb3d9b0a99b5fb5a78",
+  "decoded_frames": 755,
+  "duration_seconds": 31.458333333333332,
+  "edit_cuts": 20,
+  "subtitles": {
+    "cues": 32,
+    "shortest_ms": 480,
+    "last_cue_seconds": 29.333
+  },
+  "catalogue": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "camera": {
+    "verified_authentic_frames": 755,
+    "frames_with_still_or_illustration": {
+      "art_overlay": 26,
+      "photo_inset": 30
+    },
+    "union_frames_with_static_or_original_illustration": 56,
+    "camera_only_frame_count": 699,
+    "decoded_source_change_matches": 714,
+    "reference_source_change_steps": 714,
+    "source_cadence_repeats_or_low_motion_steps": 20
+  },
+  "per_cut": [
+    {
+      "frames": [
+        0,
+        36
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        37.2,
+        38.7
+      ],
+      "per_frame_max_mean_error": 4.6041,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        36,
+        72
+      ],
+      "source": "licos",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        416.5,
+        418.0
+      ],
+      "per_frame_max_mean_error": 2.5879,
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 3
+    },
+    {
+      "frames": [
+        72,
+        109
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        383.3,
+        384.8416667
+      ],
+      "per_frame_max_mean_error": 4.3751,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        109,
+        146
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        236.2,
+        237.7416667
+      ],
+      "per_frame_max_mean_error": 4.9719,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        146,
+        182
+      ],
+      "source": "licos",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        441.1,
+        442.6
+      ],
+      "per_frame_max_mean_error": 2.5163,
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 4
+    },
+    {
+      "frames": [
+        182,
+        222
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        105.0,
+        106.6666667
+      ],
+      "per_frame_max_mean_error": 3.9309,
+      "source_change_steps": 39,
+      "recovered_changes": 39,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        222,
+        258
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        26.4,
+        27.9
+      ],
+      "per_frame_max_mean_error": 4.7765,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        258,
+        296
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        174.35,
+        175.9333333
+      ],
+      "per_frame_max_mean_error": 4.7843,
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        296,
+        334
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        328.45,
+        330.0333333
+      ],
+      "per_frame_max_mean_error": 4.1889,
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        334,
+        371
+      ],
+      "source": "licos",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        402.3,
+        403.8416667
+      ],
+      "per_frame_max_mean_error": 2.5766,
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 5
+    },
+    {
+      "frames": [
+        371,
+        410
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        269.1,
+        270.725
+      ],
+      "per_frame_max_mean_error": 4.4598,
+      "source_change_steps": 38,
+      "recovered_changes": 38,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        410,
+        447
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        290.0,
+        291.5416667
+      ],
+      "per_frame_max_mean_error": 6.3469,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        447,
+        484
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        425.1,
+        426.6416667
+      ],
+      "per_frame_max_mean_error": 5.1766,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        484,
+        522
+      ],
+      "source": "licos",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        425.0,
+        426.5833333
+      ],
+      "per_frame_max_mean_error": 3.1839,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 3
+    },
+    {
+      "frames": [
+        522,
+        558
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        44.65,
+        46.15
+      ],
+      "per_frame_max_mean_error": 3.8208,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        558,
+        594
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        473.3,
+        474.8
+      ],
+      "per_frame_max_mean_error": 5.5698,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        594,
+        631
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        461.15,
+        462.6916667
+      ],
+      "per_frame_max_mean_error": 4.6838,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        631,
+        666
+      ],
+      "source": "licos",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        409.1,
+        410.5583333
+      ],
+      "per_frame_max_mean_error": 2.7022,
+      "source_change_steps": 29,
+      "recovered_changes": 29,
+      "repeated_or_low_motion_steps": 5
+    },
+    {
+      "frames": [
+        666,
+        706
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        87.5,
+        89.1666667
+      ],
+      "per_frame_max_mean_error": 4.1224,
+      "source_change_steps": 39,
+      "recovered_changes": 39,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        706,
+        737
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        489.0,
+        490.2916667
+      ],
+      "per_frame_max_mean_error": 3.9648,
+      "source_change_steps": 30,
+      "recovered_changes": 30,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        737,
+        755
+      ],
+      "source": "tvcity",
+      "source_fps": 25,
+      "source_seconds": [
+        509.5,
+        510.25
+      ],
+      "per_frame_max_mean_error": 3.4819,
+      "source_change_steps": 17,
+      "recovered_changes": 17,
+      "repeated_or_low_motion_steps": 0
+    }
+  ]
+}

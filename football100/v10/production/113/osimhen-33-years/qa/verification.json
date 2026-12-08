@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 28.208333333333332,
+  "frames": 677,
+  "fps": 24,
+  "actual_moving_frames": 667,
+  "actual_moving_ratio": 0.9852289512555391,
+  "generated_frames": 21,
+  "generated_ratio": 0.0310192023633678,
+  "graphic_frames": 0,
+  "any_art_frame_ratio": 0.0310192023633678,
+  "cover_seconds": 0.35,
+  "caption_cues": 30,
+  "loudness": {
+    "input_i": "-14.60",
+    "input_tp": "-2.72",
+    "input_lra": "1.50",
+    "input_thresh": "-24.86",
+    "output_i": "-14.57",
+    "output_tp": "-2.70",
+    "output_lra": "1.40",
+    "output_thresh": "-24.81",
+    "normalization_type": "dynamic",
+    "target_offset": "0.07"
+  },
+  "sha256": {
+    "113-osimhen-33-years.mp4": "af7c96e9b3a8f8983953b513076c8657db62bfbcc3ffd47c7912b2c495ed516b",
+    "113-osimhen-33-years.srt": "57cfff9a2f8934e85ee40d586980240ff2b6d04cea0ffbdde1922b2d1e1124ea",
+    "poster-1080x1920.jpg": "965166e817caf37a4dd19a0156cc2e15d22aaa900050ce0cbaee38962d40d83d",
+    "poster-2160x3840.jpg": "af9f4ad773a6b7a27b7ff0bc3258a98d6de347e40333d3e2ea6826f9a1e132e8"
+  }
+}

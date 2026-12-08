@@ -1,0 +1,653 @@
+[
+ {
+  "id": "m01",
+  "desc": "Salah 80' hat-trick goal v Galatasaray: tracking-cam run, rounds defender 42 and keeper, ball in net (then replay angles 9-13s)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ROGrIc015To",
+  "title": "Mohamed Salah'tan Dev Maçta Hat-Trick | Trabzonspor - Galatasaray | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-09-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 13.0,
+  "src_in_s": 206.0,
+  "t_event": 7.0,
+  "events": [
+   {
+    "t": 7.0,
+    "kind": "strike"
+   },
+   {
+    "t": 8.0,
+    "kind": "goal"
+   }
+  ],
+  "in": 1.0,
+  "out": 8.8,
+  "subject_hint": {
+   "t": 3.2,
+   "bbox": [
+    0.2656,
+    0.2778,
+    0.1255,
+    0.7065
+   ],
+   "how_identified": "peek.py box id1; shirt back reads 10 / SALAH; Trabzonspor claret-blue"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Frames 1-6s: close tracking camera on Salah (tight), 7s keeper beaten, 8s ball in net; 9-13s are replay cuts from other angles. Minute 80' inferred from order (third goal) – not shown on screen.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Salah shirt-off celebration after the third goal (80') v Galatasaray, crowd and bench running in",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ROGrIc015To",
+  "title": "Mohamed Salah'tan Dev Maçta Hat-Trick | Trabzonspor - Galatasaray | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-09-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 4.32,
+  "src_in_s": 222.0,
+  "t_event": 1.5,
+  "events": [
+   {
+    "t": 0.5,
+    "kind": "celebration"
+   },
+   {
+    "t": 2.9,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.0,
+  "out": 4.2,
+  "subject_hint": {
+   "t": 2.9,
+   "bbox": [
+    0.3531,
+    0.3778,
+    0.2286,
+    0.612
+   ],
+   "how_identified": "peek.py box id3; same bearded man seen with face at t=1.2 pulling shirt off in the same shot"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Back view at 2.9s. Shirt-off yellow-card-risk moment; strong emotional beat. Last frame trimmed before the keeper cutaway.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Salah 2nd goal v Galatasaray: breaks through, goes round the sliding keeper, rolls it into the net (replay angle, medium shot, very clean)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ROGrIc015To",
+  "title": "Mohamed Salah'tan Dev Maçta Hat-Trick | Trabzonspor - Galatasaray | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-09-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.0,
+  "src_in_s": 56.0,
+  "t_event": 3.3,
+  "events": [
+   {
+    "t": 3.3,
+    "kind": "strike"
+   },
+   {
+    "t": 4.6,
+    "kind": "goal"
+   }
+  ],
+  "in": 0.0,
+  "out": 4.9,
+  "subject_hint": {
+   "t": 2.4,
+   "bbox": [
+    0.5875,
+    0.2833,
+    0.128,
+    0.528
+   ],
+   "how_identified": "peek.py box id3 (yellow, number 10 claret-blue shirt, centre-right); beIN clip title names Salah"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Best 'finish' shot for a punch-in: subject is mid-frame, 5 s. Source clip frame 55 shows an earlier ball-in-net replay so this may be the 44' goal's replay; goal minute not on screen.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "Salah sujood (prostration) then points to the sky after his first Trabzonspor goal v Basaksehir (23 Aug 2026)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=-xOTEPSYDFg",
+  "title": "Mohamed Salah'ın Trabzonspor Formasıyla İlk Golü! | Trabzonspor - Başakşehir | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-08-23",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.72,
+  "src_in_s": 72.8,
+  "t_event": 1.5,
+  "events": [
+   {
+    "t": 1.5,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.0,
+  "out": 5.6,
+  "subject_hint": {
+   "t": 4.3,
+   "bbox": [
+    0.2938,
+    0.0389,
+    0.1849,
+    0.9509
+   ],
+   "how_identified": "peek.py box id1; number 10 visible on back at 3.3-4.3s"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Close shots, no scoreboard. Sensitive religious gesture – use respectfully.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Salah 1st goal (4') v Galatasaray: wide broadcast shot of the finish at the near post, then close-up celebration with team-mates",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ROGrIc015To",
+  "title": "Mohamed Salah'tan Dev Maçta Hat-Trick | Trabzonspor - Galatasaray | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-09-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 8.52,
+  "src_in_s": 17.0,
+  "t_event": 0.7,
+  "events": [
+   {
+    "t": 0.7,
+    "kind": "strike"
+   },
+   {
+    "t": 1.0,
+    "kind": "goal"
+   },
+   {
+    "t": 3.5,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.0,
+  "out": 8.4,
+  "subject_hint": {
+   "t": 3.5,
+   "bbox": [
+    0.4469,
+    0.1722,
+    0.1943,
+    0.7954
+   ],
+   "how_identified": "peek.py box id3 at 3.5s (bearded man arms-out celebration); same man shown in beIN's Salah tracking replay (m16) ending the same goal"
+  },
+  "quality": 2,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "First 3 s are a wide shot (players ~25 px tall) – low value for a 9:16 punch-in; celebration close-ups after 3.3 s are good. Minute 4' from researcher, not on screen.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Goztepe 0-1 Trabzonspor (30 Nov): Salah cross from the right and Muci's finish for the only goal, wide camera, then Trabzonspor celebration",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=0XlMUgJc-ao",
+  "title": "Mohamed Salah'ın Asistinde Muçi'den Harika Gol! | Göztepe- Trabzonspor | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-11-30",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 13.0,
+  "src_in_s": 18.0,
+  "t_event": 4.5,
+  "events": [
+   {
+    "t": 4.5,
+    "kind": "talk"
+   },
+   {
+    "t": 7.7,
+    "kind": "goal"
+   }
+  ],
+  "in": 0.0,
+  "out": 8.5,
+  "subject_hint": null,
+  "quality": 2,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Identity of the crosser is verified ONLY by beIN commentary (faster-whisper tr: 'Muhammed Sala ... iceri gonderdi. Sut gol.' at 20-25 s of the source) and the clip title, not by a visible name/graphic: players are ~25 px tall. Wide shot only; no close replay exists in the clip. Not suitable for tracking/zoom beyond a mild push-in.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Salah smiling close-up after the 1-0 win at Goztepe, hugging the coach; full-time scoreboard GOZTEPE 0-1 TRABZONSPOR (Muci 47') appears from ~2.5 s",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=sK6wKmGCRLE",
+  "title": "Göztepe - Trabzonspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-11-30",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 4.48,
+  "src_in_s": 350.5,
+  "t_event": 1.2,
+  "events": [
+   {
+    "t": 1.2,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.9,
+  "out": 4.0,
+  "subject_hint": {
+   "t": 1.2,
+   "bbox": [
+    0.2906,
+    0.0389,
+    0.5411,
+    0.9509
+   ],
+   "how_identified": "peek.py box id1; black Trabzonspor training top with Joma logo; scoreboard confirms match and scorer minute"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": "yes: beIN full-time scorebug (GOZTEPE 0-1 TRABZONSPOR, Muci 47') from ~2.5 s, bottom third; beIN logo",
+  "notes": "Use 0.9-2.4 s for a clean frame without the scorebug; 2.5 s onward carries a lower-third scorebug that would collide with our own HUD. Last 0.5 s is an end card (trim).",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Salah goal v Besiktas (19 Oct): shot from close range past the keeper (strike ~1.1 s, ball in net 2.5-3.2 s), then second replay run-in and finish at ~8.2 s",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=9eNepSg6YO8",
+  "title": "Mohamed Salah'tan soğukkanlı gol vuruşu! | Trabzonspor - Beşiktaş | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-10-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 9.2,
+  "src_in_s": 91.0,
+  "t_event": 1.1,
+  "events": [
+   {
+    "t": 1.1,
+    "kind": "strike"
+   },
+   {
+    "t": 3.0,
+    "kind": "goal"
+   },
+   {
+    "t": 8.2,
+    "kind": "strike"
+   }
+  ],
+  "in": 0.5,
+  "out": 9.0,
+  "subject_hint": {
+   "t": 3.8,
+   "bbox": [
+    0.4938,
+    0.2222,
+    0.113,
+    0.612
+   ],
+   "how_identified": "peek.py box id1; number 10 on shirt back; Besiktas white kit; beIN title names Salah"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Two angles of the same goal: 0-3.6 s live angle (strike, keeper on floor, net) and 3.8-9.0 s replay with Salah running to goal then finishing across the keeper at 8.2 s. Score 2-0 / minute not on screen.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Salah ear-cup celebration and arms-wide run to the camera after the Besiktas goal, then Trabzonspor fans waving Egyptian flags",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=9eNepSg6YO8",
+  "title": "Mohamed Salah'tan soğukkanlı gol vuruşu! | Trabzonspor - Beşiktaş | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-10-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.48,
+  "src_in_s": 106.5,
+  "t_event": 1.0,
+  "events": [
+   {
+    "t": 0.7,
+    "kind": "celebration"
+   },
+   {
+    "t": 3.8,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.2,
+  "out": 5.0,
+  "subject_hint": {
+   "t": 1.4,
+   "bbox": [
+    0.4156,
+    0.2667,
+    0.438,
+    0.7287
+   ],
+   "how_identified": "peek.py box id1; face and number-10 sleeve; same man as the goalscorer in m08"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Best hero close-up of the pack: sharp, face visible, no graphics except corner logo. Ear-cup gesture suits a 'listen to the critics' line.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m10",
+  "desc": "Salah first Trabzonspor goal v Basaksehir: scramble in the six-yard box with the keeper on the floor, defender clears from the net line",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=-xOTEPSYDFg",
+  "title": "Mohamed Salah'ın Trabzonspor Formasıyla İlk Golü! | Trabzonspor - Başakşehir | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-08-23",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 6.0,
+  "src_in_s": 40.0,
+  "t_event": 2.5,
+  "events": [
+   {
+    "t": 2.5,
+    "kind": "strike"
+   }
+  ],
+  "in": 0.5,
+  "out": 4.8,
+  "subject_hint": {
+   "t": 2.5,
+   "bbox": [
+    0.62,
+    0.43,
+    0.09,
+    0.37
+   ],
+   "how_identified": "visual estimate on peek.py frame: number 10 claret-blue shirt right of the sliding keeper"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Messy scramble, ball hard to follow; ends with a defender clearing off the line then a referee review (frames 46-51 of the source, not included). Treat as 'first goal' only with the celebration m11/m04 following it; the clip title is the identification for the goal. Not a clean shot.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m11",
+  "desc": "Salah arms-wide celebration close-up after the referee confirms his first Trabzonspor goal, team-mates hug him",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=-xOTEPSYDFg",
+  "title": "Mohamed Salah'ın Trabzonspor Formasıyla İlk Golü! | Trabzonspor - Başakşehir | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-08-23",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 3.48,
+  "src_in_s": 51.5,
+  "t_event": 1.4,
+  "events": [
+   {
+    "t": 1.4,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.8,
+  "out": 3.4,
+  "subject_hint": {
+   "t": 1.4,
+   "bbox": [
+    0.1906,
+    0.0556,
+    0.7193,
+    0.9343
+   ],
+   "how_identified": "peek.py box id1; bearded face, claret-blue shirt, same man as m09"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "First 0.8 s is the referee. Sharp 1080p close-up, no graphics.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m12",
+  "desc": "Trabzonspor fans with a large 'Ya Allah Bismillah Mohammed Salah!' banner showing Salah's cartoon portrait, scarf 'Trabzonluyuz'",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=9eNepSg6YO8",
+  "title": "Mohamed Salah'tan soğukkanlı gol vuruşu! | Trabzonspor - Beşiktaş | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-10-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 4.0,
+  "src_in_s": 38.0,
+  "t_event": null,
+  "events": [],
+  "in": 0.0,
+  "out": 3.9,
+  "subject_hint": null,
+  "quality": 4,
+  "has_burned_in_graphics": "small beIN SPORTS corner logo (top-right)",
+  "notes": "Atmosphere cutaway for 'a hero in Trabzon'. Fan-made banner artwork credited @setopankart in the footage.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m13",
+  "desc": "Counter-cut: Liverpool v Sunderland (2 Dec) wide shot of the move, then Florian Wirtz (#7) runs away celebrating his goal at Anfield",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m13.mp4",
+  "src_url": "https://www.youtube.com/watch?v=VKA8pnZ0Mic",
+  "title": "Highlights: Liverpool 2-1 Sunderland | LATE Bradley Barcola Winner!",
+  "channel": "Liverpool FC",
+  "published": "2026-12-03",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 8.5,
+  "src_in_s": 13.0,
+  "t_event": 4.0,
+  "events": [
+   {
+    "t": 4.0,
+    "kind": "goal"
+   },
+   {
+    "t": 5.0,
+    "kind": "celebration"
+   }
+  ],
+  "in": 4.4,
+  "out": 8.4,
+  "subject_hint": {
+   "t": 7.0,
+   "bbox": [
+    0.78,
+    0.14,
+    0.14,
+    0.78
+   ],
+   "how_identified": "visual estimate: number 7, Liverpool red; WIRTZ name visible on his shirt in the same source clip (~57 s)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": "small LFC crest (top-right) + tiny UEFA/LIV tag (top-left)",
+  "notes": "50 fps source (2x temporal data for slow-mo). The chip itself is only in the wide shot (players tiny) – only the celebration is usable. VAR 'ball out of play' overlay in the same source is for the later winner and is NOT in this cut. Minute 9' not on screen.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m14",
+  "desc": "Counter-cut: Isak (#9) runs onto a ball and scores at Club Brugge (25 Nov), then runs to the corner pointing to the sky, close-ups",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m14.mp4",
+  "src_url": "https://www.youtube.com/watch?v=p2GSrlfy3X4",
+  "title": "Highlights: Club Brugge 0-3 Liverpool | Isak & Wirtz Goals In Champions League Win!",
+  "channel": "Liverpool FC",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 10.48,
+  "src_in_s": 55.5,
+  "t_event": 3.5,
+  "events": [
+   {
+    "t": 3.5,
+    "kind": "goal"
+   },
+   {
+    "t": 5.5,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.5,
+  "out": 8.5,
+  "subject_hint": {
+   "t": 7.9,
+   "bbox": [
+    0.45,
+    0.1,
+    0.35,
+    0.9
+   ],
+   "how_identified": "visual estimate: Liverpool #9 shirt (back and front), Liverpool FC official highlight titled Isak & Wirtz goals"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": "small LFC crest (top-right) + tiny UEFA/LIV tag (top-left)",
+  "notes": "Finish itself is a wide shot; celebration close-ups (5.5-9 s) are good and tight. Which of Isak's two goals (13' / 82') this is is inferred from order in the highlights (second) – not on screen.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m15",
+  "desc": "Counter-cut: Liverpool celebrate the opening goal at Club Brugge, close-up of a scorer with arms out then team-mates (#29) mobbing him",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m15.mp4",
+  "src_url": "https://www.youtube.com/watch?v=p2GSrlfy3X4",
+  "title": "Highlights: Club Brugge 0-3 Liverpool | Isak & Wirtz Goals In Champions League Win!",
+  "channel": "Liverpool FC",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 3.52,
+  "src_in_s": 8.0,
+  "t_event": null,
+  "events": [
+   {
+    "t": 1.0,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.4,
+  "out": 3.3,
+  "subject_hint": null,
+  "quality": 3,
+  "has_burned_in_graphics": "small LFC crest (top-right) + tiny UEFA/LIV tag (top-left)",
+  "notes": "Scorer identity NOT confirmed from frames (looks like Isak, close-up at 1 s). Use only as a generic Liverpool-celebrates cutaway, not under a sentence naming Isak.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m16",
+  "desc": "beIN replay of Salah's long solo run (graphic label counts 'Mohamed Salah 4m ... 78m') ending in a goal, then close-up of Salah celebrating; probably the 4' goal v Galatasaray",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m16.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ROGrIc015To",
+  "title": "Mohamed Salah'tan Dev Maçta Hat-Trick | Trabzonspor - Galatasaray | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "published": "2026-09-19",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 21.52,
+  "src_in_s": 72.0,
+  "t_event": null,
+  "events": [
+   {
+    "t": 19.7,
+    "kind": "celebration"
+   }
+  ],
+  "in": 0.0,
+  "out": 21.0,
+  "subject_hint": null,
+  "quality": 2,
+  "has_burned_in_graphics": "YES: big beIN tracking graphic (blue 'Mohamed Salah Nm' label, light beam under player) on t=0-16 s plus corner logo",
+  "notes": "Wide tactical replay; the label identifies Salah on screen (broadcaster graphic). Useful as a 'one man against a team' visual only with our own graphic hidden/cropped, otherwise third-party graphics clash. The goal moment itself is not cleanly visible. Pair with m05.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m17",
+  "desc": "ARCHIVE: Salah in Liverpool kit, back view M.SALAH 11, hands raised after a goal (Anfield, UCL era, Standard Chartered kit)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/scratch/dl/DvEMr0reE7Y.mp4",
+  "in_s": 56.4,
+  "out_s": 58.0,
+  "src_url": "https://www.youtube.com/watch?v=DvEMr0reE7Y",
+  "title": "Mo Salah: Top 10 Liverpool Goals",
+  "channel": "Liverpool FC",
+  "upload_date": "2026-05-20",
+  "height": 1080,
+  "rights": "uncleared",
+  "fetched": "2026-12-07 story lane r1"
+ },
+ {
+  "id": "m18",
+  "desc": "Salah (#10) runs off and is hugged by No. 11 after his 10' goal v Corum, 6 Dec 2026 (his 10th league goal); beIN scorebug top-left",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/scratch/dl/rVjxSFgVq8E.mp4",
+  "in_s": 15.6,
+  "out_s": 18.4,
+  "src_url": "https://www.youtube.com/watch?v=rVjxSFgVq8E",
+  "title": "Mohamed Salah'ın Klas Golü! | Trabzonspor - Çorum FK | Trendyol Süper Lig",
+  "channel": "beIN SPORTS Türkiye",
+  "upload_date": "2026-12-06",
+  "height": 1080,
+  "rights": "uncleared",
+  "fetched": "2026-12-07 story lane r1"
+ },
+ {
+  "id": "m19",
+  "desc": "ARCHIVE: Salah arms-wide celebration close-up in Liverpool kit (Standard Chartered), away ground",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/scratch/dl/DvEMr0reE7Y.mp4",
+  "in_s": 79.3,
+  "out_s": 81.6,
+  "src_url": "https://www.youtube.com/watch?v=DvEMr0reE7Y",
+  "title": "Mo Salah: Top 10 Liverpool Goals",
+  "channel": "Liverpool FC",
+  "upload_date": "2026-05-20",
+  "height": 1080,
+  "rights": "uncleared",
+  "fetched": "2026-12-07 story lane r1"
+ },
+ {
+  "id": "m20",
+  "desc": "ARCHIVE: Salah (M.SALAH 11) dribbles past Man City players at Anfield (AXA boards)",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p02/scratch/dl/DvEMr0reE7Y.mp4",
+  "in_s": 202.6,
+  "out_s": 205.2,
+  "src_url": "https://www.youtube.com/watch?v=DvEMr0reE7Y",
+  "title": "Mo Salah: Top 10 Liverpool Goals",
+  "channel": "Liverpool FC",
+  "upload_date": "2026-05-20",
+  "height": 1080,
+  "rights": "uncleared",
+  "fetched": "2026-12-07 story lane r1"
+ }
+]

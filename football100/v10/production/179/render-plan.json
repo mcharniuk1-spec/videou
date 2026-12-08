@@ -1,0 +1,193 @@
+{
+  "id": "179",
+  "event_key": "2026-03-05-messi-inter-miami-mls-cup-ceremony",
+  "duration": 45.708333333333336,
+  "frames": 1097,
+  "fps": 24,
+  "source_mode_counts": {
+    "actual_ceremony_motion": 831,
+    "real_ceremony_photo": 135,
+    "illustration": 131
+  },
+  "shots": [
+    {
+      "beat": 1,
+      "kind": "poster",
+      "mode": "real_ceremony_photo",
+      "scene_role": "hook",
+      "first_frame": 0,
+      "end_frame_exclusive": 15,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-00.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 1,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "hook",
+      "first_frame": 15,
+      "end_frame_exclusive": 133,
+      "source_offset_seconds": 38.2,
+      "segment": "frames/shot-01.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 1,
+      "kind": "messi",
+      "mode": "real_ceremony_photo",
+      "scene_role": "hook",
+      "first_frame": 133,
+      "end_frame_exclusive": 161,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-02.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 2,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "stakes",
+      "first_frame": 161,
+      "end_frame_exclusive": 332,
+      "source_offset_seconds": 13.6,
+      "segment": "frames/shot-03.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 3,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "the turn",
+      "first_frame": 332,
+      "end_frame_exclusive": 422,
+      "source_offset_seconds": 25,
+      "segment": "frames/shot-04.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 3,
+      "kind": "messi",
+      "mode": "real_ceremony_photo",
+      "scene_role": "the turn",
+      "first_frame": 422,
+      "end_frame_exclusive": 465,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-05.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 4,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "the winner",
+      "first_frame": 465,
+      "end_frame_exclusive": 575,
+      "source_offset_seconds": 31,
+      "segment": "frames/shot-06.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 4,
+      "kind": "first",
+      "mode": "illustration",
+      "scene_role": "the winner",
+      "first_frame": 575,
+      "end_frame_exclusive": 623,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-07.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 4,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "the winner",
+      "first_frame": 623,
+      "end_frame_exclusive": 641,
+      "source_offset_seconds": 49,
+      "segment": "frames/shot-08.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 5,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "the closer",
+      "first_frame": 641,
+      "end_frame_exclusive": 722,
+      "source_offset_seconds": 59,
+      "segment": "frames/shot-09.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 5,
+      "kind": "second",
+      "mode": "illustration",
+      "scene_role": "the closer",
+      "first_frame": 722,
+      "end_frame_exclusive": 770,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-10.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 5,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "the closer",
+      "first_frame": 770,
+      "end_frame_exclusive": 790,
+      "source_offset_seconds": 68,
+      "segment": "frames/shot-11.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 6,
+      "kind": "ledger",
+      "mode": "illustration",
+      "scene_role": "the return",
+      "first_frame": 790,
+      "end_frame_exclusive": 825,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-12.mp4",
+      "visible_credit": null
+    },
+    {
+      "beat": 6,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "the return",
+      "first_frame": 825,
+      "end_frame_exclusive": 958,
+      "source_offset_seconds": 75,
+      "segment": "frames/shot-13.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 7,
+      "kind": "ceremony",
+      "mode": "actual_ceremony_motion",
+      "scene_role": "question",
+      "first_frame": 958,
+      "end_frame_exclusive": 1048,
+      "source_offset_seconds": 94,
+      "segment": "frames/shot-14.mp4",
+      "visible_credit": "Official White House · 5 March 2026"
+    },
+    {
+      "beat": 7,
+      "kind": "pair",
+      "mode": "real_ceremony_photo",
+      "scene_role": "question",
+      "first_frame": 1048,
+      "end_frame_exclusive": 1097,
+      "source_offset_seconds": null,
+      "segment": "frames/shot-15.mp4",
+      "visible_credit": null
+    }
+  ],
+  "featured_mls_final_footage_frames": 0,
+  "original_source_offset_seconds": 1796,
+  "field_of_view": "Complete 1280 × 720 image including original source marks and lower third"
+}

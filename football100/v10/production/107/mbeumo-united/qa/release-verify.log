@@ -1,0 +1,34 @@
+{
+  "duration_seconds": 28.333333333333332,
+  "frames": 680,
+  "fps": 24,
+  "camera_windows": 24,
+  "any_actual_moving_frames": 670,
+  "strict_release_moving_frames": 650,
+  "strict_release_moving_pct": 95.5882,
+  "generated_frames": 20,
+  "generated_pct": 2.9412,
+  "photographic_cover_frames": 10,
+  "overlay_photo_frames": 0,
+  "cover_seconds": 0.35,
+  "caption_cues": 35,
+  "loudness": {
+    "input_i": "-14.64",
+    "input_tp": "-1.76",
+    "input_lra": "3.60",
+    "input_thresh": "-25.06",
+    "output_i": "-14.76",
+    "output_tp": "-1.70",
+    "output_lra": "3.10",
+    "output_thresh": "-25.19",
+    "normalization_type": "dynamic",
+    "target_offset": "0.26"
+  },
+  "sha256": {
+    "107-mbeumo-united.mp4": "92c917a37df74b4aa96e3a00aee08562857f665ff5978bf84a84fcafc5355056",
+    "107-mbeumo-united.srt": "73ccd6ccf08a2b687d190d2538bd3fbe12fc4e353c876ba6b79b44270874a629",
+    "poster-1080x1920.jpg": "babe03bb3226908f3e6aee1ea8cf4b940b8fc0bc62e175f0d07889958188c010",
+    "poster-2160x3840.jpg": "caee9a3dd0d0d733c2405ed677a76ec8f5d8e3f42294ac7924495bfbbf180a16",
+    "motion-coverage.json": "21a895cdc7c061528f2d8c798bdd2eb9ddea1708888c171a86aa266b8403b4b6"
+  }
+}

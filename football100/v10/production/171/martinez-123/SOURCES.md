@@ -1,0 +1,21 @@
+# 171 · The save in minute 123
+
+Event key `2022-12-18-wc-final-emi-martinez-123rd-minute-save`. FIFA’s match account confirms the score was 3–3 after Kylian Mbappé’s 118′ penalty had completed his hat-trick. Randal Kolo Muani shot in the 123rd minute, and Emiliano Martínez saved with his outstretched left leg. Martínez then saved Kingsley Coman’s penalty and Gonzalo Montiel converted the winner in a 4–2 shoot-out. It was Argentina’s third World Cup title. [FIFA match reconstruction](https://www.fifa.com/en/tournaments/mens/worldcup/articles/argentina-france-2022-final-greatest-games) · [FIFA account with the 123′ timing](https://www.fifa.com/es/articles/lionel-messi-catar-2022-copa-mundial)
+
+## Original picture
+
+Bizarre Man Films’ own 343-second handheld camera chronicles the post-final street celebration in Villa Urquiza, Buenos Aires. Original credits and date appear in the opening card on the source, outside the selected windows. The scene and architecture remain geographically continuous. On 1 December 2026 the public uploader metadata returned “Creative Commons Attribution license (reuse allowed)” and 111 views. This 2022 source is attributed under CC BY 3.0. The Short removes its uniform technical black border, preserves its complete original picture, and replaces audio. The standalone opening cover and factual date distinguish these reactions in Argentina from the match in Qatar. [Bizarre Man Films original](https://www.youtube.com/watch?v=S6NQhYgxR6g) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+Three other open metadata fields were found. `MWRGO3YzB6U` showed broadcast footage with a visible screen reflection, and `bvwmIHdTCQ8` watermarks the underlying EFE video in its opening. Their uploaders’ declarations do not establish original rights. `W41_097g1gE` combines multiple views without clear individual authorship. Those three files and alcon ph’s alternate Maradona family home edit were inspected separately and excluded. Alcon ph’s work centres on a different place and its precise recorded day cannot be inferred merely from the 20 December upload. [Original lead](https://www.youtube.com/watch?v=ZcUpunXpj5U)
+
+## Photographs and edit
+
+- Bryan Berlin / WikiPortraits. Real Argentina goalkeeper Emiliano Martínez during Argentina v Egypt, 7 July 2026. Cropped and dated on the poster. [Original and CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-135.jpg)
+- Hossein Zohrevand / Tasnim News Agency. Real Lionel Messi during the 2022 World Cup, fist raised during the group match against Mexico. Cropped, credited, and dated to the 2022 tournament. [Original and CC BY 4.0](https://commons.wikimedia.org/wiki/File:Lionel_Messi_WC2022.jpg)
+- Supporterhéninois, 25 November 2020. Real Randal Kolo Muani warming up for Nantes. The crop is clearly dated and retains the underlying CC0 grant. [Portrait](https://commons.wikimedia.org/wiki/File:Randal_Kolo_Muani_2020.jpg) · [Photographer original](https://commons.wikimedia.org/wiki/File:RC_Lens_-_FC_Nantes_(25-11-2020)_13.jpg)
+
+The compiled video and poster adaptation are offered under CC BY-SA 4.0 with independent branding and other assets’ licences retained. `media/neon-boot-save.png` is an ImageGen original, a transparent neo-synthwave boot and ball at contact. Its brief scale pulse sits below the authentic footage. The Argentina and France flags are separately drawn and accompany the equal score. The UK narration, kick, short number tones and 112 bpm sound bed are original to the edition. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Exact edit plan](171-edl.json)
+
+## Distinctness
+
+The save and 2022 final differ from the 2026 Argentina–Spain World Cup final in 167, the 2014 late Iran goal in 169, and the 2021 Copa América win in the separate planned 170. The original, unfinished 171 plan was Messi’s five-goal night against Leverkusen. Its official Champions League footage remains available for factual reference. FIFA’s retrospective and historic clips document continuing interest. The first-party neighbourhood footage provides the documentary images. No other approved episode tells the 123rd-minute save.

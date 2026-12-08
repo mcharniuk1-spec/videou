@@ -1,0 +1,13 @@
+{
+  "sources": {
+    "lusa": {"file":"media/lusa-belem.webm","title":"Cristiano Ronaldo diz que o melhor de tudo seria o título no Mundial 2014","by":"Agência LUSA","licence":"https://creativecommons.org/licenses/by/3.0/","box":[44,610,992,546]}
+  },
+  "beats": [
+    [{"kind":"poster","seconds":0.5833333333},{"kind":"motion","seconds":1.625,"clip":"lusa","source_in":71.25,"label":"RONALDO AFTER THE PRESENTATION"},{"kind":"motion","clip":"lusa","source_in":151.25,"label":"RONALDO WEARING THE INSIGNIA"}],
+    [{"kind":"awards","seconds":3.25},{"kind":"motion","seconds":2.58333,"clip":"lusa","source_in":3.30,"label":"RONALDO AT BELÉM, ONE WEEK LATER"},{"kind":"motion","clip":"lusa","source_in":159.8,"label":"BELÉM INSIGNIA, 20 JAN 2014"}],
+    [{"kind":"motion","seconds":3.33333,"clip":"lusa","source_in":6.40,"label":"CAVACO SILVA PLACES THE INSIGNIA"},{"kind":"motion","seconds":3.25,"clip":"lusa","source_in":12.60,"label":"RONALDO AND PRESIDENT CAVACO SILVA"},{"kind":"motion","clip":"lusa","source_in":87.10,"label":"PRESIDENT CAVACO SILVA AT BELÉM"}],
+    [{"kind":"motion","clip":"lusa","source_in":19.50,"label":"RONALDO’S ORIGINAL PORTUGUESE AUDIO"}],
+    [{"kind":"winner","seconds":3.33333},{"kind":"motion","seconds":2.95833,"clip":"lusa","source_in":59.3,"label":"JANUARY ARCHIVE / RONALDO AT BELÉM"},{"kind":"table","seconds":3.20833},{"kind":"debt","seconds":3.20833},{"kind":"motion","clip":"lusa","source_in":78.80,"label":"JANUARY ARCHIVE / BELÉM CEREMONY"}],
+    [{"kind":"motion","seconds":2.33333,"clip":"lusa","source_in":155.15,"label":"RONALDO AT BELÉM / 20 JAN 2014"},{"kind":"cover"}]
+  ]
+}

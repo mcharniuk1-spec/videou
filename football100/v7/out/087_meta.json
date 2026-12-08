@@ -1,0 +1,103 @@
+{
+ "no": 87,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/087_klopp_says_fifa_is_worse_than_in_bla.mp4",
+ "total": 49.266666666666666,
+ "outro_start": 43.47,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 5.4,
+   "end": 7.166666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 10.733333333333333,
+   "end": 12.733333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 21.133333333333333,
+   "end": 23.133333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 25.733333333333334,
+   "end": 27.233333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 30.466666666666665,
+   "end": 32.46666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 35.8,
+   "end": 37.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 39.1,
+   "end": 40.86666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/087/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Rabat, March 2027",
+   "a": 37.43333333333333,
+   "b": 38.833333333333336
+  }
+ ],
+ "caption_sprites": 122,
+ "whoosh": [
+  0.0,
+  5.25,
+  10.583333333333332,
+  20.983333333333334,
+  25.583333333333336,
+  30.316666666666666,
+  35.65,
+  38.95,
+  43.37
+ ],
+ "shots": 14
+}

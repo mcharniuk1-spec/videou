@@ -1,0 +1,11 @@
+W1201 16:19:45.001000 67377 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Narration: 45.669s
+[2026-12-01 16:19:52.958] [ctranslate2] [thread 13580364] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+109 timed words 40 captions 74% exact ASR token alignment
+475 points out of 500. Golden Boy went to a centre -back. Here, S. Webhau Kubarisi made his case. In July, the 19 -year -old played every minute of Spain's eight World Cup games. The whole team conceded just once. Spain beat Argentina 1 -0 in extra time. That night, Kubarisi was named FIFA's best young player. A different vote came in November. Remember, Tuto Esport's 50 journalists gave him 95 % of the possible points. Marte's delict had been the only defender to win it back in 2018. Kubarzi became Barcelona's fifth winner. Who's the next defender who could win it? More at aboutfootball .uk

@@ -1,0 +1,200 @@
+{
+  "fps": 24,
+  "total_frames": 697,
+  "source_rectangle": [
+    0,
+    0,
+    1080,
+    1920
+  ],
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 36,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 36.0,
+      "source_end_seconds": 37.5,
+      "content": "Pre-match close Ra\u00fal begins speaking"
+    },
+    {
+      "start_frame": 36,
+      "end_frame": 68,
+      "source_key": "stadium",
+      "source_id": "f7oh5qEaNH4",
+      "source_start_seconds": 0.35,
+      "source_end_seconds": 1.6833333,
+      "content": "Opening-day crowd raises its arms inside the ground"
+    },
+    {
+      "start_frame": 68,
+      "end_frame": 94,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 18.28,
+      "source_end_seconds": 19.3633333,
+      "content": "Wide recording of Ra\u00fal pre-match with an authentic Mexico jacket crest"
+    },
+    {
+      "start_frame": 94,
+      "end_frame": 109,
+      "source_key": "dressing_room",
+      "source_id": "Q-4rvLwFirI",
+      "source_start_seconds": 5.67,
+      "source_end_seconds": 6.295,
+      "content": "Ra\u00fal\u2019s number nine in the opening-day dressing room"
+    },
+    {
+      "start_frame": 109,
+      "end_frame": 167,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 15.44,
+      "source_end_seconds": 17.8566667,
+      "content": "Pre-match Ra\u00fal responds on team camera"
+    },
+    {
+      "start_frame": 167,
+      "end_frame": 202,
+      "source_key": "stadium",
+      "source_id": "f7oh5qEaNH4",
+      "source_start_seconds": 3.55,
+      "source_end_seconds": 5.0083333,
+      "content": "Stadium motion under the roof, 11 June"
+    },
+    {
+      "start_frame": 202,
+      "end_frame": 251,
+      "source_key": "stadium",
+      "source_id": "f7oh5qEaNH4",
+      "source_start_seconds": 43.0,
+      "source_end_seconds": 45.0416667,
+      "content": "Wide unbroken scan of the packed opening-day stands"
+    },
+    {
+      "start_frame": 251,
+      "end_frame": 265,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 54.1,
+      "source_end_seconds": 54.6833333,
+      "content": "Ra\u00fal describes the prospect of a first World Cup goal before kick-off"
+    },
+    {
+      "start_frame": 265,
+      "end_frame": 280,
+      "source_key": "dressing_room",
+      "source_id": "Q-4rvLwFirI",
+      "source_start_seconds": 14.54,
+      "source_end_seconds": 15.165,
+      "content": "Alvarado\u2019s number 25 inside the dressing room"
+    },
+    {
+      "start_frame": 280,
+      "end_frame": 295,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 55.26,
+      "source_end_seconds": 55.885,
+      "content": "Ra\u00fal speaks in close-up in the original interview"
+    },
+    {
+      "start_frame": 295,
+      "end_frame": 328,
+      "source_key": "dressing_room",
+      "source_id": "Q-4rvLwFirI",
+      "source_start_seconds": 1.08,
+      "source_end_seconds": 2.455,
+      "content": "Moving sweep across actual Mexico shirt backs and name plates"
+    },
+    {
+      "start_frame": 328,
+      "end_frame": 372,
+      "source_key": "stadium",
+      "source_id": "f7oh5qEaNH4",
+      "source_start_seconds": 50.55,
+      "source_end_seconds": 52.3833333,
+      "content": "Opening-day atmosphere with far-post comic ball accent"
+    },
+    {
+      "start_frame": 372,
+      "end_frame": 421,
+      "source_key": "fans",
+      "source_id": "SZYSO7uC9gg",
+      "source_start_seconds": 0.15,
+      "source_end_seconds": 2.1916667,
+      "content": "Mexico Fan Fest reacts to the 67th-minute goal"
+    },
+    {
+      "start_frame": 421,
+      "end_frame": 464,
+      "source_key": "fans",
+      "source_id": "SZYSO7uC9gg",
+      "source_start_seconds": 11.03,
+      "source_end_seconds": 12.8216667,
+      "content": "Angled first-party Fan Fest reaction"
+    },
+    {
+      "start_frame": 464,
+      "end_frame": 521,
+      "source_key": "fans",
+      "source_id": "SZYSO7uC9gg",
+      "source_start_seconds": 24.62,
+      "source_end_seconds": 26.995,
+      "content": "Fans hug and cheer after the goal"
+    },
+    {
+      "start_frame": 521,
+      "end_frame": 568,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 37.58,
+      "source_end_seconds": 39.5383333,
+      "content": "Ra\u00fal speaking about his father before the game"
+    },
+    {
+      "start_frame": 568,
+      "end_frame": 611,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 40.12,
+      "source_end_seconds": 41.9116667,
+      "content": "Close of Ra\u00fal continuing about his father"
+    },
+    {
+      "start_frame": 611,
+      "end_frame": 645,
+      "source_key": "stadium",
+      "source_id": "f7oh5qEaNH4",
+      "source_start_seconds": 46.55,
+      "source_end_seconds": 47.9666667,
+      "content": "Opening-day stadium roof and supporters"
+    },
+    {
+      "start_frame": 645,
+      "end_frame": 697,
+      "source_key": "interview",
+      "source_id": "GUgANaEz7s0",
+      "source_start_seconds": 33.29,
+      "source_end_seconds": 35.4566667,
+      "content": "Clean thumbnail on a moving, first-party Ra\u00fal close-up"
+    }
+  ],
+  "clean_thumbnail_time": 28.541666666666668,
+  "documentary_context": {
+    "start_frame": 374,
+    "end_frame": 403,
+    "text": "FAN FEST"
+  },
+  "art_overlay": {
+    "start_frame": 345,
+    "end_frame": 370,
+    "box": [
+      60,
+      1277,
+      720,
+      1550
+    ],
+    "description": "Original comic ball path as the narrated cross is explained."
+  }
+}

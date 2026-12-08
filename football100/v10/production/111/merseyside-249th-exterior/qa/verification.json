@@ -1,0 +1,140 @@
+{
+  "cuts": 25,
+  "native_frame_differences": 588,
+  "native_within_shot_steps": 627,
+  "maximum_picture_error": 2.8332,
+  "camera_frames": {
+    "3PGBSfz8H_c": 261,
+    "lqp9R7YfF7M": 144,
+    "bCd3-Z9L0hI": 110,
+    "O8m9NkXBjP8": 137
+  },
+  "cues": 25,
+  "loudness": "Integrated loudness:\n    I:         -14.6 LUFS\n    Threshold: -25.9 LUFS\n\n  Loudness range:\n    LRA:         3.5 LU\n    Threshold: -35.8 LUFS\n    LRA low:   -17.6 LUFS\n    LRA high:  -14.1 LUFS\n\n  True peak:\n    Peak:       -1.4 dBFS\n[out#0/null @ 0x9b0c60300] video:0KiB audio:4752KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:27.60 bitrate=N/A speed= 269x elapsed=0:00:00.10",
+  "digests": {
+    "111-merseyside-249th.mp4": "1a4782140df0bd4a928ea7200ff2319af84d0fb27fcd67f1e665480e27439c1a",
+    "111-merseyside-249th.srt": "352a04ef7b253c9dd89d2194e9bc3598b2fd0e0846fe46303252e76bc7523b67",
+    "poster-1080x1920.jpg": "b67fa068ae0323f88afee669818dc14b78902dc2d889b2129b4b6dad87df9cc6",
+    "poster-2160x3840.jpg": "617abd70f42bc7307bcbde7e89a48c57250cc3169a4e11d696f87723bf4cf691"
+  },
+  "master": "111-merseyside-249th.mp4",
+  "sha256": "1a4782140df0bd4a928ea7200ff2319af84d0fb27fcd67f1e665480e27439c1a",
+  "fps": 24,
+  "frames": 662,
+  "real_motion_ranges": [
+    [
+      10,
+      35
+    ],
+    [
+      35,
+      60
+    ],
+    [
+      60,
+      85
+    ],
+    [
+      85,
+      108
+    ],
+    [
+      108,
+      135
+    ],
+    [
+      135,
+      158
+    ],
+    [
+      158,
+      184
+    ],
+    [
+      184,
+      198
+    ],
+    [
+      215,
+      240
+    ],
+    [
+      240,
+      260
+    ],
+    [
+      260,
+      287
+    ],
+    [
+      287,
+      314
+    ],
+    [
+      314,
+      340
+    ],
+    [
+      360,
+      369
+    ],
+    [
+      369,
+      397
+    ],
+    [
+      397,
+      425
+    ],
+    [
+      425,
+      454
+    ],
+    [
+      454,
+      479
+    ],
+    [
+      479,
+      505
+    ],
+    [
+      505,
+      526
+    ],
+    [
+      526,
+      549
+    ],
+    [
+      549,
+      574
+    ],
+    [
+      574,
+      602
+    ],
+    [
+      602,
+      632
+    ],
+    [
+      632,
+      662
+    ]
+  ],
+  "generated_ranges": [
+    [
+      198,
+      215
+    ],
+    [
+      340,
+      360
+    ]
+  ],
+  "real_motion_frames": 615,
+  "generated_frames": 37,
+  "real_motion_pct": 92.9003,
+  "generated_pct": 5.5891
+}

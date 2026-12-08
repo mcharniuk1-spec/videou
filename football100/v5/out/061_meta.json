@@ -1,0 +1,103 @@
+{
+ "no": 61,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/061_hurzeler_says_he_is_fully_committed.mp4",
+ "total": 45.833333333333336,
+ "outro_start": 39.6,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.8,
+   "end": 7.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 11.2,
+   "end": 12.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 16.1,
+   "end": 18.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 20.266666666666666,
+   "end": 22.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 24.533333333333335,
+   "end": 26.533333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 33.1,
+   "end": 34.86666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 37.333333333333336,
+   "end": 38.833333333333336,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/061/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Fully committed",
+   "a": 9.766666666666667,
+   "b": 11.033333333333333
+  }
+ ],
+ "caption_sprites": 116,
+ "whoosh": [
+  0.0,
+  5.6499999999999995,
+  11.049999999999999,
+  15.950000000000001,
+  20.116666666666667,
+  24.383333333333336,
+  32.95,
+  37.18333333333334,
+  39.5
+ ],
+ "shots": 14
+}

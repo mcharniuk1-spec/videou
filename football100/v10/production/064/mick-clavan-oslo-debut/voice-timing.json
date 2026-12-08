@@ -1,0 +1,224 @@
+{
+  "total_frames": 743,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.893265,
+      "spoken": "In 1948, a 19 -year -old nicknamed Mickey Mouse changed this match."
+    },
+    {
+      "start": 5.208333333333333,
+      "end": 10.267086,
+      "spoken": "Norway went one up in Oslo. Then the Dutch debutant, Mika Klavon, got his chance."
+    },
+    {
+      "start": 10.583333333333334,
+      "end": 14.968844,
+      "spoken": "Case arrivers set him up. The clavon made it one all in the 33rd minute."
+    },
+    {
+      "start": 15.458333333333334,
+      "end": 21.6428,
+      "spoken": "Kok van de Ayr tamed won it in the 77th, 2 -1, the Netherlands first ever win over Norway."
+    },
+    {
+      "start": 21.958333333333332,
+      "end": 28.99339,
+      "spoken": "Klavon scored in each of his first three internationals, his last cap nearly 17 years after that debut."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 1.3,
+      "text": "IN 1948,",
+      "beat": 0
+    },
+    {
+      "start": 1.3,
+      "end": 2.48,
+      "text": "A 19-YEAR-OLD",
+      "beat": 0
+    },
+    {
+      "start": 2.48,
+      "end": 2.94,
+      "text": "NICKNAMED",
+      "beat": 0
+    },
+    {
+      "start": 2.94,
+      "end": 3.62,
+      "text": "MICKEY MOUSE",
+      "beat": 0
+    },
+    {
+      "start": 3.62,
+      "end": 4.8933,
+      "text": "CHANGED THIS MATCH.",
+      "beat": 0
+    },
+    {
+      "start": 5.2083,
+      "end": 5.6683,
+      "text": "NORWAY WENT",
+      "beat": 1
+    },
+    {
+      "start": 5.6683,
+      "end": 6.0283,
+      "text": "ONE UP",
+      "beat": 1
+    },
+    {
+      "start": 6.0283,
+      "end": 7.0483,
+      "text": "IN OSLO.",
+      "beat": 1
+    },
+    {
+      "start": 7.0483,
+      "end": 7.7083,
+      "text": "THEN THE DUTCH",
+      "beat": 1
+    },
+    {
+      "start": 7.7083,
+      "end": 8.4083,
+      "text": "DEBUTANT,",
+      "beat": 1
+    },
+    {
+      "start": 8.4083,
+      "end": 9.3683,
+      "text": "MICK CLAVAN,",
+      "beat": 1
+    },
+    {
+      "start": 9.3683,
+      "end": 10.2671,
+      "text": "GOT HIS CHANCE.",
+      "beat": 1
+    },
+    {
+      "start": 10.5833,
+      "end": 11.2633,
+      "text": "KEES RIJVERS",
+      "beat": 2
+    },
+    {
+      "start": 11.2633,
+      "end": 12.3233,
+      "text": "SET HIM UP.",
+      "beat": 2
+    },
+    {
+      "start": 12.3233,
+      "end": 13.0633,
+      "text": "CLAVAN MADE IT",
+      "beat": 2
+    },
+    {
+      "start": 13.0633,
+      "end": 13.5433,
+      "text": "1–1",
+      "beat": 2
+    },
+    {
+      "start": 13.5433,
+      "end": 13.8233,
+      "text": "IN THE",
+      "beat": 2
+    },
+    {
+      "start": 13.8233,
+      "end": 14.9688,
+      "text": "33RD MINUTE.",
+      "beat": 2
+    },
+    {
+      "start": 15.4583,
+      "end": 16.2283,
+      "text": "COCK VAN DER",
+      "beat": 3
+    },
+    {
+      "start": 16.2283,
+      "end": 16.9583,
+      "text": "TUYN WON IT",
+      "beat": 3
+    },
+    {
+      "start": 16.9583,
+      "end": 17.9183,
+      "text": "IN THE 77TH.",
+      "beat": 3
+    },
+    {
+      "start": 17.9183,
+      "end": 19.3583,
+      "text": "2–1.",
+      "beat": 3
+    },
+    {
+      "start": 19.3583,
+      "end": 19.7383,
+      "text": "THE NETHERLANDS’",
+      "beat": 3
+    },
+    {
+      "start": 19.7383,
+      "end": 20.8183,
+      "text": "FIRST EVER WIN",
+      "beat": 3
+    },
+    {
+      "start": 20.8183,
+      "end": 21.6428,
+      "text": "OVER NORWAY.",
+      "beat": 3
+    },
+    {
+      "start": 21.9583,
+      "end": 22.6583,
+      "text": "CLAVAN SCORED",
+      "beat": 4
+    },
+    {
+      "start": 22.6583,
+      "end": 23.3583,
+      "text": "IN EACH OF",
+      "beat": 4
+    },
+    {
+      "start": 23.3583,
+      "end": 24.0583,
+      "text": "HIS FIRST THREE",
+      "beat": 4
+    },
+    {
+      "start": 24.0583,
+      "end": 25.2783,
+      "text": "INTERNATIONALS.",
+      "beat": 4
+    },
+    {
+      "start": 25.2783,
+      "end": 26.1583,
+      "text": "HIS LAST CAP?",
+      "beat": 4
+    },
+    {
+      "start": 26.1583,
+      "end": 27.7383,
+      "text": "NEARLY 17 YEARS",
+      "beat": 4
+    },
+    {
+      "start": 27.7383,
+      "end": 28.9934,
+      "text": "AFTER THAT DEBUT.",
+      "beat": 4
+    }
+  ]
+}

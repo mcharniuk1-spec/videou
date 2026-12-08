@@ -1,0 +1,77 @@
+{
+  "frames": 717,
+  "duration_seconds": 29.875,
+  "aac_sample_rate": 44100,
+  "shots": 13,
+  "actual_camera_files": [
+    "altidore.webm",
+    "donovan-full.webm",
+    "donovan-hd.webm",
+    "donovan-klinsmann.webm"
+  ],
+  "actual_camera_shots": 12,
+  "actual_camera_frames": 707,
+  "actual_camera_seconds": 29.458333333333332,
+  "actual_camera_percent": 98.6053,
+  "still_only_frames": 10,
+  "generated_only_frames": 0,
+  "generated_overlay_frames": 22,
+  "generated_overlay_seconds": 0.9166666666666666,
+  "generated_overlay_percent": 3.0683,
+  "generated_overlay_range": [
+    417,
+    439
+  ],
+  "maximum_source_window_greyscale_mae_0_to_255": 1.9930217978395062,
+  "source_window_mae": [
+    1.984960133744856,
+    1.7992436941251597,
+    1.9636073106688778,
+    1.933912037037037,
+    1.7600729517396183,
+    1.8905041152263375,
+    1.8157141772920462,
+    1.9930217978395062,
+    1.8970712560386473,
+    1.9926379811183732,
+    1.9501752645502646,
+    1.985488258877434
+  ],
+  "caps_cues": 29,
+  "synchronised_original_quotes": [
+    {
+      "first_frame": 10,
+      "end_seconds": 2.4266666666666667,
+      "camera": "donovan-full.webm",
+      "actor": "Landon Donovan",
+      "source_in": 423.89,
+      "source_out": 425.9,
+      "normalised_waveform_similarity": 0.5814,
+      "offset_ms": -0.25
+    },
+    {
+      "first_frame": 311,
+      "end_seconds": 14.698333333333334,
+      "camera": "altidore.webm",
+      "actor": "Jozy Altidore",
+      "source_in": 34.88,
+      "source_out": 36.62,
+      "normalised_waveform_similarity": 0.7092,
+      "offset_ms": -29.833
+    },
+    {
+      "first_frame": 620,
+      "end_seconds": 29.423041666666666,
+      "camera": "donovan-full.webm",
+      "actor": "Landon Donovan",
+      "source_in": 17.74,
+      "source_out": 21.33,
+      "normalised_waveform_similarity": 0.7318,
+      "offset_ms": 3.917
+    }
+  ],
+  "cover_second": 0.35,
+  "lufs": -14.49,
+  "true_peak_dbtp": -3.14,
+  "sha256": "4f0a1afe4bd775dd51ae85bc0e1274e4a828b4d02aa67342fb116c9eb9aadf1a"
+}

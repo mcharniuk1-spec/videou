@@ -1,0 +1,66 @@
+{
+  "master": "091-ronaldo-belem-reel.mp4",
+  "sha256": "0c577c2228cf774fa7a913d6bf7041cf237c501bf82e5f1f31f18f031c780f41",
+  "fps": 24,
+  "frames": 675,
+  "real_motion_ranges": [
+    [
+      0,
+      56
+    ],
+    [
+      56,
+      106
+    ],
+    [
+      106,
+      125
+    ],
+    [
+      156,
+      216
+    ],
+    [
+      216,
+      287
+    ],
+    [
+      287,
+      348
+    ],
+    [
+      348,
+      400
+    ],
+    [
+      400,
+      472
+    ],
+    [
+      472,
+      519
+    ],
+    [
+      551,
+      622
+    ],
+    [
+      622,
+      675
+    ]
+  ],
+  "generated_ranges": [
+    [
+      125,
+      156
+    ],
+    [
+      519,
+      551
+    ]
+  ],
+  "real_motion_frames": 612,
+  "generated_frames": 63,
+  "real_motion_pct": 90.6667,
+  "generated_pct": 9.3333
+}

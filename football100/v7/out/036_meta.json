@@ -1,0 +1,87 @@
+{
+ "no": 36,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/036_monza_striker_gustavo_varela_leads_s.mp4",
+ "total": 47.733333333333334,
+ "outro_start": 42.09,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/036/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.1,
+   "end": 6.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/036/s02.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 12.7,
+   "end": 14.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/036/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 20.3,
+   "end": 23.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/036/s04.mp4",
+   "clip_dur": 2.767,
+   "frames": 66
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 27.533333333333335,
+   "end": 29.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/036/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 33.6,
+   "end": 35.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/036/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 39.86666666666667,
+   "end": 41.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/036/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 117,
+ "whoosh": [
+  0.0,
+  3.9499999999999997,
+  12.549999999999999,
+  20.150000000000002,
+  27.383333333333336,
+  33.45,
+  39.71666666666667,
+  41.989999999999995
+ ],
+ "shots": 15
+}

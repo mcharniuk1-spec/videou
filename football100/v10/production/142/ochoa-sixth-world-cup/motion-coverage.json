@@ -1,0 +1,74 @@
+{
+  "master": "142-ochoa-sixth-world-cup.mp4",
+  "sha256": "b0f7744c06368da6df692df2677321aed8c600deee3c2a3daef7af9aee37c0bb",
+  "fps": 24,
+  "frames": 774,
+  "real_motion_ranges": [
+    [
+      0,
+      43
+    ],
+    [
+      43,
+      70
+    ],
+    [
+      70,
+      108
+    ],
+    [
+      108,
+      149
+    ],
+    [
+      149,
+      274
+    ],
+    [
+      274,
+      330
+    ],
+    [
+      330,
+      355
+    ],
+    [
+      355,
+      434
+    ],
+    [
+      434,
+      501
+    ],
+    [
+      501,
+      563
+    ],
+    [
+      563,
+      586
+    ],
+    [
+      586,
+      658
+    ],
+    [
+      658,
+      713
+    ],
+    [
+      713,
+      774
+    ]
+  ],
+  "generated_ranges": [
+    [
+      407,
+      431
+    ]
+  ],
+  "real_motion_frames": 774,
+  "generated_frames": 24,
+  "real_motion_pct": 100.0,
+  "generated_pct": 3.1008
+}

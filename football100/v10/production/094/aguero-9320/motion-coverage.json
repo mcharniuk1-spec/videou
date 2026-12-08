@@ -1,0 +1,30 @@
+{
+  "master": "094-aguero-9320.mp4",
+  "sha256": "09eadd5e6ea027e8fa3d00a4a9addb144eb6c55c437d6f74e5cf8ab823760193",
+  "fps": 24,
+  "frames": 695,
+  "real_motion_ranges": [
+    [
+      0,
+      76
+    ],
+    [
+      105,
+      403
+    ],
+    [
+      429,
+      695
+    ]
+  ],
+  "generated_ranges": [
+    [
+      403,
+      429
+    ]
+  ],
+  "real_motion_frames": 640,
+  "generated_frames": 26,
+  "real_motion_pct": 92.0863,
+  "generated_pct": 3.741
+}

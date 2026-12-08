@@ -1,0 +1,160 @@
+{
+  "fps": 24,
+  "duration": 52.875,
+  "source": "media/realmadrid-original.webm",
+  "shots": [
+    {
+      "scene": "poster",
+      "start_frame": 0,
+      "end_frame": 30,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": ""
+    },
+    {
+      "scene": "archive",
+      "start_frame": 30,
+      "end_frame": 141,
+      "headline": "LOOK AT THE SHIRT",
+      "detail": "THE NUMBER IS THE CONTRACT YEAR",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 40.09,
+      "source_out": 44.715
+    },
+    {
+      "scene": "archive",
+      "start_frame": 141,
+      "end_frame": 202,
+      "headline": "REAL MADRID RENEWAL",
+      "detail": "THE DEAL WAS DUE TO RUN TO SUMMER 2021",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 10.7,
+      "source_out": 13.2417
+    },
+    {
+      "scene": "ink",
+      "start_frame": 202,
+      "end_frame": 269,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": ""
+    },
+    {
+      "scene": "archive",
+      "start_frame": 269,
+      "end_frame": 328,
+      "headline": "THE SIGNATURE",
+      "detail": "CRISTIANO RONALDO SIGNS THE EXTENSION",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 2.7,
+      "source_out": 5.1583
+    },
+    {
+      "scene": "archive",
+      "start_frame": 328,
+      "end_frame": 426,
+      "headline": "FLORENTINO PÉREZ",
+      "detail": "REAL MADRID’S PRESIDENT BESIDE RONALDO",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 6.05,
+      "source_out": 10.1333
+    },
+    {
+      "scene": "archive",
+      "start_frame": 426,
+      "end_frame": 541,
+      "headline": "AGE 31 AT THE SIGNING",
+      "detail": "RONALDO’S STATED AMBITION",
+      "metric": "PLAY TO 41",
+      "metric_detail": "REPORTED AT THE NOVEMBER 2016 PRESS CONFERENCE",
+      "source_in": 14.0,
+      "source_out": 18.7917
+    },
+    {
+      "scene": "archive",
+      "start_frame": 541,
+      "end_frame": 590,
+      "headline": "THE HANDSHAKE",
+      "detail": "TWO MORE EUROPEAN TITLES WOULD FOLLOW",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 20.0,
+      "source_out": 22.0417
+    },
+    {
+      "scene": "cup",
+      "start_frame": 590,
+      "end_frame": 695,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": ""
+    },
+    {
+      "scene": "archive",
+      "start_frame": 695,
+      "end_frame": 759,
+      "headline": "THE NEXT CHAPTER",
+      "detail": "THE TRANSFER WAS ANNOUNCED ON 10 JULY 2018",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 23.12,
+      "source_out": 25.7867
+    },
+    {
+      "scene": "deal",
+      "start_frame": 759,
+      "end_frame": 891,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": ""
+    },
+    {
+      "scene": "calendar",
+      "start_frame": 891,
+      "end_frame": 996,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": ""
+    },
+    {
+      "scene": "archive",
+      "start_frame": 996,
+      "end_frame": 1126,
+      "headline": "HE LEFT IN 2018",
+      "detail": "THE SHIRT IN THIS ARCHIVE STILL SAYS 2021",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 35.12,
+      "source_out": 40.5367
+    },
+    {
+      "scene": "archive",
+      "start_frame": 1126,
+      "end_frame": 1190,
+      "headline": "WHICH SHIRT NUMBER STICKS?",
+      "detail": "CRISTIANO RONALDO AND FLORENTINO PÉREZ",
+      "metric": "",
+      "metric_detail": "",
+      "source_in": 31.72,
+      "source_out": 34.3867
+    },
+    {
+      "scene": "poster",
+      "start_frame": 1190,
+      "end_frame": 1269,
+      "headline": "",
+      "detail": "",
+      "metric": "",
+      "metric_detail": ""
+    }
+  ]
+}

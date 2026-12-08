@@ -1,0 +1,195 @@
+{
+  "total_frames": 695,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.918798,
+      "spoken": "At 90 minutes, City were losing. At 93 -20, they were champions."
+    },
+    {
+      "start": 5.25,
+      "end": 13.407392,
+      "spoken": "United had one at Sunderland. City were two one down to 10 man QPR, then Eddin Ejeco headed in the equalizer."
+    },
+    {
+      "start": 13.708333333333334,
+      "end": 20.789558,
+      "spoken": "Balotelli slipped it back to Erguero, who stayed up and finished. 3 -2, City won the league on goal difference."
+    },
+    {
+      "start": 21.291666666666668,
+      "end": 26.778968,
+      "spoken": "44 years since their last league title. By the next day, Manchester was blue."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 1.12,
+      "text": "AT 90 MINUTES,",
+      "beat": 0
+    },
+    {
+      "start": 1.12,
+      "end": 1.62,
+      "text": "CITY WERE",
+      "beat": 0
+    },
+    {
+      "start": 1.62,
+      "end": 2.52,
+      "text": "LOSING.",
+      "beat": 0
+    },
+    {
+      "start": 2.52,
+      "end": 3.94,
+      "text": "AT 93:20,",
+      "beat": 0
+    },
+    {
+      "start": 3.94,
+      "end": 4.12,
+      "text": "THEY WERE",
+      "beat": 0
+    },
+    {
+      "start": 4.12,
+      "end": 4.9188,
+      "text": "CHAMPIONS.",
+      "beat": 0
+    },
+    {
+      "start": 5.25,
+      "end": 6.13,
+      "text": "UNITED HAD WON",
+      "beat": 1
+    },
+    {
+      "start": 6.13,
+      "end": 7.41,
+      "text": "AT SUNDERLAND.",
+      "beat": 1
+    },
+    {
+      "start": 7.41,
+      "end": 8.45,
+      "text": "CITY WERE 2–1",
+      "beat": 1
+    },
+    {
+      "start": 8.45,
+      "end": 8.93,
+      "text": "DOWN TO",
+      "beat": 1
+    },
+    {
+      "start": 8.93,
+      "end": 10.81,
+      "text": "10-MAN QPR.",
+      "beat": 1
+    },
+    {
+      "start": 10.81,
+      "end": 11.83,
+      "text": "THEN EDIN DŽEKO",
+      "beat": 1
+    },
+    {
+      "start": 11.83,
+      "end": 12.57,
+      "text": "HEADED IN",
+      "beat": 1
+    },
+    {
+      "start": 12.57,
+      "end": 13.4074,
+      "text": "THE EQUALISER.",
+      "beat": 1
+    },
+    {
+      "start": 13.7083,
+      "end": 14.6683,
+      "text": "BALOTELLI SLIPPED IT",
+      "beat": 2
+    },
+    {
+      "start": 14.6683,
+      "end": 15.9083,
+      "text": "BACK TO AGÜERO,",
+      "beat": 2
+    },
+    {
+      "start": 15.9083,
+      "end": 16.4883,
+      "text": "WHO STAYED UP",
+      "beat": 2
+    },
+    {
+      "start": 16.4883,
+      "end": 17.5083,
+      "text": "AND FINISHED.",
+      "beat": 2
+    },
+    {
+      "start": 17.5083,
+      "end": 18.4883,
+      "text": "3–2.",
+      "beat": 2
+    },
+    {
+      "start": 18.4883,
+      "end": 19.0083,
+      "text": "CITY WON",
+      "beat": 2
+    },
+    {
+      "start": 19.0083,
+      "end": 19.4283,
+      "text": "THE LEAGUE",
+      "beat": 2
+    },
+    {
+      "start": 19.4283,
+      "end": 20.7896,
+      "text": "ON GOAL DIFFERENCE.",
+      "beat": 2
+    },
+    {
+      "start": 21.2917,
+      "end": 22.1917,
+      "text": "44 YEARS",
+      "beat": 3
+    },
+    {
+      "start": 22.1917,
+      "end": 23.2717,
+      "text": "SINCE THEIR LAST",
+      "beat": 3
+    },
+    {
+      "start": 23.2717,
+      "end": 24.4117,
+      "text": "LEAGUE TITLE.",
+      "beat": 3
+    },
+    {
+      "start": 24.4117,
+      "end": 24.6717,
+      "text": "BY THE",
+      "beat": 3
+    },
+    {
+      "start": 24.6717,
+      "end": 25.5317,
+      "text": "NEXT DAY,",
+      "beat": 3
+    },
+    {
+      "start": 25.5317,
+      "end": 26.779,
+      "text": "MANCHESTER WAS BLUE.",
+      "beat": 3
+    }
+  ]
+}

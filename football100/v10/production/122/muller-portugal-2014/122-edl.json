@@ -1,0 +1,183 @@
+{
+  "fps": 24,
+  "frames": 752,
+  "camera_area": [
+    0,
+    450,
+    1080,
+    594
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 9,
+      "camera": null,
+      "sequence": "Photo hook"
+    },
+    {
+      "first": 9,
+      "end": 40,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 33.65,
+      "source_out": 34.941667,
+      "sequence": "Portugal supporters after the opening match"
+    },
+    {
+      "first": 40,
+      "end": 71,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 4.12,
+      "source_out": 5.411667,
+      "sequence": "Supporters and Portuguese flag at Marqu\u00eas"
+    },
+    {
+      "first": 71,
+      "end": 107,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 16.2,
+      "source_out": 17.7,
+      "sequence": "Two Portuguese supporters seen from the aisle"
+    },
+    {
+      "first": 107,
+      "end": 145,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 40.12,
+      "source_out": 41.703333,
+      "sequence": "Fans watch from Parque Eduardo VII"
+    },
+    {
+      "first": 145,
+      "end": 183,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 35.4,
+      "source_out": 36.983333,
+      "sequence": "Faces in the Portuguese section"
+    },
+    {
+      "first": 183,
+      "end": 221,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 47.4,
+      "source_out": 48.983333,
+      "sequence": "German colours among the crowd"
+    },
+    {
+      "first": 221,
+      "end": 261,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 54.45,
+      "source_out": 56.116667,
+      "sequence": "Catarina gives her account of the match"
+    },
+    {
+      "first": 261,
+      "end": 302,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 19.03,
+      "source_out": 20.738333,
+      "sequence": "Portuguese supporters in profile"
+    },
+    {
+      "first": 302,
+      "end": 341,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 45.37,
+      "source_out": 46.995,
+      "sequence": "Side view of the public viewing crowd"
+    },
+    {
+      "first": 341,
+      "end": 383,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 52.56,
+      "source_out": 54.31,
+      "sequence": "Lisbon crowd from the top of the park"
+    },
+    {
+      "first": 383,
+      "end": 421,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 38.23,
+      "source_out": 39.813333,
+      "sequence": "Close crowd reaction filmed from within the crowd"
+    },
+    {
+      "first": 421,
+      "end": 457,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 67.65,
+      "source_out": 69.15,
+      "sequence": "Supporters discuss the match"
+    },
+    {
+      "first": 457,
+      "end": 495,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 50.12,
+      "source_out": 51.703333,
+      "sequence": "German and Portuguese colours in the park"
+    },
+    {
+      "first": 495,
+      "end": 532,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 60.27,
+      "source_out": 61.811667,
+      "sequence": "Catarina against the moving Lisbon crowd"
+    },
+    {
+      "first": 532,
+      "end": 571,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 64.12,
+      "source_out": 65.745,
+      "sequence": "Original post-match interview from the opposite angle"
+    },
+    {
+      "first": 571,
+      "end": 606,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 121.45,
+      "source_out": 122.908333,
+      "sequence": "People leaving the park"
+    },
+    {
+      "first": 606,
+      "end": 640,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 77.0,
+      "source_out": 78.416667,
+      "sequence": "Jo\u00e3o and Fabian together"
+    },
+    {
+      "first": 640,
+      "end": 675,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 90.75,
+      "source_out": 92.208333,
+      "sequence": "Different colours, side by side"
+    },
+    {
+      "first": 675,
+      "end": 716,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 106.41,
+      "source_out": 108.118333,
+      "sequence": "The same pair listen to the reporter"
+    },
+    {
+      "first": 716,
+      "end": 752,
+      "camera": "lusa-portugal-germany-fans.mp4",
+      "source_in": 109.9,
+      "source_out": 111.4,
+      "sequence": "The two friends laugh together"
+    }
+  ],
+  "generated_overlay": {
+    "first": 514,
+    "end": 544,
+    "asset": "media/muller-hattrick-art.png"
+  }
+}

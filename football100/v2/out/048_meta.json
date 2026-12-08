@@ -1,0 +1,97 @@
+{
+ "no": 48,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/048_joey_saputo_puts_cf_montreal_up_for.mp4",
+ "total": 50.13333333333333,
+ "outro_start": 43.9,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.466666666666667,
+   "end": 6.733333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.633333333333333,
+   "end": 12.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 14.333333333333334,
+   "end": 16.333333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC3",
+   "start": 17.933333333333334,
+   "end": 19.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 25.1,
+   "end": 26.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 31.333333333333332,
+   "end": 33.333333333333336,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 39.333333333333336,
+   "end": 40.833333333333336,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/048/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 134,
+ "whoosh": [
+  0.0,
+  4.366666666666667,
+  10.533333333333333,
+  14.233333333333334,
+  17.833333333333332,
+  25.0,
+  31.23333333333333,
+  39.233333333333334,
+  43.8
+ ],
+ "shots": 14
+}

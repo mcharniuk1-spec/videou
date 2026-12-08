@@ -1,0 +1,98 @@
+{
+ "no": 53,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/053_nashville_sc_set_mls_record_with_77.mp4",
+ "total": 38.96666666666667,
+ "outro_start": 33.09,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/053/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.133333333333334,
+   "end": 6.133333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/053/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.5,
+   "end": 12.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/053/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "PROVOC",
+   "start": 16.733333333333334,
+   "end": 18.233333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/053/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 21.5,
+   "end": 23.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/053/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "NEWS",
+   "start": 25.8,
+   "end": 27.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/053/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 30.1,
+   "end": 31.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/053/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Tough, low-budget",
+   "a": 12.666666666666666,
+   "b": 14.0
+  },
+  {
+   "text": "East top seed",
+   "a": 23.4,
+   "b": 25.033333333333335
+  }
+ ],
+ "caption_sprites": 94,
+ "whoosh": [
+  0.0,
+  3.983333333333334,
+  10.35,
+  16.583333333333336,
+  21.35,
+  25.650000000000002,
+  29.950000000000003,
+  32.99
+ ],
+ "shots": 12
+}

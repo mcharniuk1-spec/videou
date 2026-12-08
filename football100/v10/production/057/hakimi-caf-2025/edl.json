@@ -1,0 +1,606 @@
+{
+  "fps": 24,
+  "total_frames": 751,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 34,
+      "source_id": "arrival",
+      "source_start_seconds": 13.37,
+      "source_end_seconds": 14.7866667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Hakimi smiles in a tight actual red-carpet portrait",
+      "portrait_window": [
+        451,
+        523,
+        77,
+        472
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 34,
+      "end_frame": 71,
+      "source_id": "arrival",
+      "source_start_seconds": 1.06,
+      "source_end_seconds": 2.6016667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Hakimi glides towards the ceremony on the knee walker",
+      "portrait_window": [
+        373,
+        456,
+        115,
+        498
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 71,
+      "end_frame": 105,
+      "source_id": "arrival",
+      "source_start_seconds": 3.35,
+      "source_end_seconds": 4.7666667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "The knee walker is clearly visible before the dismount",
+      "portrait_window": [
+        512,
+        571,
+        123,
+        467
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 105,
+      "end_frame": 142,
+      "source_id": "arrival",
+      "source_start_seconds": 8.25,
+      "source_end_seconds": 9.7916667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Hakimi straightens for photographs in a visible support boot",
+      "portrait_window": [
+        538,
+        506,
+        117,
+        470
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 142,
+      "end_frame": 176,
+      "source_id": "arrival",
+      "source_start_seconds": 11.3,
+      "source_end_seconds": 12.7166667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Photographers and attendants move in front of Hakimi",
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ]
+    },
+    {
+      "start_frame": 176,
+      "end_frame": 207,
+      "source_id": "arrival",
+      "source_start_seconds": 34.68,
+      "source_end_seconds": 35.9716667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "The camera follows Hakimi beckoning his mother",
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ]
+    },
+    {
+      "start_frame": 207,
+      "end_frame": 241,
+      "source_id": "arrival",
+      "source_start_seconds": 36.42,
+      "source_end_seconds": 37.8366667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "His mother steps in beside him",
+      "portrait_window": [
+        616,
+        600,
+        55,
+        530
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 241,
+      "end_frame": 278,
+      "source_id": "arrival",
+      "source_start_seconds": 39.6,
+      "source_end_seconds": 41.1416667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "The pair begin to pose for the assembled photographers",
+      "portrait_window": [
+        439,
+        483,
+        75,
+        540
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 278,
+      "end_frame": 312,
+      "source_id": "arrival",
+      "source_start_seconds": 20.2,
+      "source_end_seconds": 21.6166667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Hakimi turns to the photographers in a solo portrait",
+      "portrait_window": [
+        590,
+        790,
+        53,
+        459
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 312,
+      "end_frame": 350,
+      "source_id": "arrival",
+      "source_start_seconds": 24.5,
+      "source_end_seconds": 26.0833333,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Wide camera move across the press line and Hakimi",
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ]
+    },
+    {
+      "start_frame": 350,
+      "end_frame": 389,
+      "source_id": "arrival",
+      "source_start_seconds": 27.15,
+      "source_end_seconds": 28.775,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "A long view shows Hakimi alone in front of the award backdrop",
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ]
+    },
+    {
+      "start_frame": 389,
+      "end_frame": 429,
+      "source_id": "arrival",
+      "source_start_seconds": 29.92,
+      "source_end_seconds": 31.5866667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Hakimi nods towards the photographers",
+      "portrait_window": [
+        524,
+        565,
+        58,
+        489
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 429,
+      "end_frame": 469,
+      "source_id": "arrival",
+      "source_start_seconds": 32.0,
+      "source_end_seconds": 33.6666667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "The original camera holds on Hakimi looking to his left",
+      "portrait_window": [
+        617,
+        655,
+        59,
+        472
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 469,
+      "end_frame": 506,
+      "source_id": "arrival",
+      "source_start_seconds": 48.33,
+      "source_end_seconds": 49.8716667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "The family repositions for the photographers",
+      "portrait_window": [
+        554,
+        549,
+        35,
+        510
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 506,
+      "end_frame": 543,
+      "source_id": "arrival",
+      "source_start_seconds": 52.33,
+      "source_end_seconds": 53.8716667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Hakimi and his family smile for the wall of cameras",
+      "portrait_window": [
+        472,
+        533,
+        38,
+        510
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 543,
+      "end_frame": 577,
+      "source_id": "arrival",
+      "source_start_seconds": 57.2,
+      "source_end_seconds": 58.6166667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "The family turns attention to another part of the press line",
+      "portrait_window": [
+        541,
+        622,
+        40,
+        510
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 577,
+      "end_frame": 615,
+      "source_id": "arrival",
+      "source_start_seconds": 63.3,
+      "source_end_seconds": 64.8833333,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Hakimi and his brother escort their mother off the carpet",
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ]
+    },
+    {
+      "start_frame": 615,
+      "end_frame": 654,
+      "source_id": "arrival",
+      "source_start_seconds": 67.23,
+      "source_end_seconds": 68.855,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Fans and photographers raise phones to catch the departing family",
+      "full_source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ]
+    },
+    {
+      "start_frame": 654,
+      "end_frame": 696,
+      "source_id": "arrival",
+      "source_start_seconds": 15.17,
+      "source_end_seconds": 16.92,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "A genuine tight view of Hakimi turning towards the reporters",
+      "portrait_window": [
+        457,
+        525,
+        35,
+        481
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    },
+    {
+      "start_frame": 696,
+      "end_frame": 751,
+      "source_id": "arrival",
+      "source_start_seconds": 17.59,
+      "source_end_seconds": 19.8816667,
+      "source_rectangle": [
+        0,
+        598,
+        1080,
+        608
+      ],
+      "native_fps": 30,
+      "content": "Clean recognisable moving Hakimi portrait for the end and thumbnail",
+      "portrait_window": [
+        477,
+        481,
+        40,
+        476
+      ],
+      "portrait_rectangle": [
+        0,
+        156,
+        1080,
+        1110
+      ],
+      "full_source_rectangle": [
+        60,
+        1480,
+        480,
+        270
+      ]
+    }
+  ],
+  "clean_thumbnail_time": 30.791666666666668,
+  "art_overlay": {
+    "start_frame": 600,
+    "end_frame": 626,
+    "box": [
+      60,
+      1420,
+      1020,
+      1810
+    ],
+    "description": "Two original neo-synthwave knee walker poses, trophy and glow props below unobscured real camera."
+  }
+}

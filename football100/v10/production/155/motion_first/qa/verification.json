@@ -1,0 +1,160 @@
+{
+  "sha256": "b6e03f274f08004cb1eee0eb0a0862d846d2f8f3413f755e2a9cca2a3e7afab2",
+  "previous_sha256": "dafb65e25df26d0c9166cb2229239a58b3d1743b22c101423b126d8988872071",
+  "duration_s": 30.0,
+  "real_motion_clean": 687,
+  "motion_with_generated_overlay": 33,
+  "real_motion_visible": 720,
+  "still_only": 0,
+  "generated_only": 0,
+  "captions": 25,
+  "loudness": -12.9,
+  "peak_dbtp": -1.4,
+  "original_quote_correlation": 0.9912844202539757,
+  "negative_control_correlation": -0.0010593186659130691,
+  "source_geometry": [
+    {
+      "out_frames": [
+        0,
+        83
+      ],
+      "source_in": 0.08333333333333333,
+      "uncaptioned_picture_delta": 4.0194593125794675,
+      "logo_correlation": 0.9798871020687546,
+      "min_frame_luma_correlation": 0.9996384583166241,
+      "lower_source_text_delta": 3.615242504409171
+    },
+    {
+      "out_frames": [
+        84,
+        116
+      ],
+      "source_in": 3.5833333333333335,
+      "uncaptioned_picture_delta": 4.023988811456512,
+      "logo_correlation": 0.9807790561744755,
+      "min_frame_luma_correlation": 0.9996142974552809,
+      "lower_source_text_delta": 3.7470819304152636
+    },
+    {
+      "out_frames": [
+        117,
+        176
+      ],
+      "source_in": 120.55,
+      "uncaptioned_picture_delta": 4.054233658723323,
+      "logo_correlation": 0.977417635902571,
+      "min_frame_luma_correlation": 0.9996228690743868,
+      "lower_source_text_delta": 3.3053518518518517
+    },
+    {
+      "out_frames": [
+        177,
+        237
+      ],
+      "source_in": 35.91,
+      "uncaptioned_picture_delta": 2.9097772318003607,
+      "logo_correlation": 0.9569770898418873,
+      "min_frame_luma_correlation": 0.9993918049118077,
+      "lower_source_text_delta": 1.560139647844566
+    },
+    {
+      "out_frames": [
+        238,
+        287
+      ],
+      "source_in": 9.5,
+      "uncaptioned_picture_delta": 2.935938845822567,
+      "logo_correlation": 0.9679754245413044,
+      "min_frame_luma_correlation": 0.9995106762942438,
+      "lower_source_text_delta": 1.643874074074074
+    },
+    {
+      "out_frames": [
+        288,
+        342
+      ],
+      "source_in": 65.9,
+      "uncaptioned_picture_delta": 3.0265040586746013,
+      "logo_correlation": 0.9676987219843661,
+      "min_frame_luma_correlation": 0.9993826586915333,
+      "lower_source_text_delta": 1.632047138047138
+    },
+    {
+      "out_frames": [
+        343,
+        403
+      ],
+      "source_in": 13.5,
+      "uncaptioned_picture_delta": 2.6270256468185047,
+      "logo_correlation": 0.9675516620182542,
+      "min_frame_luma_correlation": 0.9994891252163648,
+      "lower_source_text_delta": 1.22605343047966
+    },
+    {
+      "out_frames": [
+        404,
+        464
+      ],
+      "source_in": 110.2,
+      "uncaptioned_picture_delta": 2.7356822129029523,
+      "logo_correlation": 0.9477832960182688,
+      "min_frame_luma_correlation": 0.9994136425944647,
+      "lower_source_text_delta": 1.6660898603521554
+    },
+    {
+      "out_frames": [
+        465,
+        524
+      ],
+      "source_in": 19.0,
+      "uncaptioned_picture_delta": 2.4926009665996745,
+      "logo_correlation": 0.9633615599551225,
+      "min_frame_luma_correlation": 0.9994054579300534,
+      "lower_source_text_delta": 1.4198456790123457
+    },
+    {
+      "out_frames": [
+        525,
+        575
+      ],
+      "source_in": 50.4,
+      "uncaptioned_picture_delta": 2.6362683172608694,
+      "logo_correlation": 0.9490335163504717,
+      "min_frame_luma_correlation": 0.9993472527165135,
+      "lower_source_text_delta": 1.4013435003631083
+    },
+    {
+      "out_frames": [
+        576,
+        629
+      ],
+      "source_in": 124.1,
+      "uncaptioned_picture_delta": 4.0577168469072005,
+      "logo_correlation": 0.9773024922139111,
+      "min_frame_luma_correlation": 0.9996278590325475,
+      "lower_source_text_delta": 3.283758573388203
+    },
+    {
+      "out_frames": [
+        630,
+        687
+      ],
+      "source_in": 101.55,
+      "uncaptioned_picture_delta": 3.389552209252824,
+      "logo_correlation": 0.9425567658449931,
+      "min_frame_luma_correlation": 0.9989398412159668,
+      "lower_source_text_delta": 1.697956577266922
+    },
+    {
+      "out_frames": [
+        688,
+        719
+      ],
+      "source_in": 73.95,
+      "uncaptioned_picture_delta": 2.2332691824576516,
+      "logo_correlation": 0.9561279817385593,
+      "min_frame_luma_correlation": 0.9996096284687093,
+      "lower_source_text_delta": 1.7030324074074075
+    }
+  ]
+}

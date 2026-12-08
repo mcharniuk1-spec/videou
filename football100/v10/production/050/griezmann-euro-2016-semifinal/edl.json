@@ -1,0 +1,399 @@
+{
+  "fps": 24,
+  "total_frames": 721,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 28,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 404.46,
+      "source_end_seconds": 405.6266667,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Opening tease, Lille supporters together in evening floodlight"
+    },
+    {
+      "start_frame": 28,
+      "end_frame": 59,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 43.32,
+      "source_end_seconds": 44.6116667,
+      "source_crop": [
+        286,
+        102,
+        488
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Fan selfie with Lille-Europe and Place Fran\u00e7ois-Mitterrand behind"
+    },
+    {
+      "start_frame": 59,
+      "end_frame": 92,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 46.14,
+      "source_end_seconds": 47.515,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Officials and France supporters enter the real UEFA fan zone"
+    },
+    {
+      "start_frame": 92,
+      "end_frame": 127,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 50.14,
+      "source_end_seconds": 51.5983333,
+      "source_crop": [
+        252,
+        120,
+        471
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "A France fan and scarf approach the forecourt"
+    },
+    {
+      "start_frame": 127,
+      "end_frame": 163,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 62.31,
+      "source_end_seconds": 63.81,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Close real tricolour lifts over people walking towards the crowd"
+    },
+    {
+      "start_frame": 163,
+      "end_frame": 200,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 78.82,
+      "source_end_seconds": 80.3616667,
+      "source_crop": [
+        0,
+        115,
+        465
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "People move across the forecourt past the original camera"
+    },
+    {
+      "start_frame": 200,
+      "end_frame": 232,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 81.18,
+      "source_end_seconds": 82.5133333,
+      "source_crop": [
+        272,
+        127,
+        466
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Tighter reverse view of the crowd near the approach"
+    },
+    {
+      "start_frame": 232,
+      "end_frame": 267,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 202.39,
+      "source_end_seconds": 203.8483333,
+      "source_crop": [
+        98,
+        247,
+        361
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Close watchers look up together, screens out of picture"
+    },
+    {
+      "start_frame": 267,
+      "end_frame": 300,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 182.19,
+      "source_end_seconds": 183.565,
+      "source_crop": [
+        90,
+        150,
+        450
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Supporters wait together, tight faces and tricolour makeup"
+    },
+    {
+      "start_frame": 300,
+      "end_frame": 334,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 190.16,
+      "source_end_seconds": 191.5766667,
+      "source_crop": [
+        106,
+        178,
+        430
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Tension in the faces and a fan holding his scarf"
+    },
+    {
+      "start_frame": 334,
+      "end_frame": 367,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 243.42,
+      "source_end_seconds": 244.795,
+      "source_crop": [
+        44,
+        213,
+        394
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Daylight eruption, close raised arms and reaction, no screen"
+    },
+    {
+      "start_frame": 367,
+      "end_frame": 401,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 256.66,
+      "source_end_seconds": 258.0766667,
+      "source_crop": [
+        42,
+        153,
+        453
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Camera tracks through red flags and the celebration"
+    },
+    {
+      "start_frame": 401,
+      "end_frame": 437,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 282.57,
+      "source_end_seconds": 284.07,
+      "source_crop": [
+        150,
+        118,
+        488
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Half-time crowd under trees, transitioning towards night"
+    },
+    {
+      "start_frame": 437,
+      "end_frame": 471,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 299.63,
+      "source_end_seconds": 301.0466667,
+      "source_crop": [
+        169,
+        188,
+        415
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "At dusk, supporters tighten and wait, no scoreboard laid in"
+    },
+    {
+      "start_frame": 471,
+      "end_frame": 506,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 351.89,
+      "source_end_seconds": 353.3483333,
+      "source_crop": [
+        312,
+        247,
+        361
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Close fan eruption, real camera pans across arms and faces"
+    },
+    {
+      "start_frame": 506,
+      "end_frame": 539,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 355.09,
+      "source_end_seconds": 356.465,
+      "source_crop": [
+        270,
+        95,
+        501
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Second distinct reaction, two friends in frame, evening sky"
+    },
+    {
+      "start_frame": 539,
+      "end_frame": 574,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 364.08,
+      "source_end_seconds": 365.5383333,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "French fans turning together under the lights"
+    },
+    {
+      "start_frame": 574,
+      "end_frame": 610,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 442.09,
+      "source_end_seconds": 443.59,
+      "source_crop": [
+        517,
+        160,
+        447
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Raised arms, real France watcher and a contrasting dusk angle"
+    },
+    {
+      "start_frame": 610,
+      "end_frame": 647,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 410.7,
+      "source_end_seconds": 412.2416667,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Celebration foreground faces and coloured flare light"
+    },
+    {
+      "start_frame": 647,
+      "end_frame": 684,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 432.69,
+      "source_end_seconds": 434.2316667,
+      "source_crop": [
+        256,
+        91,
+        500
+      ],
+      "source_rectangle": [
+        0,
+        152,
+        1080,
+        1080
+      ],
+      "content": "Close supporter beside floodlights, actual end-of-match mood"
+    },
+    {
+      "start_frame": 684,
+      "end_frame": 721,
+      "source_id": "memoires-lille",
+      "source_start_seconds": 417.76,
+      "source_end_seconds": 419.3016667,
+      "source_crop": null,
+      "source_rectangle": [
+        0,
+        501,
+        1080,
+        608
+      ],
+      "content": "Clean moving night celebration and final selectable cover frame"
+    }
+  ],
+  "clean_thumbnail_time": 29.541666666666668,
+  "photo_inset": {
+    "start_frame": 0,
+    "end_frame": 24,
+    "licence": "CC BY-SA 4.0",
+    "context": "EURO 2016 Switzerland\u2013France"
+  },
+  "art_overlay": {
+    "start_frame": 336,
+    "end_frame": 362,
+    "box": [
+      60,
+      1455,
+      1020,
+      1870
+    ],
+    "description": "Separate original penalty illustration. Native Lille supporters remain above."
+  }
+}

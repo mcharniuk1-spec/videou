@@ -1,0 +1,244 @@
+{
+  "fps": 24,
+  "frames": 495,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "playback_speed": 1,
+      "context": "Opening cover: Ronaldo and Ra\u00fal"
+    },
+    {
+      "first": 10,
+      "end": 42,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 11.48,
+      "source_out": 12.36,
+      "playback_speed": 0.66,
+      "context": "2009 unveiling: Ronaldo smiles at the podium, slightly slowed"
+    },
+    {
+      "first": 42,
+      "end": 93,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 2.955,
+      "source_out": 5.08,
+      "playback_speed": 1,
+      "context": "2009 unveiling: Ronaldo applauds the fans"
+    },
+    {
+      "first": 93,
+      "end": 117,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 6.63,
+      "source_out": 7.63,
+      "playback_speed": 1,
+      "context": "2009 unveiling: No. 9 walking on stage"
+    },
+    {
+      "first": 117,
+      "end": 154,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 5.08,
+      "source_out": 6.621667,
+      "playback_speed": 1,
+      "context": "2009 unveiling: packed Bernab\u00e9u stands"
+    },
+    {
+      "first": 154,
+      "end": 169,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 7.64,
+      "source_out": 8.265,
+      "playback_speed": 1,
+      "context": "2009 unveiling: No. 9 salutes while facing away from camera"
+    },
+    {
+      "first": 169,
+      "end": 185,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 360.4,
+      "source_out": 361.066667,
+      "playback_speed": 1,
+      "context": "Later archive: club stage lights at the Bernab\u00e9u"
+    },
+    {
+      "first": 185,
+      "end": 199,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 363.91,
+      "source_out": 364.493333,
+      "playback_speed": 1,
+      "context": "Later archive: club personnel with a trophy at a Madrid civic celebration"
+    },
+    {
+      "first": 199,
+      "end": 245,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 9.56,
+      "source_out": 11.476667,
+      "playback_speed": 1,
+      "context": "2009 unveiling: the back of the No. 9 shirt with the club officials"
+    },
+    {
+      "first": 245,
+      "end": 277,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 12.795,
+      "source_out": 14.128333,
+      "playback_speed": 1,
+      "context": "2009 unveiling: Ronaldo faces the stands"
+    },
+    {
+      "first": 277,
+      "end": 338,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 353.105,
+      "source_out": 355.646667,
+      "playback_speed": 1,
+      "context": "2015 club tribute: Ronaldo and P\u00e9rez with the silver boot, then the official photo-op"
+    },
+    {
+      "first": 338,
+      "end": 365,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 361.075,
+      "source_out": 362.2,
+      "playback_speed": 1,
+      "context": "Later archive: alternate club-camera view of stage entry and trophy lift"
+    },
+    {
+      "first": 365,
+      "end": 411,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 369.88,
+      "source_out": 371.796667,
+      "playback_speed": 1,
+      "context": "Later archive: Bernab\u00e9u stage lights and Ronaldo graphics"
+    },
+    {
+      "first": 411,
+      "end": 450,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 14.13,
+      "source_out": 15.755,
+      "playback_speed": 1,
+      "context": "2009 unveiling: actual No. 9 shirt as Ronaldo salutes the crowd"
+    },
+    {
+      "first": 450,
+      "end": 495,
+      "camera": "real-madrid-farewell-source.mp4",
+      "source_in": 371.84,
+      "source_out": 373.715,
+      "playback_speed": 1,
+      "context": "Later Bernab\u00e9u celebration: actual No. 7 shirt, then Ronaldo turns to the camera"
+    }
+  ],
+  "caption_pulses": [
+    [
+      4,
+      36,
+      "CRISTIANO RONALDO"
+    ],
+    [
+      33,
+      73,
+      "ARRIVED AT MADRID"
+    ],
+    [
+      80,
+      88,
+      "WEARING"
+    ],
+    [
+      85,
+      109,
+      "NO. 9"
+    ],
+    [
+      117,
+      148,
+      "75,000"
+    ],
+    [
+      145,
+      183,
+      "PACKED THE BERNAB\u00c9U"
+    ],
+    [
+      180,
+      212,
+      "AFTER HIS RECORD"
+    ],
+    [
+      211,
+      248,
+      "\u00a380 MILLION"
+    ],
+    [
+      236,
+      262,
+      "MOVE FROM"
+    ],
+    [
+      259,
+      286,
+      "MANCHESTER UNITED"
+    ],
+    [
+      299,
+      312,
+      "THE 7"
+    ],
+    [
+      309,
+      339,
+      "BELONGED TO"
+    ],
+    [
+      336,
+      360,
+      "CAPTAIN RA\u00daL"
+    ],
+    [
+      366,
+      391,
+      "ONE SEASON LATER"
+    ],
+    [
+      398,
+      411,
+      "RA\u00daL LEFT"
+    ],
+    [
+      408,
+      426,
+      "FOR SCHALKE"
+    ],
+    [
+      435,
+      455,
+      "RONALDO TOOK"
+    ],
+    [
+      452,
+      464,
+      "7"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 430,
+    "end": 450,
+    "asset": "shirt-switch.png",
+    "region": "lower right margin, below complete original picture"
+  },
+  "documentary_photo_overlay": {
+    "first": 320,
+    "end": 365,
+    "asset": "raul-patrickpedia-2019.jpg"
+  }
+}

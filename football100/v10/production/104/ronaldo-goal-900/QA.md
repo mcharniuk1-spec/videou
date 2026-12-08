@@ -1,0 +1,9 @@
+# 104 · Goal 900 release check
+
+**RONALDO SCORED ZERO AT EURO 2024. THEN HE HIT GOAL 900.** · 28.458 seconds · comic realism.
+
+- 25 distinct original camera edit windows, 683 frames at 24 CFR. 632 of 683 frames (92.5329%) are clean native motion, 41 (6.0029%) carry the original comic figure or ball and 10 comprise the real-photo-based cover. Two sources account for 673 underlying camera frames, 460 from the exact 2 September Ronaldo news conference and 213 from the genuinely recorded Estádio da Luz aerial, always labelled 2025.
+- 640 of 648 measured within-shot native differences passed; maximum camera-to-output patch error was 3.2018 on 0–255. All source ranges are non-overlapping. Every encoded frame was decoded. Final contact review confirmed no old reporter credits appear in the opening, original quote or last reframed speaking shot. The press conference and game are clearly chronologically distinct.
+- Ronaldo’s actual original speech is 55 frames (2.292 s), translated completely in a CAPS cue. After equal filtration its waveform correlates 0.98554 against the original at 0.000 ms offset in the test window. The music drops beneath his words, and short impact accents mark the cross and 900. Stereo AAC 44.1 kHz, –14.7 LUFS and –2.5 dBTP.
+- The 22 CAPS cues, H.264 1080×1920, both genuine-photo posters, original artwork layers, standalone football/character sprites and exact release hashes passed. The two pictured scorers’ touches are original comic accents. The photos are genuinely LUSA at the press conference and Bryan Berlin at USA–Portugal in March 2026. Cover frame 0.30 s.
+- Event `2024-09-05-ronaldo-900th-career-goal-croatia` and YouTube title pass project-wide duplicate checks. Exact 24 November 2026 match and the Madeira alternative remain independently held. See `SOURCE-REVIEW.md` for editorial evidence, demand and camera rights.

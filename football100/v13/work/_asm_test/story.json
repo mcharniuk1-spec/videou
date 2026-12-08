@@ -1,0 +1,21 @@
+{
+  "id": "_asm_test", "test": true,
+  "title": "Assembler self-test", "hook": "THREE GOALS. ONE NIGHT.",
+  "status": {"tag": "REPORTED", "color": "#FFAA1E"}, "news_date": "2026-12-05",
+  "music": {"track": "369", "start_s": 20, "level": 0},
+  "lines": [
+    {"vo": "Three goals in one night. And nobody saw it coming.", "hi": ["Three"],
+     "shots": [{"clip": "01"}, {"clip": "03", "into": "dissolve", "into_frames": 6}],
+     "items": [{"type": "scorebug", "t_offset": 0.4, "len": 3.0, "props": {"home": "TEST FC", "away": "DEMO UTD", "score": "3-1"}},
+               {"type": "player_tag", "at_word": "goals", "len": 2.0, "props": {"name": "TEST PLAYER", "track": "clip:03"}}],
+     "sfx": [{"name": "kick", "at_word": "goals", "gain": -6}]},
+    {"vo": "The market now gives him seventy-five percent. | That number moved fast, according to a snapshot.", "show": "75% ODDS SNAPSHOT",
+     "shots": [{"clip": "02", "hold": "freeze_last_s"}, {"clip": "04"}],
+     "items": [{"type": "prob_bars", "at_word": "percent", "len": 2.5, "props": {"rows": [["TEST FC", 75], ["DRAW", 15], ["DEMO UTD", 10]]}}]},
+    {"vo": "Follow for more, at aboutfootball.uk.", "gap_s": 1.2,
+     "shots": [{"clip": "03", "into": "dip", "hold": "freeze_last_s"}, {"clip": "01", "in_s": 3.0, "drift": 0}],
+     "sfx": [{"name": "swell", "t_offset": 0.0, "gain": -9}]}
+  ],
+  "sources": [{"claim": "Self-test numbers are fictional", "url": "https://example.com/test", "name": "Test source", "date": "2026-12-05", "show": true}],
+  "footage_credits": ["Local test clips from video_build/lib (not for publication)"]
+}

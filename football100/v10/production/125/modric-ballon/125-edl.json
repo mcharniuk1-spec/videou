@@ -1,0 +1,120 @@
+{
+  "fps": 24,
+  "frames": 720,
+  "shots": [
+    {
+      "first": 0,
+      "end": 55,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 177.4,
+      "source_out": 179.691667,
+      "context": "Modri\u0107 poses with the trophy in Paris",
+      "subtitle_crop": false
+    },
+    {
+      "first": 55,
+      "end": 119,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 86.72,
+      "source_out": 89.386667,
+      "context": "Tuxedo portrait in the Grand Palais",
+      "subtitle_crop": false
+    },
+    {
+      "first": 119,
+      "end": 174,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 4.32,
+      "source_out": 6.611667,
+      "context": "Modri\u0107 boards the aircraft",
+      "subtitle_crop": false
+    },
+    {
+      "first": 174,
+      "end": 235,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 7.72,
+      "source_out": 10.261667,
+      "context": "Modri\u0107 in the aircraft before the gala",
+      "subtitle_crop": false
+    },
+    {
+      "first": 235,
+      "end": 296,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 29.18,
+      "source_out": 31.721667,
+      "context": "Arrival at Charles de Gaulle",
+      "subtitle_crop": false
+    },
+    {
+      "first": 296,
+      "end": 358,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 44.8,
+      "source_out": 47.383333,
+      "context": "Modri\u0107 gets ready in his Paris hotel",
+      "subtitle_crop": false
+    },
+    {
+      "first": 358,
+      "end": 424,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 74.7,
+      "source_out": 77.45,
+      "context": "Modri\u0107 walks through the Grand Palais",
+      "subtitle_crop": false
+    },
+    {
+      "first": 424,
+      "end": 495,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 90.18,
+      "source_out": 93.138333,
+      "context": "Original close shot at the awards venue",
+      "subtitle_crop": false
+    },
+    {
+      "first": 495,
+      "end": 556,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 110.55,
+      "source_out": 113.091667,
+      "context": "Real Madrid squad poses at the training ground",
+      "subtitle_crop": true
+    },
+    {
+      "first": 556,
+      "end": 607,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 122.02,
+      "source_out": 124.145,
+      "context": "Teammates gather around Modri\u0107 and the trophy",
+      "subtitle_crop": true
+    },
+    {
+      "first": 607,
+      "end": 667,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 152.82,
+      "source_out": 155.32,
+      "context": "Modri\u0107 shares the trophy with teammates",
+      "subtitle_crop": true
+    },
+    {
+      "first": 667,
+      "end": 720,
+      "camera": "real-madrid-modric.mp4",
+      "source_in": 113.3,
+      "source_out": 115.508333,
+      "context": "The squad and trophy in the same frame",
+      "subtitle_crop": true
+    }
+  ],
+  "generated_overlay": {
+    "first": 12,
+    "end": 49,
+    "asset": "original hand-drawn tally",
+    "region": "below the preserved moving picture panel"
+  }
+}

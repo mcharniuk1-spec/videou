@@ -1,0 +1,769 @@
+{
+  "fps": 24,
+  "frames": 729,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Opening genuine Ronaldo and Marcelo portraits from the specific fixture",
+      "original_upload_in": null,
+      "native_band": null,
+      "main_crop": null
+    },
+    {
+      "first": 10,
+      "end": 41,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 22.48,
+      "source_out": 23.7716667,
+      "context": "Cristiano Ronaldo walks through the tunnel in headphones",
+      "original_upload_in": 22.48,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        429,
+        501,
+        0,
+        580,
+        511
+      ]
+    },
+    {
+      "first": 41,
+      "end": 67,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 287.03,
+      "source_out": 288.1133333,
+      "context": "Cristiano Ronaldo on the pitch in his warm-up jacket",
+      "original_upload_in": 287.03,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        370,
+        409,
+        0,
+        550,
+        525
+      ]
+    },
+    {
+      "first": 67,
+      "end": 95,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 29.93,
+      "source_out": 31.0966667,
+      "context": "Marcelo arrives alongside Casemiro",
+      "original_upload_in": 29.93,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        810,
+        617,
+        10,
+        587,
+        486
+      ]
+    },
+    {
+      "first": 95,
+      "end": 126,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 6.37,
+      "source_out": 7.6616667,
+      "context": "Bernabéu corridors and club photographs on match day",
+      "original_upload_in": 6.37,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        527,
+        535,
+        0,
+        599,
+        490
+      ]
+    },
+    {
+      "first": 126,
+      "end": 158,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 15.18,
+      "source_out": 16.5133333,
+      "context": "Genuine walk out of the empty player tunnel before kickoff",
+      "original_upload_in": 15.18,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        523,
+        520,
+        0,
+        608,
+        562
+      ]
+    },
+    {
+      "first": 158,
+      "end": 188,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 298.02,
+      "source_out": 299.27,
+      "context": "Paris and Madrid crest boards on the pitch before kickoff",
+      "original_upload_in": 298.02,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        489,
+        489,
+        20,
+        608,
+        600
+      ]
+    },
+    {
+      "first": 188,
+      "end": 219,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 308.42,
+      "source_out": 309.7116667,
+      "context": "Madrid supporters sing on original pre-match camera",
+      "original_upload_in": 308.42,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        514,
+        514,
+        0,
+        573,
+        610
+      ]
+    },
+    {
+      "first": 219,
+      "end": 246,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 131.88,
+      "source_out": 133.005,
+      "context": "Toni Kroos walks into the stadium on the club camera",
+      "original_upload_in": 131.88,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        560,
+        347,
+        1,
+        567,
+        522
+      ]
+    },
+    {
+      "first": 246,
+      "end": 274,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 156.3,
+      "source_out": 157.4666667,
+      "context": "Ronaldo runs up to a ball in the original warm-ups",
+      "original_upload_in": 156.3,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        640,
+        655,
+        0,
+        608,
+        552
+      ]
+    },
+    {
+      "first": 274,
+      "end": 308,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 147.5,
+      "source_out": 148.9166667,
+      "context": "Low independent club view of warm-up ball and pitch",
+      "original_upload_in": 147.5,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        475,
+        512,
+        46,
+        608,
+        560
+      ]
+    },
+    {
+      "first": 308,
+      "end": 338,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 335.65,
+      "source_out": 336.9,
+      "context": "Supporters hold up scarves before kickoff",
+      "original_upload_in": 335.65,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        545,
+        545,
+        0,
+        573,
+        590
+      ]
+    },
+    {
+      "first": 338,
+      "end": 361,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 11.14,
+      "source_out": 12.0983333,
+      "context": "Packed kit and shirts ready in the club dressing room",
+      "original_upload_in": 11.14,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        585,
+        585,
+        36,
+        593,
+        545
+      ]
+    },
+    {
+      "first": 361,
+      "end": 390,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 21.08,
+      "source_out": 22.2883333,
+      "context": "Ronaldo enters from the end of the player corridor",
+      "original_upload_in": 21.08,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        470,
+        444,
+        8,
+        598,
+        589
+      ]
+    },
+    {
+      "first": 390,
+      "end": 422,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 293.22,
+      "source_out": 294.5533333,
+      "context": "Madrid squad still in warm-up kit on the stadium side",
+      "original_upload_in": 293.22,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        508,
+        536,
+        30,
+        605,
+        535
+      ]
+    },
+    {
+      "first": 422,
+      "end": 452,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 250.1,
+      "source_out": 251.35,
+      "context": "Genuine club warm-up kick and short passing movement",
+      "original_upload_in": 250.1,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        568,
+        558,
+        12,
+        608,
+        600
+      ]
+    },
+    {
+      "first": 452,
+      "end": 482,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 265.28,
+      "source_out": 266.53,
+      "context": "Ball moves in the air as the squad warms up",
+      "original_upload_in": 265.28,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        425,
+        568,
+        17,
+        608,
+        540
+      ]
+    },
+    {
+      "first": 482,
+      "end": 513,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 282.72,
+      "source_out": 284.0116667,
+      "context": "Warm-up close-up: boots and ball at grass level",
+      "original_upload_in": 282.72,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        581,
+        580,
+        70,
+        608,
+        590
+      ]
+    },
+    {
+      "first": 513,
+      "end": 543,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 278.7,
+      "source_out": 279.95,
+      "context": "Club camera shows drills in front of the packed stands",
+      "original_upload_in": 278.7,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        642,
+        537,
+        12,
+        608,
+        590
+      ]
+    },
+    {
+      "first": 543,
+      "end": 572,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 164.03,
+      "source_out": 165.2383333,
+      "context": "Ronaldo moves towards the ball during pre-match warm-up",
+      "original_upload_in": 164.03,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        720,
+        669,
+        0,
+        608,
+        510
+      ]
+    },
+    {
+      "first": 572,
+      "end": 604,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 285.55,
+      "source_out": 286.8833333,
+      "context": "Ball and orange boots on the original camera before kickoff",
+      "original_upload_in": 285.55,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        466,
+        572,
+        28,
+        608,
+        543
+      ]
+    },
+    {
+      "first": 604,
+      "end": 633,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 31.42,
+      "source_out": 32.6283333,
+      "context": "Authentic Marcelo close in the players’ entrance",
+      "original_upload_in": 31.42,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        755,
+        493,
+        4,
+        595,
+        550
+      ]
+    },
+    {
+      "first": 633,
+      "end": 662,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 187.19,
+      "source_out": 188.3983333,
+      "context": "Marcelo and teammates in the pre-match drills",
+      "original_upload_in": 187.19,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        310,
+        245,
+        0,
+        608,
+        480
+      ]
+    },
+    {
+      "first": 662,
+      "end": 692,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 316.12,
+      "source_out": 317.37,
+      "context": "Scarves and chants before the match on the home club camera",
+      "original_upload_in": 316.12,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        508,
+        511,
+        0,
+        608,
+        578
+      ]
+    },
+    {
+      "first": 692,
+      "end": 712,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 331.94,
+      "source_out": 332.7733333,
+      "context": "Madrid supporters display their club colours",
+      "original_upload_in": 331.94,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        514,
+        508,
+        21,
+        608,
+        578
+      ]
+    },
+    {
+      "first": 712,
+      "end": 729,
+      "camera": "real-madrid-club-camera.mkv",
+      "source_in": 338.0,
+      "source_out": 338.7083333,
+      "context": "Last crowd wave before launch of the knockout first leg",
+      "original_upload_in": 338.0,
+      "native_band": [
+        0,
+        1288,
+        1080,
+        608
+      ],
+      "main_crop": [
+        470,
+        532,
+        0,
+        608,
+        550
+      ]
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      19,
+      "100"
+    ],
+    [
+      19,
+      49,
+      "CHAMPIONS LEAGUE GOALS"
+    ],
+    [
+      49,
+      81,
+      "FOR ONE CLUB"
+    ],
+    [
+      87,
+      109,
+      "CRISTIANO RONALDO"
+    ],
+    [
+      109,
+      134,
+      "WAS THE FIRST"
+    ],
+    [
+      142,
+      151,
+      "PSG"
+    ],
+    [
+      159,
+      170,
+      "WENT AHEAD"
+    ],
+    [
+      170,
+      181,
+      "IN MADRID"
+    ],
+    [
+      181,
+      216,
+      "THROUGH ADRIEN RABIOT"
+    ],
+    [
+      226,
+      240,
+      "JUST BEFORE"
+    ],
+    [
+      240,
+      259,
+      "HALF TIME"
+    ],
+    [
+      267,
+      290,
+      "RONALDO STEPPED UP"
+    ],
+    [
+      290,
+      307,
+      "FOR A PENALTY"
+    ],
+    [
+      315,
+      329,
+      "HE SCORED"
+    ],
+    [
+      330,
+      345,
+      "100"
+    ],
+    [
+      345,
+      367,
+      "FOR REAL MADRID"
+    ],
+    [
+      367,
+      380,
+      "ALONE"
+    ],
+    [
+      387,
+      396,
+      "BUT IT WAS"
+    ],
+    [
+      396,
+      417,
+      "STILL 1–1"
+    ],
+    [
+      424,
+      428,
+      "IN THE"
+    ],
+    [
+      428,
+      451,
+      "83RD MINUTE"
+    ],
+    [
+      458,
+      465,
+      "THE KEEPER"
+    ],
+    [
+      465,
+      479,
+      "PUSHED OUT"
+    ],
+    [
+      479,
+      517,
+      "MARCO ASENSIO’S CROSS"
+    ],
+    [
+      528,
+      548,
+      "RONALDO TURNED"
+    ],
+    [
+      548,
+      560,
+      "IT IN"
+    ],
+    [
+      566,
+      599,
+      "101"
+    ],
+    [
+      602,
+      620,
+      "THEN MARCELO"
+    ],
+    [
+      620,
+      641,
+      "MADE IT 3–1"
+    ],
+    [
+      641,
+      671,
+      "TWO LATE GOALS"
+    ],
+    [
+      671,
+      692,
+      "GAVE MADRID"
+    ],
+    [
+      692,
+      719,
+      "THE FIRST LEG"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 49,
+    "end": 69,
+    "asset": "art/one-club-shirt.png",
+    "region": "illustrated jersey over advancing camera, separated from captions and source mark"
+  },
+  "original_audio": [],
+  "confirmed_context_cues": [
+    [
+      10,
+      66,
+      "BEFORE KICK-OFF · 14 FEB 2018"
+    ],
+    [
+      188,
+      219,
+      "BEFORE KICK-OFF"
+    ],
+    [
+      240,
+      305,
+      "PRE-MATCH WARM-UP"
+    ],
+    [
+      308,
+      338,
+      "BEFORE KICK-OFF"
+    ],
+    [
+      422,
+      513,
+      "PRE-MATCH WARM-UP"
+    ],
+    [
+      662,
+      692,
+      "BEFORE KICK-OFF"
+    ]
+  ],
+  "documentary_stills_overlay": []
+}

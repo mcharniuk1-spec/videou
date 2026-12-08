@@ -1,0 +1,54 @@
+{
+  "master": "075-ronaldo-san-siro-penalty.mp4",
+  "sha256": "63ca419c24c9d78dc31f1724ec57a0ea85f26bc478d6ba72a7481ea88c9ba0e0",
+  "fps": 24,
+  "frames": 732,
+  "real_motion_ranges": [
+    [
+      14,
+      120
+    ],
+    [
+      121,
+      265
+    ],
+    [
+      266,
+      298
+    ],
+    [
+      299,
+      406
+    ],
+    [
+      407,
+      444
+    ],
+    [
+      445,
+      476
+    ],
+    [
+      513,
+      587
+    ],
+    [
+      588,
+      625
+    ],
+    [
+      626,
+      732
+    ]
+  ],
+  "generated_ranges": [
+    [
+      476,
+      513
+    ]
+  ],
+  "real_motion_frames": 674,
+  "generated_frames": 37,
+  "real_motion_pct": 92.0765,
+  "generated_pct": 5.0546
+}

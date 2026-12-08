@@ -1,0 +1,10 @@
+export const meta = {
+  name: 'full-versions-qa2',
+  description: 'Re-check real-footage inserts against the actual V9 narration',
+  phases: [{ title: 'QA' }],
+}
+const S = '<TMP>'
+const SCHEMA = { type: 'object', properties: { problems: { type: 'array', items: { type: 'object', properties: { id: { type: 'string' }, line: { type: 'integer' }, severity: { type: 'string', enum: ['block', 'minor'] }, what: { type: 'string' } }, required: ['id', 'line', 'severity', 'what'] } }, checked: { type: 'integer' } }, required: ['problems', 'checked'] }
+const GROUPS = [['079','097','096'],['010','021','028'],['059','061','067'],['069','070'],['072','074']]
+const res = await parallel(GROUPS.map(g => () => agent(`Read-only review; do not modify any file. For each video id in ${g.join(', ')}: read the image ${S}/<id>.jpg (for each inserted clip: three frames of the finished video, start/middle/end, labelled "L<n>" = narration line number) and ${S}/<id>_v9lines.json ("lines", 1-based). This JSON is the ONLY correct script; do not read other script files. The video is a cartoon with a white-framed card of real footage over it and captions below. Try to find real faults. "block" = the footage would mislead a viewer (clearly a different person, event or competition presented as what the line describes), shows something sensitive or inappropriate for a light-toned video, shows the word "bet"/"betting" or a bookmaker brand prominently, or the card is black/blank/broken or covers the caption text. "minor" = only loosely related, blurred transition frame, third-party watermark. Illustrative footage of the same person or club is acceptable. Do not identify anyone by face; use names, scoreboards, crests, captions. "checked" = number of inserts viewed.`, { label: `qa2:${g.join('+')}`, phase: 'QA', model: 'haiku', schema: SCHEMA })))
+return res

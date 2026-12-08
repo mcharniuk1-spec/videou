@@ -1,0 +1,162 @@
+{
+  "fps": 24,
+  "total_frames": 1117,
+  "shots": [
+    {
+      "first": 0,
+      "end": 14,
+      "beat": 1,
+      "visual": "poster",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 14,
+      "end": 69,
+      "beat": 1,
+      "visual": "photo-intro",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 69,
+      "end": 145,
+      "beat": 1,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/167/media/white-house-ceremony-480p.webm",
+      "source_in": 534.15,
+      "source_out": 537.3167,
+      "motion_label": "FIFA BEST YOUNG PLAYER IN HAND",
+      "release": "pd_usgov_confirmed"
+    },
+    {
+      "first": 145,
+      "end": 215,
+      "beat": 1,
+      "visual": "portrait",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 215,
+      "end": 270,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/167/media/white-house-ceremony-480p.webm",
+      "source_in": 914.75,
+      "source_out": 917.0417,
+      "motion_label": "CUBARS\u00cd ON THE MEDAL PODIUM",
+      "release": "pd_usgov_confirmed"
+    },
+    {
+      "first": 270,
+      "end": 338,
+      "beat": 2,
+      "visual": "defending",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 338,
+      "end": 406,
+      "beat": 2,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/167/media/white-house-ceremony-480p.webm",
+      "source_in": 160.5,
+      "source_out": 163.3333,
+      "motion_label": "SPAIN\u2019S NO. 22 ON THE PITCH",
+      "release": "pd_usgov_confirmed"
+    },
+    {
+      "first": 406,
+      "end": 486,
+      "beat": 3,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/167/media/white-house-ceremony-480p.webm",
+      "source_in": 518.1,
+      "source_out": 521.4333,
+      "motion_label": "FIFA INDIVIDUAL AWARDS",
+      "release": "pd_usgov_confirmed"
+    },
+    {
+      "first": 486,
+      "end": 536,
+      "beat": 3,
+      "visual": "awardphoto",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 536,
+      "end": 587,
+      "beat": 3,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/167/media/white-house-ceremony-480p.webm",
+      "source_in": 531.95,
+      "source_out": 534.075,
+      "motion_label": "CUBARS\u00cd WITH HIS FIFA AWARD",
+      "release": "pd_usgov_confirmed"
+    },
+    {
+      "first": 587,
+      "end": 668,
+      "beat": 4,
+      "visual": "ballotcount",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 668,
+      "end": 729,
+      "beat": 4,
+      "visual": "vote",
+      "source_type": "vote_graphic"
+    },
+    {
+      "first": 729,
+      "end": 780,
+      "beat": 4,
+      "visual": "portrait",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 780,
+      "end": 850,
+      "beat": 5,
+      "visual": "defenders",
+      "source_type": "ai_illustration"
+    },
+    {
+      "first": 850,
+      "end": 915,
+      "beat": 5,
+      "visual": "pair",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 915,
+      "end": 985,
+      "beat": 5,
+      "visual": "club",
+      "source_type": "real_photo"
+    },
+    {
+      "first": 985,
+      "end": 1037,
+      "beat": 6,
+      "visual": "motion",
+      "source_type": "real_motion",
+      "source": "v10/production/167/media/white-house-ceremony-480p.webm",
+      "source_in": 917.15,
+      "source_out": 919.3167,
+      "motion_label": "CUBARS\u00cd AT THE CEREMONY",
+      "release": "pd_usgov_confirmed"
+    },
+    {
+      "first": 1037,
+      "end": 1117,
+      "beat": 6,
+      "visual": "cover",
+      "source_type": "real_photo"
+    }
+  ]
+}

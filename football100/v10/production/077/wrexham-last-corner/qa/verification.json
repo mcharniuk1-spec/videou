@@ -1,0 +1,287 @@
+{
+  "sha256": "5cc671fa64f9cfe43c91f5e167ddb589b5c94549e886b98250baadcabfb4ba92",
+  "event_key": "2023-02-18-aldershot-wrexham-dalby-96th-minute-winner",
+  "event_key_sha256": "b142064520122a512ad34919e5e0e94f314ad57e80613043f3c8338ebd360001",
+  "frames": 676,
+  "seconds": 28.166666666666668,
+  "source_readback": [
+    {
+      "frames": [
+        0,
+        39
+      ],
+      "source_seconds": [
+        300.64,
+        302.265
+      ],
+      "reference_maximum_mean_error": 3.10519,
+      "scoreboard_maximum_mean_error": 5.23649,
+      "sponsor_maximum_mean_error": 2.25077,
+      "varying_source_steps": 38,
+      "varying_master_steps": 38,
+      "adjacent_steps": 38
+    },
+    {
+      "frames": [
+        39,
+        112
+      ],
+      "source_seconds": [
+        575.1,
+        578.1416667
+      ],
+      "reference_maximum_mean_error": 2.87113,
+      "scoreboard_maximum_mean_error": 5.33333,
+      "sponsor_maximum_mean_error": 2.47068,
+      "varying_source_steps": 72,
+      "varying_master_steps": 72,
+      "adjacent_steps": 72
+    },
+    {
+      "frames": [
+        112,
+        137
+      ],
+      "source_seconds": [
+        52.22,
+        53.2616667
+      ],
+      "reference_maximum_mean_error": 3.31745,
+      "scoreboard_maximum_mean_error": 5.89114,
+      "sponsor_maximum_mean_error": 2.6088,
+      "varying_source_steps": 24,
+      "varying_master_steps": 24,
+      "adjacent_steps": 24
+    },
+    {
+      "frames": [
+        137,
+        155
+      ],
+      "source_seconds": [
+        65.12,
+        65.87
+      ],
+      "reference_maximum_mean_error": 3.35165,
+      "scoreboard_maximum_mean_error": 5.23048,
+      "sponsor_maximum_mean_error": 2.30787,
+      "varying_source_steps": 17,
+      "varying_master_steps": 17,
+      "adjacent_steps": 17
+    },
+    {
+      "frames": [
+        155,
+        176
+      ],
+      "source_seconds": [
+        218.21,
+        219.085
+      ],
+      "reference_maximum_mean_error": 3.15048,
+      "scoreboard_maximum_mean_error": 5.69444,
+      "sponsor_maximum_mean_error": 2.52161,
+      "varying_source_steps": 19,
+      "varying_master_steps": 19,
+      "adjacent_steps": 20
+    },
+    {
+      "frames": [
+        176,
+        209
+      ],
+      "source_seconds": [
+        323.82,
+        325.195
+      ],
+      "reference_maximum_mean_error": 2.79878,
+      "scoreboard_maximum_mean_error": 4.93769,
+      "sponsor_maximum_mean_error": 1.96065,
+      "varying_source_steps": 32,
+      "varying_master_steps": 32,
+      "adjacent_steps": 32
+    },
+    {
+      "frames": [
+        209,
+        250
+      ],
+      "source_seconds": [
+        327.85,
+        329.5583333
+      ],
+      "reference_maximum_mean_error": 3.54022,
+      "scoreboard_maximum_mean_error": 5.36261,
+      "sponsor_maximum_mean_error": 2.09336,
+      "varying_source_steps": 39,
+      "varying_master_steps": 39,
+      "adjacent_steps": 40
+    },
+    {
+      "frames": [
+        250,
+        297
+      ],
+      "source_seconds": [
+        530.38,
+        532.3383333
+      ],
+      "reference_maximum_mean_error": 2.98831,
+      "scoreboard_maximum_mean_error": 5.75526,
+      "sponsor_maximum_mean_error": 2.81636,
+      "varying_source_steps": 46,
+      "varying_master_steps": 46,
+      "adjacent_steps": 46
+    },
+    {
+      "frames": [
+        297,
+        328
+      ],
+      "source_seconds": [
+        534.37,
+        535.6616667
+      ],
+      "reference_maximum_mean_error": 3.15093,
+      "scoreboard_maximum_mean_error": 5.40315,
+      "sponsor_maximum_mean_error": 2.4946,
+      "varying_source_steps": 29,
+      "varying_master_steps": 29,
+      "adjacent_steps": 30
+    },
+    {
+      "frames": [
+        328,
+        377
+      ],
+      "source_seconds": [
+        543.83,
+        545.8716667
+      ],
+      "reference_maximum_mean_error": 2.99347,
+      "scoreboard_maximum_mean_error": 5.7455,
+      "sponsor_maximum_mean_error": 2.28781,
+      "varying_source_steps": 48,
+      "varying_master_steps": 48,
+      "adjacent_steps": 48
+    },
+    {
+      "frames": [
+        377,
+        409
+      ],
+      "source_seconds": [
+        549.26,
+        550.5933333
+      ],
+      "reference_maximum_mean_error": 3.57514,
+      "scoreboard_maximum_mean_error": 5.20721,
+      "sponsor_maximum_mean_error": 2.1821,
+      "varying_source_steps": 31,
+      "varying_master_steps": 31,
+      "adjacent_steps": 31
+    },
+    {
+      "frames": [
+        409,
+        548
+      ],
+      "source_seconds": [
+        580.05,
+        585.8416667
+      ],
+      "reference_maximum_mean_error": 3.11405,
+      "scoreboard_maximum_mean_error": 5.53979,
+      "sponsor_maximum_mean_error": 2.4483,
+      "varying_source_steps": 137,
+      "varying_master_steps": 137,
+      "adjacent_steps": 138
+    },
+    {
+      "frames": [
+        548,
+        578
+      ],
+      "source_seconds": [
+        587.02,
+        588.27
+      ],
+      "reference_maximum_mean_error": 2.73786,
+      "scoreboard_maximum_mean_error": 5.16967,
+      "sponsor_maximum_mean_error": 2.26312,
+      "varying_source_steps": 29,
+      "varying_master_steps": 29,
+      "adjacent_steps": 29
+    },
+    {
+      "frames": [
+        578,
+        636
+      ],
+      "source_seconds": [
+        615.3,
+        617.7166667
+      ],
+      "reference_maximum_mean_error": 3.41287,
+      "scoreboard_maximum_mean_error": 5.20796,
+      "sponsor_maximum_mean_error": 2.64429,
+      "varying_source_steps": 57,
+      "varying_master_steps": 57,
+      "adjacent_steps": 57
+    },
+    {
+      "frames": [
+        636,
+        676
+      ],
+      "source_seconds": [
+        589.18,
+        590.8466667
+      ],
+      "reference_maximum_mean_error": 3.17036,
+      "scoreboard_maximum_mean_error": 5.81982,
+      "sponsor_maximum_mean_error": 2.65046,
+      "varying_source_steps": 39,
+      "varying_master_steps": 39,
+      "adjacent_steps": 39
+    }
+  ],
+  "normalized_moving_steps": 657,
+  "normalized_adjacent_steps": 661,
+  "normalized_camera_motion_pct": 99.39486,
+  "original_frames": 676,
+  "original_without_generated": 652,
+  "original_without_generated_percent": 96.4497,
+  "generated_overlay_frames": 24,
+  "still_only_frames": 0,
+  "clean_thumbnail_time": 27.833333333333332,
+  "captions": {
+    "count": 32,
+    "min_milliseconds": 280,
+    "last_cue_seconds": 26.447
+  },
+  "duplicates": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "integrated_lufs": "-14.5",
+  "peak_dbfs": "-1.5"
+}

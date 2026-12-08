@@ -1,0 +1,103 @@
+{
+ "no": 21,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/021_pavel_nedv_d_pavel_nedved.mp4",
+ "total": 48.36666666666667,
+ "outro_start": 41.82,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 4.9,
+   "end": 6.666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 9.8,
+   "end": 11.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 15.733333333333333,
+   "end": 17.233333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 21.2,
+   "end": 23.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 27.733333333333334,
+   "end": 29.733333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "INTERVIEW",
+   "start": 34.6,
+   "end": 36.36666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s07.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s08",
+   "kind": "PROVOC",
+   "start": 39.666666666666664,
+   "end": 41.166666666666664,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/021/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Fifty-third in FIFA",
+   "a": 36.53333333333333,
+   "b": 37.7
+  }
+ ],
+ "caption_sprites": 115,
+ "whoosh": [
+  0.0,
+  4.75,
+  9.65,
+  15.583333333333332,
+  21.05,
+  27.583333333333336,
+  34.45,
+  39.516666666666666,
+  41.72
+ ],
+ "shots": 15
+}

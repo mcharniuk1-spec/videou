@@ -1,0 +1,108 @@
+{
+ "no": 17,
+ "file": "<VIDEO_OPS>/research/football100/v4/stage/017_michael_owen.mp4",
+ "total": 37.93333333333333,
+ "outro_start": 32.15,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/017/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.3666666666666667,
+   "end": 5.366666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/017/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 7.333333333333333,
+   "end": 9.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/017/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 12.8,
+   "end": 14.8,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/017/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "PROVOC",
+   "start": 17.6,
+   "end": 19.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/017/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 22.3,
+   "end": 24.066666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/017/s06.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 30.0,
+   "end": 31.5,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/017/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Pochettino to 2029",
+   "a": 9.266666666666667,
+   "b": 10.5
+  },
+  {
+   "text": "Leicester-level shock",
+   "a": 19.266666666666666,
+   "b": 20.9
+  },
+  {
+   "text": "Rashford comeback?",
+   "a": 25.233333333333334,
+   "b": 27.433333333333334
+  },
+  {
+   "text": "No league goal",
+   "a": 28.566666666666666,
+   "b": 29.866666666666667
+  }
+ ],
+ "caption_sprites": 99,
+ "whoosh": [
+  0.0,
+  3.216666666666667,
+  7.183333333333333,
+  12.65,
+  17.450000000000003,
+  22.150000000000002,
+  29.85,
+  32.05
+ ],
+ "shots": 12
+}

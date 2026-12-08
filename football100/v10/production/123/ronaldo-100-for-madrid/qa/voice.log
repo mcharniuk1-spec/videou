@@ -1,0 +1,11 @@
+W1202 01:42:31.366000 96300 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-02 01:42:37.931] [ctranslate2] [thread 16231993] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+79 timed words 29 captions 81% exact ASR token alignment
+100 Champions League goals for one club, Cristiano Ronaldo was the first. PSG went ahead in Madrid through Adrián Rabio. Just before half -time, Ronaldo stepped up for a penalty. He scored 100 for Real Madrid alone, but it was still one all. In the 83rd minute, the keeper pushed out Marco Asensio's cross. Ronaldo turned it in 101. Then Marcelo made it 3 -1. Two late goals gave Madrid the first leg.
+30.337s

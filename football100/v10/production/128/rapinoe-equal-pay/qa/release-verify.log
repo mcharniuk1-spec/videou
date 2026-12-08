@@ -1,0 +1,32 @@
+{
+  "duration_seconds": 32.708333333333336,
+  "frames": 785,
+  "fps": 24,
+  "actual_moving_frames": 775,
+  "actual_moving_ratio": 0.9872611464968153,
+  "generated_frames": 21,
+  "generated_ratio": 0.0267515923566879,
+  "graphic_frames": 41,
+  "any_art_frame_ratio": 0.0267515923566879,
+  "all_cover_photo_art_frame_ratio": 0.09171974522292993,
+  "cover_seconds": 0.35,
+  "caption_cues": 36,
+  "loudness": {
+    "input_i": "-15.03",
+    "input_tp": "-2.33",
+    "input_lra": "5.10",
+    "input_thresh": "-25.78",
+    "output_i": "-15.03",
+    "output_tp": "-1.70",
+    "output_lra": "4.70",
+    "output_thresh": "-25.68",
+    "normalization_type": "dynamic",
+    "target_offset": "0.53"
+  },
+  "sha256": {
+    "128-rapinoe-equal-pay.mp4": "023f7f7e4335d78d50145f798ea6928594cbff6b7efee2d88c995578b936b095",
+    "128-rapinoe-equal-pay.srt": "f7a9e5ab6ebacc98cd79062bd211b0df4257e2f90edd5165151c3a0abb1b8c7e",
+    "poster-1080x1920.jpg": "10c9709ada11634f74780dc10555ecb6960a70a3b30faa2f33324b048ddd2a9c",
+    "poster-2160x3840.jpg": "3dcd6614e9e0f4ec0c5935fd3224357a55d11f788ce173136ad78e9e264a21b6"
+  }
+}

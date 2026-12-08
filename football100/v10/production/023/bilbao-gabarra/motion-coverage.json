@@ -1,0 +1,22 @@
+{
+  "master": "023-bilbao-gabarra.mp4",
+  "sha256": "73891eac17da56f7628a2ee9a9d15722f7a8a72fce2418a22e70ffdd49670764",
+  "fps": 24,
+  "frames": 705,
+  "real_motion_ranges": [
+    [
+      0,
+      705
+    ]
+  ],
+  "generated_ranges": [
+    [
+      607,
+      633
+    ]
+  ],
+  "real_motion_frames": 705,
+  "generated_frames": 26,
+  "real_motion_pct": 100.0,
+  "generated_pct": 3.6879
+}

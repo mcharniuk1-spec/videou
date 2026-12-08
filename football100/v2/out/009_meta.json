@@ -1,0 +1,97 @@
+{
+ "no": 9,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/009_karim_benzema.mp4",
+ "total": 42.63333333333333,
+ "outro_start": 36.38,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 5.333333333333333,
+   "end": 6.833333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 10.6,
+   "end": 12.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 14.333333333333334,
+   "end": 16.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s04.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 17.866666666666667,
+   "end": 19.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 23.433333333333334,
+   "end": 25.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 27.6,
+   "end": 29.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 31.333333333333332,
+   "end": 33.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/009/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 122,
+ "whoosh": [
+  0.0,
+  5.233333333333333,
+  10.5,
+  14.233333333333334,
+  17.766666666666666,
+  23.333333333333332,
+  27.5,
+  31.23333333333333,
+  36.28
+ ],
+ "shots": 13
+}

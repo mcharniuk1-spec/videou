@@ -1,0 +1,21 @@
+# Carli Lloyd’s World Cup hat-trick and White House visit
+
+**Event key** 2015-10-27-carli-lloyd-white-house-wikipedia-president
+
+The White House visit took place in the East Room on 27 October 2015. Barack Obama recalled that someone had changed Lloyd’s Wikipedia title from midfielder to president of the United States by the end of the final. The clip preserves his formulation as an attributed anecdote. [White House transcript](https://obamawhitehouse.archives.gov/the-press-office/2015/10/27/remarks-president-honoring-us-national-womens-soccer-team)
+
+The sporting context is the United States’ 5–2 win over Japan in Vancouver on 5 July 2015. Lloyd’s 3′ opener came from Megan Rapinoe’s low corner. Her 5′ goal followed Lauren Holiday’s free kick and Julie Johnston’s flick. Lloyd completed her hat-trick in the 16th minute after seeing goalkeeper Ayumi Kaihori off her line and shooting from halfway. Holiday scored the USA’s third before Lloyd’s third. The USA’s previous Women’s World Cup title was in 1999. [FIFA report](https://inside.fifa.com/tournaments/womens/womensworldcup/canada2015/news/worldcupathome-usa-japan-canada-2015-3072229) · [U.S. Soccer report](https://www.ussoccer.com/stories/2015/07/world-champions-usa-wins-2015-fifa-womens-world-cup)
+
+## Documented image permissions
+
+| Local source | Release and use |
+| --- | --- |
+| media/obama-whitehouse-uswnt.mp4 | The Obama White House official 27 October film bLFTCw3OYGQ, 715.774 seconds. Local 720p AV1/Opus export SHA-256 52526d7a91917e224fd3c51b2543d27587f4e0655c64169c977733e4355b6bba. Federal production in the U.S. public domain. The entire unobscured camera rectangle keeps the upper-right White House mark and podium seal. Original quote and audience reaction are retained only in the quote scene. Other archive audio is muted. [Government original](https://www.youtube.com/watch?v=bLFTCw3OYGQ) · [White House rights policy](https://obamawhitehouse.archives.gov/copyright/) |
+| media/whitehouse-jersey.jpg | Exact frame from 670.1 s in the White House original. The team, Carli in her white blazer and Obama at the podium appear together. The full frame is used in the poster. |
+| media/lloyd-action-2015.jpg | Nicki Dugan Pogue, *Carli fights for the ball*, from the Vancouver final on 5 July 2015. CC BY-SA 2.0, reviewed on 19 January 2016. SHA-1 19f6a99984d9f9139ba812308a37d7414e3d99e3. Real-photo foreground on the master and poster. [Commons](https://commons.wikimedia.org/wiki/File:Carli_fights_for_the_ball_(19781383366).jpg) · [Photographer original](https://www.flickr.com/photos/thenickster/19781383366/) |
+| media/lloyd-vancouver-2015.jpg | Matt Boulton, *Carli Lloyd vs Japan*, from the Vancouver final on 5 July 2015. CC BY-SA 2.0. SHA-1 c0ac52df25477f90d8a94368b25a4f7d0b59d50c. Appears as match context. [Commons](https://commons.wikimedia.org/wiki/File:Carli_Lloyd_USA_vs_Japan_2015_WWC_Final_2015-07-05_(19325379710)_(2).jpg) · [Photographer original](https://www.flickr.com/photo.gne?id=19325379710) |
+| media/uswnt-cup-2015.jpg | Nicki Dugan Pogue, *Celebrating with the Cup*, from the Vancouver final on 5 July 2015. CC BY-SA 2.0, reviewed on 19 January 2016. SHA-1 73d605f995ea0ad7c3bc411131daf13e936b6780. Shows the actual trophy celebration after the result. [Commons](https://commons.wikimedia.org/wiki/File:Celebrating_with_the_Cup_(19619676440).jpg) · [Photographer original](https://www.flickr.com/photos/thenickster/19619676440/) |
+| Match comic art and East Room illustration | Local episode art generated with ImageGen. Six isolated cels and three cleaned comic scene plates. Opening montage relies on genuine match photography. Stylised goal moments are labelled. |
+| UK narration and effects | Cached Kokoro bm_george, with original bass pulse and boot strikes. The score drops out before Obama’s actual speech. |
+
+The adapted match photo crops remain under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The standalone poster that includes Dugan Pogue’s cropped photo is also offered under that licence. The larger timeline collects separately credited White House recording, stills, original illustrations and soundtrack. The main audio excerpt quotes exactly the documented event, including its response from the audience. No broadcast match film is used.

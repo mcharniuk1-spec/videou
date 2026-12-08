@@ -1,0 +1,113 @@
+{
+ "no": 75,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/075_haaland_tells_man_city_to_step_up_ev.mp4",
+ "total": 43.2,
+ "outro_start": 37.12,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.033333333333333,
+   "end": 6.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 8.9,
+   "end": 10.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 14.266666666666667,
+   "end": 16.266666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 18.266666666666666,
+   "end": 20.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 22.466666666666665,
+   "end": 24.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 26.8,
+   "end": 28.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 31.1,
+   "end": 32.86666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/075/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Two straight defeats",
+   "a": 10.533333333333333,
+   "b": 12.166666666666666
+  },
+  {
+   "text": "Be more aggressive",
+   "a": 28.466666666666665,
+   "b": 30.466666666666665
+  },
+  {
+   "text": "Step up",
+   "a": 33.0,
+   "b": 35.166666666666664
+  }
+ ],
+ "caption_sprites": 112,
+ "whoosh": [
+  0.0,
+  3.8833333333333333,
+  8.75,
+  14.116666666666667,
+  18.116666666666667,
+  22.316666666666666,
+  26.650000000000002,
+  30.950000000000003,
+  37.02
+ ],
+ "shots": 13
+}

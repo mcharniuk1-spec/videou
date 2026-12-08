@@ -1,0 +1,538 @@
+{
+ "no": 97,
+ "title": "Liverpool led twice in Istanbul and lost",
+ "logline": "A Liverpool fan carries his PERFECT sign into Istanbul, raises it twice, and brings it home needing an amendment.",
+ "recurring_prop": "A red cardboard sign on a stick reading PERFECT, with blank space underneath",
+ "cast": [
+  {
+   "id": "fan",
+   "name": "The travelling fan (original)",
+   "real_person": false,
+   "role": "Liverpool supporter whose sign carries the story",
+   "look": "Adult man, long yellow face, sandy quiff, big ears, thin and excitable",
+   "outfit": "Plain red scarf and red bobble hat, grey coat",
+   "signature_prop": "The PERFECT sign"
+  },
+  {
+   "id": "nyoni",
+   "name": "Trey Nyoni",
+   "real_person": true,
+   "role": "Liverpool scorer",
+   "look": "Young adult, yellow-sitcom caricature with a warm deeper-amber shade; short dark hair, soft oval face, clean-shaven, slim build",
+   "outfit": "Plain all-red kit, no crest, no number",
+   "signature_prop": "A ball tucked under one arm"
+  },
+  {
+   "id": "isak",
+   "name": "Alexander Isak",
+   "real_person": true,
+   "role": "Liverpool scorer",
+   "look": "Yellow-sitcom skin; warm deeper-amber shade; short dark hair, long narrow face, tall and slender",
+   "outfit": "Plain all-red kit, no crest, no number",
+   "signature_prop": "Arms-wide celebration"
+  },
+  {
+   "id": "muriqi",
+   "name": "Vedat Muriqi",
+   "real_person": true,
+   "role": "Fenerbahce substitute who scores",
+   "look": "Yellow-sitcom skin; short dark hair, strong square jaw, full dark beard, very tall and broad",
+   "outfit": "Plain yellow-and-navy striped kit, navy shorts, no crest, no number",
+   "signature_prop": "A bright training bib he pulls off"
+  }
+ ],
+ "locations": [
+  {
+   "id": "away_street",
+   "desc": "Istanbul evening street leading to the stadium, harbour lights and a suspension bridge in silhouette, no religious buildings"
+  },
+  {
+   "id": "away_end",
+   "desc": "Upper corner of a packed floodlit stadium where the red-clad fan stands among yellow-and-navy seats"
+  },
+  {
+   "id": "pitch",
+   "desc": "Floodlit pitch with a goal and a wordless lamp scoreboard: red lamps and yellow lamps"
+  },
+  {
+   "id": "bench",
+   "desc": "Touchline bench area beside the same pitch"
+  },
+  {
+   "id": "stadium_exit",
+   "desc": "The same street outside the stadium after the match, litter-free pavement under a lamp post"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Liverpool went to Istanbul looking perfect, led twice, and still came home beaten.",
+   "card": "Led twice, lost",
+   "link_from_previous": "Opening image.",
+   "scene": {
+    "location": "away_street",
+    "summary": "The fan marches to the ground with his pristine PERFECT sign; a gust folds it over.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "The fan polishes the red sign with his sleeve",
+      "action_mid": "He kisses the top of it",
+      "action_end": "He hoists it above his head",
+      "expression": "Adoring, then triumphant",
+      "camera": "Tilt up with the sign",
+      "on_screen_text": "Perfect"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "He struts down the street towards the floodlights",
+      "action_mid": "Yellow-and-navy scarves stream the same way around him",
+      "action_end": "He stops at the gate, tiny under the stadium",
+      "expression": "Cocky, then a small gulp",
+      "camera": "Track behind him, then crane up",
+      "on_screen_text": "Istanbul"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "The sign stands upright against the sky",
+      "action_mid": "A gust bends its top corner",
+      "action_end": "He slaps it flat but a crease stays",
+      "expression": "Eyes dart nervously",
+      "camera": "Quick push-in",
+      "on_screen_text": "Led twice, lost"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "They had won their opening Champions League games, including a four-three against Villarreal. Calm? Not very.",
+   "card": "Perfect start",
+   "link_from_previous": "Inside the gate he smooths the creased sign and remembers how it got its word.",
+   "scene": {
+    "location": "away_end",
+    "summary": "Climbing to his seat, he relives the run: a wild Villarreal game plays as a memory bubble above the sign.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "He climbs the steps pressing the crease out",
+      "action_mid": "He finds his spot and plants the sign",
+      "action_end": "A thought bubble puffs up from it",
+      "expression": "Reassuring himself",
+      "camera": "Rise with him up the steps",
+      "on_screen_text": "Perfect start"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "In the bubble a ball ping-pongs between two goals, red against plain yellow-shirted opponents",
+      "action_mid": "Goals fly in at both ends",
+      "action_end": "The red side raises arms, exhausted",
+      "expression": "Memory players frazzled",
+      "camera": "Whip pans end to end",
+      "on_screen_text": "four-three against Villarreal"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "He has chewed his scarf during the memory",
+      "action_mid": "He spits out a woollen thread",
+      "action_end": "He forces a confident smile",
+      "expression": "Frayed, pretending to be calm",
+      "camera": "Slow push-in",
+      "on_screen_text": "Calm? Not very."
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "In Istanbul, Nyoni and Isak both scored, and twice Liverpool had their noses in front.",
+   "card": "Nyoni and Isak",
+   "link_from_previous": "He looks down from his spot to the pitch as the match gets going.",
+   "scene": {
+    "location": "pitch",
+    "summary": "Both Liverpool scorers celebrate; the red lamps show their side in front, twice, and the sign shoots up.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "nyoni",
+       "isak"
+      ],
+      "action_start": "Nyoni and Isak advance together in red",
+      "action_mid": "The ball zips between them",
+      "action_end": "A shot ripples the net, seen from behind so the scorer is not singled out",
+      "expression": "Intent, then delight",
+      "camera": "Follow the ball into the goal",
+      "on_screen_text": "Nyoni and Isak"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "nyoni",
+       "isak"
+      ],
+      "action_start": "Nyoni slides on his knees",
+      "action_mid": "Isak spreads his long arms beside him",
+      "action_end": "They bump chests, Nyoni bouncing off",
+      "expression": "Joyful, laughing",
+      "camera": "Low tracking to them",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "The fan raises the sign once",
+      "action_mid": "He lowers it and it goes up again, higher",
+      "action_end": "He balances on tiptoe, sign fully stretched",
+      "expression": "Smug turning unbearable",
+      "camera": "Low tilt, step zoom on each raise",
+      "on_screen_text": "led twice"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "But Fenerbahce came back both times, with Greenwood and Archie Brown among the scorers.",
+   "card": "Back both times",
+   "link_from_previous": "Each time the sign goes up, the home end answers and pushes it back down.",
+   "scene": {
+    "location": "away_end",
+    "summary": "The yellow lamps catch the red ones twice; the sign sinks in two stages as the stand erupts around the fan.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "The fan stands tall with sign aloft",
+      "action_mid": "A yellow-and-navy wave of home fans rises around him",
+      "action_end": "He is swallowed until only the sign shows",
+      "expression": "Alarm",
+      "camera": "Pull back as the wave rises",
+      "on_screen_text": "Back both times"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "Lamp board with one more red lamp than yellow",
+      "action_mid": "A yellow lamp pings on to level it",
+      "action_end": "A red lamp lights, then another yellow answers",
+      "expression": "No faces",
+      "camera": "Snap zoom on each lamp",
+      "on_screen_text": "Greenwood and Archie Brown"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "He peeks over the sign",
+      "action_mid": "The stick slides down through his mittens",
+      "action_end": "The word is level with his nose, then below it",
+      "expression": "Hope draining",
+      "camera": "Camera slides down with the sign",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_roar",
+      "shot": 1
+     },
+     {
+      "name": "crowd_groan",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "And one home scorer had not even started: substitute Vedat Muriqi, off the bench.",
+   "card": "From the bench",
+   "link_from_previous": "A replay frame opens over the stand as the fan thinks back to one of those home goals.",
+   "scene": {
+    "location": "bench",
+    "summary": "Inside a replay frame, with no scoreboard and no place in the goal order: Muriqi rises from the bench, comes on and scores; the fan's binoculars shake.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "low-angle",
+      "chars": [
+       "muriqi"
+      ],
+      "action_start": "Inside a rounded replay border, Muriqi sits hunched on a bench too small for him",
+      "action_mid": "He stands and the bench springs up",
+      "action_end": "He towers over the dugout roof",
+      "expression": "Calm, ominous focus",
+      "camera": "Tilt up his full height",
+      "on_screen_text": "From the bench"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "muriqi"
+      ],
+      "action_start": "He grips the bright bib",
+      "action_mid": "He pulls it off over his head",
+      "action_end": "He jogs across the touchline onto the pitch",
+      "expression": "Businesslike",
+      "camera": "Side track",
+      "on_screen_text": "substitute"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "muriqi"
+      ],
+      "action_start": "He charges into the box as the ball arrives",
+      "action_mid": "Seen from behind the goal, his large frame hides how he finishes",
+      "action_end": "The net bulges and he clenches a fist",
+      "expression": "Roaring",
+      "camera": "Behind the net, shake on the bulge",
+      "on_screen_text": "Vedat Muriqi"
+     },
+     {
+      "k": 4,
+      "framing": "insert",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "The fan raises toy binoculars",
+      "action_mid": "His hands tremble",
+      "action_end": "He lowers them and stares",
+      "expression": "Eyes enormous",
+      "camera": "Push-in through the lenses",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 3
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "It finished three-two, giving Fenerbahce their first points and ending Liverpool's perfect start.",
+   "card": "First points",
+   "link_from_previous": "The replay frame snaps shut and the lamp board shows the final count as the whistle goes.",
+   "scene": {
+    "location": "pitch",
+    "summary": "Full time: Fenerbahce players celebrate first points; the red scorers stand still; the sign's stick cracks.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "Three yellow lamps and two red lamps glow",
+      "action_mid": "The final whistle shakes the board",
+      "action_end": "The red lamps dim",
+      "expression": "No faces",
+      "camera": "Slow push-in",
+      "on_screen_text": "three-two"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "muriqi",
+       "nyoni",
+       "isak"
+      ],
+      "action_start": "Fenerbahce players turn to the home stand",
+      "action_mid": "Muriqi and generic yellow-and-navy teammates form one happy huddle with nobody singled out",
+      "action_end": "Nyoni and Isak stand apart, hands on hips",
+      "expression": "Joy against flat disbelief",
+      "camera": "Crane up over both groups",
+      "on_screen_text": "First points"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "The fan holds the sign upright",
+      "action_mid": "The stick creaks and bends",
+      "action_end": "The sign flops over against his hat",
+      "expression": "Blank stare",
+      "camera": "Locked, let it flop",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_full_time",
+      "shot": 1
+     },
+     {
+      "name": "crowd_chant",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "So Liverpool's start really was perfect. Right up until the moment it met Istanbul.",
+   "card": "Perfect until Istanbul",
+   "link_from_previous": "He picks the flopped sign off his hat and trudges out to the street where he arrived.",
+   "scene": {
+    "location": "stadium_exit",
+    "summary": "Under the same lamp post he adds two words in the blank space, and the sign reads Perfect until Istanbul.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "He shuffles out under the floodlights dragging the sign",
+      "action_mid": "Home fans stroll past singing",
+      "action_end": "He stops under the lamp post",
+      "expression": "Glum",
+      "camera": "Reverse of the arrival track",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "He sits on the kerb with the sign across his knees",
+      "action_mid": "He uncaps a thick marker",
+      "action_end": "He writes carefully under the first word, tongue out",
+      "expression": "Concentrating, slowly cheering up",
+      "camera": "Slow arc around him",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "His hand is already sliding off the new lettering",
+      "action_mid": "By the fourth frame the whole sign is clear and reads Perfect until Istanbul",
+      "action_end": "He gives the sign a resigned thumb tap while the words stay fully visible",
+      "expression": "Thumb gives a resigned tap",
+      "camera": "Push-in on the words",
+      "on_screen_text": "Perfect until Istanbul"
+     },
+     {
+      "k": 4,
+      "framing": "close-up",
+      "chars": [
+       "fan"
+      ],
+      "action_start": "He lifts the amended sign",
+      "action_mid": "The bent stick wobbles",
+      "action_end": "It folds once more and he shrugs",
+      "expression": "Wry half-smile",
+      "camera": "Pull back and hold",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_chant",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Fenerbahce beat Liverpool 3-2 in Istanbul",
+   "source": "news 414"
+  },
+  {
+   "claim": "Liverpool led twice; Nyoni and Isak scored",
+   "source": "news 414 facts"
+  },
+  {
+   "claim": "Greenwood, Archie Brown and substitute Muriqi scored for Fenerbahce",
+   "source": "news 414 facts"
+  },
+  {
+   "claim": "Liverpool had won their first league-phase games, including 4-3 against Villarreal on 20 October",
+   "source": "news 414 background"
+  },
+  {
+   "claim": "The result ended Liverpool's perfect start and gave Fenerbahce their first points",
+   "source": "news 414 facts"
+  }
+ ],
+ "dropped_or_changed": [
+  "Minutes, goal types and which goal won it are not in the source: no winner is claimed; Muriqi's goal is drawn as a replay outside the sequence, with the finish hidden.",
+  "The lamp order (red, yellow, red, yellow, yellow) is the only one possible if Liverpool scored twice, led twice and lost three-two.",
+  "The shot map shows different scorers; the scoreboard and commentary version is used, as the source says.",
+  "Greenwood is only named as a scorer and is not drawn; no joke attached.",
+  "'Not a calm perfect' became 'Calm? Not very.'; 'A very productive bench' dropped.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

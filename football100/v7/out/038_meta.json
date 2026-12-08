@@ -1,0 +1,98 @@
+{
+ "no": 38,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/038_napoli_reportedly_want_7_million_eur.mp4",
+ "total": 38.3,
+ "outro_start": 32.77,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/038/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.266666666666667,
+   "end": 7.266666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/038/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 9.933333333333334,
+   "end": 11.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/038/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "INTERVIEW",
+   "start": 13.7,
+   "end": 15.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/038/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 22.333333333333332,
+   "end": 24.333333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/038/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 27.333333333333332,
+   "end": 28.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/038/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 30.633333333333333,
+   "end": 32.13333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/038/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Tenth in Serie A",
+   "a": 16.266666666666666,
+   "b": 18.466666666666665
+  },
+  {
+   "text": "Allegri says no",
+   "a": 21.033333333333335,
+   "b": 22.2
+  }
+ ],
+ "caption_sprites": 99,
+ "whoosh": [
+  0.0,
+  5.116666666666666,
+  9.783333333333333,
+  13.549999999999999,
+  22.183333333333334,
+  27.183333333333334,
+  30.483333333333334,
+  32.67
+ ],
+ "shots": 12
+}

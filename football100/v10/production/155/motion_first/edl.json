@@ -1,0 +1,194 @@
+{
+  "frames": 720,
+  "fps": 24,
+  "quote": {
+    "source_in": 0.08333333333333333,
+    "source_out": 4.958333333333333,
+    "first": 0,
+    "end": 117
+  },
+  "shots": [
+    {
+      "first": 0,
+      "end": 84,
+      "type": "quote",
+      "source_in": 0.08333333333333333,
+      "source_out": 3.5833333333333335,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "PRESS CONFERENCE · 22 MAR 2023"
+    },
+    {
+      "first": 84,
+      "end": 117,
+      "type": "quote_overlay",
+      "source_in": 3.5833333333333335,
+      "source_out": 4.958333333333334,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 117,
+      "end": 177,
+      "type": "press",
+      "source_in": 120.55,
+      "source_out": 123.05,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 177,
+      "end": 238,
+      "type": "training",
+      "source_in": 35.91,
+      "source_out": 38.45166666666666,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "TRAINING · 22 MAR 2023"
+    },
+    {
+      "first": 238,
+      "end": 288,
+      "type": "training",
+      "source_in": 9.5,
+      "source_out": 11.583333333333334,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 288,
+      "end": 343,
+      "type": "training",
+      "source_in": 65.9,
+      "source_out": 68.19166666666668,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 343,
+      "end": 404,
+      "type": "training",
+      "source_in": 13.5,
+      "source_out": 16.041666666666668,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 404,
+      "end": 465,
+      "type": "training",
+      "source_in": 110.2,
+      "source_out": 112.74166666666667,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "TRAINING · 22 MAR 2023"
+    },
+    {
+      "first": 465,
+      "end": 525,
+      "type": "training",
+      "source_in": 19.0,
+      "source_out": 21.5,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 525,
+      "end": 576,
+      "type": "training",
+      "source_in": 50.4,
+      "source_out": 52.525,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": null
+    },
+    {
+      "first": 576,
+      "end": 630,
+      "type": "press",
+      "source_in": 124.1,
+      "source_out": 126.35,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "PRESS CONFERENCE · 22 MAR 2023"
+    },
+    {
+      "first": 630,
+      "end": 688,
+      "type": "training",
+      "source_in": 101.55,
+      "source_out": 103.96666666666667,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "TRAINING · 22 MAR 2023"
+    },
+    {
+      "first": 688,
+      "end": 720,
+      "type": "training",
+      "source_in": 73.95,
+      "source_out": 75.28333333333333,
+      "source_rectangle": [
+        0,
+        602,
+        1080,
+        608
+      ],
+      "context": "TRAINING · 22 MAR 2023"
+    }
+  ]
+}

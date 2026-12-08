@@ -1,0 +1,370 @@
+{
+  "master": "100-goodison-last-mens-game.mp4",
+  "sha256": "4e1f899d40d646f416ab09f693f5cb02afb3a72a3679045de464dcb1d6d6e6e5",
+  "event_key": "2025-05-18-everton-goodison-mens-farewell-ndiaye-double",
+  "event_key_sha256": "ea881cce662a643cb6fdbc41417780f4e5a6d4ed1abbc7dfd39686ec53d79dfc",
+  "decoded_frames": 714,
+  "duration_seconds": 29.75,
+  "edit_cuts": 19,
+  "subtitles": {
+    "cues": 28,
+    "shortest_ms": 380,
+    "last_cue_seconds": 27.807
+  },
+  "catalogue": {
+    "queue": {
+      "rows": 104,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "camera": {
+    "verified_authentic_frames": 714,
+    "frames_with_still_or_illustration": {
+      "art_overlay": 26,
+      "photo_inset": 30
+    },
+    "union_frames_with_static_or_original_illustration": 56,
+    "camera_only_frame_count": 658,
+    "decoded_source_change_matches": 683,
+    "reference_source_change_steps": 683,
+    "source_cadence_repeats_or_low_motion_steps": 11
+  },
+  "per_cut": [
+    {
+      "frames": [
+        0,
+        33
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        34.1,
+        35.475
+      ],
+      "per_frame_max_mean_error": 2.5577,
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        33,
+        66
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        2.3,
+        3.675
+      ],
+      "per_frame_max_mean_error": 2.6007,
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        66,
+        102
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        10.2,
+        11.7
+      ],
+      "per_frame_max_mean_error": 2.7614,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        102,
+        137
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        15.78,
+        17.2383333
+      ],
+      "per_frame_max_mean_error": 3.2163,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        137,
+        172
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        25.34,
+        26.7983333
+      ],
+      "per_frame_max_mean_error": 2.3485,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        172,
+        208
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        36.64,
+        38.14
+      ],
+      "per_frame_max_mean_error": 3.2403,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        208,
+        246
+      ],
+      "source": "season",
+      "source_fps": 30,
+      "source_seconds": [
+        2421.3,
+        2422.8833333
+      ],
+      "per_frame_max_mean_error": 3.1063,
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 5
+    },
+    {
+      "frames": [
+        246,
+        280
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        12.15,
+        13.5666667
+      ],
+      "per_frame_max_mean_error": 3.7391,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        280,
+        317
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        28.82,
+        30.3616667
+      ],
+      "per_frame_max_mean_error": 3.081,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        317,
+        351
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        20.2,
+        21.6166667
+      ],
+      "per_frame_max_mean_error": 3.3166,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        351,
+        387
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        31.22,
+        32.72
+      ],
+      "per_frame_max_mean_error": 2.1785,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 1
+    },
+    {
+      "frames": [
+        387,
+        422
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        5.04,
+        6.4983333
+      ],
+      "per_frame_max_mean_error": 1.8387,
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        422,
+        460
+      ],
+      "source": "season",
+      "source_fps": 30,
+      "source_seconds": [
+        2429.52,
+        2431.1033333
+      ],
+      "per_frame_max_mean_error": 3.3228,
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 5
+    },
+    {
+      "frames": [
+        460,
+        496
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        39.32,
+        40.82
+      ],
+      "per_frame_max_mean_error": 2.3093,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        496,
+        530
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        17.68,
+        19.0966667
+      ],
+      "per_frame_max_mean_error": 2.9476,
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        530,
+        566
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        45.05,
+        46.55
+      ],
+      "per_frame_max_mean_error": 2.8298,
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        566,
+        603
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        49.85,
+        51.3916667
+      ],
+      "per_frame_max_mean_error": 2.6051,
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        603,
+        641
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        52.26,
+        53.8433333
+      ],
+      "per_frame_max_mean_error": 2.5685,
+      "source_change_steps": 37,
+      "recovered_changes": 37,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        641,
+        682
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        54.15,
+        55.8583333
+      ],
+      "per_frame_max_mean_error": 2.4668,
+      "source_change_steps": 40,
+      "recovered_changes": 40,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        682,
+        714
+      ],
+      "source": "day",
+      "source_fps": 23.976023976023978,
+      "source_seconds": [
+        47.25,
+        48.5833333
+      ],
+      "per_frame_max_mean_error": 2.323,
+      "source_change_steps": 31,
+      "recovered_changes": 31,
+      "repeated_or_low_motion_steps": 0
+    }
+  ]
+}

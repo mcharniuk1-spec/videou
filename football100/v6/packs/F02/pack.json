@@ -1,0 +1,663 @@
+{
+ "id": "F02",
+ "source_id": "X_yamal",
+ "player": "Lamine Yamal",
+ "thesis": "Ranked first, voted third.",
+ "header_text": "YAMAL FILE",
+ "title": "YAMAL: ESPN'S NO.1, BALLON D'OR NO.3 😬",
+ "poster": {
+  "headline": "RANKED 1ST. VOTED 3RD.",
+  "badge": "THE YAMAL GAP",
+  "scene_prompt": "Full-bleed 1080x1920 comic poster. Centre: LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, huge head, smug half-smile with raised eyebrow, holding the glowing scroll list with a giant '1' in one hand while a big bronze medal with a giant '3' hangs on a ribbon around his neck (the one prop carrying the claim: first on the list, third on the podium). Left-bottom: the HERO FAN (original): round-bellied fan with a messy brown quiff, a yellow-and-black striped scarf, big round glasses, no club colours, jaw dropped, popcorn flying. Depth from layered panels: a left panel of a bright list board, a right panel of a three-step podium with tiny Kane and Mbappe caricatures, dynamic speed lines radiating from Yamal. No frame, no generic burst or arrow clipart. Headline lettering 'RANKED 1ST. VOTED 3RD.' in huge outlined SLAM style (yellow face, orange extrude) across two lines, inside x=60..900, located in the middle band (y=300..1450), never covering the YAMAL name label. Small badge 'THE YAMAL GAP' as torn cream paper tag. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "ESPN's number one finished third at the Ballon d'Or.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": null,
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Meet Lamine Yamal: ranked first, voted third.",
+   "pause_after": 0.55,
+   "scene": "S03",
+   "banner": {
+    "type": "SLAM",
+    "text": "RANKED 1ST. VOTED 3RD.",
+    "sub": null,
+    "anchor_word": "ranked",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "A kid from Rocafonda, now Barcelona's number ten.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": null,
+   "claim_ids": [
+    "c3"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "CONTEXT",
+   "vo": "ESPN's analysis: podium-worthy, but no big World Cup moment.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": null,
+   "claim_ids": [
+    "c4"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "Last season: twenty-four goals and eighteen assists.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "COUNTER",
+    "text": "24 GOALS, 18 ASSISTS",
+    "sub": "Barcelona, 2025-26",
+    "anchor_word": "twenty-four",
+    "lead_s": 0.3,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c5"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "FACT",
+   "vo": "Then fourteen Champions League goals before twenty: a record.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "VS",
+    "text": "YAMAL 14, MBAPPÉ 13",
+    "sub": "Champions League goals before 20",
+    "anchor_word": "fourteen",
+    "lead_s": 0.2,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "FACT",
+   "vo": "Yet Kane and Mbappé finished ahead: ranked first, voted third.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": {
+    "type": "LOWER",
+    "text": "BALLON D'OR 2026",
+    "sub": "1 Kane, 2 Mbappé, 3 Yamal",
+    "anchor_word": "Kane",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c2",
+    "c1"
+   ]
+  },
+  {
+   "i": 8,
+   "block": "QUOTE",
+   "vo": "In September, Mbappé said he'd vote for himself. Yamal replied.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": {
+    "type": "QUOTE",
+    "text": "YAMAL, 15 SEP 2026",
+    "sub": "SuperSport, relaying Movistar Plus, translated",
+    "anchor_word": "himself",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "QUOTE",
+   "vo": "Six weeks later, collecting his Kopa Trophy, Yamal said this.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "QUOTE",
+    "text": "YAMAL, 26 OCT 2026",
+    "sub": "FC Barcelona, translated",
+    "anchor_word": "said",
+    "lead_s": 0.3,
+    "hold_s": 2.4
+   },
+   "claim_ids": [
+    "c10",
+    "c11",
+    "c9"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "PROVOCATION",
+   "vo": "Ranked first, voted third: ESPN or voters, who got Yamal right?",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": null,
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "i": 11,
+   "block": "CTA",
+   "vo": "More football news, analysis and forecasts at aboutfootball.uk.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "medium",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#D6461C",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "poster (first frame, also the thumbnail)",
+     "prompt": "Full-bleed 1080x1920 comic poster. Centre: LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, huge head, smug half-smile with raised eyebrow, holding the glowing scroll list with a giant '1' in one hand while a big bronze medal with a giant '3' hangs on a ribbon around his neck (the one prop carrying the claim: first on the list, third on the podium). Left-bottom: the HERO FAN (original): round-bellied fan with a messy brown quiff, a yellow-and-black striped scarf, big round glasses, no club colours, jaw dropped, popcorn flying. Depth from layered panels: a left panel of a bright list board, a right panel of a three-step podium with tiny Kane and Mbappe caricatures, dynamic speed lines radiating from Yamal. No frame, no generic burst or arrow clipart. Headline lettering 'RANKED 1ST. VOTED 3RD.' in huge outlined SLAM style (yellow face, orange extrude) across two lines, inside x=60..900, located in the middle band (y=300..1450), never covering the YAMAL name label. Small badge 'THE YAMAL GAP' as torn cream paper tag. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "RANKED 1ST. VOTED 3RD."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.8,
+   "motion": "shake",
+   "palette_a": "#227AD6",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "start keyframe",
+     "prompt": "Tight close-up of LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, one eyebrow raised, smug small smile. In the foreground his hand holds the scroll list with a glowing '1'. Background: electric blue radial speed lines. Big outlined lettering 'ESPN: NO. 1' placed in the middle band. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "ESPN: NO. 1"
+    },
+    {
+     "slot": "S02b",
+     "role": "end keyframe: same shot, expression flips to wide-eyed shock, the scroll is replaced by the bronze medal with '3', background colour shifts to warm orange",
+     "prompt": "Same composition as S02a. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, now wide-eyed and open-mouthed, the bronze medal with a big '3' hangs in the foreground instead of the scroll. Background shifts to hot orange speed lines. Big outlined lettering 'BALLON D'OR: NO. 3' in the middle band. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "BALLON D'OR: NO. 3"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "PRESENT",
+   "distance": "wide",
+   "lines": [
+    1,
+    2
+   ],
+   "seconds": 4.25,
+   "motion": "pan",
+   "palette_a": "#FFD90F",
+   "palette_b": "#227AD6",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "start keyframe",
+     "prompt": "Wide shot of an empty gala stage with a dark-blue curtain and a single spotlight. In the middle stands LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, hands on hips, chest out, scroll list with glowing '1' in his right hand. Small podium with three steps stands at the far right, half in shadow. Props: a scroll-shaped list with a big glowing '1' (stands for the ranking list), and a bronze medal with a big '3' (stands for third place). Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S03b",
+     "role": "end keyframe: same shot, he glances down at the bronze medal in his other hand, mixed expression",
+     "prompt": "Same composition as S03a. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, head tilted, one eyebrow up, glancing at a bronze medal with '3' now in his left hand, the scroll with '1' still in the right. Spotlight slightly cooler blue. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "BACKGROUND",
+   "distance": "medium",
+   "lines": [
+    3
+   ],
+   "seconds": 3.63,
+   "motion": "parallax",
+   "palette_a": "#F2B84B",
+   "palette_b": "#227AD6",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start keyframe (flashback look, warm sepia-yellow tint)",
+     "prompt": "Flashback look, warm sepia-yellow tint. A small cartoon BOY (a young caricature of Lamine Yamal: short black hair, round eyes, overbite, plain yellow T-shirt) kicks a battered football on a narrow street of low apartment blocks with washing lines, a corner shop, and a tiny goal chalked on a wall. Lettering 'ROCAFONDA, MATARÓ' on a street sign in the middle band. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "ROCAFONDA, MATARÓ"
+    },
+    {
+     "slot": "S04b",
+     "role": "end keyframe: same street and framing, colour morphs from sepia to full colour, the boy is now the grown caricature in the number 10 kit",
+     "prompt": "Same composition and street as S04a, the tint morphs to full bright colour. The boy is replaced by LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, same pose kicking the ball, a faint boy-shaped shadow on the wall behind him. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "REACTION",
+   "distance": "close",
+   "lines": [
+    4
+   ],
+   "seconds": 4.01,
+   "motion": "pull-out",
+   "palette_a": "#FFD90F",
+   "palette_b": "#7B3FA0",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Close shot of the HERO FAN (original): round-bellied fan with a messy brown quiff, a yellow-and-black striped scarf, big round glasses, no club colours, scratching his head and squinting at a printed analysis page that he holds up; the page shows a blurry portrait and the single word 'PODIUM-WORTHY?' in the middle band. A thought bubble over his head holds a plain gold cup with an empty gap where a star would be. Purple living-room wall behind. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "PODIUM-WORTHY?"
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same shot, eyebrows up, one thumb half raised, thought bubble cup now shows a small question mark",
+     "prompt": "Same composition as S05a. The HERO FAN (original): round-bellied fan with a messy brown quiff, a yellow-and-black striped scarf, big round glasses, no club colours now has raised eyebrows and a half-thumbs-up, mouth in a slanted 'hmm' shape. The page now reads 'BUT...'. The thought-bubble cup shows a small question mark. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "BUT..."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S06",
+   "kind": "STAT_SCENE",
+   "distance": "wide",
+   "lines": [
+    5,
+    6
+   ],
+   "seconds": 7.25,
+   "motion": "colour-morph",
+   "palette_a": "#227AD6",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe (goals and assists)",
+     "prompt": "Wide football pitch by day with a giant blank glowing scoreboard behind the goal (screens glow but show NO numbers, the editor adds banners). LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest dribbles a ball at the centre, two small footballs and two small boots floating around him as goal and assist symbols. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, he celebrates with arms wide, scoreboard lights flash gold",
+     "prompt": "Same composition as S06a. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest celebrates with arms wide and a huge grin, scoreboard glow now gold, confetti pieces in the air. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S06c",
+     "role": "start keyframe (Champions League night)",
+     "prompt": "Wide shot of a stadium at night under bright floodlights. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest in the foreground holding a ball under his arm, smug. Behind him, a small KYLIAN MBAPPE caricature: short black hair, bright wide smile, yellow skin, plain white kit with number 10 and name label MBAPPE, holding a silver trophy holds a long wooden ruler against a wall chart with blank bars, looking puzzled. No numbers, no logos. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S06d",
+     "role": "end keyframe: same shot, Yamal flexes, Mbappe shrugs with a good-natured grin",
+     "prompt": "Same composition as S06c. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest flexes one arm proudly; the small Mbappe caricature shrugs with a good-natured grin and drops the ruler. Floodlight colour shifts to warmer yellow. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "REVEAL",
+   "distance": "medium",
+   "lines": [
+    7
+   ],
+   "seconds": 4.0,
+   "motion": "push-in",
+   "palette_a": "#D6461C",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "start keyframe",
+     "prompt": "Medium shot of a gala podium with three steps under red spotlights and a dark curtain. Step 1 (centre, highest): HARRY KANE caricature: short light-brown swept hair, strong square jaw, yellow skin, red-and-white kit with number 9 and name label KANE, holding a golden football trophy, proud, trophy raised. Step 2 (left): KYLIAN MBAPPE caricature: short black hair, bright wide smile, yellow skin, plain white kit with number 10 and name label MBAPPE, holding a silver trophy. Step 3 (right, lowest): LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest, holding a bronze medal with '3' and with the scroll list '1' tucked under his arm, a polite fixed smile. Layered curtain panels give depth. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    },
+    {
+     "slot": "S07b",
+     "role": "end keyframe: same shot, Yamal deadpan, the scroll slips from his arm, spotlight turns gold",
+     "prompt": "Same composition as S07a. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest on step 3 now deadpan with half-closed eyes, the scroll with '1' slipping out from under his arm. Spotlights turn gold. A small sign on the podium front reads 'RANKED 1ST. VOTED 3RD.' Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "RANKED 1ST. VOTED 3RD."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "BLACK_BEAT",
+   "distance": "insert",
+   "lines": [
+    7
+   ],
+   "seconds": 0.4,
+   "motion": "shake",
+   "palette_a": "#000000",
+   "palette_b": "#FFFFFF",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "black beat",
+     "prompt": "Pure black full-frame background. One huge white outlined word 'SERIOUSLY?' centred horizontally and vertically within x=60..900, impact-style lettering with a slight tilt. Nothing else. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "SERIOUSLY?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "QUOTE_SCENE",
+   "distance": "close",
+   "lines": [
+    8
+   ],
+   "seconds": 4.4,
+   "motion": "push-in",
+   "palette_a": "#227AD6",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe (first half of the quote appears in the bubble)",
+     "prompt": "Close shot of a TV interview set with a blue backdrop. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest sits relaxed, leaning forward, talking. The REPORTER (original): grey blazer, neat side parting, holds a plain black microphone with no logo holds the plain microphone in from the right edge. Draw an EMPTY cream speech bubble (rounded, thin outline, tail pointing at Yamal's mouth) in the upper middle of the frame, x=100..880, y=300..760, with NO text inside; the editor adds the words. Small lettering 'SEPTEMBER' on a corner sticker. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "SEPTEMBER"
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: same shot, he leans back, confident smile, bubble still empty",
+     "prompt": "Same composition as S09a. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest leans back with a confident smile and a raised chin. Draw an EMPTY cream speech bubble (rounded, thin outline, tail pointing at Yamal's mouth) in the upper middle of the frame, x=100..880, y=300..760, with NO text inside; the editor adds the words. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "For me, Mbappe and I, we're the two best players in the world"
+  },
+  {
+   "id": "S10",
+   "kind": "QUOTE_SCENE",
+   "distance": "medium",
+   "lines": [
+    9
+   ],
+   "seconds": 4.4,
+   "motion": "pull-out",
+   "palette_a": "#7B1E3A",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe (first half of the quote appears in the bubble)",
+     "prompt": "Medium shot of a gala stage with red curtain. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest at a plain lectern holds a small gold trophy with wings (generic, no logo). In the front row, PAU CUBARSI caricature: tall, short dark hair, calm face, blue-and-garnet striped kit number 5, name label CUBARSI sits smiling. Draw an EMPTY cream speech bubble (rounded, thin outline, tail pointing at Yamal's mouth) in the upper middle of the frame, x=100..880, y=300..760, with NO text inside; the editor adds the words. Lettering 'LONDON, 26 OCTOBER' on a stage banner in the middle band. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "LONDON, 26 OCTOBER"
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: same shot, Yamal gestures with an open hand toward the front row, Cubarsi looks surprised and pleased",
+     "prompt": "Same composition as S10a. LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest gestures with an open hand toward the front row; PAU CUBARSI caricature: tall, short dark hair, calm face, blue-and-garnet striped kit number 5, name label CUBARSI looks surprised and pleased, a hand on his chest. Draw an EMPTY cream speech bubble (rounded, thin outline, tail pointing at Yamal's mouth) in the upper middle of the frame, x=100..880, y=300..760, with NO text inside; the editor adds the words. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "I would have liked Cubarsí to have won, he deserves it, he has been great for a long time."
+  },
+  {
+   "id": "S11",
+   "kind": "GAG",
+   "distance": "extreme-close",
+   "lines": [
+    10
+   ],
+   "seconds": 1.0,
+   "motion": "whip",
+   "palette_a": "#FFD90F",
+   "palette_b": "#D6461C",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "one-second visual pun",
+     "prompt": "Extreme close-up gag: the bronze third-step of a podium with a huge cartoon foam finger sticker reading '1' slapped on it, a bronze medal '3' dangling beside it, and the hand of LAMINE YAMAL caricature: very short black hair with a sharp fade, long thin sideburn lines, yellow skin, round eyes, overbite, slim build, blue-and-garnet vertical-striped kit with the number 10 on the chest and the name label YAMAL placed on the back or on a floating name tag where nothing covers it; plain badge-free chest (yellow, five fingers, blue-and-garnet cuff) peeling a corner of the sticker. Lettering 'NO. 1 ON A LIST' on a tag in the middle band. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "NO. 1 ON A LIST"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "QUESTION",
+   "distance": "insert",
+   "lines": [
+    10
+   ],
+   "seconds": 3.78,
+   "motion": "colour-morph",
+   "palette_a": "#D6461C",
+   "palette_b": "#227AD6",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "start keyframe",
+     "prompt": "Full-screen flat bold RED card (#D6461C) with subtle halftone dots. Huge white outlined impact lettering 'ESPN OR THE VOTERS?' stacked on three lines, centred inside x=60..900. Nothing else. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "ESPN OR THE VOTERS?"
+    },
+    {
+     "slot": "S12b",
+     "role": "end keyframe: same layout, colour morphs to electric blue, new question",
+     "prompt": "Same layout as S12a on a full-screen flat bold BLUE card (#227AD6) with halftone dots. Huge white outlined lettering 'WHO GOT YAMAL RIGHT?' stacked on three lines, centred inside x=60..900. Nothing else. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "WHO GOT YAMAL RIGHT?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "wide",
+   "lines": [
+    11
+   ],
+   "seconds": 3.08,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#227AD6",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "end card",
+     "prompt": "Wide living-room shot. The HERO FAN (original): round-bellied fan with a messy brown quiff, a yellow-and-black striped scarf, big round glasses, no club colours sits on a sofa holding up a phone that shows a plain website page with a header, the REPORTER (original): grey blazer, neat side parting, holds a plain black microphone with no logo leans over his shoulder pointing at the screen, both grinning. A plain scarf and a ball on the floor. Lettering 'ABOUTFOOTBALL.UK' on the phone screen in the middle band. Keep the top 12 percent and the bottom 20 percent of the frame free of lettering and of key action (art still fills them). Any lettering stays inside x=60..900.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 7,
+   "type": "hit",
+   "why": "Lands on the podium reveal and the black beat that follows."
+  },
+  {
+   "line": 10,
+   "type": "riser",
+   "why": "Builds into the question card; no quote is playing."
+  }
+ ],
+ "music_mood": "steady, wry, building late-night sports-show groove",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "ESPN's 13 Nov 2026 list of the 10 best players has Lamine Yamal at No. 1.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50454088",
+   "source_date": "2026-11-13",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Ballon d'Or 2026 (26 Oct, London): Kane first, Mbappe second, Yamal third.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50236983/harry-kane-2026-ballon-dor-kylian-mbappe-lamine-yamal",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "Yamal is from Rocafonda, Mataro, and wears Barcelona's No. 10.",
+   "type": "fact",
+   "source_url": "https://www.fcbarcelona.com/en/football/first-team/news/4599205/lamine-yamal-wins-young-talent-of-the-year-for-third-year-in-a-row/featured",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "ESPN analysis: Yamal was podium-worthy but lacked one big moment at the World Cup.",
+   "type": "fact",
+   "source_url": "https://www.espn.com/soccer/story/_/id/50295834/why-real-madrid-kylian-mbappe-barcelona-lamine-yamal-lost-ballon-dor-harry-kane",
+   "source_date": "2026-10-27",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "2025-26 for Barcelona: 24 goals and 18 assists (45 appearances).",
+   "type": "stat",
+   "source_url": "https://www.fcbarcelona.com/en/football/first-team/news/4599205/lamine-yamal-wins-young-talent-of-the-year-for-third-year-in-a-row/featured",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "3 Nov 2026 v Aston Villa: Yamal reached 14 Champions League goals, the most by any player before turning 20, passing Mbappe's 13.",
+   "type": "stat",
+   "source_url": "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles-video/lamine-yamal-breaks-champions-league-scoring-record-2026-11-04",
+   "source_date": "2026-11-04",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "In a 15 Sep 2026 SuperSport article (relaying Movistar Plus), Mbappe is asked who he would vote for and answers himself; Yamal replies (c8).",
+   "type": "fact",
+   "source_url": "https://supersport.com/football/news/80609942-c3c3-4b39-a582-8f788c2d5d4f/as-ballon-dor-vote-nears-stars-campaign-for-the-award",
+   "source_date": "2026-09-15",
+   "verbatim": false
+  },
+  {
+   "id": "c8",
+   "text": "For me, Mbappe and I, we're the two best players in the world",
+   "type": "quote",
+   "source_url": "https://supersport.com/football/news/80609942-c3c3-4b39-a582-8f788c2d5d4f/as-ballon-dor-vote-nears-stars-campaign-for-the-award",
+   "source_date": "2026-09-15",
+   "verbatim": true
+  },
+  {
+   "id": "c9",
+   "text": "I would have liked Cubarsí to have won, he deserves it, he has been great for a long time.",
+   "type": "quote",
+   "source_url": "https://www.fcbarcelona.com/en/football/first-team/news/4599205/lamine-yamal-wins-young-talent-of-the-year-for-third-year-in-a-row/featured",
+   "source_date": "2026-10-26",
+   "verbatim": true
+  },
+  {
+   "id": "c10",
+   "text": "The gala (26 Oct) came 41 days after the 15 Sep article, about six weeks.",
+   "type": "fact",
+   "source_url": "https://supersport.com/football/news/80609942-c3c3-4b39-a582-8f788c2d5d4f/as-ballon-dor-vote-nears-stars-campaign-for-the-award",
+   "source_date": "2026-09-15",
+   "verbatim": false
+  },
+  {
+   "id": "c11",
+   "text": "Yamal collected the Young Talent (Kopa) Trophy at the gala, his third in a row.",
+   "type": "fact",
+   "source_url": "https://www.fcbarcelona.com/en/football/first-team/news/4599205/lamine-yamal-wins-young-talent-of-the-year-for-third-year-in-a-row/featured",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Lamine Yamal",
+   "exact_words": "For me, Mbappe and I, we're the two best players in the world",
+   "translated": true,
+   "outlet": "SuperSport (relaying Movistar Plus)",
+   "date": "2026-09-15",
+   "url": "https://supersport.com/football/news/80609942-c3c3-4b39-a582-8f788c2d5d4f/as-ballon-dor-vote-nears-stars-campaign-for-the-award",
+   "line": 8
+  },
+  {
+   "speaker": "Lamine Yamal",
+   "exact_words": "I would have liked Cubarsí to have won, he deserves it, he has been great for a long time.",
+   "translated": true,
+   "outlet": "FC Barcelona (club website)",
+   "date": "2026-10-26",
+   "url": "https://www.fcbarcelona.com/en/football/first-team/news/4599205/lamine-yamal-wins-young-talent-of-the-year-for-third-year-in-a-row/featured",
+   "line": 9
+  }
+ ]
+}

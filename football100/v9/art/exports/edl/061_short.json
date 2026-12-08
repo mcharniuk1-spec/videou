@@ -1,0 +1,595 @@
+{
+ "patched_shots": [],
+ "video": "061",
+ "kind": "short",
+ "file": "v9/art/exports/short/061_reportedly_on_united_s_list_hurzeler_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 559,
+ "endcard_frames": 116,
+ "total_frames": 678,
+ "duration_s": 28.25,
+ "scenes": [
+  1,
+  3,
+  4,
+  7
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 47
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 34,
+   "out_first": 92
+  },
+  {
+   "shot": "s3k1",
+   "src_first": 7,
+   "src_last": 55,
+   "out_first": 126
+  },
+  {
+   "shot": "s3k2",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 175
+  },
+  {
+   "shot": "s3k3",
+   "src_first": 1,
+   "src_last": 55,
+   "out_first": 220
+  },
+  {
+   "shot": "s4k1",
+   "src_first": 1,
+   "src_last": 44,
+   "out_first": 275
+  },
+  {
+   "shot": "s4k2",
+   "src_first": 1,
+   "src_last": 45,
+   "out_first": 319
+  },
+  {
+   "shot": "s4k3",
+   "src_first": 1,
+   "src_last": 38,
+   "out_first": 364
+  },
+  {
+   "shot": "s7k1",
+   "src_first": 7,
+   "src_last": 55,
+   "out_first": 402
+  },
+  {
+   "shot": "s7k2",
+   "src_first": 1,
+   "src_last": 55,
+   "out_first": 451
+  },
+  {
+   "shot": "s7k3",
+   "src_first": 1,
+   "src_last": 56,
+   "out_first": 506
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 1,
+   "next_scene": 3,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 126,
+   "offset_to_beat_frames": 1.1
+  },
+  {
+   "after_scene": 4,
+   "next_scene": 7,
+   "trim_tail": 6,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 402,
+   "offset_to_beat_frames": 0.2
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 5.253,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 3,
+   "src0": 11.354,
+   "src1": 17.64,
+   "out": 5.498,
+   "lag_s": 0.226
+  },
+  {
+   "scene": 4,
+   "src0": 17.99,
+   "src1": 23.309,
+   "out": 11.804,
+   "lag_s": 0.256
+  },
+  {
+   "scene": 7,
+   "src0": 33.456,
+   "src1": 39.992,
+   "out": 17.143,
+   "lag_s": 0.337
+  },
+  {
+   "scene": 8,
+   "src0": 40.342,
+   "src1": 44.399,
+   "out": 23.759,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "applause",
+   "t": 7.641
+  },
+  {
+   "name": "whistle_short",
+   "t": 21.433
+  },
+  {
+   "name": "applause",
+   "t": 21.433
+  }
+ ],
+ "music": {
+  "track": "47",
+  "source_start_s": 4.134
+ },
+ "captions": [
+  {
+   "w": "Reports",
+   "s": 0.225,
+   "e": 0.525,
+   "line": 0
+  },
+  {
+   "w": "say",
+   "s": 0.525,
+   "e": 0.825,
+   "line": 0
+  },
+  {
+   "w": "Manchester",
+   "s": 0.825,
+   "e": 1.225,
+   "line": 0
+  },
+  {
+   "w": "United",
+   "s": 1.225,
+   "e": 1.725,
+   "line": 0
+  },
+  {
+   "w": "considered",
+   "s": 1.725,
+   "e": 2.525,
+   "line": 0
+  },
+  {
+   "w": "Fabian",
+   "s": 2.525,
+   "e": 3.045,
+   "line": 0
+  },
+  {
+   "w": "Hurzeler",
+   "s": 3.045,
+   "e": 3.445,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "s": 3.445,
+   "e": 3.905,
+   "line": 0
+  },
+  {
+   "w": "replace",
+   "s": 3.905,
+   "e": 4.245,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "s": 4.245,
+   "e": 4.485,
+   "line": 0
+  },
+  {
+   "w": "sacked",
+   "s": 4.485,
+   "e": 4.745,
+   "line": 0
+  },
+  {
+   "w": "Michael",
+   "s": 4.745,
+   "e": 5.065,
+   "line": 0
+  },
+  {
+   "w": "Carrick.",
+   "s": 5.065,
+   "e": 5.498,
+   "line": 0
+  },
+  {
+   "w": "In",
+   "s": 5.518,
+   "e": 5.584,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "s": 5.584,
+   "e": 5.664,
+   "line": 2
+  },
+  {
+   "w": "end,",
+   "s": 5.664,
+   "e": 5.944,
+   "line": 2
+  },
+  {
+   "w": "United",
+   "s": 6.124,
+   "e": 6.404,
+   "line": 2
+  },
+  {
+   "w": "appointed",
+   "s": 6.404,
+   "e": 6.804,
+   "line": 2
+  },
+  {
+   "w": "Mauricio",
+   "s": 6.804,
+   "e": 7.364,
+   "line": 2
+  },
+  {
+   "w": "Pochettino.",
+   "s": 7.364,
+   "e": 8.084,
+   "line": 2
+  },
+  {
+   "w": "Hurzeler,",
+   "s": 8.624,
+   "e": 9.024,
+   "line": 2
+  },
+  {
+   "w": "meanwhile,",
+   "s": 9.264,
+   "e": 9.524,
+   "line": 2
+  },
+  {
+   "w": "faced",
+   "s": 10.004,
+   "e": 10.184,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "s": 10.184,
+   "e": 10.404,
+   "line": 2
+  },
+  {
+   "w": "rumours",
+   "s": 10.404,
+   "e": 10.704,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "s": 10.704,
+   "e": 10.844,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "s": 10.844,
+   "e": 10.904,
+   "line": 2
+  },
+  {
+   "w": "press",
+   "s": 10.904,
+   "e": 11.084,
+   "line": 2
+  },
+  {
+   "w": "conference.",
+   "s": 11.084,
+   "e": 11.564,
+   "line": 2
+  },
+  {
+   "w": "He",
+   "s": 11.824,
+   "e": 11.894,
+   "line": 3
+  },
+  {
+   "w": "called",
+   "s": 11.894,
+   "e": 12.114,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "s": 12.114,
+   "e": 12.274,
+   "line": 3
+  },
+  {
+   "w": "outside",
+   "s": 12.274,
+   "e": 12.694,
+   "line": 3
+  },
+  {
+   "w": "interest",
+   "s": 12.694,
+   "e": 13.074,
+   "line": 3
+  },
+  {
+   "w": "speculation,",
+   "s": 13.074,
+   "e": 13.574,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "s": 13.574,
+   "e": 14.234,
+   "line": 3
+  },
+  {
+   "w": "said",
+   "s": 14.234,
+   "e": 14.414,
+   "line": 3
+  },
+  {
+   "w": "he",
+   "s": 14.414,
+   "e": 14.554,
+   "line": 3
+  },
+  {
+   "w": "is",
+   "s": 14.554,
+   "e": 14.674,
+   "line": 3
+  },
+  {
+   "w": "fully",
+   "s": 14.674,
+   "e": 14.894,
+   "line": 3
+  },
+  {
+   "w": "committed",
+   "s": 14.894,
+   "e": 15.314,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "s": 15.314,
+   "e": 15.534,
+   "line": 3
+  },
+  {
+   "w": "Brighton.",
+   "s": 15.534,
+   "e": 15.974,
+   "line": 3
+  },
+  {
+   "w": "Fairly",
+   "s": 16.334,
+   "e": 16.694,
+   "line": 3
+  },
+  {
+   "w": "clear.",
+   "s": 16.694,
+   "e": 16.954,
+   "line": 3
+  },
+  {
+   "w": "United",
+   "s": 17.163,
+   "e": 17.387,
+   "line": 6
+  },
+  {
+   "w": "reportedly",
+   "s": 17.387,
+   "e": 18.027,
+   "line": 6
+  },
+  {
+   "w": "considered",
+   "s": 18.027,
+   "e": 18.487,
+   "line": 6
+  },
+  {
+   "w": "him,",
+   "s": 18.487,
+   "e": 18.807,
+   "line": 6
+  },
+  {
+   "w": "then",
+   "s": 19.107,
+   "e": 19.227,
+   "line": 6
+  },
+  {
+   "w": "hired",
+   "s": 19.227,
+   "e": 19.547,
+   "line": 6
+  },
+  {
+   "w": "another",
+   "s": 19.547,
+   "e": 19.807,
+   "line": 6
+  },
+  {
+   "w": "man.",
+   "s": 19.807,
+   "e": 20.167,
+   "line": 6
+  },
+  {
+   "w": "Brighton",
+   "s": 20.607,
+   "e": 20.867,
+   "line": 6
+  },
+  {
+   "w": "kept",
+   "s": 20.867,
+   "e": 21.107,
+   "line": 6
+  },
+  {
+   "w": "theirs.",
+   "s": 21.107,
+   "e": 21.487,
+   "line": 6
+  },
+  {
+   "w": "Somebody's",
+   "s": 21.867,
+   "e": 22.407,
+   "line": 6
+  },
+  {
+   "w": "shortlist",
+   "s": 22.407,
+   "e": 22.827,
+   "line": 6
+  },
+  {
+   "w": "just",
+   "s": 22.827,
+   "e": 23.007,
+   "line": 6
+  },
+  {
+   "w": "got",
+   "s": 23.007,
+   "e": 23.167,
+   "line": 6
+  },
+  {
+   "w": "shorter.",
+   "s": 23.167,
+   "e": 23.567,
+   "line": 6
+  },
+  {
+   "w": "Football",
+   "s": 23.779,
+   "e": 23.897,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 23.897,
+   "e": 24.317,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 24.697,
+   "e": 24.857,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 24.857,
+   "e": 25.237,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 25.237,
+   "e": 25.617,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 25.617,
+   "e": 26.017,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 26.017,
+   "e": 26.397,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 26.397,
+   "e": 27.037,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 27.341,
+   "e": 27.579,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 27.361,
+   "e": 27.557,
+   "line": 7
+  }
+ ]
+}

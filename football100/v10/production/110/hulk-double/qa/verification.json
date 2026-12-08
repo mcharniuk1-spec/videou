@@ -1,0 +1,607 @@
+{
+  "duration_s": 31.5,
+  "total_frames": 756,
+  "cuts": 24,
+  "closer_native_windows": 21,
+  "source_matched_frames": 756,
+  "still_only_frames": 0,
+  "all_overlay_frames": 46,
+  "authentic_photo_overlay_frames": 0,
+  "clean_moving_frames": 709,
+  "clean_moving_percent": 93.78306878306879,
+  "generated_overlay_frames": 32,
+  "generated_overlay_percent": 4.232804232804233,
+  "near_identical_clean_frames": [
+    61
+  ],
+  "srt_cues": 42,
+  "native_speech_correlation": 0.9998,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.1,
+  "true_peak_dbfs": -1.6,
+  "media_sha256": {
+    "almg-hulk-original.mp4": "bfffc1ff362ec773573ba5e633d0120e8253bdc001253798aef85d32368e9c6f",
+    "hulk-and-plaque-2022.jpg": "acc456da6f807abee59d1d362a1ddbbe31d26cea956ce773da348034f6af6665",
+    "keno-2018.jpg": "0db4afec5c9b83f000edce1c034599c57222df6a772aa407e86985f8677024aa"
+  },
+  "master_sha256": "d2b566a88202a28da57fe7bf79fc37fdb7b3c209f720d62d05411b712def2247",
+  "camera_checks": [
+    {
+      "first": 0,
+      "end": 30,
+      "camera": "ceremony",
+      "source_in": 1179.78,
+      "source_out": 1181.03,
+      "scene": "A smiling Hulk pauses while speaking to the chamber",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        752,
+        417
+      ],
+      "picture_window": [
+        0,
+        329,
+        1080,
+        600
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 1.67733,
+      "max_original_mark_mae_rgb": 4.53704
+    },
+    {
+      "first": 30,
+      "end": 60,
+      "camera": "ceremony",
+      "source_in": 1034.15,
+      "source_out": 1035.4,
+      "scene": "The footballer walks towards the presentation with two officials",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        798,
+        413
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        560
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 1.67962,
+      "max_original_mark_mae_rgb": 3.89468
+    },
+    {
+      "first": 60,
+      "end": 88,
+      "camera": "ceremony",
+      "source_in": 1163.07,
+      "source_out": 1164.236667,
+      "scene": "Hulk addresses the audience with microphone in hand",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        718,
+        418
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        628
+      ],
+      "compared_frames": 28,
+      "max_mae_rgb": 1.68392,
+      "max_original_mark_mae_rgb": 5.10571
+    },
+    {
+      "first": 88,
+      "end": 116,
+      "camera": "ceremony",
+      "source_in": 1067.05,
+      "source_out": 1068.216667,
+      "scene": "The audience rises and applauds around the award",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        608
+      ],
+      "compared_frames": 28,
+      "max_mae_rgb": 3.00835,
+      "max_original_mark_mae_rgb": 3.99603
+    },
+    {
+      "first": 116,
+      "end": 145,
+      "camera": "ceremony",
+      "source_in": 1199.72,
+      "source_out": 1200.928333,
+      "scene": "Hulk changes his expression as he speaks",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        782,
+        417
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        576
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 1.6753,
+      "max_original_mark_mae_rgb": 4.24884
+    },
+    {
+      "first": 145,
+      "end": 173,
+      "camera": "ceremony",
+      "source_in": 1043.75,
+      "source_out": 1044.916667,
+      "scene": "The honouree joins the group in front of the chamber",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        806,
+        417
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        560
+      ],
+      "compared_frames": 28,
+      "max_mae_rgb": 1.78519,
+      "max_original_mark_mae_rgb": 4.33333
+    },
+    {
+      "first": 173,
+      "end": 203,
+      "camera": "ceremony",
+      "source_in": 1217.85,
+      "source_out": 1219.1,
+      "scene": "A closer lens holds on Hulk at the lectern",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        734,
+        417
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        612
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 1.67937,
+      "max_original_mark_mae_rgb": 4.58201
+    },
+    {
+      "first": 203,
+      "end": 232,
+      "camera": "ceremony",
+      "source_in": 388.45,
+      "source_out": 389.658333,
+      "scene": "Black-and-white supporters across the chamber",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        836,
+        415
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        536
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 2.23882,
+      "max_original_mark_mae_rgb": 4.08472
+    },
+    {
+      "first": 232,
+      "end": 261,
+      "camera": "ceremony",
+      "source_in": 1231.92,
+      "source_out": 1233.128333,
+      "scene": "Hulk looks up to the benches while talking",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        745,
+        415
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        600
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 1.69453,
+      "max_original_mark_mae_rgb": 4.52832
+    },
+    {
+      "first": 261,
+      "end": 292,
+      "camera": "ceremony",
+      "source_in": 1106.17,
+      "source_out": 1107.461667,
+      "scene": "Hulk and Ulysses Gomes stand side by side near the plaque",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        819,
+        415
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        548
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 1.69408,
+      "max_original_mark_mae_rgb": 4.75986
+    },
+    {
+      "first": 292,
+      "end": 322,
+      "camera": "ceremony",
+      "source_in": 1245.26,
+      "source_out": 1246.51,
+      "scene": "Hulk gestures to the guests",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        712,
+        407
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        616
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 1.75163,
+      "max_original_mark_mae_rgb": 4.87315
+    },
+    {
+      "first": 322,
+      "end": 352,
+      "camera": "ceremony",
+      "source_in": 1192.08,
+      "source_out": 1193.33,
+      "scene": "A staff member adjusts Hulk’s microphone during his speech",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        802,
+        418
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        564
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 1.69651,
+      "max_original_mark_mae_rgb": 3.84838
+    },
+    {
+      "first": 352,
+      "end": 384,
+      "camera": "ceremony",
+      "source_in": 1286.42,
+      "source_out": 1287.753333,
+      "scene": "Hulk looks towards the audience, supporting the scoring graphic",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        790,
+        415
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        568
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 1.66896,
+      "max_original_mark_mae_rgb": 3.77431
+    },
+    {
+      "first": 384,
+      "end": 413,
+      "camera": "ceremony",
+      "source_in": 1262.55,
+      "source_out": 1263.758333,
+      "scene": "Hulk speaking to a different part of the room",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        738,
+        415
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        608
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 2.24383,
+      "max_original_mark_mae_rgb": 4.61329
+    },
+    {
+      "first": 413,
+      "end": 443,
+      "camera": "ceremony",
+      "source_in": 1098.2,
+      "source_out": 1099.45,
+      "scene": "Side view of the presentation group as they reposition",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        795,
+        416
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        564
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 1.65478,
+      "max_original_mark_mae_rgb": 4.02199
+    },
+    {
+      "first": 443,
+      "end": 472,
+      "camera": "ceremony",
+      "source_in": 1252.3,
+      "source_out": 1253.508333,
+      "scene": "Hulk glances back to the microphone between phrases",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        746,
+        415
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        600
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 1.71061,
+      "max_original_mark_mae_rgb": 4.27342
+    },
+    {
+      "first": 472,
+      "end": 503,
+      "camera": "ceremony",
+      "source_in": 1138.0,
+      "source_out": 1139.291667,
+      "scene": "Atlético guests in black-and-white shirts before Hulk speaks",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        608
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 2.19104,
+      "max_original_mark_mae_rgb": 4.08135
+    },
+    {
+      "first": 503,
+      "end": 535,
+      "camera": "ceremony",
+      "source_in": 1276.06,
+      "source_out": 1277.393333,
+      "scene": "Tight shot of the forward at the mic",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        735,
+        420
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        616
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 1.73107,
+      "max_original_mark_mae_rgb": 4.55556
+    },
+    {
+      "first": 535,
+      "end": 564,
+      "camera": "ceremony",
+      "source_in": 1145.3,
+      "source_out": 1146.508333,
+      "scene": "Hulk prepares to address the assembly from the lectern",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        794,
+        416
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        564
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 2.37794,
+      "max_original_mark_mae_rgb": 3.89699
+    },
+    {
+      "first": 564,
+      "end": 597,
+      "camera": "ceremony",
+      "source_in": 1072.63,
+      "source_out": 1074.005,
+      "scene": "Supporters applaud at the July 2022 civic honour",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        818,
+        412
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        544
+      ],
+      "compared_frames": 33,
+      "max_mae_rgb": 2.75808,
+      "max_original_mark_mae_rgb": 4.39307
+    },
+    {
+      "first": 597,
+      "end": 628,
+      "camera": "ceremony",
+      "source_in": 1109.06,
+      "source_out": 1110.351667,
+      "scene": "The civic presentation with Hulk at the centre of the group",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        608
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 1.74595,
+      "max_original_mark_mae_rgb": 3.81944
+    },
+    {
+      "first": 628,
+      "end": 659,
+      "camera": "ceremony",
+      "source_in": 1174.66,
+      "source_out": 1175.951667,
+      "scene": "Hulk looks to one side of the chamber during the speech",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        764,
+        420
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        592
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 1.6622,
+      "max_original_mark_mae_rgb": 4.55892
+    },
+    {
+      "first": 659,
+      "end": 690,
+      "camera": "ceremony",
+      "source_in": 1300.09,
+      "source_out": 1301.381667,
+      "scene": "He pauses and smiles before looking back to the audience",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        766,
+        413
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        584
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 1.69314,
+      "max_original_mark_mae_rgb": 4.49832
+    },
+    {
+      "first": 690,
+      "end": 756,
+      "camera": "ceremony",
+      "source_in": 1186.63,
+      "source_out": 1189.38,
+      "scene": "Original speech and camera in sync, Hulk smiles and says here we go",
+      "stamp": "MINAS GERAIS / JULY 2022",
+      "native_crop": [
+        0,
+        0,
+        750,
+        414
+      ],
+      "picture_window": [
+        0,
+        292,
+        1080,
+        596
+      ],
+      "compared_frames": 66,
+      "max_mae_rgb": 1.65655,
+      "max_original_mark_mae_rgb": 4.43028
+    }
+  ]
+}

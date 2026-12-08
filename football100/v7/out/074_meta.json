@@ -1,0 +1,108 @@
+{
+ "no": 74,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/074_west_ham_storm_back_from_3_0_down_at.mp4",
+ "total": 41.36666666666667,
+ "outro_start": 34.58,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 3.9,
+   "end": 5.666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 7.7,
+   "end": 9.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 14.0,
+   "end": 15.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 19.9,
+   "end": 21.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 25.566666666666666,
+   "end": 27.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 30.133333333333333,
+   "end": 31.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 32.2,
+   "end": 33.96666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Kilman equaliser",
+   "a": 18.466666666666665,
+   "b": 19.733333333333334
+  },
+  {
+   "text": "Eighth, play-off place",
+   "a": 24.033333333333335,
+   "b": 25.4
+  }
+ ],
+ "caption_sprites": 101,
+ "whoosh": [
+  0.0,
+  3.75,
+  7.55,
+  13.85,
+  19.75,
+  25.416666666666668,
+  29.983333333333334,
+  32.050000000000004,
+  34.48
+ ],
+ "shots": 13
+}

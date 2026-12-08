@@ -1,0 +1,20 @@
+W1205 15:02:59.385000 40779 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-05 15:03:03.916] [ctranslate2] [thread 23060595] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+m012 46.1 s [5.294, 4.976, 7.486, 2.531, 9.374, 5.389, 7.634, 3.373]
+y101 49.5 s [7.259, 7.383, 5.311, 7.695, 7.694, 4.655, 6.162, 3.374]
+a105 48.5 s [4.083, 9.059, 6.88, 7.287, 4.981, 6.978, 5.909, 3.373]
+h075 50.4 s [4.711, 7.485, 5.405, 7.36, 5.202, 11.206, 5.614, 3.374]
+k029 53.3 s [3.199, 6.952, 10.381, 6.013, 8.719, 6.032, 5.769, 2.845, 3.374]
+r181 41.1 s [3.934, 8.049, 2.746, 4.031, 4.6, 10.166, 4.169, 3.374]
+b182 45.6 s [3.8, 3.726, 4.857, 5.177, 5.237, 3.898, 4.753, 10.804, 3.374]
+m183 47.6 s [4.373, 8.546, 5.786, 7.085, 10.396, 3.375, 4.684, 3.373]
+r184 51.1 s [4.708, 8.16, 3.763, 4.98, 4.641, 6.973, 8.318, 6.184, 3.374]
+e185 44.5 s [5.157, 8.076, 4.835, 8.086, 2.754, 6.396, 5.801, 3.373]

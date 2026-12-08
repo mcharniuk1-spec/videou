@@ -1,0 +1,61 @@
+{
+  "cuts": 28,
+  "portrait_cuts": 22,
+  "verified_camera_frames": 751,
+  "native_camera_change_steps": 723,
+  "cameras": {
+    "FYjsbwey3f4": 751
+  },
+  "maximum_picture_error": 2.4278,
+  "caps_cues": 24,
+  "loudness": "Integrated loudness:\n    I:         -14.4 LUFS\n    Threshold: -25.4 LUFS\n\n  Loudness range:\n    LRA:         2.2 LU\n    Threshold: -35.2 LUFS\n    LRA low:   -16.4 LUFS\n    LRA high:  -14.2 LUFS\n\n  True peak:\n    Peak:       -2.6 dBFS\n[out#0/null @ 0x7c6c40300] video:0KiB audio:5476KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:31.79 bitrate=N/A speed= 273x elapsed=0:00:00.11",
+  "digests": {
+    "103-music-and-foley.wav": "03880a6ae072a1e09e9ab0106ad7b2e95c7963296a122dd653d1c8e0b8c63b21",
+    "103-voice.wav": "e53e59ca56cdaac123202fc3b759328d3295fefeb4da56b987d3e0f22399a9ad",
+    "export/103-romero-two-saves-portrait.mp4": "60648b8d89bfb30c29f5391504bc4e8c567d745d1e55882a9ae393d18306ec57",
+    "export/103-romero-two-saves-portrait.srt": "6575d1a7dd173eedb4e47aeae1b8f6a8ac468aa8b7f714bf308325818b05f60d",
+    "export/poster-1080x1920.jpg": "b47f10f9b66793d30e2d8dd435e7a68ddafba2582ba109a829e425845d8ea075",
+    "export/poster-2160x3840.jpg": "2f6a4b91ed73df4793b19f6d1ffd141849691f08196cbed8e322eeac0eedfa70",
+    "media/FYjsbwey3f4.mp4": "a4b4d01deb907da70e46dda39b466c8980b37921a31caf182714287372bbb50b"
+  },
+  "master": "103-romero-two-saves-portrait.mp4",
+  "sha256": "60648b8d89bfb30c29f5391504bc4e8c567d745d1e55882a9ae393d18306ec57",
+  "fps": 24,
+  "frames": 763,
+  "real_motion_ranges": [
+    [
+      12,
+      272
+    ],
+    [
+      287,
+      357
+    ],
+    [
+      373,
+      425
+    ],
+    [
+      441,
+      763
+    ]
+  ],
+  "generated_ranges": [
+    [
+      272,
+      287
+    ],
+    [
+      357,
+      373
+    ],
+    [
+      425,
+      441
+    ]
+  ],
+  "real_motion_frames": 704,
+  "generated_frames": 47,
+  "real_motion_pct": 92.2674,
+  "generated_pct": 6.1599
+}

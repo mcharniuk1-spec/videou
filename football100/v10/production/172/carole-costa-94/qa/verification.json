@@ -1,0 +1,100 @@
+{
+  "camera_frames_compared": 763,
+  "source_shot_count": 18,
+  "within_shot_transitions_over_0_1_luma": 703,
+  "mean_luma_error": 1.7758,
+  "max_luma_error": 2.1664,
+  "caps_srt_cues": 26,
+  "master": "172-costa-first-world-cup.mp4",
+  "sha256": "f6cf7c7193e2231a0e2ec1f14e1026f0d883f7f9a188c4641e9e991cc84345e6",
+  "fps": 24,
+  "frames": 773,
+  "real_motion_ranges": [
+    [
+      10,
+      53
+    ],
+    [
+      53,
+      95
+    ],
+    [
+      95,
+      134
+    ],
+    [
+      134,
+      176
+    ],
+    [
+      176,
+      218
+    ],
+    [
+      218,
+      258
+    ],
+    [
+      258,
+      299
+    ],
+    [
+      299,
+      339
+    ],
+    [
+      339,
+      379
+    ],
+    [
+      379,
+      435
+    ],
+    [
+      435,
+      477
+    ],
+    [
+      477,
+      523
+    ],
+    [
+      523,
+      569
+    ],
+    [
+      569,
+      611
+    ],
+    [
+      611,
+      654
+    ],
+    [
+      654,
+      697
+    ],
+    [
+      697,
+      737
+    ],
+    [
+      737,
+      773
+    ]
+  ],
+  "generated_ranges": [
+    [
+      139,
+      153
+    ],
+    [
+      450,
+      478
+    ]
+  ],
+  "real_motion_frames": 763,
+  "generated_frames": 42,
+  "real_motion_pct": 98.7063,
+  "generated_pct": 5.4334
+}

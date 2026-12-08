@@ -1,0 +1,7 @@
+# Run 2026120103 · 059 replacement handoff
+
+The owner authorised a new story within legacy slot 059. The original Fleetwood assets remain in the legacy folder. The selected event key is `2025-07-13-cwc-chelsea-psg-cole-palmer-final`. Main source is 39.108 seconds of original White House footage of the final and award ceremony. The exact matching official YouTube source is `txUTQD5RzEA`. A federal photographer's date-matched João Pedro image complements the two exact frames cut from the White House source. The raw film and the full source review are in the episode package.
+
+**Local delivery passed.** 49.417-second H.264 / 1080 × 1920 / 24 fps with 44.1 kHz AAC stereo and 37 uppercase cues. Every frame of the 11 archive clips passed comparison using the intact visible source rectangle. There are 331 distinct comic frames and seven saved cels. The cover includes Cole Palmer, João Pedro, Reece James and Donald Trump. The maximum source-comparison mean RGB error was 2.5312 on an eight-bit range. See the [package QA](../../v10/production/replacement/059/QA.md) and [source proof](../../v10/production/replacement/059/SOURCE-REVIEW.md).
+
+The 104-position queue and prior catalogue had no matching event outside the slot. The two nearest hits covered the 2026 women’s Champions League fixture and Estêvão’s minutes. Primary event authority is FIFA and Chelsea. The title reads `COLE PALMER SCORED TWICE IN EIGHT MINUTES. TRUMP STAYED FOR THE TROPHY LIFT.` Root owns queue changes, Studio and public verification. This worker performed no upload.

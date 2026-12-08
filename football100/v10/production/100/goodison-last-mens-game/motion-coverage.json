@@ -1,0 +1,26 @@
+{
+  "master": "100-goodison-last-mens-game.mp4",
+  "sha256": "4e1f899d40d646f416ab09f693f5cb02afb3a72a3679045de464dcb1d6d6e6e5",
+  "fps": 24,
+  "frames": 714,
+  "real_motion_ranges": [
+    [
+      30,
+      411
+    ],
+    [
+      437,
+      714
+    ]
+  ],
+  "generated_ranges": [
+    [
+      411,
+      437
+    ]
+  ],
+  "real_motion_frames": 658,
+  "generated_frames": 26,
+  "real_motion_pct": 92.1569,
+  "generated_pct": 3.6415
+}

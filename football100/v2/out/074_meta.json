@@ -1,0 +1,103 @@
+{
+ "no": 74,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/074_west_ham_storm_back_from_3_0_down_at.mp4",
+ "total": 39.166666666666664,
+ "outro_start": 32.02,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 3.3333333333333335,
+   "end": 5.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s02.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 6.0,
+   "end": 8.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 11.733333333333333,
+   "end": 13.233333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 16.2,
+   "end": 18.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 21.4,
+   "end": 23.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 25.433333333333334,
+   "end": 26.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 28.833333333333332,
+   "end": 30.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/074/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Unbeaten. One game.",
+   "a": 27.066666666666666,
+   "b": 28.666666666666668
+  }
+ ],
+ "caption_sprites": 100,
+ "whoosh": [
+  0.0,
+  3.2333333333333334,
+  5.9,
+  11.633333333333333,
+  16.099999999999998,
+  21.299999999999997,
+  25.333333333333332,
+  28.73333333333333,
+  31.92
+ ],
+ "shots": 12
+}

@@ -1,0 +1,327 @@
+{
+  "fps": 24,
+  "frames": [
+    {
+      "frame": 179,
+      "asset": "keeper",
+      "file": "0179.png",
+      "x": 619,
+      "y": 1456
+    },
+    {
+      "frame": 180,
+      "asset": "keeper",
+      "file": "0180.png",
+      "x": 625,
+      "y": 1445
+    },
+    {
+      "frame": 181,
+      "asset": "keeper",
+      "file": "0181.png",
+      "x": 631,
+      "y": 1435
+    },
+    {
+      "frame": 182,
+      "asset": "keeper",
+      "file": "0182.png",
+      "x": 637,
+      "y": 1426
+    },
+    {
+      "frame": 183,
+      "asset": "keeper",
+      "file": "0183.png",
+      "x": 644,
+      "y": 1419
+    },
+    {
+      "frame": 184,
+      "asset": "keeper",
+      "file": "0184.png",
+      "x": 650,
+      "y": 1414
+    },
+    {
+      "frame": 185,
+      "asset": "keeper",
+      "file": "0185.png",
+      "x": 656,
+      "y": 1411
+    },
+    {
+      "frame": 186,
+      "asset": "keeper",
+      "file": "0186.png",
+      "x": 662,
+      "y": 1411
+    },
+    {
+      "frame": 187,
+      "asset": "keeper",
+      "file": "0187.png",
+      "x": 668,
+      "y": 1414
+    },
+    {
+      "frame": 188,
+      "asset": "keeper",
+      "file": "0188.png",
+      "x": 674,
+      "y": 1419
+    },
+    {
+      "frame": 189,
+      "asset": "keeper",
+      "file": "0189.png",
+      "x": 681,
+      "y": 1426
+    },
+    {
+      "frame": 190,
+      "asset": "keeper",
+      "file": "0190.png",
+      "x": 687,
+      "y": 1435
+    },
+    {
+      "frame": 191,
+      "asset": "keeper",
+      "file": "0191.png",
+      "x": 693,
+      "y": 1445
+    },
+    {
+      "frame": 192,
+      "asset": "keeper",
+      "file": "0192.png",
+      "x": 699,
+      "y": 1456
+    },
+    {
+      "frame": 255,
+      "asset": "shot",
+      "file": "0255.png",
+      "x": 619,
+      "y": 1456
+    },
+    {
+      "frame": 256,
+      "asset": "shot",
+      "file": "0256.png",
+      "x": 624,
+      "y": 1447
+    },
+    {
+      "frame": 257,
+      "asset": "shot",
+      "file": "0257.png",
+      "x": 630,
+      "y": 1438
+    },
+    {
+      "frame": 258,
+      "asset": "shot",
+      "file": "0258.png",
+      "x": 635,
+      "y": 1430
+    },
+    {
+      "frame": 259,
+      "asset": "shot",
+      "file": "0259.png",
+      "x": 640,
+      "y": 1423
+    },
+    {
+      "frame": 260,
+      "asset": "shot",
+      "file": "0260.png",
+      "x": 646,
+      "y": 1417
+    },
+    {
+      "frame": 261,
+      "asset": "shot",
+      "file": "0261.png",
+      "x": 651,
+      "y": 1413
+    },
+    {
+      "frame": 262,
+      "asset": "shot",
+      "file": "0262.png",
+      "x": 656,
+      "y": 1411
+    },
+    {
+      "frame": 263,
+      "asset": "shot",
+      "file": "0263.png",
+      "x": 662,
+      "y": 1411
+    },
+    {
+      "frame": 264,
+      "asset": "shot",
+      "file": "0264.png",
+      "x": 667,
+      "y": 1413
+    },
+    {
+      "frame": 265,
+      "asset": "shot",
+      "file": "0265.png",
+      "x": 672,
+      "y": 1417
+    },
+    {
+      "frame": 266,
+      "asset": "shot",
+      "file": "0266.png",
+      "x": 678,
+      "y": 1423
+    },
+    {
+      "frame": 267,
+      "asset": "shot",
+      "file": "0267.png",
+      "x": 683,
+      "y": 1430
+    },
+    {
+      "frame": 268,
+      "asset": "shot",
+      "file": "0268.png",
+      "x": 688,
+      "y": 1438
+    },
+    {
+      "frame": 269,
+      "asset": "shot",
+      "file": "0269.png",
+      "x": 694,
+      "y": 1447
+    },
+    {
+      "frame": 270,
+      "asset": "shot",
+      "file": "0270.png",
+      "x": 699,
+      "y": 1456
+    },
+    {
+      "frame": 325,
+      "asset": "celebration",
+      "file": "0325.png",
+      "x": 619,
+      "y": 1456
+    },
+    {
+      "frame": 326,
+      "asset": "celebration",
+      "file": "0326.png",
+      "x": 624,
+      "y": 1447
+    },
+    {
+      "frame": 327,
+      "asset": "celebration",
+      "file": "0327.png",
+      "x": 630,
+      "y": 1438
+    },
+    {
+      "frame": 328,
+      "asset": "celebration",
+      "file": "0328.png",
+      "x": 635,
+      "y": 1430
+    },
+    {
+      "frame": 329,
+      "asset": "celebration",
+      "file": "0329.png",
+      "x": 640,
+      "y": 1423
+    },
+    {
+      "frame": 330,
+      "asset": "celebration",
+      "file": "0330.png",
+      "x": 646,
+      "y": 1417
+    },
+    {
+      "frame": 331,
+      "asset": "celebration",
+      "file": "0331.png",
+      "x": 651,
+      "y": 1413
+    },
+    {
+      "frame": 332,
+      "asset": "celebration",
+      "file": "0332.png",
+      "x": 656,
+      "y": 1411
+    },
+    {
+      "frame": 333,
+      "asset": "celebration",
+      "file": "0333.png",
+      "x": 662,
+      "y": 1411
+    },
+    {
+      "frame": 334,
+      "asset": "celebration",
+      "file": "0334.png",
+      "x": 667,
+      "y": 1413
+    },
+    {
+      "frame": 335,
+      "asset": "celebration",
+      "file": "0335.png",
+      "x": 672,
+      "y": 1417
+    },
+    {
+      "frame": 336,
+      "asset": "celebration",
+      "file": "0336.png",
+      "x": 678,
+      "y": 1423
+    },
+    {
+      "frame": 337,
+      "asset": "celebration",
+      "file": "0337.png",
+      "x": 683,
+      "y": 1430
+    },
+    {
+      "frame": 338,
+      "asset": "celebration",
+      "file": "0338.png",
+      "x": 688,
+      "y": 1438
+    },
+    {
+      "frame": 339,
+      "asset": "celebration",
+      "file": "0339.png",
+      "x": 694,
+      "y": 1447
+    },
+    {
+      "frame": 340,
+      "asset": "celebration",
+      "file": "0340.png",
+      "x": 699,
+      "y": 1456
+    }
+  ]
+}

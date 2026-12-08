@@ -1,0 +1,693 @@
+{
+ "006": {
+  "no": 6,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/006_fabio_cannavaro.mp4",
+  "dur": 46.4,
+  "size_mb": 18.3,
+  "lufs": -14.5,
+  "peak": -3.7,
+  "interludes": "8/8",
+  "captions": "11/12",
+  "ok": true
+ },
+ "007": {
+  "no": 7,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/007_kaka_ricardo_izecson_dos_santos_leit.mp4",
+  "dur": 46.33,
+  "size_mb": 18.9,
+  "lufs": -14.6,
+  "peak": -3.7,
+  "interludes": "8/8",
+  "captions": "13/13",
+  "ok": true
+ },
+ "008": {
+  "no": 8,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/008_kaka_ricardo_izecson_dos_santos_leit.mp4",
+  "dur": 40.1,
+  "size_mb": 16.2,
+  "lufs": -14.6,
+  "peak": -3.0,
+  "interludes": "7/7",
+  "captions": "13/13",
+  "ok": true
+ },
+ "012": {
+  "no": 12,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/012_lionel_messi.mp4",
+  "dur": 45.27,
+  "size_mb": 17.4,
+  "lufs": -14.3,
+  "peak": -2.7,
+  "interludes": "8/8",
+  "captions": "13/13",
+  "ok": true
+ },
+ "018": {
+  "no": 18,
+  "errors": [
+   "interlude s04 not found at 19.67-21.67s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/018_michael_owen.mp4",
+  "dur": 50.4,
+  "size_mb": 23.1,
+  "lufs": -14.4,
+  "peak": -3.5,
+  "interludes": "7/8",
+  "captions": "11/12",
+  "ok": false
+ },
+ "020": {
+  "no": 20,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/020_ousmane_dembele.mp4",
+  "dur": 36.6,
+  "size_mb": 15.9,
+  "lufs": -14.6,
+  "peak": -3.1,
+  "interludes": "8/8",
+  "captions": "12/12",
+  "ok": true
+ },
+ "021": {
+  "no": 21,
+  "errors": [
+   "interlude s06 not found at 24.97-26.97s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/021_pavel_nedv_d_pavel_nedved.mp4",
+  "dur": 44.53,
+  "size_mb": 20.1,
+  "lufs": -14.5,
+  "peak": -3.6,
+  "interludes": "7/8",
+  "captions": "12/13",
+  "ok": false
+ },
+ "029": {
+  "no": 29,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/029_harry_kane.mp4",
+  "dur": 36.43,
+  "size_mb": 15.7,
+  "lufs": -14.6,
+  "peak": -3.2,
+  "interludes": "7/7",
+  "captions": "12/12",
+  "ok": true
+ },
+ "033": {
+  "no": 33,
+  "errors": [
+   "interlude s04 not found at 17.47-19.47s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/033_man_utd_come_from_two_goals_down_to.mp4",
+  "dur": 38.13,
+  "size_mb": 17.0,
+  "lufs": -14.6,
+  "peak": -3.9,
+  "interludes": "6/7",
+  "captions": "11/12",
+  "ok": false
+ },
+ "035": {
+  "no": 35,
+  "errors": [
+   "interlude s05 not found at 13.87-15.87s",
+   "interlude s06 not found at 19.07-21.07s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/035_drone_films_12_minutes_of_pochettino.mp4",
+  "dur": 35.07,
+  "size_mb": 15.6,
+  "lufs": -14.5,
+  "peak": -2.9,
+  "interludes": "6/8",
+  "captions": "11/11",
+  "ok": false
+ },
+ "038": {
+  "no": 38,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/038_napoli_reportedly_want_7_million_eur.mp4",
+  "dur": 37.93,
+  "size_mb": 16.9,
+  "lufs": -14.6,
+  "peak": -3.7,
+  "interludes": "7/7",
+  "captions": "11/12",
+  "ok": true
+ },
+ "039": {
+  "no": 39,
+  "errors": [
+   "interlude s02 not found at 4.07-6.07s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/039_newcastle_booed_at_home_as_everton_w.mp4",
+  "dur": 41.33,
+  "size_mb": 18.7,
+  "lufs": -14.5,
+  "peak": -3.3,
+  "interludes": "6/7",
+  "captions": "11/12",
+  "ok": false
+ },
+ "040": {
+  "no": 40,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/040_yamal_and_a_raphinha_double_sink_ast.mp4",
+  "dur": 39.4,
+  "size_mb": 17.2,
+  "lufs": -14.3,
+  "peak": -2.7,
+  "interludes": "7/7",
+  "captions": "12/13",
+  "ok": true
+ },
+ "042": {
+  "no": 42,
+  "errors": [
+   "interlude s06 not found at 24.57-26.57s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/042_tom_brady_leaves_birmingham_city_own.mp4",
+  "dur": 46.77,
+  "size_mb": 21.4,
+  "lufs": -14.5,
+  "peak": -3.4,
+  "interludes": "7/8",
+  "captions": "12/13",
+  "ok": false
+ },
+ "043": {
+  "no": 43,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/043_raphinha_is_sent_off_late_as_brazil.mp4",
+  "dur": 45.3,
+  "size_mb": 20.6,
+  "lufs": -14.5,
+  "peak": -3.5,
+  "interludes": "8/8",
+  "captions": "11/12",
+  "ok": true
+ },
+ "044": {
+  "no": 44,
+  "errors": [
+   "interlude s04 not found at 8.97-10.97s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/044_thomas_frank_named_palace_manager_on.mp4",
+  "dur": 29.83,
+  "size_mb": 13.0,
+  "lufs": -14.5,
+  "peak": -3.2,
+  "interludes": "7/8",
+  "captions": "12/12",
+  "ok": false
+ },
+ "046": {
+  "no": 46,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/046_crystal_palace_sack_pierre_sage_afte.mp4",
+  "dur": 49.57,
+  "size_mb": 21.8,
+  "lufs": -14.3,
+  "peak": -3.1,
+  "interludes": "8/8",
+  "captions": "12/12",
+  "ok": true
+ },
+ "047": {
+  "no": 47,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/047_vinicius_junior_scores_a_21_minute_h.mp4",
+  "dur": 35.0,
+  "size_mb": 15.8,
+  "lufs": -14.7,
+  "peak": -3.5,
+  "interludes": "7/7",
+  "captions": "13/13",
+  "ok": true
+ },
+ "049": {
+  "no": 49,
+  "errors": [
+   "interlude s06 not found at 23.87-25.87s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/049_southampton_extend_tonda_eckert_s_co.mp4",
+  "dur": 40.67,
+  "size_mb": 17.0,
+  "lufs": -14.5,
+  "peak": -3.4,
+  "interludes": "7/8",
+  "captions": "11/12",
+  "ok": false
+ },
+ "052": {
+  "no": 52,
+  "errors": [
+   "interlude s02 not found at 4.07-6.07s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/052_klopp_s_germany_smash_netherlands_5.mp4",
+  "dur": 43.97,
+  "size_mb": 19.8,
+  "lufs": -14.5,
+  "peak": -3.8,
+  "interludes": "7/8",
+  "captions": "12/13",
+  "ok": false
+ },
+ "053": {
+  "no": 53,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/053_nashville_sc_set_mls_record_with_77.mp4",
+  "dur": 35.0,
+  "size_mb": 15.3,
+  "lufs": -14.7,
+  "peak": -2.9,
+  "interludes": "7/7",
+  "captions": "12/13",
+  "ok": true
+ },
+ "054": {
+  "no": 54,
+  "errors": [
+   "interlude s06 not found at 21.67-23.67s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/054_barcelona_and_real_madrid_chase_brig.mp4",
+  "dur": 36.93,
+  "size_mb": 16.2,
+  "lufs": -14.7,
+  "peak": -3.8,
+  "interludes": "6/7",
+  "captions": "11/12",
+  "ok": false
+ },
+ "056": {
+  "no": 56,
+  "errors": [
+   "interlude s06 not found at 17.27-19.27s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/056_napoli_coach_allegri_sent_off_in_3_3.mp4",
+  "dur": 33.93,
+  "size_mb": 14.8,
+  "lufs": -14.7,
+  "peak": -3.6,
+  "interludes": "7/8",
+  "captions": "13/13",
+  "ok": false
+ },
+ "058": {
+  "no": 58,
+  "errors": [
+   "interlude s02 not found at 4.47-6.47s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/058_mbappe_double_beats_barcelona_in_el.mp4",
+  "dur": 46.2,
+  "size_mb": 20.9,
+  "lufs": -14.5,
+  "peak": -3.5,
+  "interludes": "7/8",
+  "captions": "13/13",
+  "ok": false
+ },
+ "059": {
+  "no": 59,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/059_fleetwood_town_knock_arsenal_out_of.mp4",
+  "dur": 41.83,
+  "size_mb": 18.1,
+  "lufs": -14.3,
+  "peak": -1.9,
+  "interludes": "8/8",
+  "captions": "11/12",
+  "ok": true
+ },
+ "064": {
+  "no": 64,
+  "errors": [
+   "interlude s05 not found at 17.57-19.57s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/064_haaland_s_stoppage_time_var_awarded.mp4",
+  "dur": 44.47,
+  "size_mb": 19.7,
+  "lufs": -14.3,
+  "peak": -2.1,
+  "interludes": "7/8",
+  "captions": "11/12",
+  "ok": false
+ },
+ "065": {
+  "no": 65,
+  "errors": [
+   "interlude s04 not found at 12.87-14.87s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/065_estevao_struggles_for_minutes_at_che.mp4",
+  "dur": 38.13,
+  "size_mb": 17.1,
+  "lufs": -14.7,
+  "peak": -3.0,
+  "interludes": "6/7",
+  "captions": "12/12",
+  "ok": false
+ },
+ "066": {
+  "no": 66,
+  "errors": [
+   "interlude s03 not found at 9.07-11.07s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/066_fulham_1_1_newcastle_murphy_s_80th_m.mp4",
+  "dur": 37.87,
+  "size_mb": 17.0,
+  "lufs": -14.6,
+  "peak": -3.8,
+  "interludes": "6/7",
+  "captions": "11/12",
+  "ok": false
+ },
+ "069": {
+  "no": 69,
+  "errors": [
+   "interlude s05 not found at 20.17-22.17s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/069_arteta_bans_arsenal_players_from_pic.mp4",
+  "dur": 44.13,
+  "size_mb": 19.5,
+  "lufs": -14.6,
+  "peak": -3.7,
+  "interludes": "7/8",
+  "captions": "12/12",
+  "ok": false
+ },
+ "070": {
+  "no": 70,
+  "errors": [
+   "interlude s05 not found at 17.27-19.27s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/070_thomas_muller_says_mls_has_no_relega.mp4",
+  "dur": 42.0,
+  "size_mb": 18.5,
+  "lufs": -14.5,
+  "peak": -3.5,
+  "interludes": "7/8",
+  "captions": "12/12",
+  "ok": false
+ },
+ "071": {
+  "no": 71,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/071_juventus_beat_10_man_napoli_2_0_with.mp4",
+  "dur": 33.77,
+  "size_mb": 15.3,
+  "lufs": -14.7,
+  "peak": -3.2,
+  "interludes": "7/7",
+  "captions": "11/12",
+  "ok": true
+ },
+ "075": {
+  "no": 75,
+  "errors": [
+   "interlude s02 not found at 3.47-5.47s",
+   "interlude s06 not found at 20.27-22.27s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/075_haaland_tells_man_city_to_step_up_ev.mp4",
+  "dur": 39.33,
+  "size_mb": 16.7,
+  "lufs": -14.5,
+  "peak": -3.7,
+  "interludes": "6/8",
+  "captions": "11/12",
+  "ok": false
+ },
+ "076": {
+  "no": 76,
+  "errors": [
+   "interlude s02 not found at 4.17-6.17s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/076_norwich_thump_bristol_city_5_0_and_h.mp4",
+  "dur": 44.73,
+  "size_mb": 20.1,
+  "lufs": -14.5,
+  "peak": -3.3,
+  "interludes": "7/8",
+  "captions": "12/13",
+  "ok": false
+ },
+ "077": {
+  "no": 77,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/077_wrexham_owners_reynolds_and_mac_watc.mp4",
+  "dur": 48.9,
+  "size_mb": 21.6,
+  "lufs": -14.9,
+  "peak": -1.7,
+  "interludes": "8/8",
+  "captions": "12/13",
+  "ok": true
+ },
+ "079": {
+  "no": 79,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/079_seventh_tier_wimborne_town_knock_lea.mp4",
+  "dur": 42.4,
+  "size_mb": 18.2,
+  "lufs": -14.6,
+  "peak": -3.9,
+  "interludes": "8/8",
+  "captions": "11/12",
+  "ok": true
+ },
+ "080": {
+  "no": 80,
+  "errors": [
+   "interlude s02 not found at 4.27-6.27s",
+   "interlude s03 not found at 9.27-11.27s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/080_inter_beat_como_2_0_to_trail_lazio_b.mp4",
+  "dur": 35.43,
+  "size_mb": 15.6,
+  "lufs": -14.5,
+  "peak": -2.8,
+  "interludes": "5/7",
+  "captions": "10/12",
+  "ok": false
+ },
+ "081": {
+  "no": 81,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/081_pau_cubars_wins_the_2026_golden_boy.mp4",
+  "dur": 42.33,
+  "size_mb": 19.2,
+  "lufs": -14.5,
+  "peak": -3.7,
+  "interludes": "7/7",
+  "captions": "11/12",
+  "ok": true
+ },
+ "083": {
+  "no": 83,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/083_bayern_reportedly_still_chasing_live.mp4",
+  "dur": 37.27,
+  "size_mb": 16.2,
+  "lufs": -14.6,
+  "peak": -3.4,
+  "interludes": "7/7",
+  "captions": "12/12",
+  "ok": true
+ },
+ "087": {
+  "no": 87,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/087_klopp_says_fifa_is_worse_than_in_bla.mp4",
+  "dur": 45.97,
+  "size_mb": 19.6,
+  "lufs": -14.6,
+  "peak": -3.8,
+  "interludes": "8/8",
+  "captions": "12/12",
+  "ok": true
+ },
+ "088": {
+  "no": 88,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/088_neymar_finishes_10th_in_a_poker_tour.mp4",
+  "dur": 47.0,
+  "size_mb": 21.1,
+  "lufs": -14.5,
+  "peak": -3.5,
+  "interludes": "8/8",
+  "captions": "12/12",
+  "ok": true
+ },
+ "089": {
+  "no": 89,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/089_iraola_goes_viral_after_visiting_a_g.mp4",
+  "dur": 35.2,
+  "size_mb": 16.1,
+  "lufs": -14.4,
+  "peak": -3.0,
+  "interludes": "8/8",
+  "captions": "12/12",
+  "ok": true
+ },
+ "090": {
+  "no": 90,
+  "errors": [
+   "interlude s03 not found at 11.87-13.87s",
+   "interlude s05 not found at 25.37-27.37s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/090_nigeria_could_miss_afcon_2027_as_str.mp4",
+  "dur": 48.7,
+  "size_mb": 21.4,
+  "lufs": -14.5,
+  "peak": -3.7,
+  "interludes": "6/8",
+  "captions": "12/12",
+  "ok": false
+ },
+ "091": {
+  "no": 91,
+  "errors": [
+   "interlude s07 not found at 30.67-32.67s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/091_brazilian_winger_sergio_barboza_beco.mp4",
+  "dur": 45.33,
+  "size_mb": 20.6,
+  "lufs": -14.6,
+  "peak": -3.6,
+  "interludes": "7/8",
+  "captions": "12/12",
+  "ok": false
+ },
+ "093": {
+  "no": 93,
+  "errors": [
+   "interlude s02 not found at 4.47-6.47s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/093_bruno_guimaraes_faces_his_old_club_n.mp4",
+  "dur": 38.67,
+  "size_mb": 16.8,
+  "lufs": -14.5,
+  "peak": -3.4,
+  "interludes": "7/8",
+  "captions": "12/12",
+  "ok": false
+ },
+ "094": {
+  "no": 94,
+  "errors": [
+   "interlude s06 not found at 21.17-23.17s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/094_liverpool_have_won_once_at_anfield_i.mp4",
+  "dur": 38.1,
+  "size_mb": 16.9,
+  "lufs": -14.5,
+  "peak": -3.6,
+  "interludes": "7/8",
+  "captions": "12/13",
+  "ok": false
+ },
+ "096": {
+  "no": 96,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/096_adventurer_karl_bushby_ends_a_28_yea.mp4",
+  "dur": 42.07,
+  "size_mb": 17.9,
+  "lufs": -14.5,
+  "peak": -3.7,
+  "interludes": "8/8",
+  "captions": "11/12",
+  "ok": true
+ },
+ "097": {
+  "no": 97,
+  "errors": [
+   "interlude s02 not found at 3.27-5.27s"
+  ],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/097_fenerbahce_come_back_twice_to_beat_l.mp4",
+  "dur": 33.4,
+  "size_mb": 15.0,
+  "lufs": -14.4,
+  "peak": -2.2,
+  "interludes": "7/8",
+  "captions": "12/13",
+  "ok": false
+ },
+ "099": {
+  "no": 99,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/099_hearts_lose_1_3_at_thun_slipping_tow.mp4",
+  "dur": 31.53,
+  "size_mb": 13.4,
+  "lufs": -14.3,
+  "peak": -2.8,
+  "interludes": "8/8",
+  "captions": "11/12",
+  "ok": true
+ },
+ "100": {
+  "no": 100,
+  "errors": [],
+  "warn": [],
+  "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/100_manchester_city_lose_three_league_ga.mp4",
+  "dur": 38.3,
+  "size_mb": 16.5,
+  "lufs": -14.5,
+  "peak": -3.7,
+  "interludes": "8/8",
+  "captions": "12/12",
+  "ok": true
+ }
+}

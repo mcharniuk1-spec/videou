@@ -1,0 +1,247 @@
+{
+ "fps": 30,
+ "duration": 29.0,
+ "style": "dot",
+ "header": {
+  "left": "ABOUT FOOTBALL",
+  "right": "7 DEC 2026 · FIX ROUND"
+ },
+ "beat_times": [
+  0,
+  3.5,
+  8.5,
+  12,
+  15,
+  18,
+  21,
+  24
+ ],
+ "subtitle_hi": "white",
+ "captions": [
+  {
+   "t0": 4.6,
+   "t1": 6.0,
+   "text": "ISAK HAS SEVEN"
+  },
+  {
+   "t0": 17.8,
+   "t1": 19.6,
+   "text": "AND THEN SATURDAY"
+  },
+  {
+   "t0": 26.6,
+   "t1": 27.7,
+   "text": "DID YOU PICK B?"
+  }
+ ],
+ "items": [
+  {
+   "type": "frame_furniture",
+   "t": 0.0,
+   "len": 29.0,
+   "props": {
+    "beats": 8,
+    "beat_times": [
+     0,
+     3.5,
+     8.5,
+     12,
+     15,
+     18,
+     21,
+     24
+    ]
+   }
+  },
+  {
+   "type": "quiz_card",
+   "t": 1.0,
+   "len": 25.5,
+   "props": {
+    "question": "LIVERPOOL AT CHELSEA: THE SCORE?",
+    "question_short": "CITY UCL WINS V BARCA?",
+    "options": [
+     {
+      "key": "A",
+      "text": "LIVERPOOL 2-1"
+     },
+     {
+      "key": "B",
+      "text": "CALVERT-LEWIN · 8"
+     },
+     {
+      "key": "C",
+      "text": "NEXT SUMMER"
+     }
+    ],
+    "correct": "B",
+    "answer_text": "CALVERT-LEWIN · 8",
+    "answer_sub": "58.8 %",
+    "answer_source": "Fixture text only, 7 Dec 2026",
+    "t_opt": [
+     0.5,
+     0.9,
+     1.2
+    ],
+    "t_pill": 3.5,
+    "t_think": 20.0,
+    "t_reveal": 22.5,
+    "think_s": 2.5,
+    "reveal_large_s": 2.0
+   }
+  },
+  {
+   "type": "transition",
+   "t": 21.0,
+   "len": 2.75,
+   "props": {
+    "kind": "hourglass",
+    "mode": "window"
+   }
+  },
+  {
+   "type": "lower_third",
+   "t": 2.0,
+   "len": 2.0,
+   "props": {
+    "name": "ARCHIVE · 30 AUG 2026"
+   }
+  },
+  {
+   "type": "ball_marker",
+   "t": 5.0,
+   "len": 3.0,
+   "props": {
+    "track": "p1",
+    "label": "Isak",
+    "sublabel": "Liverpool · 9"
+   }
+  },
+  {
+   "type": "prob_bars",
+   "t": 8.5,
+   "len": 3.2,
+   "props": {
+    "title": "Golden Boot · implied",
+    "rows": [
+     {
+      "label": "ISAK",
+      "value": 11,
+      "display": "11 %",
+      "sub": "8/1"
+     },
+     {
+      "label": "HAALAND",
+      "value": 75,
+      "display": "75 %",
+      "sub": "1/3"
+     },
+     {
+      "label": "CALVERT-LEWIN",
+      "value": 6,
+      "display": "6 %",
+      "sub": "14/1"
+     }
+    ],
+    "source": "Fixture prices",
+    "date": "5 Dec 2026"
+   }
+  },
+  {
+   "type": "stat_row",
+   "t": 12.0,
+   "len": 2.4,
+   "props": {
+    "title": "PL goals after Sat 5 Dec",
+    "items": [
+     {
+      "value": 12,
+      "label": "HAALAND"
+     },
+     {
+      "value": 8,
+      "label": "CALVERT-LEWIN"
+     },
+     {
+      "value": 7,
+      "label": "ISAK"
+     }
+    ],
+    "source": "Fixture table, 5 Dec 2026"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 12.6,
+   "len": 2.4,
+   "props": {
+    "hero": "STILL 7",
+    "kicker": "Since 26 Nov",
+    "sub": "Fixture · 5 Dec 2026",
+    "dot": "none",
+    "pos": "upper"
+   }
+  },
+  {
+   "type": "interlude",
+   "t": 15.0,
+   "len": 2.6,
+   "props": {
+    "theme": "paper",
+    "kicker": "Saturday",
+    "hero": "BRACE",
+    "sub": "Fixture · 5 Dec 2026",
+    "dot": "none",
+    "rule": true
+   }
+  },
+  {
+   "type": "end_card",
+   "t": 27.8,
+   "len": 1.2,
+   "props": {
+    "title": "ABOUT FOOTBALL",
+    "url": "aboutfootball.uk",
+    "echo": true,
+    "fade_out_s": 0.45
+   }
+  }
+ ],
+ "subject_tracks": [
+  {
+   "id": "p1",
+   "t0": 4.5,
+   "t1": 8.5,
+   "track": [
+    {
+     "t": 4.5,
+     "cx": 0.42,
+     "cy": 0.24,
+     "w": 0.2,
+     "h": 0.12
+    },
+    {
+     "t": 6.4,
+     "cx": 0.45,
+     "cy": 0.24,
+     "w": 0.2,
+     "h": 0.12
+    },
+    {
+     "t": 7.2,
+     "cx": 0.5,
+     "cy": 0.12,
+     "w": 0.2,
+     "h": 0.12
+    },
+    {
+     "t": 8.5,
+     "cx": 0.5,
+     "cy": 0.12,
+     "w": 0.2,
+     "h": 0.12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1576 @@
+{
+ "generated": "2026-12-05",
+ "lane": "MUSIC + SFX",
+ "how_analysed": "ffmpeg ebur128 (LUFS/LRA/true peak); numpy/scipy STFT onset envelope -> autocorrelation tempo (log-gaussian prior ~105 BPM, hinted with published BPM for Incompetech tracks) -> comb refinement of BPM/first-beat -> downbeat guess by low-band onset strength mod 4 -> bar-aligned offsets from per-bar RMS. SOUND WAS NOT HEARD; spectrogram images were inspected visually.",
+ "notes": [
+  "first_downbeat_s is a guess (downbeat_confidence ~0.3-0.55, chance = 0.25); the beat grid (first_beat_s + k*beat_period_s) is the reliable part. Treat bar phase as +-1 beat.",
+  "Cut points: time_in_music = first_beat_s + k*beat_period_s; recommended_start_offsets are bar-aligned on that grid and chosen from loudness structure.",
+  "bpm is the grid that fits onsets best; trap/drill tracks in half-time feel have a second pulse at bpm_half_time (see grid_validation.onsets_on_half_time_grid).",
+  "true_peak > 0 dBTP appears in several MP3 decodes; apply loudness.gain_for_tp_minus_1_db or a limiter before export.",
+  "synth-sun-in-your-eyes.mp3 is 48 kHz (all other MP3s 44.1 kHz); Palmier/ffmpeg resample on import.",
+  "sample-peak/LUFS are of the library MP3 as downloaded (Mixkit previews are what the site serves as the MP3 download); no re-encode was done."
+ ],
+ "tracks": [
+  {
+   "slug": "trap-daylight-robbery",
+   "file": "trap-daylight-robbery.mp3",
+   "title": "Daylight Robbery",
+   "artist": "Michael Ramir C.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-stock-music/mood/ominous/",
+   "asset_url": "https://assets.mixkit.co/music/1136/1136.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "text_url": "https://mixkit.co/license/modal/musicFree/",
+    "quote": "Items under the Mixkit Stock Music Free License can be used in your commercial and non-commercial projects for free. You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.",
+    "extra": "Allowed: Podcasts, Social Media video posts, Online marketing ads, Educational Purposes, YouTube videos * (* If you receive a claim, please forward the details to team@mixkit.co for assistance.)",
+    "restrictions": "Not allowed: CDs & DVDs, TV & Radio Broadcasts, Video Games; no remixing / incorporating in a music-only track; no claiming as own; no registering with any rights-management service (Content ID)."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "library_tags": "ominous, dark, hip hop",
+   "vibe": [
+    "dark cinematic trap",
+    "heist/crime",
+    "808 + melodic bed",
+    "mission energy"
+   ],
+   "published_bpm": null,
+   "isrc": null,
+   "mixkit_id": 1136,
+   "duration_s": 135.23,
+   "usable_end_s": 128.0,
+   "bpm": 120.03,
+   "bpm_half_time": 60.0,
+   "bpm_double_time": 240.1,
+   "beat_period_s": 0.4999,
+   "bar_s_4_4": 2.0,
+   "bpm_candidates_autocorr": [
+    120.2,
+    79.5,
+    80.7
+   ],
+   "first_beat_s": 0.488,
+   "first_downbeat_s": 1.987,
+   "downbeat_confidence": 0.5,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.46,
+    "onsets_within_35ms_of_8th": 0.91,
+    "onsets_on_half_time_grid": 0.33,
+    "onsets_on_bar_grid": 0.19,
+    "chance_level_beat": 0.14,
+    "comb_score_first_half": 0.317,
+    "comb_score_second_half": 0.215
+   },
+   "bpm_confidence": "high",
+   "loudness": {
+    "lufs_integrated": -15.2,
+    "lufs_short_term_max": -12.6,
+    "lra_lu": 4.2,
+    "true_peak_dbtp": -3.3,
+    "gain_to_minus_22_lufs_bed_db": -6.8,
+    "gain_for_tp_minus_1_db": 0
+   },
+   "spectrum": {
+    "low_30_120hz": 0.56,
+    "mid_120_2khz": 0.36,
+    "high_2k_plus": 0.08,
+    "centroid_hz": 604
+   },
+   "loudness_profile_rms_per_8s": [
+    0.1901,
+    0.1745,
+    0.1604,
+    0.1719,
+    0.1707,
+    0.1895,
+    0.1809,
+    0.1672,
+    0.1721,
+    0.189,
+    0.1884,
+    0.1967,
+    0.1816,
+    0.1881,
+    0.1388,
+    0.0265,
+    0.005
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 79.97,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 48.0
+    },
+    {
+     "offset_s": 43.98,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 84.0
+    },
+    {
+     "offset_s": 1.99,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 126.0
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "trap-city-of-sins",
+   "file": "trap-city-of-sins.mp3",
+   "title": "City Of Sins",
+   "artist": "Michael Ramir C.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-stock-music/mood/dangerous/",
+   "asset_url": "https://assets.mixkit.co/music/986/986.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "text_url": "https://mixkit.co/license/modal/musicFree/",
+    "quote": "Items under the Mixkit Stock Music Free License can be used in your commercial and non-commercial projects for free. You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.",
+    "extra": "Allowed: Podcasts, Social Media video posts, Online marketing ads, Educational Purposes, YouTube videos * (* If you receive a claim, please forward the details to team@mixkit.co for assistance.)",
+    "restrictions": "Not allowed: CDs & DVDs, TV & Radio Broadcasts, Video Games; no remixing / incorporating in a music-only track; no claiming as own; no registering with any rights-management service (Content ID)."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "library_tags": "dangerous, hip hop",
+   "vibe": [
+    "dark trap",
+    "open-world crime",
+    "steady 808 pulse",
+    "menacing"
+   ],
+   "published_bpm": null,
+   "isrc": null,
+   "mixkit_id": 986,
+   "duration_s": 128.0,
+   "usable_end_s": 120.0,
+   "bpm": 90.0,
+   "bpm_half_time": 45.0,
+   "bpm_double_time": 180.0,
+   "beat_period_s": 0.6667,
+   "bar_s_4_4": 2.667,
+   "bpm_candidates_autocorr": [
+    90.7,
+    89.1,
+    92.3
+   ],
+   "first_beat_s": 0.639,
+   "first_downbeat_s": 2.639,
+   "downbeat_confidence": 0.55,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.36,
+    "onsets_within_35ms_of_8th": 0.61,
+    "onsets_on_half_time_grid": 0.19,
+    "onsets_on_bar_grid": 0.1,
+    "chance_level_beat": 0.1,
+    "comb_score_first_half": 0.442,
+    "comb_score_second_half": 0.346
+   },
+   "bpm_confidence": "medium",
+   "loudness": {
+    "lufs_integrated": -15.8,
+    "lufs_short_term_max": -14.3,
+    "lra_lu": 9.6,
+    "true_peak_dbtp": -0.4,
+    "gain_to_minus_22_lufs_bed_db": -6.2,
+    "gain_for_tp_minus_1_db": -0.6
+   },
+   "spectrum": {
+    "low_30_120hz": 0.74,
+    "mid_120_2khz": 0.23,
+    "high_2k_plus": 0.02,
+    "centroid_hz": 219
+   },
+   "loudness_profile_rms_per_8s": [
+    0.0455,
+    0.1786,
+    0.2163,
+    0.2203,
+    0.2278,
+    0.2312,
+    0.2327,
+    0.2324,
+    0.2332,
+    0.2326,
+    0.1923,
+    0.0344,
+    0.1644,
+    0.1603,
+    0.1413,
+    0.0023
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 95.98,
+     "kind": "drop_impact",
+     "note": "bar-aligned downbeat where loudness jumps (next 4 bars / previous 2 bars = 4.52)",
+     "plays_cleanly_for_s": 24.0
+    },
+    {
+     "offset_s": 69.31,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 50.7
+    },
+    {
+     "offset_s": 45.31,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 74.7
+    },
+    {
+     "offset_s": 2.64,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 117.4
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "drill-king-paranoia",
+   "file": "drill-king-paranoia.mp3",
+   "title": "King Paranoia",
+   "artist": "Michael Ramir C.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-stock-music/mood/ominous/",
+   "asset_url": "https://assets.mixkit.co/music/1102/1102.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "text_url": "https://mixkit.co/license/modal/musicFree/",
+    "quote": "Items under the Mixkit Stock Music Free License can be used in your commercial and non-commercial projects for free. You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.",
+    "extra": "Allowed: Podcasts, Social Media video posts, Online marketing ads, Educational Purposes, YouTube videos * (* If you receive a claim, please forward the details to team@mixkit.co for assistance.)",
+    "restrictions": "Not allowed: CDs & DVDs, TV & Radio Broadcasts, Video Games; no remixing / incorporating in a music-only track; no claiming as own; no registering with any rights-management service (Content ID)."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "library_tags": "ominous, hip hop",
+   "vibe": [
+    "drill/phonk-lite",
+    "sub-heavy sparse",
+    "hot-take",
+    "menacing"
+   ],
+   "published_bpm": null,
+   "isrc": null,
+   "mixkit_id": 1102,
+   "duration_s": 106.99,
+   "usable_end_s": 106.0,
+   "bpm": 119.98,
+   "bpm_half_time": 60.0,
+   "bpm_double_time": 240.0,
+   "beat_period_s": 0.5001,
+   "bar_s_4_4": 2.0,
+   "bpm_candidates_autocorr": [
+    120.2,
+    117.5,
+    123.0
+   ],
+   "first_beat_s": 0.47,
+   "first_downbeat_s": 1.97,
+   "downbeat_confidence": 0.35,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.63,
+    "onsets_within_35ms_of_8th": 0.99,
+    "onsets_on_half_time_grid": 0.37,
+    "onsets_on_bar_grid": 0.25,
+    "chance_level_beat": 0.14,
+    "comb_score_first_half": 0.264,
+    "comb_score_second_half": 0.268
+   },
+   "bpm_confidence": "high",
+   "loudness": {
+    "lufs_integrated": -15.0,
+    "lufs_short_term_max": -13.4,
+    "lra_lu": 3.4,
+    "true_peak_dbtp": -4.3,
+    "gain_to_minus_22_lufs_bed_db": -7.0,
+    "gain_for_tp_minus_1_db": 0
+   },
+   "spectrum": {
+    "low_30_120hz": 0.85,
+    "mid_120_2khz": 0.08,
+    "high_2k_plus": 0.01,
+    "centroid_hz": 145
+   },
+   "loudness_profile_rms_per_8s": [
+    0.1166,
+    0.2583,
+    0.2601,
+    0.2816,
+    0.29,
+    0.2632,
+    0.2638,
+    0.2817,
+    0.2897,
+    0.2881,
+    0.2964,
+    0.3035,
+    0.3076,
+    0.0326
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 7.97,
+     "kind": "drop_impact",
+     "note": "bar-aligned downbeat where loudness jumps (next 4 bars / previous 2 bars = 2.00)",
+     "plays_cleanly_for_s": 98.0
+    },
+    {
+     "offset_s": 83.98,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 22.0
+    },
+    {
+     "offset_s": 57.98,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 48.0
+    },
+    {
+     "offset_s": 1.97,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 104.0
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "orch-aggressor",
+   "file": "orch-aggressor.mp3",
+   "title": "Aggressor",
+   "artist": "Kevin MacLeod",
+   "library": "Incompetech (Kevin MacLeod)",
+   "page_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700051",
+   "asset_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aggressor.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "text_url": "https://incompetech.com/music/royalty-free/faq.html",
+    "quote": "Can I use your music... for YouTube videos? Yes, AND you can monetize the videos. Be sure to credit me.",
+    "extra": "FAQ also: streaming sites yes, live productions yes; credit required.",
+    "restrictions": "Credit must be visible (video description is the usual place on YouTube); if a credit is impossible (TV/radio) a Standard License must be bought."
+   },
+   "attribution_required": true,
+   "attribution_text": "\"Aggressor\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/",
+   "library_tags": "Action, Driving, Dark",
+   "vibe": [
+    "orchestral epic tension",
+    "dark strings + drums, speed-metal-orchestral",
+    "relentless pulse (150 BPM / 75 half-time)",
+    "trailer / hot-take"
+   ],
+   "published_bpm": 150,
+   "isrc": "USUAN1700051",
+   "mixkit_id": null,
+   "duration_s": 238.86,
+   "usable_end_s": 232.0,
+   "bpm": 150.0,
+   "bpm_half_time": 75.0,
+   "bpm_double_time": 300.0,
+   "beat_period_s": 0.4,
+   "bar_s_4_4": 1.6,
+   "bpm_candidates_autocorr": [
+    74.9,
+    147.7,
+    152.0
+   ],
+   "first_beat_s": 0.0,
+   "first_downbeat_s": 1.2,
+   "downbeat_confidence": 0.43,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.87,
+    "onsets_within_35ms_of_8th": 0.88,
+    "onsets_on_half_time_grid": 0.66,
+    "onsets_on_bar_grid": 0.37,
+    "chance_level_beat": 0.18,
+    "comb_score_first_half": 0.345,
+    "comb_score_second_half": 0.328
+   },
+   "bpm_confidence": "high",
+   "loudness": {
+    "lufs_integrated": -10.6,
+    "lufs_short_term_max": -7.8,
+    "lra_lu": 4.1,
+    "true_peak_dbtp": 0.8,
+    "gain_to_minus_22_lufs_bed_db": -11.4,
+    "gain_for_tp_minus_1_db": -1.8
+   },
+   "spectrum": {
+    "low_30_120hz": 0.45,
+    "mid_120_2khz": 0.5,
+    "high_2k_plus": 0.04,
+    "centroid_hz": 437
+   },
+   "loudness_profile_rms_per_8s": [
+    0.2176,
+    0.2461,
+    0.2486,
+    0.249,
+    0.2734,
+    0.2646,
+    0.2524,
+    0.2166,
+    0.2463,
+    0.2637,
+    0.2494,
+    0.2584,
+    0.2728,
+    0.2558,
+    0.2465,
+    0.2463,
+    0.2661,
+    0.2569,
+    0.2803,
+    0.2968,
+    0.3205,
+    0.2895,
+    0.2426,
+    0.2709,
+    0.2714,
+    0.2739,
+    0.2936,
+    0.3139,
+    0.2926,
+    0.0053
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 158.0,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 74.0
+    },
+    {
+     "offset_s": 214.0,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 18.0
+    },
+    {
+     "offset_s": 1.2,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 230.8
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "orch-killers",
+   "file": "orch-killers.mp3",
+   "title": "Killers",
+   "artist": "Kevin MacLeod",
+   "library": "Incompetech (Kevin MacLeod)",
+   "page_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600024",
+   "asset_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Killers.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "text_url": "https://incompetech.com/music/royalty-free/faq.html",
+    "quote": "Can I use your music... for YouTube videos? Yes, AND you can monetize the videos. Be sure to credit me.",
+    "extra": "FAQ also: streaming sites yes, live productions yes; credit required.",
+    "restrictions": "Credit must be visible (video description is the usual place on YouTube); if a credit is impossible (TV/radio) a Standard License must be bought."
+   },
+   "attribution_required": true,
+   "attribution_text": "\"Killers\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/",
+   "library_tags": "Action, Epic, Intense",
+   "vibe": [
+    "epic orchestral-rock hybrid",
+    "starts big (hook-ready)",
+    "choir + percussion",
+    "trailer"
+   ],
+   "published_bpm": 105,
+   "isrc": "USUAN1600024",
+   "mixkit_id": null,
+   "duration_s": 305.21,
+   "usable_end_s": 299.0,
+   "bpm": 105.0,
+   "bpm_half_time": 52.5,
+   "bpm_double_time": 210.0,
+   "beat_period_s": 0.5714,
+   "bar_s_4_4": 2.286,
+   "bpm_candidates_autocorr": [
+    105.5,
+    103.4,
+    69.8
+   ],
+   "first_beat_s": 0.006,
+   "first_downbeat_s": 1.149,
+   "downbeat_confidence": 0.33,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.57,
+    "onsets_within_35ms_of_8th": 0.92,
+    "onsets_on_half_time_grid": 0.32,
+    "onsets_on_bar_grid": 0.22,
+    "chance_level_beat": 0.12,
+    "comb_score_first_half": 0.19,
+    "comb_score_second_half": 0.138
+   },
+   "bpm_confidence": "high",
+   "loudness": {
+    "lufs_integrated": -12.8,
+    "lufs_short_term_max": -7.6,
+    "lra_lu": 11.4,
+    "true_peak_dbtp": 0.2,
+    "gain_to_minus_22_lufs_bed_db": -9.2,
+    "gain_for_tp_minus_1_db": -1.2
+   },
+   "spectrum": {
+    "low_30_120hz": 0.28,
+    "mid_120_2khz": 0.67,
+    "high_2k_plus": 0.05,
+    "centroid_hz": 592
+   },
+   "loudness_profile_rms_per_8s": [
+    0.2222,
+    0.2691,
+    0.2739,
+    0.2899,
+    0.2903,
+    0.1616,
+    0.1111,
+    0.0929,
+    0.1244,
+    0.1277,
+    0.161,
+    0.1822,
+    0.1889,
+    0.1755,
+    0.1792,
+    0.1069,
+    0.0762,
+    0.0839,
+    0.0923,
+    0.0897,
+    0.0989,
+    0.2441,
+    0.2442,
+    0.2875,
+    0.2883,
+    0.2856,
+    0.2955,
+    0.1685,
+    0.0821,
+    0.0796,
+    0.0941,
+    0.0805,
+    0.073,
+    0.0761,
+    0.0843,
+    0.0777,
+    0.09,
+    0.1011,
+    0.0
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 168.01,
+     "kind": "drop_impact",
+     "note": "bar-aligned downbeat where loudness jumps (next 4 bars / previous 2 bars = 2.55)",
+     "plays_cleanly_for_s": 131.0
+    },
+    {
+     "offset_s": 188.58,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 110.4
+    },
+    {
+     "offset_s": 24.01,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 275.0
+    },
+    {
+     "offset_s": 1.15,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 297.9
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "hybrid-shark-thank",
+   "file": "hybrid-shark-thank.mp3",
+   "title": "Shark Thank",
+   "artist": "Arulo",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-stock-music/mood/dangerous/",
+   "asset_url": "https://assets.mixkit.co/music/270/270.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "text_url": "https://mixkit.co/license/modal/musicFree/",
+    "quote": "Items under the Mixkit Stock Music Free License can be used in your commercial and non-commercial projects for free. You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.",
+    "extra": "Allowed: Podcasts, Social Media video posts, Online marketing ads, Educational Purposes, YouTube videos * (* If you receive a claim, please forward the details to team@mixkit.co for assistance.)",
+    "restrictions": "Not allowed: CDs & DVDs, TV & Radio Broadcasts, Video Games; no remixing / incorporating in a music-only track; no claiming as own; no registering with any rights-management service (Content ID)."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "library_tags": "dangerous, ominous, orchestral hybrid",
+   "vibe": [
+    "orchestral-hybrid",
+    "pulsing bass",
+    "tension/stinger drops",
+    "dangerous"
+   ],
+   "published_bpm": null,
+   "isrc": null,
+   "mixkit_id": 270,
+   "duration_s": 97.34,
+   "usable_end_s": 95.0,
+   "bpm": 90.0,
+   "bpm_half_time": 45.0,
+   "bpm_double_time": 180.0,
+   "beat_period_s": 0.6667,
+   "bar_s_4_4": 2.667,
+   "bpm_candidates_autocorr": [
+    90.7,
+    89.1,
+    92.3
+   ],
+   "first_beat_s": 0.0,
+   "first_downbeat_s": 0.0,
+   "downbeat_confidence": 0.48,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.58,
+    "onsets_within_35ms_of_8th": 0.98,
+    "onsets_on_half_time_grid": 0.38,
+    "onsets_on_bar_grid": 0.27,
+    "chance_level_beat": 0.1,
+    "comb_score_first_half": 0.302,
+    "comb_score_second_half": 0.191
+   },
+   "bpm_confidence": "high",
+   "loudness": {
+    "lufs_integrated": -16.2,
+    "lufs_short_term_max": -14.6,
+    "lra_lu": 5.9,
+    "true_peak_dbtp": -0.2,
+    "gain_to_minus_22_lufs_bed_db": -5.8,
+    "gain_for_tp_minus_1_db": -0.8
+   },
+   "spectrum": {
+    "low_30_120hz": 0.53,
+    "mid_120_2khz": 0.44,
+    "high_2k_plus": 0.02,
+    "centroid_hz": 288
+   },
+   "loudness_profile_rms_per_8s": [
+    0.0887,
+    0.1084,
+    0.1123,
+    0.1406,
+    0.1671,
+    0.1358,
+    0.1262,
+    0.1454,
+    0.1327,
+    0.1316,
+    0.149,
+    0.1102,
+    0.0
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 21.33,
+     "kind": "drop_impact",
+     "note": "bar-aligned downbeat where loudness jumps (next 4 bars / previous 2 bars = 1.42)",
+     "plays_cleanly_for_s": 73.7
+    },
+    {
+     "offset_s": 29.33,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 65.7
+    },
+    {
+     "offset_s": 74.67,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 20.3
+    },
+    {
+     "offset_s": 0.0,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 95.0
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "synth-sun-in-your-eyes",
+   "file": "synth-sun-in-your-eyes.mp3",
+   "title": "Sun in Your Eyes",
+   "artist": "Alejandro Magaña (A. M.)",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-stock-music/tag/synthwave/",
+   "asset_url": "https://assets.mixkit.co/music/131/131.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "text_url": "https://mixkit.co/license/modal/musicFree/",
+    "quote": "Items under the Mixkit Stock Music Free License can be used in your commercial and non-commercial projects for free. You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.",
+    "extra": "Allowed: Podcasts, Social Media video posts, Online marketing ads, Educational Purposes, YouTube videos * (* If you receive a claim, please forward the details to team@mixkit.co for assistance.)",
+    "restrictions": "Not allowed: CDs & DVDs, TV & Radio Broadcasts, Video Games; no remixing / incorporating in a music-only track; no claiming as own; no registering with any rights-management service (Content ID)."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "library_tags": "synthwave",
+   "vibe": [
+    "synthwave",
+    "Vice-City night-drive",
+    "warm synth bed"
+   ],
+   "published_bpm": null,
+   "isrc": null,
+   "mixkit_id": 131,
+   "duration_s": 105.67,
+   "usable_end_s": 103.0,
+   "bpm": 100.0,
+   "bpm_half_time": 50.0,
+   "bpm_double_time": 200.0,
+   "beat_period_s": 0.6,
+   "bar_s_4_4": 2.4,
+   "bpm_candidates_autocorr": [
+    99.4,
+    101.3,
+    67.1
+   ],
+   "first_beat_s": 0.046,
+   "first_downbeat_s": 0.046,
+   "downbeat_confidence": 0.28,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.7,
+    "onsets_within_35ms_of_8th": 0.97,
+    "onsets_on_half_time_grid": 0.36,
+    "onsets_on_bar_grid": 0.19,
+    "chance_level_beat": 0.12,
+    "comb_score_first_half": 0.503,
+    "comb_score_second_half": 0.363
+   },
+   "bpm_confidence": "high",
+   "loudness": {
+    "lufs_integrated": -10.6,
+    "lufs_short_term_max": -8.8,
+    "lra_lu": 3.8,
+    "true_peak_dbtp": 0.2,
+    "gain_to_minus_22_lufs_bed_db": -11.4,
+    "gain_for_tp_minus_1_db": -1.2
+   },
+   "spectrum": {
+    "low_30_120hz": 0.67,
+    "mid_120_2khz": 0.29,
+    "high_2k_plus": 0.03,
+    "centroid_hz": 302
+   },
+   "loudness_profile_rms_per_8s": [
+    0.3079,
+    0.3699,
+    0.3945,
+    0.4117,
+    0.3936,
+    0.3194,
+    0.3191,
+    0.33,
+    0.3532,
+    0.3466,
+    0.3482,
+    0.1916,
+    0.0516,
+    0.0038
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 16.85,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 86.2
+    },
+    {
+     "offset_s": 57.65,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 45.4
+    },
+    {
+     "offset_s": 0.05,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 103.0
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "synth-cyberpunk-city",
+   "file": "synth-cyberpunk-city.mp3",
+   "title": "Cyberpunk City",
+   "artist": "Alejandro Magaña (A. M.)",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-stock-music/mood/dark/",
+   "asset_url": "https://assets.mixkit.co/music/140/140.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "text_url": "https://mixkit.co/license/modal/musicFree/",
+    "quote": "Items under the Mixkit Stock Music Free License can be used in your commercial and non-commercial projects for free. You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.",
+    "extra": "Allowed: Podcasts, Social Media video posts, Online marketing ads, Educational Purposes, YouTube videos * (* If you receive a claim, please forward the details to team@mixkit.co for assistance.)",
+    "restrictions": "Not allowed: CDs & DVDs, TV & Radio Broadcasts, Video Games; no remixing / incorporating in a music-only track; no claiming as own; no registering with any rights-management service (Content ID)."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "library_tags": "dark, cyberpunk",
+   "vibe": [
+    "dark synth / night-drive",
+    "neon-city (visual only), moody",
+    "pulsing bass drop"
+   ],
+   "published_bpm": null,
+   "isrc": null,
+   "mixkit_id": 140,
+   "duration_s": 99.74,
+   "usable_end_s": 93.0,
+   "bpm": 100.0,
+   "bpm_half_time": 50.0,
+   "bpm_double_time": 200.0,
+   "beat_period_s": 0.6,
+   "bar_s_4_4": 2.4,
+   "bpm_candidates_autocorr": [
+    99.4,
+    101.3,
+    67.1
+   ],
+   "first_beat_s": 0.389,
+   "first_downbeat_s": 2.189,
+   "downbeat_confidence": 0.56,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.45,
+    "onsets_within_35ms_of_8th": 0.85,
+    "onsets_on_half_time_grid": 0.28,
+    "onsets_on_bar_grid": 0.2,
+    "chance_level_beat": 0.12,
+    "comb_score_first_half": 0.173,
+    "comb_score_second_half": 0.203
+   },
+   "bpm_confidence": "high",
+   "loudness": {
+    "lufs_integrated": -10.8,
+    "lufs_short_term_max": -8.4,
+    "lra_lu": 4.5,
+    "true_peak_dbtp": 0.2,
+    "gain_to_minus_22_lufs_bed_db": -11.2,
+    "gain_for_tp_minus_1_db": -1.2
+   },
+   "spectrum": {
+    "low_30_120hz": 0.14,
+    "mid_120_2khz": 0.79,
+    "high_2k_plus": 0.03,
+    "centroid_hz": 761
+   },
+   "loudness_profile_rms_per_8s": [
+    0.2346,
+    0.2729,
+    0.2613,
+    0.2811,
+    0.2539,
+    0.2899,
+    0.2966,
+    0.297,
+    0.2734,
+    0.2383,
+    0.2391,
+    0.0832,
+    0.0019
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 50.19,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 42.8
+    },
+    {
+     "offset_s": 11.79,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 81.2
+    },
+    {
+     "offset_s": 2.19,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 90.8
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "latin-a-sexy-assassin",
+   "file": "latin-a-sexy-assassin.mp3",
+   "title": "A Sexy Assassin",
+   "artist": "Michael Ramir C.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-stock-music/tag/reggaeton/",
+   "asset_url": "https://assets.mixkit.co/music/1086/1086.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Mixkit Stock Music Free License",
+    "url": "https://mixkit.co/license/#musicFree",
+    "text_url": "https://mixkit.co/license/modal/musicFree/",
+    "quote": "Items under the Mixkit Stock Music Free License can be used in your commercial and non-commercial projects for free. You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.",
+    "extra": "Allowed: Podcasts, Social Media video posts, Online marketing ads, Educational Purposes, YouTube videos * (* If you receive a claim, please forward the details to team@mixkit.co for assistance.)",
+    "restrictions": "Not allowed: CDs & DVDs, TV & Radio Broadcasts, Video Games; no remixing / incorporating in a music-only track; no claiming as own; no registering with any rights-management service (Content ID)."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "library_tags": "reggaeton",
+   "vibe": [
+    "reggaeton",
+    "stadium-Latin swagger",
+    "dembow-style",
+    "bass-heavy"
+   ],
+   "published_bpm": null,
+   "isrc": null,
+   "mixkit_id": 1086,
+   "duration_s": 105.35,
+   "usable_end_s": 101.0,
+   "bpm": 90.0,
+   "bpm_half_time": 45.0,
+   "bpm_double_time": 180.0,
+   "beat_period_s": 0.6667,
+   "bar_s_4_4": 2.667,
+   "bpm_candidates_autocorr": [
+    90.7,
+    89.1,
+    120.2
+   ],
+   "first_beat_s": 0.308,
+   "first_downbeat_s": 0.974,
+   "downbeat_confidence": 0.43,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.36,
+    "onsets_within_35ms_of_8th": 0.7,
+    "onsets_on_half_time_grid": 0.2,
+    "onsets_on_bar_grid": 0.1,
+    "chance_level_beat": 0.1,
+    "comb_score_first_half": 0.466,
+    "comb_score_second_half": 0.476
+   },
+   "bpm_confidence": "medium",
+   "loudness": {
+    "lufs_integrated": -12.9,
+    "lufs_short_term_max": -11.0,
+    "lra_lu": 3.4,
+    "true_peak_dbtp": 0.5,
+    "gain_to_minus_22_lufs_bed_db": -9.1,
+    "gain_for_tp_minus_1_db": -1.5
+   },
+   "spectrum": {
+    "low_30_120hz": 0.8,
+    "mid_120_2khz": 0.16,
+    "high_2k_plus": 0.04,
+    "centroid_hz": 268
+   },
+   "loudness_profile_rms_per_8s": [
+    0.1633,
+    0.252,
+    0.2634,
+    0.3113,
+    0.2823,
+    0.2927,
+    0.3023,
+    0.3071,
+    0.2401,
+    0.2585,
+    0.3203,
+    0.303,
+    0.2534,
+    0.0
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 6.31,
+     "kind": "drop_impact",
+     "note": "bar-aligned downbeat where loudness jumps (next 4 bars / previous 2 bars = 1.88)",
+     "plays_cleanly_for_s": 94.7
+    },
+    {
+     "offset_s": 27.64,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 73.4
+    },
+    {
+     "offset_s": 83.64,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 17.4
+    },
+    {
+     "offset_s": 0.97,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 100.0
+    }
+   ],
+   "sound_heard": false
+  },
+  {
+   "slug": "latin-industries",
+   "file": "latin-industries.mp3",
+   "title": "Latin Industries",
+   "artist": "Kevin MacLeod",
+   "library": "Incompetech (Kevin MacLeod)",
+   "page_url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200015",
+   "asset_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Latin%20Industries.mp3",
+   "downloaded": "2026-12-05",
+   "licence": {
+    "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "text_url": "https://incompetech.com/music/royalty-free/faq.html",
+    "quote": "Can I use your music... for YouTube videos? Yes, AND you can monetize the videos. Be sure to credit me.",
+    "extra": "FAQ also: streaming sites yes, live productions yes; credit required.",
+    "restrictions": "Credit must be visible (video description is the usual place on YouTube); if a credit is impossible (TV/radio) a Standard License must be bought."
+   },
+   "attribution_required": true,
+   "attribution_text": "\"Latin Industries\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttps://creativecommons.org/licenses/by/4.0/",
+   "library_tags": "Aggressive, Driving, Grooving, Intense",
+   "vibe": [
+    "electro-Latin dance",
+    "driving percussion",
+    "big finale",
+    "stadium energy"
+   ],
+   "published_bpm": 122,
+   "isrc": "USUAN1200015",
+   "mixkit_id": null,
+   "duration_s": 200.72,
+   "usable_end_s": 199.0,
+   "bpm": 121.99,
+   "bpm_half_time": 61.0,
+   "bpm_double_time": 244.0,
+   "beat_period_s": 0.4918,
+   "bar_s_4_4": 1.967,
+   "bpm_candidates_autocorr": [
+    123.0,
+    120.2,
+    80.7
+   ],
+   "first_beat_s": 0.482,
+   "first_downbeat_s": 1.466,
+   "downbeat_confidence": 0.34,
+   "grid_validation": {
+    "onsets_within_35ms_of_beat": 0.46,
+    "onsets_within_35ms_of_8th": 0.77,
+    "onsets_on_half_time_grid": 0.25,
+    "onsets_on_bar_grid": 0.13,
+    "chance_level_beat": 0.14,
+    "comb_score_first_half": 0.436,
+    "comb_score_second_half": 0.409
+   },
+   "bpm_confidence": "medium",
+   "loudness": {
+    "lufs_integrated": -9.0,
+    "lufs_short_term_max": -6.1,
+    "lra_lu": 3.9,
+    "true_peak_dbtp": 1.7,
+    "gain_to_minus_22_lufs_bed_db": -13.0,
+    "gain_for_tp_minus_1_db": -2.7
+   },
+   "spectrum": {
+    "low_30_120hz": 0.64,
+    "mid_120_2khz": 0.26,
+    "high_2k_plus": 0.08,
+    "centroid_hz": 565
+   },
+   "loudness_profile_rms_per_8s": [
+    0.3231,
+    0.3657,
+    0.3643,
+    0.368,
+    0.3696,
+    0.3627,
+    0.339,
+    0.3642,
+    0.3662,
+    0.3642,
+    0.3797,
+    0.4013,
+    0.4136,
+    0.4275,
+    0.4063,
+    0.3386,
+    0.255,
+    0.3021,
+    0.3248,
+    0.3648,
+    0.3538,
+    0.4521,
+    0.4524,
+    0.4553,
+    0.3926,
+    0.0
+   ],
+   "recommended_start_offsets": [
+    {
+     "offset_s": 164.76,
+     "kind": "drop_impact",
+     "note": "bar-aligned downbeat where loudness jumps (next 4 bars / previous 2 bars = 1.45)",
+     "plays_cleanly_for_s": 34.2
+    },
+    {
+     "offset_s": 180.5,
+     "kind": "peak_energy",
+     "note": "bar-aligned start of the loudest 16 s window",
+     "plays_cleanly_for_s": 18.5
+    },
+    {
+     "offset_s": 101.8,
+     "kind": "second_peak",
+     "note": "bar-aligned start of the next-loudest, non-overlapping 16 s window",
+     "plays_cleanly_for_s": 97.2
+    },
+    {
+     "offset_s": 1.47,
+     "kind": "track_intro",
+     "note": "first downbeat guess (play from the start, intro build)",
+     "plays_cleanly_for_s": 197.5
+    }
+   ],
+   "sound_heard": false
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/ball-strike-thud.wav",
+   "duration_s": 0.77,
+   "channels": 2,
+   "sample_rate": 44100,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -25.1,
+   "active_rms_dbfs": -10.8,
+   "slug": "ball-strike-thud",
+   "mixkit_id": 2108,
+   "title": "Soccer ball quick kick",
+   "source_cut_s": [
+    0.08,
+    0.85
+   ],
+   "fade_in_s": 0.003,
+   "fade_out_s": 0.18,
+   "normalised_peak_dbfs": -3,
+   "note": "Low thump + short broadband slap; place the onset (0.06 s into file) on the strike frame.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/ball/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/2108/2108.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/crowd-roar-swell.wav",
+   "duration_s": 3.4,
+   "channels": 2,
+   "sample_rate": 44100,
+   "peak_dbfs": -6.0,
+   "rms_dbfs": -25.4,
+   "active_rms_dbfs": -21.2,
+   "slug": "crowd-roar-swell",
+   "mixkit_id": 3022,
+   "title": "Stadium joy shouting crowd",
+   "source_cut_s": [
+    0.0,
+    3.4
+   ],
+   "fade_in_s": 0.15,
+   "fade_out_s": 0.9,
+   "normalised_peak_dbfs": -6,
+   "note": "Natural 3 s rise of a stadium crowd; start ~0.4 s before the goal/celebration cut.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/stadium/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/3022/3022.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/stadium-whoosh.wav",
+   "duration_s": 1.55,
+   "channels": 2,
+   "sample_rate": 44100,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -23.0,
+   "active_rms_dbfs": -15.4,
+   "slug": "stadium-whoosh",
+   "mixkit_id": 1489,
+   "title": "Air woosh",
+   "source_cut_s": [
+    0.2,
+    1.75
+   ],
+   "fade_in_s": 0.02,
+   "fade_out_s": 0.35,
+   "normalised_peak_dbfs": -3,
+   "note": "Low air swoosh, peak ~0.5 s into file; peak lands on the cut.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/whoosh/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/1489/1489.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/bass-hit-deep.wav",
+   "duration_s": 1.06,
+   "channels": 1,
+   "sample_rate": 44100,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -15.6,
+   "active_rms_dbfs": -10.0,
+   "slug": "bass-hit-deep",
+   "mixkit_id": 2299,
+   "title": "Short bass hit",
+   "source_cut_s": [
+    0.04,
+    1.1
+   ],
+   "fade_in_s": 0.002,
+   "fade_out_s": 0.3,
+   "normalised_peak_dbfs": -3,
+   "note": "Sub-bass thump (centroid ~40 Hz) for title/odds reveals. Sound-design sample, not a field recording.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/bass/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/2299/2299.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/camera-shutter.wav",
+   "duration_s": 0.55,
+   "channels": 2,
+   "sample_rate": 44100,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -29.9,
+   "active_rms_dbfs": -16.4,
+   "slug": "camera-shutter",
+   "mixkit_id": 1430,
+   "title": "Camera shutter hard click",
+   "source_cut_s": [
+    0.07,
+    0.62
+   ],
+   "fade_in_s": 0.002,
+   "fade_out_s": 0.08,
+   "normalised_peak_dbfs": -3,
+   "note": "Mechanical SLR-style double click for photo/stat-card reveals.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/camera/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/1430/1430.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/card-ding.wav",
+   "duration_s": 1.54,
+   "channels": 2,
+   "sample_rate": 44100,
+   "peak_dbfs": -4.0,
+   "rms_dbfs": -19.1,
+   "active_rms_dbfs": -11.8,
+   "slug": "card-ding",
+   "mixkit_id": 2864,
+   "title": "Doorbell tone",
+   "source_cut_s": [
+    0.36,
+    1.9
+   ],
+   "fade_in_s": 0.004,
+   "fade_out_s": 0.55,
+   "normalised_peak_dbfs": -4,
+   "note": "Single soft bell tone (second note of the doorbell, ~1.3 kHz) for card/lower-third appear.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/ding/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/2864/2864.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/whistle-short.wav",
+   "duration_s": 1.05,
+   "channels": 1,
+   "sample_rate": 44100,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -13.9,
+   "active_rms_dbfs": -11.2,
+   "slug": "whistle-short",
+   "mixkit_id": 614,
+   "title": "Police whistle",
+   "source_cut_s": [
+    0.05,
+    1.1
+   ],
+   "fade_in_s": 0.004,
+   "fade_out_s": 0.2,
+   "normalised_peak_dbfs": -3,
+   "note": "Referee-style pea whistle, tone 0.1-0.85 s.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/whistle/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/614/614.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/heartbeat-single.wav",
+   "duration_s": 1.1,
+   "channels": 1,
+   "sample_rate": 44100,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -17.7,
+   "active_rms_dbfs": -9.0,
+   "slug": "heartbeat-single",
+   "mixkit_id": 490,
+   "title": "Human single heart beat",
+   "source_cut_s": [
+    0.0,
+    1.1
+   ],
+   "fade_in_s": 0.002,
+   "fade_out_s": 0.25,
+   "normalised_peak_dbfs": -3,
+   "note": "Double thump heartbeat, sub-bass; tension beat before a reveal.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/boom/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/490/490.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/crowd-chant-bed.wav",
+   "duration_s": 8.0,
+   "channels": 2,
+   "sample_rate": 44100,
+   "peak_dbfs": -8.0,
+   "rms_dbfs": -24.1,
+   "active_rms_dbfs": -21.3,
+   "slug": "crowd-chant-bed",
+   "mixkit_id": 438,
+   "title": "Crowd chanting at stadium",
+   "source_cut_s": [
+    0.0,
+    8.0
+   ],
+   "fade_in_s": 0.6,
+   "fade_out_s": 0.8,
+   "normalised_peak_dbfs": -8,
+   "note": "Stadium chant ambience bed; use very low under voice, <=1 per video.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/stadium/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/438/438.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  },
+  {
+   "file": "sfx/impact-cinematic.wav",
+   "duration_s": 4.1,
+   "channels": 2,
+   "sample_rate": 44100,
+   "peak_dbfs": -3.0,
+   "rms_dbfs": -16.3,
+   "active_rms_dbfs": -13.3,
+   "slug": "impact-cinematic",
+   "mixkit_id": 2902,
+   "title": "Movie impact intro presentation",
+   "source_cut_s": [
+    0.1,
+    4.2
+   ],
+   "fade_in_s": 0.003,
+   "fade_out_s": 1.2,
+   "normalised_peak_dbfs": -3,
+   "note": "Big trailer-style impact with tail; use only for the opening hook hit.",
+   "library": "Mixkit",
+   "page_url": "https://mixkit.co/free-sound-effects/boom/",
+   "asset_url": "https://assets.mixkit.co/active_storage/sfx/2902/2902.wav",
+   "licence": {
+    "name": "Mixkit Sound Effects Free License",
+    "url": "https://mixkit.co/license/#sfxFree",
+    "text_url": "https://mixkit.co/license/modal/sfxFree/",
+    "quote": "Items under the Mixkit Sound Effects Free License can be used in your commercial and non-commercial projects for free. ... You’re permitted to download, copy, modify, distribute and publicly perform the Sound Effect Items on any web or social media platform, in podcasts and in video games, as well as in films and presentations distributed on CDs, DVDs, via TV or radio broadcast or internet based video on demand services.",
+    "restrictions": "No redistribution of the item on its own / as stock / in a tool or template / with source files; no claiming as own; no registering with rights-management services."
+   },
+   "attribution_required": false,
+   "attribution_text": null,
+   "downloaded": "2026-12-05",
+   "sound_heard": false
+  }
+ ],
+ "sources_failed_or_skipped": [
+  {
+   "source": "Pixabay Music (pixabay.com/music)",
+   "result": "curl -> HTTP 403 (bot protection) on /music/ and /service/license-summary/. WebFetch could read a search listing (titles, artists, durations) but no direct cdn.pixabay.com/audio MP3 URL is exposed in the page; no browser automation / bot-check bypass was attempted. Nothing used."
+  },
+  {
+   "source": "Uppbeat (uppbeat.io)",
+   "result": "curl -> HTTP 429 on /browse/music. Free tier needs an account and per-track attribution rules; skipped."
+  },
+  {
+   "source": "Free Music Archive (freemusicarchive.org)",
+   "result": "Search and track pages load; licence verified as CC BY 4.0 for the Alex Morgan drill/phonk/trap tracks, but /track/<handle>/download/ redirects to a Sign-in page (no account was created) and the player stream URL was not ripped. The uploader also flags those tracks \"AI generated: Yes\". Nothing used."
+  },
+  {
+   "source": "YouTube Audio Library",
+   "result": "Only reachable through YouTube Studio, which this lane must not touch. Skipped."
+  },
+  {
+   "source": "Mixkit per-track pages",
+   "result": "https://mixkit.co/free-stock-music/<slug>/ now 301-redirects to a search page, so page_url in this file is the Mixkit category/tag listing that shows the track; the exact asset URL and numeric Mixkit id are given instead. Per-track licence is declared in the listing JSON-LD (\"copyrightNotice\": \"Mixkit Stock Music Free License\", \"license\": \"https://mixkit.co/license/#musicFree\")."
+  },
+  {
+   "source": "Mixkit id 462 (blind guess)",
+   "result": "A guessed asset id that is not in any listing I parsed; downloaded then deleted because its title/artist/licence could not be verified."
+  },
+  {
+   "source": "incompetech.com/music/royalty-free/licenses.html",
+   "result": "HTTP 404; the FAQ page https://incompetech.com/music/royalty-free/faq.html was used for the licence quote and credit format."
+  }
+ ],
+ "candidates_not_kept": [
+  {
+   "name": "Hitman (Kevin MacLeod)",
+   "reason": "Orchestra is not click-locked: only 22% of strong onsets fall within 35 ms of the 76 BPM grid (37% on the 8th grid) and the second-half comb score collapses, so beat-synced cuts would drift. Dropped in favour of Aggressor."
+  },
+  {
+   "name": "Volatile Reaction (Kevin MacLeod)",
+   "reason": "Published as 7/4 time (4/4 bar logic would be wrong). Loudest candidate (-7.9 LUFS) if odd metre is acceptable."
+  },
+  {
+   "name": "Black Vortex (Kevin MacLeod)",
+   "reason": "Published as 7/8 time."
+  },
+  {
+   "name": "Crossing the Chasm / Hero Down / Cut and Run / Cyborg Ninja / Lagoa v2 / Neon Laser Horizon / Deep Haze / Hot Pursuit (Kevin MacLeod)",
+   "reason": "Analysed; either weaker beat-grid evidence, bright/cheerful feel (Neon Laser Horizon), or duplicate vibe of a kept track."
+  },
+  {
+   "name": "Mixkit 404 Greed, 363 UK, 313 Highklassified, 768 Hip-Hop Beat, 318 Thunder, 304 Torey, 399 Billy the Kid",
+   "reason": "Trap/hip-hop alternates. 404 has a good grid (0.37/0.63) and is the best spare; 363 and 313 have weak grid evidence (<0.3 on-beat) and 313 is almost pure sub-bass."
+  },
+  {
+   "name": "Mixkit 678/679/680 Epical Drums 03/05/04, 871 Fright Night, 677 Epical Drums 02, 552 Masking the Masters, 846 I Won't Surrender",
+   "reason": "Orchestral/percussion-trailer alternates; weaker beat grid (<0.4 on-beat) or very quiet (-16 to -18 LUFS). Epical Drums 04 (679, 125 BPM) is the best spare."
+  },
+  {
+   "name": "Mixkit 974 Spanish Heart, 991 Esperanza, 339 Villa Penthouse, 1165 Back to East, 274 Reggaetton, 284 Mi Gente, 239 Be This Way, 435 Uncontrollable, 1071 Oscar el Asesino",
+   "reason": "Latin/reggaeton alternates, softer or more lounge-like by loudness/spectrum; A Sexy Assassin (bass-heavy, -12.9 LUFS) and Latin Industries (-9.0 LUFS) were the most intense."
+  },
+  {
+   "name": "Mixkit 464 Sci-Fi Score, 114 Kodama Night Town",
+   "reason": "Synth alternates; no dark pulse / too ambient."
+  },
+  {
+   "name": "Earlier channel tracks (Mixkit 369, 370, 357, 293, 706, 777, 836, 126, 124, 301 in v3/music)",
+   "reason": "Not re-evaluated; the brief asked for mostly new tracks. None of the 10 kept tracks overlaps with them."
+  }
+ ],
+ "candidate_pool_analysed": 53
+}

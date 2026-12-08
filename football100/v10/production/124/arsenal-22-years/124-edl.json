@@ -1,0 +1,181 @@
+{
+  "fps": 24,
+  "frames": 718,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 40,
+      "camera": "miki",
+      "source_in": 1381.72,
+      "source_out": 1383.386667,
+      "scene": "The Champions 25/26 open bus passes the crowd in red smoke"
+    },
+    {
+      "first": 40,
+      "end": 79,
+      "camera": "netty",
+      "source_in": 1.24,
+      "source_out": 2.865,
+      "scene": "The crowd and red flare haze spread down an Islington street"
+    },
+    {
+      "first": 79,
+      "end": 116,
+      "camera": "laquarn",
+      "source_in": 239.91,
+      "source_out": 241.451667,
+      "scene": "A supporter in Islington shows his Budapest final scarf"
+    },
+    {
+      "first": 116,
+      "end": 153,
+      "camera": "laquarn",
+      "source_in": 319.71,
+      "source_out": 321.251667,
+      "scene": "The camera turns towards the champions banners at Emirates Stadium"
+    },
+    {
+      "first": 153,
+      "end": 191,
+      "camera": "miki",
+      "source_in": 632.42,
+      "source_out": 634.003333,
+      "scene": "Flags rise beside the stewarded road before the bus"
+    },
+    {
+      "first": 191,
+      "end": 230,
+      "camera": "netty",
+      "source_in": 20.43,
+      "source_out": 22.055,
+      "scene": "Fans in red cross an Islington intersection"
+    },
+    {
+      "first": 230,
+      "end": 268,
+      "camera": "netty",
+      "source_in": 60.22,
+      "source_out": 61.803333,
+      "scene": "The walking camera turns towards the Parade Route sign"
+    },
+    {
+      "first": 268,
+      "end": 306,
+      "camera": "miki",
+      "source_in": 930.76,
+      "source_out": 932.343333,
+      "scene": "Behind the barriers the crowd sings and raises scarves"
+    },
+    {
+      "first": 306,
+      "end": 346,
+      "camera": "laquarn",
+      "source_in": 209.07,
+      "source_out": 210.736667,
+      "scene": "Supporters pack the path beside the trees"
+    },
+    {
+      "first": 346,
+      "end": 386,
+      "camera": "netty",
+      "source_in": 379.68,
+      "source_out": 381.346667,
+      "scene": "The packed street moves south through the Islington junction"
+    },
+    {
+      "first": 386,
+      "end": 424,
+      "camera": "miki",
+      "source_in": 1364.36,
+      "source_out": 1365.943333,
+      "scene": "The first visible red double-decker reaches the junction"
+    },
+    {
+      "first": 424,
+      "end": 460,
+      "camera": "miki",
+      "source_in": 1385.03,
+      "source_out": 1386.53,
+      "scene": "The official Champions 25/26 bus passes close enough to read its lettering"
+    },
+    {
+      "first": 460,
+      "end": 501,
+      "camera": "laquarn",
+      "source_in": 321.58,
+      "source_out": 323.288333,
+      "scene": "The champions banner at the Emirates comes back into view"
+    },
+    {
+      "first": 501,
+      "end": 540,
+      "camera": "miki",
+      "source_in": 1387.46,
+      "source_out": 1389.085,
+      "scene": "The title bus stays in the camera window under the separate dated Lewis-Skelly portrait"
+    },
+    {
+      "first": 540,
+      "end": 577,
+      "camera": "netty",
+      "source_in": 180.41,
+      "source_out": 181.951667,
+      "scene": "A different Islington corner is filled with waving supporters"
+    },
+    {
+      "first": 577,
+      "end": 615,
+      "camera": "miki",
+      "source_in": 1395.67,
+      "source_out": 1397.253333,
+      "scene": "A red championship bus passes with the crowd reaching up"
+    },
+    {
+      "first": 615,
+      "end": 654,
+      "camera": "miki",
+      "source_in": 1421.68,
+      "source_out": 1423.305,
+      "scene": "The view follows a further parade bus through the same red smoke"
+    },
+    {
+      "first": 654,
+      "end": 695,
+      "camera": "netty",
+      "source_in": 622.31,
+      "source_out": 624.018333,
+      "scene": "Flags and supporters as the crowd fills the street near Islington"
+    },
+    {
+      "first": 695,
+      "end": 718,
+      "camera": "miki",
+      "source_in": 1260.24,
+      "source_out": 1261.198333,
+      "scene": "The fans wave and smile together beside the parade barriers"
+    }
+  ],
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 329,
+      "end": 357
+    },
+    {
+      "layer": "portrait",
+      "first": 505,
+      "end": 523
+    }
+  ]
+}

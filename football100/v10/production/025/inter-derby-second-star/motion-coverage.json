@@ -1,0 +1,46 @@
+{
+  "master": "025-inter-derby-second-star.mp4",
+  "sha256": "1eac5bc09cd971d04e4f5fb6d161436df3b6a728352f979ddfd90c07ac00191b",
+  "fps": 24,
+  "frames": 692,
+  "real_motion_ranges": [
+    [
+      18,
+      113
+    ],
+    [
+      132,
+      208
+    ],
+    [
+      234,
+      480
+    ],
+    [
+      481,
+      482
+    ],
+    [
+      483,
+      485
+    ],
+    [
+      486,
+      491
+    ],
+    [
+      492,
+      692
+    ]
+  ],
+  "generated_ranges": [
+    [
+      208,
+      234
+    ]
+  ],
+  "real_motion_frames": 625,
+  "generated_frames": 26,
+  "real_motion_pct": 90.3179,
+  "generated_pct": 3.7572
+}

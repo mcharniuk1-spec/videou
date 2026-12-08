@@ -1,0 +1,103 @@
+{
+ "no": 15,
+ "file": "<VIDEO_OPS>/research/football100/FINAL_100_v2/videos/015_luka_modric.mp4",
+ "total": 45.56666666666667,
+ "outro_start": 40.03,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.033333333333333,
+   "end": 6.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 8.866666666666667,
+   "end": 10.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s03.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "STATS",
+   "start": 13.866666666666667,
+   "end": 15.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 21.9,
+   "end": 23.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 27.7,
+   "end": 29.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 32.1,
+   "end": 33.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 35.86666666666667,
+   "end": 37.63333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/015/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "227th opponent",
+   "a": 33.733333333333334,
+   "b": 35.53333333333333
+  }
+ ],
+ "caption_sprites": 123,
+ "whoosh": [
+  0.0,
+  3.933333333333333,
+  8.766666666666667,
+  13.766666666666667,
+  21.799999999999997,
+  27.599999999999998,
+  32.0,
+  35.766666666666666,
+  39.93
+ ],
+ "shots": 15
+}

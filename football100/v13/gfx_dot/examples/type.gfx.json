@@ -1,0 +1,396 @@
+{
+ "fps": 30,
+ "duration": 47,
+ "style": "dot",
+ "header": {
+  "left": "ABOUT FOOTBALL",
+  "right": "6 DEC 2026 · TYPE KIT TEST"
+ },
+ "beat_times": [
+  0,
+  5,
+  11,
+  17,
+  23,
+  29,
+  35,
+  41
+ ],
+ "hide_subtitle_ranges": [],
+ "captions": [
+  {
+   "t0": 0.2,
+   "t1": 1.0,
+   "text": "WHAT A NIGHT",
+   "hi": []
+  },
+  {
+   "t0": 1.0,
+   "t1": 2.3,
+   "text": "They led by 75 %",
+   "hi": [
+    3
+   ]
+  },
+  {
+   "t0": 2.7,
+   "t1": 4.1,
+   "text": "The market agreed",
+   "hi": []
+  },
+  {
+   "t0": 4.2,
+   "t1": 5.5,
+   "text": "Four draws later",
+   "hi": [
+    0
+   ]
+  },
+  {
+   "t0": 5.7,
+   "t1": 7.0,
+   "text": "Not what anyone expected",
+   "hi": []
+  },
+  {
+   "t0": 7.2,
+   "t1": 8.3,
+   "text": "Pressure on the leaders",
+   "hi": []
+  },
+  {
+   "t0": 8.5,
+   "t1": 10.0,
+   "text": "Seven in nine games",
+   "hi": [
+    0
+   ]
+  },
+  {
+   "t0": 10.2,
+   "t1": 11.6,
+   "text": "Then the form dipped",
+   "hi": []
+  },
+  {
+   "t0": 11.8,
+   "t1": 13.5,
+   "text": "Nobody saw this coming at all",
+   "hi": []
+  },
+  {
+   "t0": 13.7,
+   "t1": 15.4,
+   "text": "Back in 2019 it was different",
+   "hi": [
+    0
+   ]
+  },
+  {
+   "t0": 15.6,
+   "t1": 16.9,
+   "text": "A very different team",
+   "hi": []
+  },
+  {
+   "t0": 19.6,
+   "t1": 21.0,
+   "text": "Only a point clear",
+   "hi": []
+  },
+  {
+   "t0": 21.2,
+   "t1": 22.3,
+   "text": "Then the next one",
+   "hi": []
+  },
+  {
+   "t0": 24.9,
+   "t1": 26.4,
+   "text": "Level on points again",
+   "hi": []
+  },
+  {
+   "t0": 26.6,
+   "t1": 28.0,
+   "text": "Rumours say one thing",
+   "hi": []
+  },
+  {
+   "t0": 28.2,
+   "t1": 30.8,
+   "text": "The club denied it all",
+   "hi": []
+  },
+  {
+   "t0": 31.0,
+   "t1": 33.8,
+   "text": "Haaland hit a landmark",
+   "hi": [
+    0
+   ]
+  },
+  {
+   "t0": 38.6,
+   "t1": 40.2,
+   "text": "Still the biggest name",
+   "hi": []
+  },
+  {
+   "t0": 40.4,
+   "t1": 41.5,
+   "text": "Nine goals in 8",
+   "hi": [
+    2
+   ]
+  },
+  {
+   "t0": 41.7,
+   "t1": 44.4,
+   "text": "A record nobody expected",
+   "hi": []
+  }
+ ],
+ "items": [
+  {
+   "type": "frame_furniture",
+   "t": 0,
+   "len": 47,
+   "props": {
+    "beats": 8,
+    "beat_times": [
+     0,
+     5,
+     11,
+     17,
+     23,
+     29,
+     35,
+     41
+    ],
+    "header_right": "6 DEC 2026 · TYPE KIT TEST"
+   }
+  },
+  {
+   "type": "hook_title",
+   "t": 0,
+   "len": 1.4,
+   "props": {
+    "status": "REPORTED",
+    "kicker": "Title race",
+    "lines": [
+     "ARSENAL WERE 75 % TO",
+     "WIN THE LEAGUE."
+    ],
+    "hi": [
+     2
+    ],
+    "sub": "bet365 · 5 Dec 2026"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 2.8,
+   "len": 2.6,
+   "props": {
+    "kicker": "Odds at kick-off",
+    "hero": "75 %",
+    "sub": "bet365 · 5 Dec 2026",
+    "count": true,
+    "dot": "period"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 5.6,
+   "len": 2.6,
+   "props": {
+    "kicker": "Then came",
+    "hero": "WINS & DRAWS",
+    "sub": "Premier League · 2026/27",
+    "dot": "ampersand"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 8.4,
+   "len": 2.6,
+   "props": {
+    "theme": "paper",
+    "kicker": "Nine letters",
+    "hero": "RODRIGUEZ",
+    "sub": "Period dot, ink on scrim",
+    "dot": "period"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 11.2,
+   "len": 2.6,
+   "props": {
+    "kicker": "Ball as O",
+    "hero": "LIVERPOOL",
+    "sub": "dot letter:6",
+    "dot": "letter:6"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 14.0,
+   "len": 2.6,
+   "props": {
+    "kicker": "The i-dot",
+    "hero": "Wirtz",
+    "sub": "dot letter:1",
+    "dot": "letter:1"
+   }
+  },
+  {
+   "type": "lower_third",
+   "t": 14.4,
+   "len": 2.6,
+   "props": {
+    "name": "2019 · AJAX",
+    "role": "Archive · Eredivisie"
+   }
+  },
+  {
+   "type": "interlude",
+   "t": 17.0,
+   "len": 2.0,
+   "props": {
+    "theme": "ink",
+    "kicker": "Bookmakers had them at",
+    "hero": "75 %",
+    "count": true,
+    "sub": "bet365 · 5 Dec 2026",
+    "rule": true,
+    "dot": "period"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 19.5,
+   "len": 2.6,
+   "props": {
+    "kicker": "Two lines",
+    "hero": "TITLE RACE",
+    "sub": "ink, dot none",
+    "dot": "none"
+   }
+  },
+  {
+   "type": "interlude",
+   "t": 22.4,
+   "len": 2.0,
+   "props": {
+    "theme": "paper",
+    "kicker": "The answer",
+    "hero": "61 %",
+    "count": true,
+    "sub": "Opta · 5 Dec 2026",
+    "rule": true,
+    "dot": "period"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 24.8,
+   "len": 2.6,
+   "props": {
+    "pos": "center",
+    "kicker": "Centre position",
+    "hero": "DRAWS",
+    "sub": "pos center",
+    "dot": "period"
+   }
+  },
+  {
+   "type": "source_card",
+   "t": 27.8,
+   "len": 3.0,
+   "props": {
+    "author": "Fabrizio Romano",
+    "handle": "@FabrizioRomano",
+    "text": "Here we go! Agreement reached between the clubs, medical booked for tomorrow.",
+    "date": "5 Dec 2026"
+   }
+  },
+  {
+   "type": "lower_third",
+   "t": 31.0,
+   "len": 2.6,
+   "props": {
+    "name": "Kylian Mbappé",
+    "role": "Real Madrid · Forward"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 31.2,
+   "len": 2.6,
+   "props": {
+    "kicker": "Goals this season",
+    "hero": "100",
+    "count": true,
+    "sub": "count-up with ball 0",
+    "dot": "letter:1"
+   }
+  },
+  {
+   "type": "interlude",
+   "t": 34.0,
+   "len": 2.0,
+   "props": {
+    "theme": "ink",
+    "kicker": "A long hero string",
+    "hero": "ARSENAL WERE FAVOURITES",
+    "sub": "auto two lines",
+    "dot": "period"
+   }
+  },
+  {
+   "type": "interlude",
+   "t": 36.4,
+   "len": 2.0,
+   "props": {
+    "theme": "paper",
+    "kicker": "Short hero, ball for the O",
+    "hero": "GOAL",
+    "dot": "letter:1",
+    "rule": true
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 38.9,
+   "len": 2.6,
+   "props": {
+    "theme": "paper",
+    "kicker": "Paper theme",
+    "hero": "HAALAND",
+    "sub": "Etihad · 100th goal",
+    "dot": "period"
+   }
+  },
+  {
+   "type": "hero_word",
+   "t": 41.6,
+   "len": 2.6,
+   "props": {
+    "kicker": "Reported fee",
+    "hero": "€130M",
+    "sub": "Marca · 5 Dec 2026",
+    "dot": "period",
+    "count": true
+   }
+  },
+  {
+   "type": "end_card",
+   "t": 45.8,
+   "len": 1.2,
+   "props": {}
+  }
+ ],
+ "subject_tracks": []
+}

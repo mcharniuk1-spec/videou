@@ -1,0 +1,144 @@
+{
+  "fps": 24,
+  "total_frames": 676,
+  "source_rectangle": [
+    0,
+    602,
+    1080,
+    608
+  ],
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 39,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 300.64,
+      "source_end_seconds": 302.265,
+      "content": "Wrexham celebrate the 3\u20131 lead, full original scoreboard"
+    },
+    {
+      "start_frame": 39,
+      "end_frame": 112,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 575.1,
+      "source_end_seconds": 578.1416667,
+      "content": "At 3\u20133 in stoppage time, Wrexham gathering for the corner"
+    },
+    {
+      "start_frame": 112,
+      "end_frame": 137,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 52.22,
+      "source_end_seconds": 53.2616667,
+      "content": "Actual Paul Mullin and the ball before the first goal"
+    },
+    {
+      "start_frame": 137,
+      "end_frame": 155,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 65.12,
+      "source_end_seconds": 65.87,
+      "content": "Paul Mullin\u2019s penalty, actual contact and finish"
+    },
+    {
+      "start_frame": 155,
+      "end_frame": 176,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 218.21,
+      "source_end_seconds": 219.085,
+      "content": "Mullin\u2019s second goal and the original 0\u20132 score change"
+    },
+    {
+      "start_frame": 176,
+      "end_frame": 209,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 323.82,
+      "source_end_seconds": 325.195,
+      "content": "Aldershot pulling back to 2\u20133"
+    },
+    {
+      "start_frame": 209,
+      "end_frame": 250,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 327.85,
+      "source_end_seconds": 329.5583333,
+      "content": "Aldershot reaction to the second of their first-half goals"
+    },
+    {
+      "start_frame": 250,
+      "end_frame": 297,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 530.38,
+      "source_end_seconds": 532.3383333,
+      "content": "Same fixture, late second-half play with Wrexham still 3\u20132 up"
+    },
+    {
+      "start_frame": 297,
+      "end_frame": 328,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 534.37,
+      "source_end_seconds": 535.6616667,
+      "content": "Touchline angle at the end of regulation"
+    },
+    {
+      "start_frame": 328,
+      "end_frame": 377,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 543.83,
+      "source_end_seconds": 545.8716667,
+      "content": "Aldershot equaliser at 89 minutes from actual club camera"
+    },
+    {
+      "start_frame": 377,
+      "end_frame": 409,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 549.26,
+      "source_end_seconds": 550.5933333,
+      "content": "Aldershot celebrate in front of their fans at 3\u20133"
+    },
+    {
+      "start_frame": 409,
+      "end_frame": 548,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 580.05,
+      "source_end_seconds": 585.8416667,
+      "content": "Uninterrupted live corner delivery, header and instant reaction"
+    },
+    {
+      "start_frame": 548,
+      "end_frame": 578,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 587.02,
+      "source_end_seconds": 588.27,
+      "content": "Wrexham players run into the celebration after Dalby\u2019s winner"
+    },
+    {
+      "start_frame": 578,
+      "end_frame": 636,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 615.3,
+      "source_end_seconds": 617.7166667,
+      "content": "First-party game motion after the winning goal"
+    },
+    {
+      "start_frame": 636,
+      "end_frame": 676,
+      "source_id": "qr271UQTwhM",
+      "source_start_seconds": 589.18,
+      "source_end_seconds": 590.8466667,
+      "content": "Exact clean thumbnail at the front of the Dalby celebration"
+    }
+  ],
+  "clean_thumbnail_time": 27.833333333333332,
+  "art_overlay": {
+    "start_frame": 438,
+    "end_frame": 462,
+    "box": [
+      174,
+      1498,
+      924,
+      1810
+    ],
+    "description": "Original tactical figure and prop overlay below the intact source frame."
+  }
+}

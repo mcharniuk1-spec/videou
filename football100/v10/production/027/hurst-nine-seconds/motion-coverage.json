@@ -1,0 +1,34 @@
+{
+  "master": "027-hurst-nine-seconds.mp4",
+  "sha256": "edcb4e2140c15b0046cb821fb132383063a8f36e06d88c324e953eecaaad9f15",
+  "fps": 24,
+  "frames": 743,
+  "real_motion_ranges": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      383
+    ],
+    [
+      409,
+      628
+    ],
+    [
+      654,
+      743
+    ]
+  ],
+  "generated_ranges": [
+    [
+      383,
+      409
+    ]
+  ],
+  "real_motion_frames": 690,
+  "generated_frames": 26,
+  "real_motion_pct": 92.8668,
+  "generated_pct": 3.4993
+}

@@ -1,0 +1,26 @@
+{
+  "master": "057-hakimi-caf-2025.mp4",
+  "sha256": "21974009bba175f6799fce2463a93bc6e82d492d5738d164381e67ddb7266f4f",
+  "fps": 24,
+  "frames": 751,
+  "real_motion_ranges": [
+    [
+      0,
+      600
+    ],
+    [
+      626,
+      751
+    ]
+  ],
+  "generated_ranges": [
+    [
+      600,
+      626
+    ]
+  ],
+  "real_motion_frames": 725,
+  "generated_frames": 26,
+  "real_motion_pct": 96.5379,
+  "generated_pct": 3.4621
+}

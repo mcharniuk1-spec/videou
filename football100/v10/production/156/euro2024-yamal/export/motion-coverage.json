@@ -1,0 +1,66 @@
+{
+  "master": "156-yamal-euro-2024.mp4",
+  "sha256": "1bf27bcdac0852e5556683c268d8cf474ede134bdcfa7589094acc60aadfe37e",
+  "fps": 24,
+  "frames": 743,
+  "real_motion_ranges": [
+    [
+      10,
+      75
+    ],
+    [
+      75,
+      143
+    ],
+    [
+      143,
+      218
+    ],
+    [
+      218,
+      303
+    ],
+    [
+      303,
+      376
+    ],
+    [
+      376,
+      451
+    ],
+    [
+      451,
+      503
+    ],
+    [
+      503,
+      567
+    ],
+    [
+      567,
+      622
+    ],
+    [
+      622,
+      677
+    ],
+    [
+      677,
+      722
+    ],
+    [
+      722,
+      743
+    ]
+  ],
+  "generated_ranges": [
+    [
+      23,
+      45
+    ]
+  ],
+  "real_motion_frames": 733,
+  "generated_frames": 22,
+  "real_motion_pct": 98.6541,
+  "generated_pct": 2.961
+}

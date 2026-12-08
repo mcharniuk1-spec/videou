@@ -1,0 +1,529 @@
+[
+ {
+  "id": "m01",
+  "desc": "Fernandes penalty (48') vs Sporting, run-up, strike and keeper dive (wide stadium-end camera).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 3.84,
+  "t_event": 2.62,
+  "in": 0,
+  "out": 3.84,
+  "subject_hint": {
+   "t": 2.6,
+   "bbox": [
+    0.46,
+    0.692,
+    0.048,
+    0.201
+   ],
+   "how_identified": "only blue outfield player in the penalty shot (number 8 visible on back in frame at 2.2-3.5 s) and the pen follows the 1-0 scorebug state"
+  },
+  "quality": 2,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": true,
+  "verified_by_frames": true,
+  "notes": "Hero is small (~5% of frame width) so a 9:16 crop will be heavy upscaling; use as a quick establishing/pen beat, not as the zoom shot. Strike at ~2.6 s, keeper dives 3.0 s, cut to wide at 3.84 s. Penalty minute 48 verified from the FT graphic seen in m07. Ball in the net is not shown in this shot. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Pochettino fists clenched on the touchline just before the Fernandes penalty (1-0 down).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 1.2,
+  "t_event": null,
+  "in": 0,
+  "out": 1.2,
+  "subject_hint": {
+   "t": 0.6,
+   "bbox": [
+    0.28,
+    0.05,
+    0.3,
+    0.95
+   ],
+   "how_identified": "manager in dark coat at United bench, context shot preceding the pen"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Pochettino identified by position in the United technical area; very short (1.2 s). Scorebug visible top-left briefly. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Fernandes close-up, shouting and pointing right after the penalty (1-1), captain's armband visible.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 1.36,
+  "t_event": null,
+  "in": 0,
+  "out": 1.36,
+  "subject_hint": {
+   "t": 0.7,
+   "bbox": [
+    0.4375,
+    0.2222,
+    0.2943,
+    0.7731
+   ],
+   "how_identified": "captain armband + face; same player as m04 shirt B.FERNANDES 8"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": true,
+  "verified_by_frames": true,
+  "notes": "Tight handheld close-up, good for a nameplate follow. Martinez no.6 enters frame at the end. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "THE second goal: Fernandes drives a strike through the Sporting defenders (about 50'), ball ends in the net while the keeper is wrong-footed.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 5.2,
+  "t_event": 1.92,
+  "in": 0,
+  "out": 5.2,
+  "subject_hint": {
+   "t": 1.9,
+   "bbox": [
+    0.29,
+    0.32,
+    0.2,
+    0.56
+   ],
+   "how_identified": "shirt text B.FERNANDES and number 8 read directly in the frame, captain armband; confirmed with peek.py person boxes"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": true,
+  "verified_by_frames": true,
+  "notes": "Best clip of the set. Medium-close tracking camera: B.FERNANDES 8 with captain armband readable on shirt. Dribble 0.2-1.8 s, strike (boot-on-ball) at 1.92 s, ball in flight 2.2-3.0 s, keeper (yellow) dives 3.0-4.0 s, ball ends in the net around 4.1 s. Minute 50 verified from the FT graphic ('Fernandes(pen 48), Fernandes(50)'). No big graphics; only the small crest top-right. Slow-mo ideal 1.7-2.4 s. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Sporting equaliser sequence (80'): corner/cross, United keeper Lammens (pink kit) in a scramble at the near post, Sporting scores, #19 celebrates.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 3.52,
+  "t_event": 2.9,
+  "in": 0,
+  "out": 3.52,
+  "subject_hint": {
+   "t": 1.0,
+   "bbox": [
+    0.12,
+    0.12,
+    0.14,
+    0.4
+   ],
+   "how_identified": "goalkeeper in United pink goalkeeper kit; name not legible, inferred from kit"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Camera is a close tracking shot at the post; the keeper error is implied by the sequence (keeper flaps at the ball ~1.2-1.5 s, Sporting bicycle-kick effort ~2.5-3.2 s, Sporting #19 celebrates ~3.8 s) but I could NOT clearly see the ball cross the line or confirm which Sporting player scored; the FT graphic names Suarez(80). Do not caption this as 'Suarez scores' over a shot where he is not identifiable. Keeper identified by United pink goalkeeper kit, name not readable. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Lammens (United keeper, pink) brings down Sporting no.20 Araujo for the 33' penalty that gave Sporting the lead (shown at 0-0).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.24,
+  "t_event": 3.6,
+  "in": 0,
+  "out": 6.24,
+  "subject_hint": {
+   "t": 3.5,
+   "bbox": [
+    0.17,
+    0.2,
+    0.4,
+    0.7
+   ],
+   "how_identified": "pink goalkeeper kit vs Sporting no.20 (name M. ARAUJO readable at 0.5-1.0 s)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Foul at ~3.8 s; Araujo on the ground in first 1.2 s (replay-style close-up). Penalty minute 33 confirmed by FT graphic 'Suarez(pen 33)'. Keeper identity by pink United kit. Scorebug top-left briefly. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Full time: Fernandes (captain armband, B.FERNANDES 8) talks with the referee; FT graphic shows Sporting CP 2-2 Manchester United with scorers Suarez(pen 33), Suarez(80), Fernandes(pen 48), Fernandes(50).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 5.4,
+  "t_event": null,
+  "in": 0,
+  "out": 5.4,
+  "subject_hint": {
+   "t": 2.0,
+   "bbox": [
+    0.5563,
+    0.1056,
+    0.4068,
+    0.8843
+   ],
+   "how_identified": "shirt text B.FERNANDES 8 + captain armband readable (peek.py box 2)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "hero_player_featured": true,
+  "verified_by_frames": true,
+  "notes": "Burned-in broadcast FT graphic across the bottom (y>0.78) and a stale scorebug 'SPO 2 3 MUN' top-left (a late United goal was disallowed after VAR review; scorebug lag). Use in a crop above y 0.78 or cover with our own HUD. The graphic itself is an excellent source for the 33/48/50/80 minutes. Last 1.5 s are Sporting keeper close-up. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Fernandes close-up, visibly frustrated at Newcastle (1st half).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=1h0SAeSTQoI",
+  "title": "Newcastle 2-1 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-12-03",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 1.0,
+  "t_event": null,
+  "in": 0,
+  "out": 1.0,
+  "subject_hint": {
+   "t": 0.6,
+   "bbox": [
+    0.2344,
+    0.1778,
+    0.5318,
+    0.8176
+   ],
+   "how_identified": "face recognition by eye (bearded no.8 in United home red), not number-confirmed"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": true,
+  "verified_by_frames": true,
+  "notes": "Two tight close-ups of Fernandes face then starts dissolving to wide at ~1.0 s (clip trimmed before the dissolve). Identity: face/context; shirt number not readable, so identified by the clip position in the official highlight (first-half close-up of the captain) -> treat as likely, not number-confirmed. Tiny scorebug top-left. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Luke Shaw (no.23) late consolation goal reaction after the ball is taken from the net, Newcastle 2-1 Man Utd.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=1h0SAeSTQoI",
+  "title": "Newcastle 2-1 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-12-03",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 1.64,
+  "t_event": null,
+  "in": 0,
+  "out": 1.64,
+  "subject_hint": {
+   "t": 0.8,
+   "bbox": [
+    0.22,
+    0.15,
+    0.3,
+    0.75
+   ],
+   "how_identified": "number 23 and United shirt, FT graphic lists Shaw"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Burned-in FT graphic bottom ('NEWCASTLE UNITED 2-1 MANCHESTER UNITED, Barnes(30), Barnes(85) / Shaw(88)'): goal minutes confirmed by the graphic text (Barnes 30', Barnes 85', Shaw 88'). Graphic occupies y>0.78. Use only upper 70 % of frame. Shaw identity: number 23 visible + FT graphic naming Shaw. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m10",
+  "desc": "Newcastle goal sequence (white/black stripes): shot across the box, United keeper dives and cannot reach it, ball in the net, United player stands dejected.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=1h0SAeSTQoI",
+  "title": "Newcastle 2-1 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-12-03",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 4.2,
+  "t_event": 1.3,
+  "in": 0,
+  "out": 4.2,
+  "subject_hint": {
+   "t": 1.3,
+   "bbox": [
+    0.18,
+    0.2,
+    0.2,
+    0.55
+   ],
+   "how_identified": "striker in Newcastle stripes (number not readable); scorer unverified"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "It is a second-half Newcastle goal (2ND HALF tag on the clock graphic), so most likely Barnes 85' (FT graphic: Barnes 30', Barnes 85'), but the scorer is not legible in the frames - unverified. Good clean action, 4 s. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m11",
+  "desc": "Liverpool 4-0 United, 8' - referee shows the red card; Yoro (no.15) close-up, protesting. Opening shot shows the foul/penalty area.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=pqnl0_BGsHU",
+  "title": "Liverpool 4-0 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-11-22",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.8,
+  "t_event": 3.6,
+  "in": 0,
+  "out": 7.8,
+  "subject_hint": {
+   "t": 7.0,
+   "bbox": [
+    0.4969,
+    0.55,
+    0.263,
+    0.4454
+   ],
+   "how_identified": "shirt text YORO 15 visible"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Red card shown 3.3-4.0 s, Yoro name+number 15 readable at 7.0 s. 8th-minute timing comes from the researcher, scoreboard minute not legible in these frames. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m12",
+  "desc": "Fernandes in the white away kit at Anfield, arms out, shouting at team-mates (Liverpool 4-0 United, 22 Nov, Pochettino's first game).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=pqnl0_BGsHU",
+  "title": "Liverpool 4-0 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-11-22",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 2.56,
+  "t_event": null,
+  "in": 0,
+  "out": 2.56,
+  "subject_hint": {
+   "t": 1.2,
+   "bbox": [
+    0.3563,
+    0.2611,
+    0.513,
+    0.7287
+   ],
+   "how_identified": "captain, shirt number partly visible; face"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": true,
+  "verified_by_frames": true,
+  "notes": "Number 8 shirt (white away). Two close-up angles then wide. Identification by face and by the clip being the early first-half close-up; shirt number partially visible at 0.1 s. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m13",
+  "desc": "Pochettino on the bench at Anfield puts his head in his hands (late in the 4-0 defeat).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m13.mp4",
+  "src_url": "https://www.youtube.com/watch?v=pqnl0_BGsHU",
+  "title": "Liverpool 4-0 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-11-22",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 2.28,
+  "t_event": null,
+  "in": 0,
+  "out": 2.28,
+  "subject_hint": {
+   "t": 2.2,
+   "bbox": [
+    0.55,
+    0.35,
+    0.38,
+    0.65
+   ],
+   "how_identified": "manager in dark coat on the United bench (technical-area position)"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Clean medium shot of the United technical area, no graphics except tiny crest. Perfect 'despair' cutaway. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m14",
+  "desc": "2020 archive: Fernandes scores the stoppage-time penalty at Brighton (first season at United), then celebrates with team-mates. Archive cutaway for 'then vs now'.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m14.mp4",
+  "src_url": "https://www.youtube.com/watch?v=zRoFR53yCmc",
+  "title": "Highlights | Brighton 2-3 Manchester United | Fernandes seals dramatic late win | Premier League",
+  "channel": "Manchester United",
+  "published": "2020-09-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 7.12,
+  "t_event": 2.5,
+  "in": 0,
+  "out": 7.12,
+  "subject_hint": {
+   "t": 5.1,
+   "bbox": [
+    0.1844,
+    0.0889,
+    0.4161,
+    0.9009
+   ],
+   "how_identified": "shirt text D.FERNANDES 18 readable"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": true,
+  "verified_by_frames": true,
+  "notes": "Archive Premier League 2020 broadcast quality (soft, 720p-class upscaled to 1080 container); wide pen shot 0-4.3 s, close-ups of Fernandes (D.FERNANDES 18 back print) 4.7-5.7 s. Dated 2020-09-26 at source; use a small lower-third '2020 - BRIGHTON'. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m15",
+  "desc": "Pochettino at St James' Park before kick-off (Newcastle v Man Utd): touchline greeting, tunnel-side atmosphere.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m15.mp4",
+  "src_url": "https://www.youtube.com/watch?v=1h0SAeSTQoI",
+  "title": "Newcastle 2-1 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-12-03",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 5.0,
+  "t_event": null,
+  "in": 0,
+  "out": 5.0,
+  "subject_hint": {
+   "t": 0.2,
+   "bbox": [
+    0.35,
+    0.05,
+    0.55,
+    0.9
+   ],
+   "how_identified": "manager in United coat at touchline"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Burned-in 'NEWCASTLE UNITED v MANCHESTER UNITED / KICKOFF / St. James' Park' graphic bottom-left from 2.0 s; use 0-2.0 s only for a clean frame. Pochettino identified by role/position in the technical area. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m16",
+  "desc": "Newcastle attack and United goalkeeper on the ground after a goal (Newcastle no.12 on the ball).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m16.mp4",
+  "src_url": "https://www.youtube.com/watch?v=1h0SAeSTQoI",
+  "title": "Newcastle 2-1 Man Utd | Highlights",
+  "channel": "Manchester United",
+  "published": "2026-12-03",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 6.4,
+  "t_event": null,
+  "in": 0,
+  "out": 6.4,
+  "subject_hint": {
+   "t": 3.2,
+   "bbox": [
+    0.46,
+    0.45,
+    0.2,
+    0.5
+   ],
+   "how_identified": "Newcastle no.12 in stripes (scorer unverified)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "Second-half Newcastle attack and United keeper on the ground after a goal (Newcastle no.12 on the ball). Scorer/minute not verified. Filler/context for the Newcastle goals. Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m17",
+  "desc": "Sporting v United: goalmouth scramble before the late VAR check (United's late goal was later ruled out; match ended 2-2).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p01/raw/m17.mp4",
+  "src_url": "https://www.youtube.com/watch?v=C02Vp7ZJb4w",
+  "title": "Sporting 2-2 Man Utd | Highlights | UEFA Champions League",
+  "channel": "Manchester United",
+  "published": "2026-11-26",
+  "res": "1920x1080",
+  "fps": 25,
+  "duration_s": 3.52,
+  "t_event": null,
+  "in": 0,
+  "out": 3.52,
+  "subject_hint": {
+   "t": 1.8,
+   "bbox": [
+    0.3,
+    0.35,
+    0.4,
+    0.55
+   ],
+   "how_identified": "no individual identified"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "hero_player_featured": false,
+  "verified_by_frames": true,
+  "notes": "That the scramble led to a United goal that was reviewed and chalked off is inferred from the stale scorebug 'SPO 2 3 MUN' + 'GOAL REVIEW' graphic + final 2-2 FT graphic; the exact late minute was not read. Keep captions generic ('a late goal chalked off'). Source stream: YouTube format 270 (1080p, 25 fps, ~4.7 Mbps AVC) trimmed to this range, re-encoded x264 CRF10, no audio. Small club-crest watermark top-right of every Man Utd official clip.",
+  "rights": "uncleared – third-party broadcast footage; needs clearance or counsel decision"
+ }
+]

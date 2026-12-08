@@ -1,0 +1,111 @@
+{
+  "duration_s": 30.875,
+  "frame_count": 741,
+  "cuts": 13,
+  "moving_source_frames": 741,
+  "clean_motion_frames": 676,
+  "clean_motion_pct": 91.22807,
+  "all_overlay_frames": 65,
+  "all_overlay_pct": 8.77193,
+  "generated_overlay_frames": 30,
+  "generated_overlay_pct": 4.048583,
+  "still_only_frames": 0,
+  "aud_payload_identical": true,
+  "subtitle_cues": 25,
+  "thumbnail_s": 0.4166666666666667,
+  "source_checks": [
+    {
+      "first": 0,
+      "end": 45,
+      "source_in": 9.4,
+      "source_out": 11.275,
+      "ssim": 0.970482
+    },
+    {
+      "first": 45,
+      "end": 96,
+      "source_in": 2.26,
+      "source_out": 4.385,
+      "ssim": 0.971684
+    },
+    {
+      "first": 96,
+      "end": 149,
+      "source_in": 24.0,
+      "source_out": 26.208333,
+      "ssim": 0.968599
+    },
+    {
+      "first": 149,
+      "end": 204,
+      "source_in": 37.1,
+      "source_out": 39.391667,
+      "ssim": 0.98107
+    },
+    {
+      "first": 204,
+      "end": 259,
+      "source_in": 46.9,
+      "source_out": 49.191667,
+      "ssim": 0.982166
+    },
+    {
+      "first": 259,
+      "end": 313,
+      "source_in": 57.6,
+      "source_out": 59.85,
+      "ssim": 0.978421
+    },
+    {
+      "first": 313,
+      "end": 368,
+      "source_in": 76.5,
+      "source_out": 78.791667,
+      "ssim": 0.973843
+    },
+    {
+      "first": 368,
+      "end": 425,
+      "source_in": 80.2,
+      "source_out": 82.575,
+      "ssim": 0.97764
+    },
+    {
+      "first": 425,
+      "end": 481,
+      "source_in": 91.7,
+      "source_out": 94.033333,
+      "ssim": 0.972184
+    },
+    {
+      "first": 481,
+      "end": 558,
+      "source_in": 121.9,
+      "source_out": 125.108333,
+      "ssim": 0.979134
+    },
+    {
+      "first": 558,
+      "end": 622,
+      "source_in": 132.0,
+      "source_out": 134.666667,
+      "ssim": 0.978521
+    },
+    {
+      "first": 622,
+      "end": 684,
+      "source_in": 145.9,
+      "source_out": 148.483333,
+      "ssim": 0.986041
+    },
+    {
+      "first": 684,
+      "end": 741,
+      "source_in": 182.0,
+      "source_out": 184.375,
+      "ssim": 0.985696
+    }
+  ],
+  "source_sha256": "d9c1cc38910a9f5b7d4df584bcd711ec5b0ce1c14d0fda0d790d4e5ceb166bd8",
+  "master_sha256": "2880d20b1eedad21d453c191a00f8c10fa06cb4375ce168f7bb9562b53832e0f"
+}

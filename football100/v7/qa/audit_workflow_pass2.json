@@ -1,0 +1,315 @@
+{
+ "reviewed": [
+  20,
+  20,
+  20,
+  20,
+  20
+ ],
+ "totalFindings": 38,
+ "low": [
+  {
+   "video": "012",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 4,
+   "note": "The subtitle 'COACHES LEAVE.' covers the 'Lionel Messi' name banner at the bottom of the cartoon, which leaves a garbled strip of text."
+  },
+  {
+   "video": "015",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "The cartoon has empty cream text boxes and stray '4' and '86' numerals over the character's head. Elsewhere the name tag 'Luka Modric' is clipped, and in frame 4 a '234' counter is overlapped. These look like unfinished or glitched on-screen graphics."
+  },
+  {
+   "video": "013",
+   "kind": "bad_crop",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "The source footage shows a women's Champions League news ticker cut off at the left edge ('E FRENCH SIDE WILL REACH THE WOMEN'S...'). It has no link to the Figo topic."
+  },
+  {
+   "video": "004",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "The source caption 'EAL MADRID vs AJAX 2011/12 GROUP STAGE' is cropped at the left edge and sits next to the subtitle."
+  },
+  {
+   "video": "003",
+   "kind": "bad_crop",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "There is a visible dark vertical band on the left third of the frame, with a hard seam between it and the cartoon. It looks like a transition or crop artifact."
+  },
+  {
+   "video": "034",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 4,
+   "note": "The caption 'THAT IS ABOUT THIRTEEN TIMES' sits over the red 'Unconfirmed' stamp in the interlude art. The stamp's 'U' is hidden and the two text layers collide. Frames 1-2 also put captions over the document and price-tag art, but those stay readable."
+  },
+  {
+   "video": "034",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 1,
+   "note": "Interludes use a glossy painted, detailed illustration style ('6m to 80m', radio, desk scenes), unlike the flat cartoon style in the other videos. The captions also sit on busy art."
+  },
+  {
+   "video": "035",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "Burned-in source subtitle 'known for giving young players opportunities' touches the right frame edge and sits just above our caption. The footage also carries a faint 'The United Forge' watermark in frame 5."
+  },
+  {
+   "video": "028",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "The on-footage title 'QUICK TRANSFERS' is dark olive on dark green and has low contrast, so it is hard to read."
+  },
+  {
+   "video": "029",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Footage at 32.1s is very dark and nearly black, with only the caption 'THE CROSSBAR SENDS THANKS.' readable. Frame 6 is also dim and blurred."
+  },
+  {
+   "video": "056",
+   "kind": "forbidden_word",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "A pitch-side board in the footage shows 'starcasino', a gambling brand. The word is not on the forbidden list, but it is visible."
+  },
+  {
+   "video": "043",
+   "kind": "other",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "At 44.0s the end-card logo and text are semi-transparent over live footage, as a half-finished crossfade. It is not a clean end card and the overlay is hard to read."
+  },
+  {
+   "video": "044",
+   "kind": "caption_problem",
+   "severity": "low",
+   "frame_index": 4,
+   "note": "At 10.4s the cartoon interlude has no burned-in subtitle at the bottom, although a speaker line would be expected."
+  },
+  {
+   "video": "041",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame 5 (33.8s) is the navy end-card background with only the caption 'WANT THE NEXT STORY BEFORE'. There is no footage after the last interlude, so the end card appears early with a caption on top."
+  },
+  {
+   "video": "045",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame 5 (52.0s) is the navy end-card background with a caption. It repeats the end card before the real end frame, and there is no footage."
+  },
+  {
+   "video": "050",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame 5 (33.0s) is the navy end-card background with the caption 'THINK YOU CAN CALL THE'. There is no footage at this point."
+  },
+  {
+   "video": "052",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 4,
+   "note": "Frame 4 (42.6s) is the end-card background with the caption 'YOUR MATES WILL NEVER GUESS'. There is no footage after the interlude."
+  },
+  {
+   "video": "060",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame 5 (41.6s) is the navy end-card background with a caption. It shows the end card early, with no footage."
+  },
+  {
+   "video": "055",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "Frame 6 (23.1s) is a near-empty green pitch with only a faint watermark and a caption. It is almost flat footage."
+  },
+  {
+   "video": "080",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "Mid-video frame (19.1s) is mostly black night footage, with only a sliver of pitch and goalpost visible. It reads as a dark source moment and has no subtitle on screen."
+  },
+  {
+   "video": "076",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "Footage at 24.3s carries a faint ghosted 'SKUBALA APOLOGISES' headline at the top and a small burned-in source subtitle ('Because you're here in a club that has ambitions') above our caption. The two text layers are slightly cluttered."
+  },
+  {
+   "video": "072",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "At 21.1s a cartoon scene is cross-faded over footage. A ghost double-exposure of the two layers is visible and the caption 'EVEN BOY BANDS WAIT LONGER' sits over it. This looks like a transition caught mid-way."
+  },
+  {
+   "video": "066",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "At 20.6s the cartoon card and footage are cross-faded, with a yellow diagonal stripe overlay. The frame looks muddy, likely a transition caught mid-way."
+  },
+  {
+   "video": "068",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "At 20.5s a diagonal wipe overlay and ghosted graphics sit over the footage. This looks like a transition caught mid-way and is slightly messy."
+  },
+  {
+   "video": "086",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame 5 is a half-faded end-card logo and text over dark footage, with no subtitle. The end card shows up early at about 30s as a cross-fade and the overlay looks muddy."
+  },
+  {
+   "video": "088",
+   "kind": "style_inconsistency",
+   "severity": "low",
+   "frame_index": 5,
+   "note": "Frame 5 is the end-card logo and text faded over dark poker footage, with no subtitle at 44s. It looks like a muddy cross-fade."
+  },
+  {
+   "video": "091",
+   "kind": "blank_or_black_frame",
+   "severity": "low",
+   "frame_index": 6,
+   "note": "The top half of the footage is almost fully dark, and the subtitle is the only readable element. This is probably source footage."
+  }
+ ],
+ "verifiedCount": 11,
+ "confirmed": [
+  {
+   "video": "015",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 5,
+   "note": "Source footage shows a large green 'betwin360' bookmaker ad board on the goal. It reads as 'bet' text in the frame, and it is blurred only in the top and bottom bars, not on the ad itself.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 015.jpg and looked at frame 5 (row 1, col 1, timestamp 41.9s). The source-footage band in the middle of the frame shows a goal with a large green sponsor board reading \"betwin360\" in clear, legible letters, with the \"bet\" prefix easy to read. The top and bottom of the frame are blurred and dark, but the middle band, where the board sits, is sharp. The board is not blurred or covered. This is not a design element, and it is not a dark or unreadable frame. The bookmaker branding is plainly visible, so the defect is real."
+   }
+  },
+  {
+   "video": "001",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 4,
+   "note": "The yellow lower-third '73% ball, lost 0-3' sits directly on top of the subtitle 'BALL TWO SHOTS ON TARGET' and partly collides with it. The same text also appears in the dark name card above.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 4 (17.4s), the yellow bar reading \"73% ball, lost 0-3\" sits directly under the dark name card and touches the white subtitle \"BALL TWO SHOTS ON TARGET\". The subtitle's top line crowds the bar's bottom border and clips its lower edge. The same \"73% ball, lost 0-3\" text is also shown in the dark card above, so it is duplicated. This is a real layout collision, not a dark source-footage moment."
+   }
+  },
+  {
+   "video": "002",
+   "kind": "text_cutoff_or_overlap",
+   "severity": "medium",
+   "frame_index": 3,
+   "note": "The yellow 'No scouts there' bar overlaps the subtitle 'THEIR DIRECTOR ORDERED A RECORDING', so the two text blocks collide.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 3 (row 0, col 3, 11.3s) a yellow bar reading \"No scouts there\" sits directly above and touching the white subtitle \"THEIR DIRECTOR ORDERED A RECORDING\", almost butting against it. The dark caption card above it already says \"Andriy Shevchenko / No scouts there\", so the yellow bar is a redundant duplicate. Its text is small and cramped against the subtitle, and its bottom edge crowds the subtitle's top. This is a visible layout collision of two text blocks, not a source-footage artifact."
+   }
+  },
+  {
+   "video": "033",
+   "kind": "forbidden_word",
+   "severity": "high",
+   "frame_index": 0,
+   "note": "Cover photo shows a 'bet365' sponsor board behind the speaker. It sits in the source image, not in our text, but it is a visible betting brand and contains 'bet'. Crop or blur it, or pick another cover frame.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 0 (top-left, the cover), the press-conference backdrop behind the speaker clearly shows a sponsor board reading \"bet365\", directly under the FedEx logo on the left side. It is small but legible. It comes from the source photo, not from our overlay text. It is still a visible betting brand on the cover frame, so it should be cropped, blurred or replaced."
+   }
+  },
+  {
+   "video": "030",
+   "kind": "bad_crop",
+   "severity": "medium",
+   "frame_index": 6,
+   "note": "Mid-video footage at 28.6s shows an American football (NFL) player in a Patriots jersey at a press podium, under the caption 'ASKED ABOUT A KNIGHTHOOD'. This looks like wrong or irrelevant footage for a Harry Kane story.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 030.jpg and looked at frame 6 (row 1, col 2, labelled 28.6s). It shows a man in an orange New England Patriots jersey (number 10) at a press podium. Behind him are NFL-style sponsor boards (Gillette, Bank of America, Waste Innovations) and a Patriots logo. The caption reads \"ASKED ABOUT A KNIGHTHOOD\". This is American football footage, not Harry Kane or soccer, so it does not match the Kane story. The blurred top and bottom bars are the normal vertical-fill design, and the frame is not dark, so neither explains the mismatch. The defect is real, though it is wrong or irrelevant footage rather than a crop problem, so \"bad_crop\" is a loose label."
+   }
+  },
+  {
+   "video": "044",
+   "kind": "forbidden_word",
+   "severity": "medium",
+   "frame_index": 5,
+   "note": "Stadium ad boards in the source footage show the sponsor 'betway' (contains 'bet'). It is not our text, but it is visible. Consider cropping or blurring it.",
+   "verdict": {
+    "real": true,
+    "reason": "In frame 5 (row 1, col 1, the stadium source footage under the \"PLAIN BOTTLE ONLY\" header), the LED ad boards along the far touchline show the lowercase word \"betway\" in at least two places, around x=420 and x=520 in the sheet. It is small but legible, and it is source footage, not our own text. The defect is real, though low in prominence."
+   }
+  },
+  {
+   "video": "046",
+   "kind": "forbidden_word",
+   "severity": "medium",
+   "frame_index": 5,
+   "note": "Stadium boards in the footage show the sponsor 'UNIBET' (contains 'bet'). Visible source branding, not our text.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened the contact sheet and looked at frame 5 (row 1, col 1, timestamp 47.0s). The stadium footage there shows the sponsor \"UNIBET\" clearly on the pitch-side boards, next to the goal and on the lower boards. It is source-footage branding, not our overlay text, and it is a gambling sponsor. The reviewer's description is accurate, so I could not refute it."
+   }
+  },
+  {
+   "video": "043",
+   "kind": "bad_crop",
+   "severity": "medium",
+   "frame_index": 6,
+   "note": "The footage looks glitched. It is split into vertical strips and visibly stretched or distorted, and the content is hard to read. The 25.1s frame is a low-quality crop.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 043.jpg and looked at frame 6 (row 1, col 2, labeled 25.1s). The whole frame is split into vertical strips with visible dark seams and different vertical offsets. The upper half is a smeared, stretched blur of the footage. The lower half is a small, low-resolution crop of a crowd on the touchline, and its right edge steps down in a staggered way. The caption \"SAME CARD.\" sits over it. It does not look like the other frames (cartoon cards, the sharp pitch shot, the end card). It does not look like a dark source moment or an intended design element. The strips and stretch are clearly visible, and the content is hard to read."
+   }
+  },
+  {
+   "video": "083",
+   "kind": "bad_crop",
+   "severity": "medium",
+   "frame_index": 6,
+   "note": "Mid-video footage is a small inset with purple/green colour-cast overlays and ghosted edges. It looks glitchy and mis-composited, and it has no subtitle.",
+   "verdict": {
+    "real": true,
+    "reason": "I opened 083.jpg and looked at frame 6 (row 1, col 2, timestamp 18.7s). The football footage is a small inset, about 200px tall, in the middle of the 9:16 frame. It looks like several layers stacked on each other. A purple wash covers the top, a green wash covers the bottom, and the inset has ghosted, doubled edges, with a second copy of the broadcast clip showing at the right. It looks glitchy and mis-composited, not like a clean full-frame clip. No subtitle is visible, whereas the cartoon frames (1 to 4) all carry bottom captions. The reviewer's claim is accurate."
+   }
+  }
+ ],
+ "refuted": [
+  {
+   "video": "017",
+   "kind": "forbidden_word",
+   "why": "Frame 0 (row 0, col 0) of 017.jpg shows the cover headline \"OWEN'S MAN UTD TOP-FOUR PREDICTION\". The word \"TIPS\" does not appear there. It also does not match the claimed text \"OWEN'S PUNDIT TIPS, HORSES AND A YARD OFF\". The only related word in the grid is \"TIPPED\" in frame 1's caption, which is a different frame and a different word. The defect is not present."
+  },
+  {
+   "video": "098",
+   "kind": "text_cutoff_or_overlap",
+   "why": "Frame 6 (row 1, col 2, 18.5s) shows a Southampton press-conference photo of a man in front of sponsor boards, with the clean caption \"THE APPEAL HAD FAILED.\" I see no \"Worst stop on the tour?\" sign and no ghosted \"WELCOME AGAIN\" text anywhere in the sheet. The only text in the frame is the readable caption and the real sponsor logos (utilita, UNIBET, sky bet) in the photo. The blurred top and the dark bottom are the normal letterbox treatment for this layout. The reported text collision and garbling are not present."
+  }
+ ]
+}

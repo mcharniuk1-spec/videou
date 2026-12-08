@@ -1,0 +1,101 @@
+{
+ "no": 23,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/023_rodri.mp4",
+ "total": 41.96666666666667,
+ "outro_start": 36.17,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.8666666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s01.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s02",
+   "kind": "NEWS",
+   "start": 5.666666666666667,
+   "end": 7.933333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s02.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 11.533333333333333,
+   "end": 14.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s03.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s04",
+   "kind": "INTERVIEW",
+   "start": 20.3,
+   "end": 22.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 27.766666666666666,
+   "end": 30.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s05.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 33.266666666666666,
+   "end": 35.53333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/023/s06.mp4",
+   "clip_dur": 2.267,
+   "frames": 54
+  }
+ ],
+ "missing": [],
+ "dropped": [
+  "s07 dropped (no room)",
+  "s08 dropped (no room)"
+ ],
+ "cards": [
+  {
+   "text": "Hesitation",
+   "a": 8.633333333333333,
+   "b": 10.833333333333334
+  },
+  {
+   "text": "Debut quote",
+   "a": 14.9,
+   "b": 17.1
+  },
+  {
+   "text": "Fourth place",
+   "a": 24.633333333333333,
+   "b": 26.833333333333332
+  },
+  {
+   "text": "Not in top ten",
+   "a": 30.2,
+   "b": 31.9
+  }
+ ],
+ "caption_sprites": 99,
+ "whoosh": [
+  0.0,
+  5.516666666666667,
+  11.383333333333333,
+  20.150000000000002,
+  27.616666666666667,
+  33.11666666666667,
+  36.07
+ ],
+ "shots": 14
+}

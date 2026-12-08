@@ -1,0 +1,544 @@
+{
+ "no": 79,
+ "title": "Seventh-tier Wimborne knock out Crawley",
+ "logline": "Part-time Wimborne Town, fifty-seven places below Crawley, beat them two-nil in the FA Cup and earn a tie with Bradford City.",
+ "recurring_prop": "Pat's tall wooden ladder with club name boards, showing the gap between the two clubs",
+ "cast": [
+  {
+   "id": "yang",
+   "name": "Yang Seung-woo",
+   "real_person": true,
+   "role": "Wimborne scorer of the first goal",
+   "look": "warm yellow skin; straight black hair with a flat fringe, smooth oval face, clean-shaven, slim build, slightly the shorter of the two scorers",
+   "outfit": "plain black-and-white striped shirt, black shorts, no number, red wristband (art choice to tell the scorers apart)",
+   "signature_prop": "curling shot with arms spread for balance"
+  },
+  {
+   "id": "king",
+   "name": "Jackson King",
+   "real_person": true,
+   "role": "scorer of the second",
+   "look": "warm yellow skin; short light-brown hair brushed up at the front, square jaw, clean-shaven, broader build, slightly taller than Yang",
+   "outfit": "plain black-and-white striped shirt, black shorts, no number, white headband (art choice to tell the scorers apart)",
+   "signature_prop": "big swinging shooting pose"
+  },
+  {
+   "id": "blackwell",
+   "name": "Kevin Blackwell",
+   "real_person": true,
+   "role": "Crawley interim manager",
+   "look": "warm yellow skin; very short grey hair, lined square face, grey brows, clean-shaven, solid stocky build",
+   "outfit": "dark red padded coat, no badge",
+   "signature_prop": "three substitute number cards fanned like a hand"
+  },
+  {
+   "id": "mannone",
+   "name": "Vito Mannone",
+   "real_person": true,
+   "role": "Crawley goalkeeper",
+   "look": "warm yellow skin; short dark hair, long face, strong nose, dark stubble, very tall rangy build",
+   "outfit": "plain green goalkeeper kit, white gloves",
+   "signature_prop": "huge gloves raised to organise"
+  },
+  {
+   "id": "pat",
+   "name": "Pat the part-time painter",
+   "real_person": false,
+   "role": "original Wimborne supporter who built the league ladder",
+   "look": "broad cheerful woman, grey bun under a black-and-white bobble hat, rosy yellow skin",
+   "outfit": "paint-spattered dungarees and striped scarf",
+   "signature_prop": "paintbrush and two club name boards"
+  }
+ ],
+ "locations": [
+  {
+   "id": "clubhouse",
+   "desc": "Side wall of a small non-league clubhouse beside the pitch, with Pat's tall wooden ladder leaning on it"
+  },
+  {
+   "id": "pitch",
+   "desc": "Compact ground with a low rail, one small stand and floodlights; the clubhouse and ladder visible behind one goal"
+  },
+  {
+   "id": "dugout",
+   "desc": "Brick dugout on the touchline next to the clubhouse corner"
+  },
+  {
+   "id": "draw_board",
+   "desc": "Clubhouse porch under the same ladder, with a corkboard and a small portable TV on a crate showing a blank cup-draw screen"
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "A part-time side from Dorset knocked a League Two club out of the FA Cup.",
+   "card": "Part-timers do it",
+   "link_from_previous": "opening image",
+   "scene": {
+    "location": "pitch",
+    "summary": "Flash of the shock: striped players celebrate while the visitors in red stare.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "yang",
+       "king"
+      ],
+      "action_start": "Striped players sprint toward the small stand",
+      "action_mid": "Yang and King leap into a shoulder-to-shoulder celebration",
+      "action_end": "the whole stand tips forward over the rail",
+      "expression": "ecstatic",
+      "camera": "crane down into the celebration",
+      "on_screen_text": "Part-time"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "mannone"
+      ],
+      "action_start": "Mannone stands in his goal with the ball behind him",
+      "action_mid": "he slowly lowers his huge gloves",
+      "action_end": "he stares at the scarves waving beyond",
+      "expression": "stunned",
+      "camera": "slow push in",
+      "on_screen_text": "League Two"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "pat"
+      ],
+      "action_start": "Pat, brush in hand, jumps beside the clubhouse",
+      "action_mid": "paint flicks everywhere",
+      "action_end": "she lands and points up at a ladder leaning out of frame",
+      "expression": "overjoyed",
+      "camera": "handheld, tilting up the ladder",
+      "on_screen_text": "FA Cup"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_full_time",
+      "shot": 1
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "who/context",
+   "vo": "Wimborne Town play in the seventh tier, fifty-seven places below Crawley, bottom of League Two.",
+   "card": "57 places apart",
+   "link_from_previous": "The camera follows Pat's pointing brush up the ladder and back to before kick-off.",
+   "scene": {
+    "location": "clubhouse",
+    "summary": "Pat hangs the two club names on the ladder to show the gap.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "low-angle",
+      "chars": [
+       "pat"
+      ],
+      "action_start": "Pat hooks a board reading Wimborne on a low rung",
+      "action_mid": "she climbs rung after rung with a second board",
+      "action_end": "the ladder seems to stretch on above her",
+      "expression": "determined",
+      "camera": "tilt up following her",
+      "on_screen_text": "Seventh tier"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "pat"
+      ],
+      "action_start": "She hangs the Crawley board near the top",
+      "action_mid": "she measures the gap with a paint-marked string",
+      "action_end": "the string unrolls all the way down to the Wimborne board",
+      "expression": "impressed whistle face",
+      "camera": "pull back to show full ladder",
+      "on_screen_text": "57 places"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "A small sign below the Crawley board swings loose",
+      "action_mid": "it flips round on its nail",
+      "action_end": "it reads Bottom of League Two, so even that high board is last of its group",
+      "expression": "none",
+      "camera": "static",
+      "on_screen_text": "Bottom of League Two"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "Then, after nine minutes, Yang Seung-woo scored, and that tall ladder started to wobble.",
+   "card": "Nine minutes",
+   "link_from_previous": "Kick-off beneath the ladder; the ball rolls past its foot into play.",
+   "scene": {
+    "location": "pitch",
+    "summary": "Yang scores early and the shock wave shakes the ladder.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "yang"
+      ],
+      "action_start": "Yang collects the ball just inside the penalty area",
+      "action_mid": "he shapes his body and curls a strike",
+      "action_end": "the ball bends away towards the top corner",
+      "expression": "intent",
+      "camera": "low push, then follow the curl",
+      "on_screen_text": "Nine minutes"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "yang",
+       "mannone"
+      ],
+      "action_start": "Mannone stretches up with his gloves",
+      "action_mid": "the curling ball clears his fingertips",
+      "action_end": "the net ripples in the top corner and Yang peels away",
+      "expression": "Mannone dismayed; Yang elated",
+      "camera": "behind-goal view",
+      "on_screen_text": "1-0"
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "pat"
+      ],
+      "action_start": "Behind the goal the ladder stands still",
+      "action_mid": "the cheer rattles it and the top board starts swaying",
+      "action_end": "Pat grips the bottom rung to steady it, grinning",
+      "expression": "delight with mock alarm",
+      "camera": "shake, then settle",
+      "on_screen_text": ""
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "Crawley's interim boss, Kevin Blackwell, made three half-time changes, with Wimborne still one-nil up.",
+   "card": "Three changes",
+   "link_from_previous": "The wobble carries to the dugout beside the ladder as the half ends.",
+   "scene": {
+    "location": "dugout",
+    "summary": "Blackwell plays three cards at once and sends three red shirts on.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "blackwell"
+      ],
+      "action_start": "Blackwell studies the swaying top board of the ladder",
+      "action_mid": "he fans out three number cards with no digits visible",
+      "action_end": "he snaps them shut",
+      "expression": "furrowed, decisive",
+      "camera": "slow push in",
+      "on_screen_text": "Half-time"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "blackwell"
+      ],
+      "action_start": "Three red-shirted substitutes seen from behind line up beside him",
+      "action_mid": "he pats each shoulder in turn",
+      "action_end": "all three jog onto the grass",
+      "expression": "urgent",
+      "camera": "pan across the three",
+      "on_screen_text": "Three changes"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "blackwell",
+       "pat"
+      ],
+      "action_start": "He folds his arms by the dugout",
+      "action_mid": "above him Pat's flip scoreboard card still shows one-nil",
+      "action_end": "Pat taps it with her brush and he looks away",
+      "expression": "Blackwell tense; Pat smug but friendly",
+      "camera": "static, two depth planes",
+      "on_screen_text": "1-0"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "But about eleven minutes from time, Jackson King's shot went in off Cameron Munn: two-nil.",
+   "card": "Two-nil",
+   "link_from_previous": "The three fresh runners push forward, leaving the ball to break to King at the other end.",
+   "scene": {
+    "location": "pitch",
+    "summary": "King shoots, the ball hits team-mate Munn, wrong-foots Mannone, and it is two-nil.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "low-angle",
+      "chars": [
+       "king"
+      ],
+      "action_start": "The ball sits up for King outside the box",
+      "action_mid": "he swings through it",
+      "action_end": "it flies toward goal",
+      "expression": "all effort",
+      "camera": "low angle, push with the swing",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "The ball travels straight",
+      "action_mid": "it clips a teammate's leg in a black sock and black shorts, face out of frame",
+      "action_end": "its path bends the other way",
+      "expression": "no face",
+      "camera": "slow-motion macro",
+      "on_screen_text": "Off Munn"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "mannone",
+       "king"
+      ],
+      "action_start": "Mannone dives toward the original line",
+      "action_mid": "the ball rolls into the other corner",
+      "action_end": "King raises both arms as Mannone looks back over his shoulder",
+      "expression": "Mannone helpless; King disbelieving joy",
+      "camera": "behind-goal static",
+      "on_screen_text": "2-0"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "ball_kick",
+      "shot": 1
+     },
+     {
+      "name": "net_swish",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "For Crawley, a second straight season losing to non-league opposition in the Cup, after Boreham Wood.",
+   "card": "Second straight season",
+   "link_from_previous": "Full time; Blackwell walks past the ladder where Pat is swapping boards.",
+   "scene": {
+    "location": "clubhouse",
+    "summary": "Pat adds a second tally to a Crawley column beneath last year's name card.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "blackwell"
+      ],
+      "action_start": "Blackwell trudges along the clubhouse wall",
+      "action_mid": "he stops beside the ladder",
+      "action_end": "he looks up at the Crawley board",
+      "expression": "deflated, composed",
+      "camera": "side track",
+      "on_screen_text": "Non-league"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "pat"
+      ],
+      "action_start": "A weathered card reading Boreham Wood is already pinned to the wall",
+      "action_mid": "Pat pins a fresh Wimborne card beside it",
+      "action_end": "she paints a second tally stroke under both",
+      "expression": "hands only",
+      "camera": "push in",
+      "on_screen_text": "Boreham Wood"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "pat"
+      ],
+      "action_start": "Pat unhooks the Wimborne board from its low rung",
+      "action_mid": "she climbs past the Crawley board",
+      "action_end": "she hangs Wimborne above it for the afternoon",
+      "expression": "cheeky triumph",
+      "camera": "tilt up",
+      "on_screen_text": "Second straight season"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_groan",
+      "shot": 1
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "Their reward: a round-two tie with League One Bradford City. Not bad for part-timers.",
+   "card": "Round two: Bradford",
+   "link_from_previous": "With her board at the top, Pat climbs down to the porch where the cup draw is on a small TV.",
+   "scene": {
+    "location": "draw_board",
+    "summary": "The next opponent comes up on the porch TV and goes on the ladder.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "yang",
+       "king"
+      ],
+      "action_start": "Yang and King lean in toward the small porch TV",
+      "action_mid": "a card reading Bradford City slides onto the screen",
+      "action_end": "they turn to each other and clutch shoulders",
+      "expression": "nervous, then thrilled",
+      "camera": "push in on the screen",
+      "on_screen_text": "Round two"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "pat",
+       "yang",
+       "king"
+      ],
+      "action_start": "Pat paints Bradford City on a new board",
+      "action_mid": "she passes it up the ladder hand to hand with the two players",
+      "action_end": "it is hung beside the Wimborne board",
+      "expression": "all grinning",
+      "camera": "tilt following the board",
+      "on_screen_text": "Bradford City"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "pat",
+       "yang",
+       "king"
+      ],
+      "action_start": "The three stand back at the foot of the ladder",
+      "action_mid": "Yang and King strike their opening celebration again",
+      "action_end": "Pat's brush adds the words part-timers under Wimborne",
+      "expression": "proud",
+      "camera": "slow crane up the full ladder",
+      "on_screen_text": "Not bad"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Part-time Dorset side knocked a League Two club out of the FA Cup",
+   "source": "news 108"
+  },
+  {
+   "claim": "Seventh tier",
+   "source": "news 108 headline"
+  },
+  {
+   "claim": "57 places below Crawley, who are bottom of League Two",
+   "source": "news 108"
+  },
+  {
+   "claim": "Yang Seung-woo scored after nine minutes",
+   "source": "news 108"
+  },
+  {
+   "claim": "Interim manager Kevin Blackwell made three half-time changes",
+   "source": "news 108"
+  },
+  {
+   "claim": "Jackson King's shot went in off Cameron Munn about 11 minutes from time; 2-0",
+   "source": "news 108"
+  },
+  {
+   "claim": "Second season in a row losing to non-League opposition in the Cup; Boreham Wood last year",
+   "source": "news 108 background"
+  },
+  {
+   "claim": "Drew Bradford City in round two",
+   "source": "news 108 background"
+  },
+  {
+   "claim": "Bradford City are in League One",
+   "source": "news 108 background"
+  }
+ ],
+ "dropped_or_changed": [
+  "Trapdoor joke replaced by the ladder, which shows the gap with sound off.",
+  "Vito Mannone's former-Arsenal line left out of narration; he appears in goal, which the source supports.",
+  "Blackwell is shown without any joke beyond football staging.",
+  "Munn is drawn only as a teammate's leg: the ESPN page calls him a Wimborne striker (not in news 108, not narrated).",
+  "Yang's goal is staged as a curled strike into the top corner, per the ESPN page.",
+  "Wimborne are the home side per the ESPN page; ground details, kit colours, likenesses, ladder and TV watch scene are illustrative.",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "id": "F07",
+ "source_id": "058",
+ "player": "Kylian Mbappe",
+ "thesis": "Mbappe kept attacking Barcelona's high line.",
+ "header_text": "MBAPPE FILE",
+ "title": "MBAPPE FLAGGED 7 TIMES. STILL WON EL CLASICO 🚩",
+ "poster": {
+  "headline": "7 FLAGS. STILL WON.",
+  "badge": "EL CLASICO",
+  "scene_prompt": "Full-bleed 1080x1920 comic poster. Centre: Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) in a cocky pose, grinning, with seven chequered yellow offside flags fanned out behind his back like a peacock tail (the prop carrying the claim). Right foreground: a hero fan (white scarf) pointing and gasping. Layered depth: striped blue-and-maroon crowd panel behind, a torn paper panel, radial speed lines; no frame, no generic burst or arrow clipart. Headline 7 FLAGS. STILL WON. in heavy outlined yellow comic lettering inside x=60..900, middle third; small tag EL CLASICO. Top 12% and bottom 20% free of lettering."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Flagged offside seven times, Mbappe still won El Clasico.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": {
+    "type": "SLAM",
+    "text": "FLAGGED 7 TIMES",
+    "sub": "EL CLASICO, 25 OCT 2026",
+    "anchor_word": "seven",
+    "lead_s": 0.2,
+    "hold_s": 1.9
+   },
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Mbappe kept attacking Barcelona's high line.",
+   "pause_after": 0.55,
+   "scene": "S05",
+   "banner": null,
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 3,
+   "block": "CONTEXT",
+   "vo": "Fifty-eight goals last season, no trophy, still in the Ballon d'Or debate.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "LOWER",
+    "text": "58 GOALS",
+    "sub": "CLUB AND COUNTRY, 2025/26",
+    "anchor_word": "Fifty-eight",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c4",
+    "c5",
+    "c6"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "FACT",
+   "vo": "Seven offsides, the most in a major European league in six years. He kept running.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": {
+    "type": "COUNTER",
+    "text": "6-YEAR HIGH",
+    "sub": "MOST OFFSIDES BY ANY PLAYER",
+    "anchor_word": "most",
+    "lead_s": 0.3,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "FACT",
+   "vo": "Yet he scored in the forty-first and eighty-seventh minutes, winning two-one.",
+   "pause_after": 0.55,
+   "scene": "S08",
+   "banner": {
+    "type": "NUM",
+    "text": "41' + 87'",
+    "sub": "REAL 2-1 BARCELONA",
+    "anchor_word": "forty-first",
+    "lead_s": 0.4,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c1",
+    "c3"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "THESIS",
+   "vo": "Mbappe kept attacking Barcelona's high line.",
+   "pause_after": 0.55,
+   "scene": "S09",
+   "banner": null,
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "TWIST",
+   "vo": "Mourinho's fix was midfielders: Bellingham's skill, Camavinga's cutback, then Mbappe's winner.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": null,
+   "claim_ids": [
+    "c8",
+    "c9"
+   ]
+  },
+  {
+   "i": 8,
+   "block": "THESIS",
+   "vo": "Mbappe kept attacking Barcelona's high line.",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": null,
+   "claim_ids": [
+    "c7"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "PROVOCATION",
+   "vo": "Is that Mbappe's Ballon d'Or case, or Barcelona's high-line problem?",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": []
+  },
+  {
+   "i": 10,
+   "block": "CTA",
+   "vo": "More football news, analysis and forecasts: aboutfootball dot UK.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": null,
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#D6281E",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "poster / first frame",
+     "prompt": "Full-bleed 1080x1920 comic poster. Centre: Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) in a cocky pose, grinning, with seven chequered yellow offside flags fanned out behind his back like a peacock tail (the prop carrying the claim). Right foreground: a hero fan (white scarf) pointing and gasping. Layered depth: striped blue-and-maroon crowd panel behind, a torn paper panel, radial speed lines; no frame, no generic burst or arrow clipart. Headline 7 FLAGS. STILL WON. in heavy outlined yellow comic lettering inside x=60..900, middle third; small tag EL CLASICO. Top 12% and bottom 20% free of lettering.",
+     "art_text": null,
+     "art_text_orig": "7 FLAGS. STILL WON."
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "GAG",
+   "distance": "wide",
+   "lines": [
+    1
+   ],
+   "seconds": 1.0,
+   "motion": "whip",
+   "palette_a": "#2E9B4B",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "one-second gag: a tired linesman (neon-green top, black shorts, label LINESMAN) hands a bouquet made of seven chequered yellow offside flags to a smug Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) holding a ball. Wide shot, green pitch, blurred striped crowd.",
+     "prompt": null,
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "HOOK",
+   "distance": "extreme-close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#FFFFFF",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "hook punch: extreme close-up of Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE): only eyes, one raised eyebrow and a cheeky overbite smirk; seven tiny yellow flags reflected as small icons in his pupils.",
+     "prompt": null,
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "BLACK_BEAT",
+   "distance": "insert",
+   "lines": [
+    1,
+    2
+   ],
+   "seconds": 0.55,
+   "motion": "shake",
+   "palette_a": "#000000",
+   "palette_b": "#000000",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "black beat: pure black full-bleed frame with one word in the centre in heavy white-yellow outlined Impact-style comic lettering, x=60..900, nothing else.",
+     "prompt": null,
+     "art_text": null,
+     "art_text_orig": "AGAIN?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    2
+   ],
+   "seconds": 3.2,
+   "motion": "pan",
+   "palette_a": "#3FA34D",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start keyframe",
+     "prompt": "Medium shot, green pitch: Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) crouched ready to sprint on the halfway line; behind him a staggered line of four Barcelona-style defenders in dark-blue and maroon vertical stripes (no crest, no sponsor) stands very high up the pitch on a dotted white line; a linesman with a yellow flag far right.",
+     "art_text": null,
+     "art_text_orig": "BARCELONA'S HIGH LINE"
+    },
+    {
+     "slot": "S05b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition: Mbappe now mid-stride, eyes wide and grinning, the defenders' line unchanged but their faces slightly worried; warm colour grade, speed lines behind his boots.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S06",
+   "kind": "BACKGROUND",
+   "distance": "wide",
+   "lines": [
+    3
+   ],
+   "seconds": 4.8,
+   "motion": "parallax",
+   "palette_a": "#F2B632",
+   "palette_b": "#8E5BD0",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start keyframe",
+     "prompt": "Wide flashback-look shot (warm sepia-yellow tint): a pyramid of fifty-eight footballs with Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) on top, arms up; on the right an empty glass trophy cabinet with a cobweb. Caption-ready empty space in the middle.",
+     "art_text": null
+    },
+    {
+     "slot": "S06b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition, cool purple grade: Mbappe now sitting on the pyramid, chin on hand, eyeing the empty cabinet whose top shelf is spot-lit with a plain golden-ball trophy (no brand marks); two small rival caricatures peek from behind the cabinet: KANE (short brown hair, red kit) and YAMAL (dark short hair, dark-blue and maroon stripes), name labels under them.",
+     "art_text": null,
+     "art_text_orig": "THE BALLON D'OR DEBATE"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "STAT_SCENE",
+   "distance": "close",
+   "lines": [
+    4
+   ],
+   "seconds": 6.3,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#E8A400",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "start keyframe",
+     "prompt": "Close shot: Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) chest-up, flat unimpressed face, seven chequered yellow offside flags tucked into his collar and shirt like medals, pitch blurred behind.",
+     "art_text": null
+    },
+    {
+     "slot": "S07b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition: all seven flags droop, one flag pokes out of his hair, Mbappe winks at camera with a smirk; golden colour grade.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "REVEAL",
+   "distance": "medium",
+   "lines": [
+    5
+   ],
+   "seconds": 4.8,
+   "motion": "pull-out",
+   "palette_a": "#FFD90F",
+   "palette_b": "#2E9B4B",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "start keyframe",
+     "prompt": "Medium shot: Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) fist-pumping in front of a big stadium clock that shows 41; behind him a ball bulging a goal net after bouncing off a defender's knee; blurred striped crowd. Clock in the upper-middle, below the top 12%.",
+     "art_text": null
+    },
+    {
+     "slot": "S08b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition, brighter colour grade: clock now shows 87, net bulging again, Mbappe arms wide in a cool open-armed celebration (no pointing to sky, no kneeling).",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "REACTION",
+   "distance": "wide",
+   "lines": [
+    6
+   ],
+   "seconds": 3.4,
+   "motion": "pan",
+   "palette_a": "#3B6FD6",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S09a",
+     "role": "start keyframe",
+     "prompt": "Wide shot, reaction: a straight line of four Barcelona-style defenders in dark-blue and maroon vertical stripes (no crest, no sponsor) with wide round eyes and sweat drops, all staring to the right at tiny Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) sprinting toward them; a hero fan in a white scarf in the front row of the crowd grinning.",
+     "art_text": null
+    },
+    {
+     "slot": "S09b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition: Mbappe now bigger and closer, the defenders' jaws on the grass, one defender hiding behind another, the fan holding a seven-flag bouquet.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S10",
+   "kind": "REVEAL",
+   "distance": "close",
+   "lines": [
+    7
+   ],
+   "seconds": 4.6,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#8A8A8A",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start keyframe",
+     "prompt": "Close shot: Mourinho caricature (short grey hair, dark coat, label MOURINHO) chest-up beside a touchline whiteboard; on the board three chalk figures labelled BELLINGHAM, CAMAVINGA and MBAPPE, the first two hopping over a dotted line.",
+     "art_text": null,
+     "art_text_orig": "MOURINHO'S FIX"
+    },
+    {
+     "slot": "S10b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition: the chalk arrows now finish in a ball in a net, Mourinho raises one brow with a smug small nod, chalk dust in the air; slight colour change to warm yellow.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S11",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    8
+   ],
+   "seconds": 3.2,
+   "motion": "whip",
+   "palette_a": "#FFD90F",
+   "palette_b": "#D6281E",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start keyframe",
+     "prompt": "Medium shot: Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) sprinting past the dotted offside line straight toward camera, golden boot under one arm, tiny linesman with flag far behind.",
+     "art_text": null
+    },
+    {
+     "slot": "S11b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition: Mbappe now grinning with the golden boot raised in one hand, red-orange colour grade, speed lines.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "QUESTION",
+   "distance": "insert",
+   "lines": [
+    9
+   ],
+   "seconds": 4.2,
+   "motion": "colour-morph",
+   "palette_a": "#1F3FD0",
+   "palette_b": "#D6281E",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "start keyframe",
+     "prompt": "Full-screen flat cobalt-blue question card with halftone dots; one small chequered yellow flag icon above the text; huge white outlined Impact-style lettering centred, inside x=60..900, no characters, nothing in top 12% or bottom 20%.",
+     "art_text": null,
+     "art_text_orig": "MBAPPE OR THE LINE?"
+    },
+    {
+     "slot": "S12b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same layout, colour morphed to red with yellow lettering outline.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "wide",
+   "lines": [
+    10
+   ],
+   "seconds": 3.38,
+   "motion": "pull-out",
+   "palette_a": "#FFD90F",
+   "palette_b": "#2E9B4B",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start keyframe",
+     "prompt": "Wide shot: hero fan (white scarf, round glasses) in a press-box seat holding a phone up toward camera, happy; Mbappe caricature (short cropped dark hair, white kit with gold trim, golden boot prop, name label MBAPPE) waving from the pitch below; bold lettering centred.",
+     "art_text": null,
+     "art_text_orig": "ABOUTFOOTBALL.UK"
+    },
+    {
+     "slot": "S13b",
+     "role": "end keyframe: same shot, changed expression/pose/colour so a cross-dissolve reads as animation",
+     "prompt": "Same composition, green colour grade, fan thumbs up.",
+     "art_text": null,
+     "art_text_orig": "NEWS. ANALYSIS. FORECASTS."
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 1,
+   "type": "hit",
+   "why": "low thud on the 7 slam banner at the word seven"
+  },
+  {
+   "line": 9,
+   "type": "whoosh",
+   "why": "section change into the question card"
+  }
+ ],
+ "music_mood": "low, calm, dry tension bed, no melody, very quiet under the voice",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Real Madrid beat Barcelona 2-1 in LaLiga on 25 Oct 2026 (Mbappe scored both).",
+   "type": "stat",
+   "source_url": "https://www.skysports.com/football/barcelona-vs-real-madrid/report/563017",
+   "source_date": "2026-10-25",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Mbappe was caught offside seven times by Barcelona's high line, the most by any player in a major European league in six years.",
+   "type": "stat",
+   "source_url": "https://www.skysports.com/football/news/13602313/kylian-mbappe-and-jose-mourinho-expose-barcelonas-issue-in-el-clasico-plus-other-big-stories-in-the-euro-debrief",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "Mbappe scored in the 41st and 87th minutes (the 87th was the winner).",
+   "type": "stat",
+   "source_url": "https://www.skysports.com/football/barcelona-vs-real-madrid/report/563017",
+   "source_date": "2026-10-25",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "Mbappe scored 58 goals (and 13 assists) for club and country in 2025/26.",
+   "type": "stat",
+   "source_url": "https://www.skysports.com/football/news/13601847/ballon-dor-2026-harry-kane-kylian-mbappe-and-lamine-yamal-in-race-for-mens-award-stats-and-pundits-opinions",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "Mbappe won no trophy with Real Madrid or France last season.",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13601847/ballon-dor-2026-harry-kane-kylian-mbappe-and-lamine-yamal-in-race-for-mens-award-stats-and-pundits-opinions",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "Sky Sports lists Mbappe in the 2026 Ballon d'Or debate with Harry Kane and Lamine Yamal.",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13601847/ballon-dor-2026-harry-kane-kylian-mbappe-and-lamine-yamal-in-race-for-mens-award-stats-and-pundits-opinions",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c7",
+   "text": "Thesis (interpretation grounded in c2 and c3): Mbappe kept running at Barcelona's high line despite repeated flags and still scored twice.",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13602313/kylian-mbappe-and-jose-mourinho-expose-barcelonas-issue-in-el-clasico-plus-other-big-stories-in-the-euro-debrief",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c8",
+   "text": "Mourinho said the solution was to use midfielders like Camavinga and Bellingham to break Barcelona's line (paraphrase of a quote Sky prints, possibly translated).",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13602313/kylian-mbappe-and-jose-mourinho-expose-barcelonas-issue-in-el-clasico-plus-other-big-stories-in-the-euro-debrief",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c9",
+   "text": "The winner came from Camavinga's cutback after Bellingham's skill.",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/barcelona-vs-real-madrid/report/563017",
+   "source_date": "2026-10-25",
+   "verbatim": false
+  },
+  {
+   "id": "c10",
+   "text": "Prop only: Mbappe won the World Cup Golden Boot with 10 goals (golden boot in art).",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/13601847/ballon-dor-2026-harry-kane-kylian-mbappe-and-lamine-yamal-in-race-for-mens-award-stats-and-pundits-opinions",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  }
+ ],
+ "quotes": []
+}

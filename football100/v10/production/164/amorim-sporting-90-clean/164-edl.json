@@ -1,0 +1,189 @@
+{
+  "fps": 24,
+  "frames": 736,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 41,
+      "camera": "lusa-champions",
+      "source_in": 11.84,
+      "source_out": 13.548333,
+      "scene": "Amorim in the Sporting delegation, at the May 2024 reception"
+    },
+    {
+      "first": 41,
+      "end": 76,
+      "camera": "lusa-champions",
+      "source_in": 18.21,
+      "source_out": 19.668333,
+      "scene": "Sporting players and staff acknowledge the room"
+    },
+    {
+      "first": 76,
+      "end": 111,
+      "camera": "lusa-champions",
+      "source_in": 30.15,
+      "source_out": 31.608333,
+      "scene": "First exterior, crowd in front of city hall"
+    },
+    {
+      "first": 111,
+      "end": 149,
+      "camera": "lusa-champions",
+      "source_in": 66.33,
+      "source_out": 67.913333,
+      "scene": "The seated audience and Sporting standing behind the dais"
+    },
+    {
+      "first": 149,
+      "end": 181,
+      "camera": "lusa-champions",
+      "source_in": 48.17,
+      "source_out": 49.503333,
+      "scene": "First reactions from supporters in the square"
+    },
+    {
+      "first": 181,
+      "end": 213,
+      "camera": "lusa-champions",
+      "source_in": 7.98,
+      "source_out": 9.313333,
+      "scene": "The mayor addresses the visibly assembled Sporting delegation"
+    },
+    {
+      "first": 213,
+      "end": 245,
+      "camera": "lusa-champions",
+      "source_in": 36.0,
+      "source_out": 37.333333,
+      "scene": "Players in suits step along the balcony"
+    },
+    {
+      "first": 245,
+      "end": 280,
+      "camera": "lusa-champions",
+      "source_in": 16.02,
+      "source_out": 17.478333,
+      "scene": "The delegation listens, Amorim alongside the captain"
+    },
+    {
+      "first": 280,
+      "end": 326,
+      "camera": "lusa-champions",
+      "source_in": 58.19,
+      "source_out": 60.106667,
+      "scene": "The camera widens at the ceremonial address"
+    },
+    {
+      "first": 326,
+      "end": 363,
+      "camera": "lusa-champions",
+      "source_in": 40.12,
+      "source_out": 41.661667,
+      "scene": "Close balcony angle, tracking the delegation"
+    },
+    {
+      "first": 363,
+      "end": 406,
+      "camera": "lusa-champions",
+      "source_in": 31.7,
+      "source_out": 33.491667,
+      "scene": "The city hall exterior and green-and-white crowd"
+    },
+    {
+      "first": 406,
+      "end": 455,
+      "camera": "lusa-champions",
+      "source_in": 21.86,
+      "source_out": 23.901667,
+      "scene": "The group applauds behind the mayor; animated tactics accent"
+    },
+    {
+      "first": 455,
+      "end": 493,
+      "camera": "lusa-champions",
+      "source_in": 49.7,
+      "source_out": 51.283333,
+      "scene": "Supporters raise scarves in the square"
+    },
+    {
+      "first": 493,
+      "end": 530,
+      "camera": "lusa-champions",
+      "source_in": 69.8,
+      "source_out": 71.341667,
+      "scene": "Original camera pans across the heads of the delegation"
+    },
+    {
+      "first": 530,
+      "end": 565,
+      "camera": "lusa-champions",
+      "source_in": 33.85,
+      "source_out": 35.308333,
+      "scene": "Wide square during the title reception"
+    },
+    {
+      "first": 565,
+      "end": 603,
+      "camera": "lusa-champions",
+      "source_in": 42.0,
+      "source_out": 43.583333,
+      "scene": "Delegation moves along the balcony"
+    },
+    {
+      "first": 603,
+      "end": 637,
+      "camera": "lusa-champions",
+      "source_in": 52.3,
+      "source_out": 53.716667,
+      "scene": "Supporters lift scarves and phones"
+    },
+    {
+      "first": 637,
+      "end": 670,
+      "camera": "lusa-champions",
+      "source_in": 24.44,
+      "source_out": 25.815,
+      "scene": "Amorim claps at the end of the address"
+    },
+    {
+      "first": 670,
+      "end": 702,
+      "camera": "lusa-champions",
+      "source_in": 46.1,
+      "source_out": 47.433333,
+      "scene": "The league trophy appears beside the delegation"
+    },
+    {
+      "first": 702,
+      "end": 736,
+      "camera": "lusa-champions",
+      "source_in": 55.65,
+      "source_out": 57.066667,
+      "scene": "Crowd response closes the reel"
+    }
+  ],
+  "original_audio": {
+    "source": "lusa-april",
+    "source_in": 3.8,
+    "frames": 41
+  },
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "comic accent",
+      "first": 411,
+      "end": 443
+    }
+  ]
+}

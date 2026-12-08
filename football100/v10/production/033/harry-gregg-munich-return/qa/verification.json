@@ -1,0 +1,516 @@
+{
+  "master": "033-harry-gregg-munich-return.mp4",
+  "sha256": "8b2928380cebcf259a436e3784391ed0a1ff9807179f345498225de32a091389",
+  "event_key": "1958-02-19-harry-gregg-munich-return-clean-sheet",
+  "event_key_sha256": "a42663028e1b9ff198f6a1872422c7b8d74534f921a79f7572fb479cc50278a2",
+  "decoded_frames": 743,
+  "duration_seconds": 30.958333333333332,
+  "edit_cuts": 19,
+  "subtitles": {
+    "cues": 31,
+    "shortest_ms": 420,
+    "last_cue_seconds": 28.998
+  },
+  "catalogue": {
+    "queue": {
+      "rows": 103,
+      "same_event_matches": 0
+    },
+    "legacy": {
+      "rows": 100,
+      "same_event_matches": 0
+    },
+    "public_snapshot": {
+      "rows": 50,
+      "same_event_matches": 0
+    },
+    "public_v10": {
+      "rows": 10,
+      "same_event_matches": 0
+    },
+    "v9": {
+      "rows": 10,
+      "same_event_matches": 0
+    }
+  },
+  "camera": {
+    "verified_authentic_frames": 743,
+    "frames_with_still_or_illustration": {
+      "art_overlay": 24,
+      "photo_inset": 25,
+      "companion_photo": 20
+    },
+    "union_frames_with_static_or_original_illustration": 69,
+    "camera_only_frame_count": 674,
+    "portrait_crop_count": 11,
+    "verified_portrait_and_full_companion_frames": 430,
+    "verified_wide_frames": 313,
+    "decoded_source_change_matches": 723,
+    "reference_source_change_steps": 723,
+    "source_cadence_repeats_or_low_motion_steps": 0
+  },
+  "per_cut": [
+    {
+      "frames": [
+        0,
+        33
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        42.17,
+        43.545
+      ],
+      "per_frame_max_mean_error": 1.0747,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        33,
+        70
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        37.0,
+        38.5416667
+      ],
+      "per_frame_max_mean_error": 2.0815,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.7408
+    },
+    {
+      "frames": [
+        70,
+        106
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        30.35,
+        31.85
+      ],
+      "per_frame_max_mean_error": 2.3235,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 36,
+      "portrait_max_mean_error": 2.4766
+    },
+    {
+      "frames": [
+        106,
+        135
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        32.1,
+        33.3083333
+      ],
+      "per_frame_max_mean_error": 2.2673,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 28,
+      "recovered_changes": 28,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        135,
+        168
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        39.11,
+        40.485
+      ],
+      "per_frame_max_mean_error": 1.9847,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 32,
+      "recovered_changes": 32,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 33,
+      "portrait_max_mean_error": 2.2113
+    },
+    {
+      "frames": [
+        168,
+        203
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        43.7,
+        45.1583333
+      ],
+      "per_frame_max_mean_error": 1.8003,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 34,
+      "recovered_changes": 34,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 35,
+      "portrait_max_mean_error": 1.8965
+    },
+    {
+      "frames": [
+        203,
+        239
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        54.31,
+        55.81
+      ],
+      "per_frame_max_mean_error": 2.0524,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        239,
+        279
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        57.34,
+        59.0066667
+      ],
+      "per_frame_max_mean_error": 2.293,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 39,
+      "recovered_changes": 39,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 40,
+      "portrait_max_mean_error": 2.4377
+    },
+    {
+      "frames": [
+        279,
+        321
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        62.09,
+        63.84
+      ],
+      "per_frame_max_mean_error": 2.4202,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 41,
+      "recovered_changes": 41,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 42,
+      "portrait_max_mean_error": 2.4515
+    },
+    {
+      "frames": [
+        321,
+        362
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        64.36,
+        66.0683333
+      ],
+      "per_frame_max_mean_error": 2.3039,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 40,
+      "recovered_changes": 40,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        362,
+        399
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        66.34,
+        67.8816667
+      ],
+      "per_frame_max_mean_error": 2.6097,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 3.0233
+    },
+    {
+      "frames": [
+        399,
+        430
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        68.24,
+        69.5316667
+      ],
+      "per_frame_max_mean_error": 2.1768,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 30,
+      "recovered_changes": 30,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        430,
+        467
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        45.67,
+        47.2116667
+      ],
+      "per_frame_max_mean_error": 1.9284,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        467,
+        504
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        47.22,
+        48.7616667
+      ],
+      "per_frame_max_mean_error": 2.1107,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.0653
+    },
+    {
+      "frames": [
+        504,
+        541
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        40.6,
+        42.1416667
+      ],
+      "per_frame_max_mean_error": 1.9472,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 36,
+      "recovered_changes": 36,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 37,
+      "portrait_max_mean_error": 2.393
+    },
+    {
+      "frames": [
+        541,
+        577
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        59.17,
+        60.67
+      ],
+      "per_frame_max_mean_error": 1.9587,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        577,
+        613
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        35.47,
+        36.97
+      ],
+      "per_frame_max_mean_error": 1.9292,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 35,
+      "recovered_changes": 35,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        613,
+        647
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        52.86,
+        54.2766667
+      ],
+      "per_frame_max_mean_error": 2.025,
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "source_change_steps": 33,
+      "recovered_changes": 33,
+      "repeated_or_low_motion_steps": 0
+    },
+    {
+      "frames": [
+        647,
+        678
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        48.81,
+        50.1016667
+      ],
+      "per_frame_max_mean_error": 1.935,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 30,
+      "recovered_changes": 30,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 31,
+      "portrait_max_mean_error": 2.16
+    },
+    {
+      "frames": [
+        678,
+        743
+      ],
+      "source": "newsreel",
+      "source_fps": 29.97002997002997,
+      "source_seconds": [
+        50.12,
+        52.8283333
+      ],
+      "per_frame_max_mean_error": 2.1343,
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ],
+      "source_change_steps": 64,
+      "recovered_changes": 64,
+      "repeated_or_low_motion_steps": 0,
+      "portrait_frames": 65,
+      "portrait_max_mean_error": 2.4126
+    }
+  ]
+}

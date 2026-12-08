@@ -1,0 +1,31 @@
+{
+  "duration_seconds": 28.166666666666668,
+  "frames": 676,
+  "fps": 24,
+  "actual_moving_frames": 666,
+  "actual_moving_ratio": 0.985207100591716,
+  "generated_frames": 21,
+  "generated_ratio": 0.03106508875739645,
+  "graphic_frames": 17,
+  "any_art_frame_ratio": 0.05621301775147929,
+  "cover_seconds": 0.35,
+  "caption_cues": 27,
+  "loudness": {
+    "input_i": "-14.47",
+    "input_tp": "-2.71",
+    "input_lra": "0.70",
+    "input_thresh": "-24.74",
+    "output_i": "-14.53",
+    "output_tp": "-2.61",
+    "output_lra": "0.70",
+    "output_thresh": "-24.75",
+    "normalization_type": "dynamic",
+    "target_offset": "0.03"
+  },
+  "sha256": {
+    "159-boca-first-game.mp4": "a4f5c2e1d6956005059dff64e98776e7690a19503a92dc7c2a4c200306e6a481",
+    "159.srt": "e387d5d5b3d894d36b62afa5981ec072ff0b008a78de6a976aacbaafc0d54278",
+    "poster-1080x1920.jpg": "d68ba4bac6d7f1c05f5d1401dfab858f05e922180a8d20fc99af2d89ea4c45ba",
+    "poster-2160x3840.jpg": "59103044ace96fdd563c58d00640cd41f6f45b41c7dbb7f59a1625fcde9802eb"
+  }
+}

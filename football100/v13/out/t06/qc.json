@@ -1,0 +1,124 @@
+{
+ "id": "t06",
+ "master": "<VIDEO_OPS>/research/football100/v13/out/t06/t06-v13.mp4",
+ "size_mb": 154.02,
+ "duration_s": 57.967,
+ "video_duration_s": 57.967,
+ "audio_duration_s": 57.966,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 20981,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 267,
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.2
+ },
+ "black_intervals": [
+  [
+   "12.766667",
+   "12.966667"
+  ],
+  [
+   "17.066667",
+   "17.166667"
+  ],
+  [
+   "41.633333",
+   "41.766667"
+  ],
+  [
+   "48.3",
+   "48.433333"
+  ]
+ ],
+ "cuts_planned_total": 27,
+ "cuts_planned_hard": 21,
+ "cuts_scene_detected_gt0.30": 4,
+ "dissolves_planned": 6,
+ "beats_snapped": 6,
+ "music_vs_voice_db_in_speech": -9.97,
+ "music_vs_voice_db_in_pauses": -4.63,
+ "sfx_count": 1,
+ "gfx_overlay_applied": true,
+ "captions": 32,
+ "hud_items": 17,
+ "plan_warnings": [
+  "line 11 (lock_in): gap_s 0.1 forced to 0 so the think silence is exactly hold_s",
+  "line 13 (reveal): lead_s 0.06 forced to 0 so the think silence is exactly hold_s",
+  "duration fit: 58.00s > cap 58.00s; elastic pauses compressed by 2% of their room above 0.1s (-0.02s)",
+  "line 6: shot dur_s sum differs from line length by +0.30s; last shot absorbed it",
+  "line 12 (think): hard cut clip 16 -> 16 at 45.90s replaced by a 6-frame dissolve"
+ ],
+ "upload": {
+  "path": "<VIDEO_OPS>/research/football100/v13/out/t06/t06-v13-upload.mp4",
+  "size_bytes": 9039364,
+  "size_mb": 9.039,
+  "le_9_4MB": true,
+  "video_kbps_target": 1105
+ },
+ "black_designed": [
+  {
+   "black": [
+    12.766667,
+    12.966667
+   ],
+   "len_s": 0.2,
+   "cover": "transition:halftone:cover"
+  },
+  {
+   "black": [
+    17.066667,
+    17.166667
+   ],
+   "len_s": 0.1,
+   "cover": "interlude"
+  },
+  {
+   "black": [
+    41.633333,
+    41.766667
+   ],
+   "len_s": 0.133,
+   "cover": "transition:hourglass:cover"
+  },
+  {
+   "black": [
+    48.3,
+    48.433333
+   ],
+   "len_s": 0.133,
+   "cover": "quiz think+reveal pinch"
+  }
+ ],
+ "black_unplanned": [],
+ "srt": {
+  "cues": 22,
+  "errors": []
+ },
+ "loop_echo": {
+  "mean_abs_diff": 1.31,
+  "mask_frac": 0.312,
+  "target": "< 6",
+  "pass": true
+ },
+ "warnings": [],
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_unplanned_black_frames": true,
+  "srt_valid": true,
+  "duration_<=58s": true,
+  "sfx_<=2": true,
+  "upload_<=9.4MB": true,
+  "music_audible_speech_-9..-11": true
+ },
+ "pass": true
+}

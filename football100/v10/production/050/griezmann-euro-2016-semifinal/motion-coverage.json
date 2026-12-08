@@ -1,0 +1,26 @@
+{
+  "master": "050-griezmann-euro-2016-semifinal.mp4",
+  "sha256": "8df2f1fbfb5891c10a69a7afd872dbd7c123975277b9638ad3b24378f2f8cd2f",
+  "fps": 24,
+  "frames": 721,
+  "real_motion_ranges": [
+    [
+      24,
+      336
+    ],
+    [
+      362,
+      721
+    ]
+  ],
+  "generated_ranges": [
+    [
+      336,
+      362
+    ]
+  ],
+  "real_motion_frames": 671,
+  "generated_frames": 26,
+  "real_motion_pct": 93.0652,
+  "generated_pct": 3.6061
+}

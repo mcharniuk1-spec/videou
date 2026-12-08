@@ -1,0 +1,173 @@
+{
+  "frames": 675,
+  "fps": 24,
+  "quote": {
+    "source_in": 19.5,
+    "source_out": 22.5,
+    "start": 16.666666666666668,
+    "end": 19.666666666666668,
+    "first": 400,
+    "last_exclusive": 472
+  },
+  "shots": [
+    {
+      "first": 0,
+      "end": 56,
+      "visual": "source",
+      "source_in": 151.26,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    },
+    {
+      "first": 56,
+      "end": 106,
+      "visual": "source",
+      "source_in": 3.4,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    },
+    {
+      "first": 106,
+      "end": 125,
+      "visual": "source",
+      "source_in": 71.48,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    },
+    {
+      "first": 125,
+      "end": 156,
+      "visual": "trophy",
+      "source_in": null,
+      "source_box": null,
+      "label": null
+    },
+    {
+      "first": 156,
+      "end": 216,
+      "visual": "source",
+      "source_in": 87.2,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": "BELÉM · 20 JAN 2014"
+    },
+    {
+      "first": 216,
+      "end": 287,
+      "visual": "source",
+      "source_in": 6.4,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    },
+    {
+      "first": 287,
+      "end": 348,
+      "visual": "source",
+      "source_in": 12.6,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    },
+    {
+      "first": 348,
+      "end": 400,
+      "visual": "source",
+      "source_in": 78.9,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    },
+    {
+      "first": 400,
+      "end": 472,
+      "visual": "quote",
+      "source_in": 19.5,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    },
+    {
+      "first": 472,
+      "end": 519,
+      "visual": "source",
+      "source_in": 159.0,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": "BELÉM · 20 JAN 2014"
+    },
+    {
+      "first": 519,
+      "end": 551,
+      "visual": "goal",
+      "source_in": null,
+      "source_box": null,
+      "label": null
+    },
+    {
+      "first": 551,
+      "end": 622,
+      "visual": "source",
+      "source_in": 73.06,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": "BELÉM · 20 JAN 2014"
+    },
+    {
+      "first": 622,
+      "end": 675,
+      "visual": "source",
+      "source_in": 61.16,
+      "source_box": [
+        0,
+        610,
+        1080,
+        594
+      ],
+      "label": null
+    }
+  ]
+}

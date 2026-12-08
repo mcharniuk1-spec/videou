@@ -1,0 +1,572 @@
+{
+ "no": 21,
+ "title": "Nedvěd: zero points, thumb still up",
+ "logline": "Czechia keep losing, their general manager keeps backing the coach, and the ranking does not.",
+ "recurring_prop": "A giant red foam thumbs-up hand",
+ "cast": [
+  {
+   "id": "nedved",
+   "name": "Pavel Nedvěd",
+   "real_person": true,
+   "role": "General manager of the Czech national teams",
+   "look": "Yellow-sitcom skin with soft peach shading; thick straw-blond hair worn long and loose, falling over the ears to the collar (his classic playing-era look, kept as the recognisable signature); lean face with a strong jaw; light eyes; lean upright build",
+   "outfit": "dark navy suit, white shirt, plain red tie, no badge",
+   "signature_prop": "a giant red foam thumbs-up hand"
+  },
+  {
+   "id": "denia",
+   "name": "Santi Denia",
+   "real_person": true,
+   "role": "Czech head coach",
+   "look": "Yellow-sitcom skin with light shading; short dark brown hair parted on the left; clean-shaven oval face, straight dark brows, small straight nose; compact trim build, a head shorter than Nedvěd",
+   "outfit": "plain dark tracksuit top zipped to the chin, dark trousers",
+   "signature_prop": "a small white tactics board with magnets"
+  },
+  {
+   "id": "franta",
+   "name": "Franta the kit man",
+   "real_person": false,
+   "role": "Original kit man who keeps the tally",
+   "look": "Yellow skin; pear-shaped, shiny bald head, huge brown walrus moustache, small round glasses, short legs",
+   "outfit": "red polo, grey apron full of clothes pegs",
+   "signature_prop": "a wheeled laundry basket"
+  },
+  {
+   "id": "milada",
+   "name": "Milada the fan",
+   "real_person": false,
+   "role": "Original loyal supporter in the stand",
+   "look": "Yellow skin; tall grey beehive hairdo, long chin, pointed cat-eye glasses, thin upright build",
+   "outfit": "red-white-blue knitted scarf over a red raincoat",
+   "signature_prop": "a flask of tea, always closed"
+  }
+ ],
+ "locations": [
+  {
+   "id": "office",
+   "desc": "Nedvěd's glass-walled office high in the main stand, looking down on the pitch; a heavy wooden desk, a wall points counter with flip digits, a door to the tunnel."
+  },
+  {
+   "id": "pitch",
+   "desc": "Floodlit national stadium pitch directly below the office window; Czech side in plain red shirts, white shorts, blue socks; opponents in plain white or navy. No crests."
+  },
+  {
+   "id": "press_room",
+   "desc": "Small press room off the tunnel: long table, two microphones with plain foam covers, plain backdrop."
+  },
+  {
+   "id": "ranking_wall",
+   "desc": "Corridor outside the press room with a tall brass rail on the wall holding a column of sliding name plates and numbers."
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "Six games, zero points. So why does the man upstairs look so confident?",
+   "card": "Six games, zero points",
+   "link_from_previous": "Opening image.",
+   "scene": {
+    "location": "office",
+    "summary": "Nedvěd thrusts a giant foam thumb into the lens while the points counter behind him lands on zero.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "nedved"
+      ],
+      "action_start": "Nedvěd beams behind his desk, one hand hidden underneath",
+      "action_mid": "A giant red foam thumbs-up bursts up into the lens",
+      "action_end": "He holds it high as the camera pulls back past it",
+      "expression": "Bright, unshakeable smile",
+      "camera": "Thumb fills frame, then snap pull-back to his grin",
+      "on_screen_text": "Full confidence"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "A wall counter with flip digits rattles",
+      "action_mid": "Six small match flags drop beneath it one after another",
+      "action_end": "The big digit lands on zero and wobbles",
+      "expression": "No faces",
+      "camera": "Whip tilt up from the thumb to the counter, push-in on the digit",
+      "on_screen_text": "zero points"
+     },
+     {
+      "k": 3,
+      "framing": "over-shoulder",
+      "chars": [
+       "nedved",
+       "franta"
+      ],
+      "action_start": "From behind Nedvěd, the window shows the pitch where Franta gathers red shirts",
+      "action_mid": "Franta looks up, sees the thumb",
+      "action_end": "Franta drops a shirt and scratches his bald head",
+      "expression": "Franta baffled",
+      "camera": "Rack focus from thumb to Franta",
+      "on_screen_text": "six games"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_groan",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "Meet Pavel Nedvěd, general manager of the Czech national teams, so every defeat lands on his desk.",
+   "card": "General manager Nedvěd",
+   "link_from_previous": "We stay in the office as Franta climbs up from the pitch to deliver what just happened.",
+   "scene": {
+    "location": "office",
+    "summary": "Results physically arrive on the desk of the general manager.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "nedved"
+      ],
+      "action_start": "The foam thumb lowers out of frame revealing his face and blond mane",
+      "action_mid": "He flicks his hair and taps a plain desk plate",
+      "action_end": "He folds his hands on a spotless desk",
+      "expression": "Composed, courteous",
+      "camera": "Slow push-in",
+      "on_screen_text": "Pavel Nedvěd"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "nedved",
+       "franta"
+      ],
+      "action_start": "The door bursts open, Franta pushing the laundry basket",
+      "action_mid": "He tips out a heap of muddy red shirts and flat footballs onto the desk",
+      "action_end": "The desk legs bow under the pile",
+      "expression": "Nedvěd blinks; Franta apologetic",
+      "camera": "Locked wide",
+      "on_screen_text": "general manager"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "nedved"
+      ],
+      "action_start": "Only Nedvěd's eyes and fringe show over the heap",
+      "action_mid": "He pushes the foam thumb up through the middle like a periscope",
+      "action_end": "The thumb stands on top of the pile as he peers through the window at the pitch",
+      "expression": "Determined",
+      "camera": "Rise with the thumb, then look past him to the pitch",
+      "on_screen_text": "every defeat"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "Then came the Nations League: six defeats, three goals scored, fourteen conceded, and relegation.",
+   "card": "Three scored, fourteen conceded",
+   "link_from_previous": "His gaze through the window takes us down onto the pitch.",
+   "scene": {
+    "location": "pitch",
+    "summary": "The Nations League campaign in four pictures: goals fly in at the wrong end and the team drops down a level.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "franta"
+      ],
+      "action_start": "A Czech keeper in grey crouches as opponents break forward, Franta behind the goal with his basket",
+      "action_mid": "Balls fly past the keeper from two sides",
+      "action_end": "The net is stuffed with balls and the keeper sits among them",
+      "expression": "Franta wincing",
+      "camera": "Tracking the attack into goal",
+      "on_screen_text": "Nations League"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "franta"
+      ],
+      "action_start": "Franta stands at a chalk board with two columns",
+      "action_mid": "He chalks three small marks on the left, then scribbles fast on the right",
+      "action_end": "The right column overflows to fourteen and the chalk snaps",
+      "expression": "Franta puffing",
+      "camera": "Handheld close on the chalk",
+      "on_screen_text": "3 scored, 14 conceded"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "milada"
+      ],
+      "action_start": "Milada holds her scarf high in the stand",
+      "action_mid": "Six defeat flags unroll one by one on the rail before her",
+      "action_end": "Her arms sink lower with each until the scarf is in her lap",
+      "expression": "Hope draining to a flat stare",
+      "camera": "Step-down tilt matching each flag",
+      "on_screen_text": "six defeats"
+     },
+     {
+      "k": 4,
+      "framing": "low-angle",
+      "chars": [
+       "franta"
+      ],
+      "action_start": "Franta stands at the top of a steep flight of stand steps, the plain red banner folded in his laundry basket",
+      "action_mid": "The basket tips and clatters down one whole tier",
+      "action_end": "It stops on the level below with the banner draped over it; Franta stares down after it",
+      "expression": "Franta's jaw drops",
+      "camera": "Tilt down following the basket",
+      "on_screen_text": "relegation"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 1
+     },
+     {
+      "name": "crowd_groan",
+      "shot": 4
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "Add three red cards, and a losing run now at seven, the longest in Czech national team history.",
+   "card": "Seven straight defeats",
+   "link_from_previous": "Relegation is not the end of the damage; the camera stays on the pitch for the discipline and the run.",
+   "scene": {
+    "location": "pitch",
+    "summary": "Cards go up, shirts pile into the basket, and the line of defeats grows longer than any before.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [],
+      "action_start": "A referee's hand reaches into a chest pocket",
+      "action_mid": "A red card snaps up, then a second, then a third fanned together",
+      "action_end": "The three cards fill the frame against floodlights",
+      "expression": "Hand only",
+      "camera": "Sharp zoom on each card",
+      "on_screen_text": "three red cards"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "franta"
+      ],
+      "action_start": "Franta waits at the tunnel mouth with an empty laundry basket as an anonymous Czech player's back disappears past him",
+      "action_mid": "One red shirt flies into the basket, then a second, then a third",
+      "action_end": "His basket wobbles, topped by three red shirts",
+      "expression": "Franta resigned",
+      "camera": "Dolly in on the basket",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "franta"
+      ],
+      "action_start": "Franta lays defeat flags in a line along the touchline",
+      "action_mid": "He adds a seventh, running out of touchline",
+      "action_end": "The seventh flag trails over an old tape marker and into the tunnel",
+      "expression": "Franta on his knees, puzzled",
+      "camera": "Long lateral track along the flags",
+      "on_screen_text": "seven straight defeats"
+     },
+     {
+      "k": 4,
+      "framing": "insert",
+      "chars": [
+       "milada"
+      ],
+      "action_start": "A dusty record plaque with a blank brass slot in the stadium corridor",
+      "action_mid": "Milada's hand slides a number seven plate into it",
+      "action_end": "She gives it a polish with her scarf and sighs",
+      "expression": "Deadpan",
+      "camera": "Static macro",
+      "on_screen_text": "longest losing run"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 1
+     },
+     {
+      "name": "boot_steps_tunnel",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "Time to sack coach Santi Denia? Nedvěd says that is not on the agenda: full confidence.",
+   "card": "Change? Not on agenda",
+   "link_from_previous": "The flags lead up the tunnel into the press room where everyone expects a decision.",
+   "scene": {
+    "location": "press_room",
+    "summary": "Everyone expects a change; instead Nedvěd raises the thumb beside his coach.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "denia",
+       "milada"
+      ],
+      "action_start": "Denia sits alone at the table holding his tactics board, an empty chair beside him",
+      "action_mid": "The line of defeat flags slides in under the door; Milada peeks through it",
+      "action_end": "Denia glances at the empty chair and gulps",
+      "expression": "Denia tense",
+      "camera": "Slow creeping push-in",
+      "on_screen_text": "Santi Denia"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "nedved",
+       "denia"
+      ],
+      "action_start": "A shadow with a mane falls across Denia",
+      "action_mid": "Nedvěd strides in, one arm behind his back",
+      "action_end": "He stops over the chair as Denia shrinks, clutching the board",
+      "expression": "Nedvěd unreadable; Denia braced",
+      "camera": "Low angle, slight tilt up",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "nedved",
+       "denia"
+      ],
+      "action_start": "Nedvěd's hidden arm tenses",
+      "action_mid": "He swings out the giant foam thumb instead of bad news",
+      "action_end": "He plants it between them and pats Denia's shoulder",
+      "expression": "Nedvěd serene; Denia astonished then relieved",
+      "camera": "Snap zoom on the thumb",
+      "on_screen_text": "not on the agenda"
+     },
+     {
+      "k": 4,
+      "framing": "insert",
+      "chars": [
+       "nedved"
+      ],
+      "action_start": "A meeting agenda sheet with ruled blank lines, a coach's whistle lying on top of it",
+      "action_mid": "Nedvěd's hand slides the whistle off the agenda, unharmed, and sets it safely aside",
+      "action_end": "He stamps a thumbs-up on the sheet beside it",
+      "expression": "Hand only, steady",
+      "camera": "Top-down",
+      "on_screen_text": "full confidence"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "whistle_short",
+      "shot": 4
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "But the FIFA ranking was less loyal: fifty-third, the lowest since twenty seventeen, and behind Peru.",
+   "card": "53rd, behind Peru",
+   "link_from_previous": "He walks out of the press room, thumb on shoulder, and meets the ranking board in the corridor.",
+   "scene": {
+    "location": "ranking_wall",
+    "summary": "The ranking plate slides down the board and comes to rest underneath Peru.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "nedved",
+       "franta"
+      ],
+      "action_start": "Nedvěd strolls past the tall brass ranking rail, whistling",
+      "action_mid": "Franta on a wooden crate grips the Czech name plate, plain red-white-blue",
+      "action_end": "The plate slips from his fingers and slides down the rail",
+      "expression": "Franta panicked; Nedvěd not yet looking",
+      "camera": "Track with Nedvěd then tilt up",
+      "on_screen_text": "FIFA ranking"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "The plate slides past higher numbers",
+      "action_mid": "It slows, bounces",
+      "action_end": "It clicks into slot fifty-three",
+      "expression": "No faces",
+      "camera": "Follow the plate down",
+      "on_screen_text": "53rd"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "nedved"
+      ],
+      "action_start": "Nedvěd stops and turns",
+      "action_mid": "His eyes travel up one slot to a white plate with a red diagonal stripe",
+      "action_end": "He reads it twice, fringe falling over one eye",
+      "expression": "Confidence flickering into a double take",
+      "camera": "Slow push-in",
+      "on_screen_text": "Peru"
+     },
+     {
+      "k": 4,
+      "framing": "wide",
+      "chars": [
+       "nedved",
+       "franta",
+       "milada"
+      ],
+      "action_start": "Milada joins them holding an old plate stack dated by year tabs",
+      "action_mid": "She flips back through tabs to find a worse slot",
+      "action_end": "She stops far back and holds up the tab",
+      "expression": "All three staring; Milada flat",
+      "camera": "Locked wide",
+      "on_screen_text": "lowest since 2017"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_groan",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "So there it is: zero points, fifty-third place, and one thumb still pointing firmly up.",
+   "card": "Thumb still up",
+   "link_from_previous": "From the board Nedvěd climbs back to his office, where the story began.",
+   "scene": {
+    "location": "office",
+    "summary": "The opening picture returns with every consequence piled up, and the thumb goes up again.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "nedved",
+       "franta"
+      ],
+      "action_start": "The office as before: counter on zero, the shirt heap still on the desk",
+      "action_mid": "Franta adds the Czech ranking plate to the top of the heap",
+      "action_end": "The desk finally cracks in the middle and sags",
+      "expression": "Franta sheepish",
+      "camera": "Match framing of beat 2 shot 2",
+      "on_screen_text": "zero points"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "nedved",
+       "denia"
+      ],
+      "action_start": "Denia peers round the door with his board; Nedvěd sits in the sagging pile",
+      "action_mid": "Nedvěd lifts the foam thumb, now bent and floppy",
+      "action_end": "He props it upright with a ruler and holds it high",
+      "expression": "Nedvěd smiling exactly as at the start; Denia unsure, then half smile",
+      "camera": "Push-in",
+      "on_screen_text": "53rd"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "nedved"
+      ],
+      "action_start": "Thumb and face in frame",
+      "action_mid": "The thumb starts to droop",
+      "action_end": "He flicks it back up without looking, eyes to camera",
+      "expression": "Calm, immovable",
+      "camera": "Hold, tiny final push-in",
+      "on_screen_text": "Full confidence"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Nedvěd has been general manager of the Czech national teams since June 2025",
+   "source": "src 021 facts_used (tribuna.com)"
+  },
+  {
+   "claim": "Lost all six Nations League A3 games, 3 scored, 14 conceded, relegated",
+   "source": "src 021 facts_used (isport.blesk.cz)"
+  },
+  {
+   "claim": "Three red cards in six games",
+   "source": "src 021 facts_used (tiscali.cz)"
+  },
+  {
+   "claim": "Seven straight defeats, longest losing run in national team history",
+   "source": "src 021 facts_used (tiscali.cz)"
+  },
+  {
+   "claim": "Nedvěd: coach change not on the agenda, full confidence in Santi Denia",
+   "source": "src 021 facts_used (tiscali.cz); paraphrased"
+  },
+  {
+   "claim": "November 2026 FIFA ranking 53rd, lowest since 2017, behind Peru",
+   "source": "src 021 facts_used (tiscali.cz)"
+  }
+ ],
+ "dropped_or_changed": [
+  "The quoted 'not up for discussion' is paraphrased: the source is a Czech-language report.",
+  "'They donated them', 'Busy desk' and the second 'Peru.' joke dropped to keep one joke per beat.",
+  "The narration omits that the FACR executive committee takes the final decision on the coach; it reports only Nedvěd's own position.",
+  "Players sent off are not named or caricatured.",
+  "Denia's caricature, the kit colours and the office staging are art choices not verified by the source.",
+  "Coach question no longer answered with a flat 'No': the executive committee decides, so only Nedvěd's stated position is narrated.",
+  "Losing run worded as 'now at seven' so it is not confused with the six Nations League defeats.",
+  "Nedvěd's long blond hair is his classic look; his current hairstyle is not verified (check a recent photo).",
+  "Series pass: 'likeness unverified' remarks were moved out of the cast look strings (they go straight into image prompts); real-person looks that were vague are fixed art-direction choices, not verified traits: check a reference photo before drawing."
+ ]
+}

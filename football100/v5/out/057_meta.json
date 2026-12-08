@@ -1,0 +1,103 @@
+{
+ "no": 57,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/057_hakimi_scores_first_career_hat_trick.mp4",
+ "total": 48.06666666666667,
+ "outro_start": 41.78,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/057/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.333333333333333,
+   "end": 6.833333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/057/s02.mp4",
+   "clip_dur": 2.5,
+   "frames": 60
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.066666666666666,
+   "end": 12.833333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/057/s03.mp4",
+   "clip_dur": 2.767,
+   "frames": 66
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 16.0,
+   "end": 17.766666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/057/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 20.266666666666666,
+   "end": 22.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/057/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "STATS",
+   "start": 28.3,
+   "end": 29.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/057/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 36.9,
+   "end": 38.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/057/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "127th win",
+   "a": 22.2,
+   "b": 23.233333333333334
+  },
+  {
+   "text": "13th in Ballon d'Or",
+   "a": 29.933333333333334,
+   "b": 31.233333333333334
+  },
+  {
+   "text": "CAF award, Lagos",
+   "a": 35.4,
+   "b": 36.733333333333334
+  }
+ ],
+ "caption_sprites": 121,
+ "whoosh": [
+  0.0,
+  4.183333333333333,
+  9.916666666666666,
+  15.85,
+  20.116666666666667,
+  28.150000000000002,
+  36.75,
+  41.68
+ ],
+ "shots": 15
+}

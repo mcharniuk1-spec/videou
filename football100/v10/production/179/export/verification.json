@@ -1,0 +1,54 @@
+{
+  "duration_seconds": 45.708333333333336,
+  "frames": 1097,
+  "actual_ceremony_motion_seconds": 34.625,
+  "actual_ceremony_motion_share": 0.7575205104831358,
+  "source_mode_frame_counts": {
+    "real_ceremony_photo": 135,
+    "actual_ceremony_motion": 831,
+    "illustration": 131
+  },
+  "distinct_motion_trims": [
+    [
+      38.2,
+      43.11666666666667
+    ],
+    [
+      13.6,
+      20.725
+    ],
+    [
+      25,
+      28.75
+    ],
+    [
+      31,
+      35.583333333333336
+    ],
+    [
+      49,
+      49.75
+    ],
+    [
+      59,
+      62.375
+    ],
+    [
+      68,
+      68.83333333333333
+    ],
+    [
+      75,
+      80.54166666666667
+    ],
+    [
+      94,
+      97.75
+    ]
+  ],
+  "featured_mls_final_footage_frames": 0,
+  "uppercased_cues": 16,
+  "source_hashes_verified": 3,
+  "lufs_integrated": -15.0,
+  "true_peak_dbtp": -3.5
+}

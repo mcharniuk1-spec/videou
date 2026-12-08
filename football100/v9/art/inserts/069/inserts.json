@@ -1,0 +1,48 @@
+[
+ {
+  "file": "wm/w02.png",
+  "at": 0.5833333333333334,
+  "dur": 2.7916666666666665,
+  "ss": 0,
+  "line": 1,
+  "credit": "Photo: PAOK FC / \u03a0\u0391\u0395 \u03a0\u0391\u039f\u039a / CC BY 3.0",
+  "licence": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Christos_Tzolis_2020.png"
+ },
+ {
+  "file": "c4.mp4",
+  "at": 6.291666666666667,
+  "dur": 3.0,
+  "ss": 6.0,
+  "line": 2,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/069/c4.mp4 (v7 excerpt, original URL not logged)"
+ },
+ {
+  "file": "c3.mp4",
+  "at": 17.0,
+  "dur": 3.0,
+  "ss": 2.0,
+  "line": 4,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/069/c3.mp4 (v7 excerpt, original URL not logged)"
+ },
+ {
+  "file": "c4.mp4",
+  "at": 22.083333333333332,
+  "dur": 3.0,
+  "ss": 0.2,
+  "line": 5,
+  "crop": "1080:730:0:595",
+  "third_party": true,
+  "credit": "Footage: rights holders",
+  "licence": "none held (third-party excerpt)",
+  "source": "footage/069/c4.mp4 (v7 excerpt, original URL not logged)"
+ }
+]

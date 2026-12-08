@@ -1,0 +1,157 @@
+{
+ "no": 13,
+ "file": "<VIDEO_OPS>/research/football100/v3/stage/013_luis_figo.mp4",
+ "total": 38.833333333333336,
+ "outro_start": 32.76,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s51",
+   "kind": "THOUGHT",
+   "start": 2.033333333333333,
+   "end": 3.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s51.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s02",
+   "kind": "STATS",
+   "start": 3.8666666666666667,
+   "end": 5.366666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s52",
+   "kind": "CROWD",
+   "start": 5.8,
+   "end": 6.8,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s52.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 7.666666666666667,
+   "end": 9.666666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 11.1,
+   "end": 12.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 14.366666666666667,
+   "end": 16.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s53",
+   "kind": "ZOOMFACE",
+   "start": 16.833333333333332,
+   "end": 17.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s53.mp4",
+   "clip_dur": 0.766,
+   "frames": 18
+  },
+  {
+   "id": "s54",
+   "kind": "TICKER",
+   "start": 18.033333333333335,
+   "end": 18.8,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s54.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 20.2,
+   "end": 22.2,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s55",
+   "kind": "REACTION",
+   "start": 22.633333333333333,
+   "end": 23.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s55.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 24.6,
+   "end": 26.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s56",
+   "kind": "STICKER",
+   "start": 26.533333333333335,
+   "end": 27.3,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s56.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 28.333333333333332,
+   "end": 30.1,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/013/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 106,
+ "whoosh": [
+  0.08,
+  2.013333333333333,
+  3.8466666666666667,
+  5.78,
+  7.646666666666667,
+  11.08,
+  14.346666666666668,
+  16.813333333333333,
+  18.013333333333335,
+  20.18,
+  22.613333333333333,
+  24.580000000000002,
+  26.513333333333335,
+  28.313333333333333,
+  32.71
+ ],
+ "shots": 12
+}

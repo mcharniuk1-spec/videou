@@ -1,0 +1,17 @@
+{
+  "source": {
+    "file": "v10/production/167/media/white-house-ceremony-480p.webm",
+    "sha256": "bf2e526c92798cf2ea89865a988ee5671dc8d8d405b46b9a8f2577ca62984179",
+    "status": "pd_usgov_confirmed",
+    "credit": "The White House / field-level World Cup trophy ceremony camera",
+    "licence": "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_FIFA_World_Cup_Trophy_Ceremony.webm"
+  },
+  "beats": [
+    [{"kind":"poster","seconds":0.5833333333},{"kind":"photo-intro","seconds":2.2916666667},{"kind":"motion","seconds":3.1667,"source_in":534.15,"label":"FIFA BEST YOUNG PLAYER IN HAND"},{"kind":"portrait"}],
+    [{"kind":"motion","seconds":2.2917,"source_in":914.75,"label":"CUBARSÍ ON THE MEDAL PODIUM"},{"kind":"defending","seconds":2.8333},{"kind":"motion","source_in":160.50,"label":"SPAIN’S NO. 22 ON THE PITCH"}],
+    [{"kind":"motion","seconds":3.3333,"source_in":518.1,"label":"FIFA INDIVIDUAL AWARDS"},{"kind":"awardphoto","seconds":2.0833},{"kind":"motion","source_in":531.95,"label":"CUBARSÍ WITH HIS FIFA AWARD"}],
+    [{"kind":"ballotcount","seconds":3.375},{"kind":"vote","seconds":2.5417},{"kind":"portrait"}],
+    [{"kind":"defenders","seconds":2.9167},{"kind":"pair","seconds":2.7083},{"kind":"club"}],
+    [{"kind":"motion","seconds":2.1667,"source_in":917.15,"label":"CUBARSÍ AT THE CEREMONY"},{"kind":"cover"}]
+  ]
+}

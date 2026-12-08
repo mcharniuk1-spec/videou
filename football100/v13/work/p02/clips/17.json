@@ -1,0 +1,88 @@
+{
+ "src_url": "https://www.youtube.com/watch?v=9eNepSg6YO8",
+ "src_file": "<VIDEO_OPS>/research/football100/v13/work/p02/raw/m09.mp4",
+ "src_in": 3.85,
+ "src_out": 3.95,
+ "src_fps": 25.0,
+ "src_res": [
+  1920,
+  1080
+ ],
+ "speed_map": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.1,
+   1.0
+  ]
+ ],
+ "subject_track": [
+  {
+   "t": 0.0,
+   "cx": 0.4757,
+   "cy": 0.6158,
+   "w": 1.6331,
+   "h": 0.7713
+  },
+  {
+   "t": 0.0333,
+   "cx": 0.4678,
+   "cy": 0.6182,
+   "w": 1.6339,
+   "h": 0.7667
+  },
+  {
+   "t": 0.0667,
+   "cx": 0.4622,
+   "cy": 0.6195,
+   "w": 1.632,
+   "h": 0.7636
+  }
+ ],
+ "events": [],
+ "notes": "THINK freeze source: last 3 frames of clip 16 (m09 t3.85-3.95, same crop as 16 end, no jump). upscaled x1.78 (max x1.78) from 1920x1080 source; slow-mo method: none; blur 0.5",
+ "prep": {
+  "tool": "prep_clip.py",
+  "out_size": [
+   1080,
+   1920
+  ],
+  "out_fps": 30,
+  "frames": 41,
+  "duration": 1.367,
+  "zoom_base": 1.0,
+  "zoom_punch": null,
+  "event_t_src": null,
+  "subject_t": 3.9,
+  "subject_box": [
+   0.4094,
+   0.2444,
+   0.5755,
+   0.7454
+  ],
+  "upscale_mean": 1.778,
+  "upscale_max": 1.778,
+  "upscale_min": 1.778,
+  "crop_px_h": [
+   1080.0,
+   1080.0
+  ],
+  "tracker": {
+   "frames": 36,
+   "hold_frac": 0.0,
+   "det_frac": 0.0,
+   "mean_conf": 0.839
+  },
+  "blur": 0.5,
+  "blur_mode": "auto",
+  "grade": "subtle",
+  "smooth_s": 0.32,
+  "slowmo": null,
+  "slowmo_method": null,
+  "render_seconds": 4.9,
+  "total_seconds": 6.1,
+  "sec_per_out_sec": 4.47
+ }
+}

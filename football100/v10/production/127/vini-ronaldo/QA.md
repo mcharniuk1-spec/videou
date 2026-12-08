@@ -1,0 +1,10 @@
+# QA · 127 Vinícius and Ronaldo Nazário
+
+**Release candidate:** `export/127-vini-ronaldo.mp4`. The publication packet includes British CAPS SRT, final title and description in `metadata.txt`, portrait stills in two sizes, a `.35 s` embedded cover and a named-source dossier. No Studio action was part of this episode's handoff.
+
+- 30.625 seconds. Expected 735 full frames, 1080 × 1920, H.264 at exactly 24 fps and 44.1 kHz AAC stereo. Verification probes exact stream fields, hash, encoded duration, frame counts and full decode.
+- 20 distinct trimmed authorized Real Madrid moving camera windows out of 22 editorial shots. Genuine moving background across 676 of 735 frames, 91.97%. The 10 opening cover and 49 genuine closing photo frames are conservatively counted as stills. The only generated frame range is 22 frames (0.917 s, 2.99%). Its illustrated ball moves in the lower margin over labeled 2018 motion. Source times have no overlap.
+- Burned-in pulses and uploaded SRT share 32 non-overlapping timed CAPS cues; phrases are one to three words. The numeric 59′ shows during the solo goal beat. Actual 2018 motion stays marked at the time jump. Payoff photo contains Vinícius and the actual trophy at the next-day celebration. Neither represents goal video.
+- All native 16:9 panel geometry and channel marks stay visible. The final pass replaced a club transition overlay with uninterrupted 2018 action. All source audio is dropped. Original British voice, stereo original track, stadium swell and timed football boot accent.
+- Visual inspection samples all story sections including the factual time and score markers, 2018 and 2022 separation and the generated pulse. Author's full-venue photo is retained in the clip and dated. Portrait cover deliberately uses genuine cropped photos of Vinícius and Ronaldo from the same club camera as well as a photo of the 2022 celebration.
+- See `qa/verification.json` for digests and audio metrics, `qa/native-panel-motion.json` for decoded per-cut movement and `export/motion-coverage.json` for canonical frame accounting. The asset licence, title and fact-locus checks are in `SOURCE-REVIEW.md`.

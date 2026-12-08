@@ -1,0 +1,690 @@
+{
+ "patched_shots": [
+  "s6k2",
+  "s7k4"
+ ],
+ "video": "097",
+ "kind": "short",
+ "file": "v9/art/exports/short/097_liverpool_led_twice_in_istanbul_and_short.mp4",
+ "fps": 24,
+ "intro_cover_frames": 3,
+ "animation_frames": 594,
+ "endcard_frames": 112,
+ "total_frames": 709,
+ "duration_s": 29.5417,
+ "scenes": [
+  1,
+  3,
+  4,
+  6,
+  7
+ ],
+ "shots": [
+  {
+   "shot": "s1k1",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 3
+  },
+  {
+   "shot": "s1k2",
+   "src_first": 1,
+   "src_last": 48,
+   "out_first": 39
+  },
+  {
+   "shot": "s1k3",
+   "src_first": 1,
+   "src_last": 26,
+   "out_first": 87
+  },
+  {
+   "shot": "s3k1",
+   "src_first": 7,
+   "src_last": 48,
+   "out_first": 113
+  },
+  {
+   "shot": "s3k2",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 155
+  },
+  {
+   "shot": "s3k3",
+   "src_first": 1,
+   "src_last": 48,
+   "out_first": 191
+  },
+  {
+   "shot": "s4k1",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 239
+  },
+  {
+   "shot": "s4k2",
+   "src_first": 1,
+   "src_last": 48,
+   "out_first": 275
+  },
+  {
+   "shot": "s4k3",
+   "src_first": 1,
+   "src_last": 28,
+   "out_first": 323
+  },
+  {
+   "shot": "s6k1",
+   "src_first": 7,
+   "src_last": 48,
+   "out_first": 351
+  },
+  {
+   "shot": "s6k2",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 393
+  },
+  {
+   "shot": "s6k3",
+   "src_first": 1,
+   "src_last": 48,
+   "out_first": 429
+  },
+  {
+   "shot": "s7k1",
+   "src_first": 1,
+   "src_last": 24,
+   "out_first": 477
+  },
+  {
+   "shot": "s7k2",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 501
+  },
+  {
+   "shot": "s7k3",
+   "src_first": 1,
+   "src_last": 24,
+   "out_first": 537
+  },
+  {
+   "shot": "s7k4",
+   "src_first": 1,
+   "src_last": 36,
+   "out_first": 561
+  }
+ ],
+ "joins": [
+  {
+   "after_scene": 1,
+   "next_scene": 3,
+   "trim_tail": 10,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 113,
+   "offset_to_beat_frames": 2.0
+  },
+  {
+   "after_scene": 4,
+   "next_scene": 6,
+   "trim_tail": 8,
+   "trim_head": 6,
+   "type": "hard cut",
+   "output_frame": 351,
+   "offset_to_beat_frames": 0.0
+  }
+ ],
+ "voice_edits": [
+  {
+   "scene": 1,
+   "src0": 0,
+   "src1": 4.601,
+   "out": 0.205,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 3,
+   "src0": 11.111,
+   "src1": 16.162,
+   "out": 4.846,
+   "lag_s": 0.116
+  },
+  {
+   "scene": 4,
+   "src0": 16.512,
+   "src1": 21.124,
+   "out": 10.07,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 6,
+   "src0": 26.596,
+   "src1": 31.509,
+   "out": 14.702,
+   "lag_s": 0.056
+  },
+  {
+   "scene": 7,
+   "src0": 31.859,
+   "src1": 36.645,
+   "out": 19.834,
+   "lag_s": 0.0
+  },
+  {
+   "scene": 8,
+   "src0": 36.995,
+   "src1": 41.052,
+   "out": 25.055,
+   "lag_s": 0.0
+  }
+ ],
+ "sfx": [
+  {
+   "name": "net_swish",
+   "t": 4.808
+  },
+  {
+   "name": "crowd_roar",
+   "t": 10.308
+  },
+  {
+   "name": "crowd_groan",
+   "t": 13.808
+  },
+  {
+   "name": "whistle_full_time",
+   "t": 14.725
+  },
+  {
+   "name": "crowd_chant",
+   "t": 16.725
+  },
+  {
+   "name": "crowd_chant",
+   "t": 20.175
+  }
+ ],
+ "music": {
+  "track": "1068",
+  "source_start_s": 5.932
+ },
+ "captions": [
+  {
+   "w": "Liverpool",
+   "s": 0.225,
+   "e": 0.425,
+   "line": 0
+  },
+  {
+   "w": "went",
+   "s": 0.425,
+   "e": 0.745,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "s": 0.745,
+   "e": 0.905,
+   "line": 0
+  },
+  {
+   "w": "Istanbul",
+   "s": 0.905,
+   "e": 1.305,
+   "line": 0
+  },
+  {
+   "w": "looking",
+   "s": 1.305,
+   "e": 1.665,
+   "line": 0
+  },
+  {
+   "w": "perfect,",
+   "s": 1.665,
+   "e": 2.145,
+   "line": 0
+  },
+  {
+   "w": "led",
+   "s": 2.525,
+   "e": 2.705,
+   "line": 0
+  },
+  {
+   "w": "twice,",
+   "s": 2.705,
+   "e": 3.005,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "s": 3.485,
+   "e": 3.585,
+   "line": 0
+  },
+  {
+   "w": "still",
+   "s": 3.585,
+   "e": 3.825,
+   "line": 0
+  },
+  {
+   "w": "came",
+   "s": 3.825,
+   "e": 4.045,
+   "line": 0
+  },
+  {
+   "w": "home",
+   "s": 4.045,
+   "e": 4.345,
+   "line": 0
+  },
+  {
+   "w": "beaten.",
+   "s": 4.345,
+   "e": 4.645,
+   "line": 0
+  },
+  {
+   "w": "In",
+   "s": 4.866,
+   "e": 4.926,
+   "line": 2
+  },
+  {
+   "w": "Istanbul,",
+   "s": 4.915,
+   "e": 5.295,
+   "line": 2
+  },
+  {
+   "w": "Nyoni",
+   "s": 5.875,
+   "e": 6.155,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "s": 6.155,
+   "e": 6.335,
+   "line": 2
+  },
+  {
+   "w": "Isak",
+   "s": 6.335,
+   "e": 6.615,
+   "line": 2
+  },
+  {
+   "w": "both",
+   "s": 6.615,
+   "e": 6.915,
+   "line": 2
+  },
+  {
+   "w": "scored,",
+   "s": 6.915,
+   "e": 7.335,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "s": 7.775,
+   "e": 7.895,
+   "line": 2
+  },
+  {
+   "w": "twice",
+   "s": 7.895,
+   "e": 8.135,
+   "line": 2
+  },
+  {
+   "w": "Liverpool",
+   "s": 8.135,
+   "e": 8.475,
+   "line": 2
+  },
+  {
+   "w": "had",
+   "s": 8.475,
+   "e": 8.775,
+   "line": 2
+  },
+  {
+   "w": "their",
+   "s": 8.775,
+   "e": 8.935,
+   "line": 2
+  },
+  {
+   "w": "noses",
+   "s": 8.935,
+   "e": 9.355,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "s": 9.355,
+   "e": 9.495,
+   "line": 2
+  },
+  {
+   "w": "front.",
+   "s": 9.495,
+   "e": 9.815,
+   "line": 2
+  },
+  {
+   "w": "But",
+   "s": 10.09,
+   "e": 10.178,
+   "line": 3
+  },
+  {
+   "w": "Fenerbahce",
+   "s": 10.178,
+   "e": 10.678,
+   "line": 3
+  },
+  {
+   "w": "came",
+   "s": 10.678,
+   "e": 10.858,
+   "line": 3
+  },
+  {
+   "w": "back",
+   "s": 10.858,
+   "e": 11.118,
+   "line": 3
+  },
+  {
+   "w": "both",
+   "s": 11.118,
+   "e": 11.398,
+   "line": 3
+  },
+  {
+   "w": "times,",
+   "s": 11.398,
+   "e": 11.798,
+   "line": 3
+  },
+  {
+   "w": "with",
+   "s": 12.178,
+   "e": 12.338,
+   "line": 3
+  },
+  {
+   "w": "Greenwood",
+   "s": 12.338,
+   "e": 12.818,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "s": 12.818,
+   "e": 13.018,
+   "line": 3
+  },
+  {
+   "w": "Archie",
+   "s": 13.018,
+   "e": 13.418,
+   "line": 3
+  },
+  {
+   "w": "Brown",
+   "s": 13.418,
+   "e": 13.658,
+   "line": 3
+  },
+  {
+   "w": "among",
+   "s": 13.658,
+   "e": 13.958,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "s": 13.958,
+   "e": 14.178,
+   "line": 3
+  },
+  {
+   "w": "scorers.",
+   "s": 14.178,
+   "e": 14.558,
+   "line": 3
+  },
+  {
+   "w": "It",
+   "s": 14.722,
+   "e": 14.782,
+   "line": 5
+  },
+  {
+   "w": "finished",
+   "s": 14.742,
+   "e": 15.046,
+   "line": 5
+  },
+  {
+   "w": "three-two,",
+   "s": 15.317,
+   "e": 15.863,
+   "line": 5
+  },
+  {
+   "w": "giving",
+   "s": 15.946,
+   "e": 16.126,
+   "line": 5
+  },
+  {
+   "w": "Fenerbahce",
+   "s": 16.126,
+   "e": 16.726,
+   "line": 5
+  },
+  {
+   "w": "their",
+   "s": 16.726,
+   "e": 16.886,
+   "line": 5
+  },
+  {
+   "w": "first",
+   "s": 16.886,
+   "e": 17.146,
+   "line": 5
+  },
+  {
+   "w": "points",
+   "s": 17.146,
+   "e": 17.566,
+   "line": 5
+  },
+  {
+   "w": "and",
+   "s": 17.566,
+   "e": 17.966,
+   "line": 5
+  },
+  {
+   "w": "ending",
+   "s": 17.966,
+   "e": 18.246,
+   "line": 5
+  },
+  {
+   "w": "Liverpool's",
+   "s": 18.246,
+   "e": 18.806,
+   "line": 5
+  },
+  {
+   "w": "perfect",
+   "s": 18.806,
+   "e": 19.046,
+   "line": 5
+  },
+  {
+   "w": "start.",
+   "s": 19.046,
+   "e": 19.446,
+   "line": 5
+  },
+  {
+   "w": "So",
+   "s": 19.875,
+   "e": 19.955,
+   "line": 6
+  },
+  {
+   "w": "Liverpool's",
+   "s": 19.955,
+   "e": 20.515,
+   "line": 6
+  },
+  {
+   "w": "start",
+   "s": 20.515,
+   "e": 20.715,
+   "line": 6
+  },
+  {
+   "w": "really",
+   "s": 20.715,
+   "e": 21.055,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "s": 21.055,
+   "e": 21.515,
+   "line": 6
+  },
+  {
+   "w": "perfect.",
+   "s": 21.515,
+   "e": 21.895,
+   "line": 6
+  },
+  {
+   "w": "Right",
+   "s": 22.395,
+   "e": 22.595,
+   "line": 6
+  },
+  {
+   "w": "up",
+   "s": 22.595,
+   "e": 22.775,
+   "line": 6
+  },
+  {
+   "w": "until",
+   "s": 22.775,
+   "e": 23.035,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "s": 23.035,
+   "e": 23.215,
+   "line": 6
+  },
+  {
+   "w": "moment",
+   "s": 23.215,
+   "e": 23.495,
+   "line": 6
+  },
+  {
+   "w": "it",
+   "s": 23.495,
+   "e": 23.655,
+   "line": 6
+  },
+  {
+   "w": "met",
+   "s": 23.655,
+   "e": 23.815,
+   "line": 6
+  },
+  {
+   "w": "Istanbul.",
+   "s": 23.815,
+   "e": 24.375,
+   "line": 6
+  },
+  {
+   "w": "Football",
+   "s": 25.075,
+   "e": 25.2,
+   "line": 7
+  },
+  {
+   "w": "news,",
+   "s": 25.2,
+   "e": 25.62,
+   "line": 7
+  },
+  {
+   "w": "deep",
+   "s": 26.04,
+   "e": 26.16,
+   "line": 7
+  },
+  {
+   "w": "analysis",
+   "s": 26.16,
+   "e": 26.52,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "s": 26.52,
+   "e": 26.92,
+   "line": 7
+  },
+  {
+   "w": "forecasts",
+   "s": 26.92,
+   "e": 27.3,
+   "line": 7
+  },
+  {
+   "w": "at",
+   "s": 27.3,
+   "e": 27.7,
+   "line": 7
+  },
+  {
+   "w": "aboutfootball",
+   "s": 27.7,
+   "e": 28.34,
+   "line": 7
+  },
+  {
+   "w": "dot",
+   "s": 28.637,
+   "e": 28.875,
+   "line": 7
+  },
+  {
+   "w": "UK.",
+   "s": 28.657,
+   "e": 28.86,
+   "line": 7
+  }
+ ]
+}

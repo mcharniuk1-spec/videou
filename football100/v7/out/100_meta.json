@@ -1,0 +1,113 @@
+{
+ "no": 100,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/100_manchester_city_lose_three_league_ga.mp4",
+ "total": 42.166666666666664,
+ "outro_start": 36.46,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.1,
+   "end": 6.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 9.4,
+   "end": 10.9,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 14.2,
+   "end": 15.966666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 19.666666666666668,
+   "end": 21.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 25.6,
+   "end": 27.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 29.866666666666667,
+   "end": 31.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 33.9,
+   "end": 35.666666666666664,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/100/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Delap twice",
+   "a": 11.066666666666666,
+   "b": 12.666666666666666
+  },
+  {
+   "text": "Cherki replies",
+   "a": 16.133333333333333,
+   "b": 18.066666666666666
+  },
+  {
+   "text": "National emergency",
+   "a": 31.533333333333335,
+   "b": 33.266666666666666
+  }
+ ],
+ "caption_sprites": 108,
+ "whoosh": [
+  0.0,
+  3.9499999999999997,
+  9.25,
+  14.049999999999999,
+  19.51666666666667,
+  25.450000000000003,
+  29.71666666666667,
+  33.75,
+  36.36
+ ],
+ "shots": 13
+}

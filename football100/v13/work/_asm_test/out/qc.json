@@ -1,0 +1,53 @@
+{
+ "id": "_asm_test",
+ "master": "v13/work/_asm_test/out/_asm_test-v13.mp4",
+ "size_mb": 63.12,
+ "duration_s": 14.967,
+ "video_duration_s": 14.967,
+ "audio_duration_s": 14.966,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 33453,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 278,
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.2
+ },
+ "black_intervals": [],
+ "cuts_planned_total": 5,
+ "cuts_planned_hard": 3,
+ "cuts_scene_detected_gt0.30": 3,
+ "dissolves_planned": 2,
+ "beats_snapped": 1,
+ "music_vs_voice_db_in_speech": -10.0,
+ "music_vs_voice_db_in_pauses": -4.66,
+ "sfx_count": 2,
+ "gfx_overlay_applied": true,
+ "captions": 7,
+ "hud_items": 6,
+ "plan_warnings": [],
+ "upload": {
+  "path": "v13/work/_asm_test/out/_asm_test-v13-upload.mp4",
+  "size_bytes": 8912343,
+  "size_mb": 8.912,
+  "le_9_4MB": true,
+  "video_kbps_target": 4665
+ },
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_black_frames": true,
+  "sfx_<=2": true,
+  "upload_<=9.4MB": true,
+  "music_audible_speech_-9..-11": true
+ },
+ "pass": true
+}

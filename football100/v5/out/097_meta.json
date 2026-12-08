@@ -1,0 +1,108 @@
+{
+ "no": 97,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/097_fenerbahce_come_back_twice_to_beat_l.mp4",
+ "total": 37.266666666666666,
+ "outro_start": 31.49,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.8333333333333335,
+   "end": 5.833333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 8.666666666666666,
+   "end": 10.166666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 14.2,
+   "end": 16.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 16.733333333333334,
+   "end": 18.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 19.566666666666666,
+   "end": 21.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 24.6,
+   "end": 26.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 28.9,
+   "end": 30.666666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/097/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Nyoni and Isak",
+   "a": 10.333333333333334,
+   "b": 12.266666666666667
+  },
+  {
+   "text": "Perfect until Istanbul",
+   "a": 27.6,
+   "b": 28.733333333333334
+  }
+ ],
+ "caption_sprites": 82,
+ "whoosh": [
+  0.0,
+  3.6833333333333336,
+  8.516666666666666,
+  14.049999999999999,
+  16.583333333333336,
+  19.416666666666668,
+  24.450000000000003,
+  28.75,
+  31.39
+ ],
+ "shots": 10
+}

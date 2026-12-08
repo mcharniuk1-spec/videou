@@ -1,0 +1,593 @@
+{
+ "id": "F09",
+ "source_id": "024",
+ "player": "Rodri",
+ "thesis": "Calm wins trophies, not always votes.",
+ "header_text": "RODRI FILE",
+ "title": "RODRI: 0 GOALS, GOLDEN BALL, THEN FOURTH 🤔",
+ "poster": {
+  "headline": "GOLDEN BALL. ZERO GOALS.",
+  "badge": "BALLON D'OR: 4TH",
+  "scene_prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Full-bleed comic poster: caricature RODRI (short dark hair, Spain red shirt, name label RODRI) in the centre holding a huge gold ball-on-a-stand as the one prop that carries the claim; a giant scoreboard behind him in layered panels shows only a big 0; a caricature fan in the foreground left reacts with wide eyes and hands on cheeks; speed lines and layered panels for depth; headline lettering GOLDEN BALL. ZERO GOALS. between y=260 and y=420, small badge BALLON D'OR: 4TH at lower-left above y=1500; all lettering inside x=60..900; no generic burst or arrow clipart."
+ },
+ "lines": [
+  {
+   "i": 1,
+   "block": "HOOK",
+   "vo": "Rodri won the World Cup Golden Ball without scoring.",
+   "pause_after": 0.55,
+   "scene": "S01",
+   "banner": null,
+   "claim_ids": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "i": 2,
+   "block": "THESIS",
+   "vo": "Calm wins trophies, not always votes.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": null,
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 3,
+   "block": "QUOTE",
+   "vo": "He says, translated: I try to instill a sense of calm in the group.",
+   "pause_after": 0.55,
+   "scene": "S04",
+   "banner": {
+    "type": "QUOTE",
+    "text": "RODRI (TRANSLATED)",
+    "sub": "DIARIO SPORT, 17 NOV 2026",
+    "anchor_word": "instill",
+    "lead_s": 0.2,
+    "hold_s": 2.2
+   },
+   "claim_ids": [
+    "c6"
+   ]
+  },
+  {
+   "i": 4,
+   "block": "FACT",
+   "vo": "He started all eight Spain games without a goal or an assist.",
+   "pause_after": 0.55,
+   "scene": "S06",
+   "banner": {
+    "type": "NUM",
+    "text": "0 GOALS",
+    "sub": "8 STARTS, 0 ASSISTS",
+    "anchor_word": "goal",
+    "lead_s": 0.2,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c2"
+   ]
+  },
+  {
+   "i": 5,
+   "block": "THESIS",
+   "vo": "Calm wins trophies, not always votes.",
+   "pause_after": 0.55,
+   "scene": "S07",
+   "banner": null,
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 6,
+   "block": "FACT",
+   "vo": "Spain conceded one goal all tournament and beat Argentina one-nil in the final.",
+   "pause_after": 0.55,
+   "scene": "S08",
+   "banner": {
+    "type": "VS",
+    "text": "SPAIN 1-0 ARGENTINA",
+    "sub": "1 GOAL CONCEDED ALL TOURNAMENT",
+    "anchor_word": "one-nil",
+    "lead_s": 0.3,
+    "hold_s": 2.0
+   },
+   "claim_ids": [
+    "c3",
+    "c4"
+   ]
+  },
+  {
+   "i": 7,
+   "block": "TWIST",
+   "vo": "Now at Barcelona, he was fourth in the Ballon d'Or behind Kane, Mbappe and Yamal.",
+   "pause_after": 0.55,
+   "scene": "S10",
+   "banner": {
+    "type": "SLAM",
+    "text": "FOURTH",
+    "sub": "726 PTS. KANE 1,055",
+    "anchor_word": "fourth",
+    "lead_s": 0.0,
+    "hold_s": 1.8
+   },
+   "claim_ids": [
+    "c5",
+    "c7"
+   ]
+  },
+  {
+   "i": 8,
+   "block": "THESIS",
+   "vo": "Calm wins trophies, not always votes.",
+   "pause_after": 0.55,
+   "scene": "S11",
+   "banner": null,
+   "claim_ids": [
+    "c9"
+   ]
+  },
+  {
+   "i": 9,
+   "block": "PROVOCATION",
+   "vo": "A Golden Ball winner finishes fourth: fair or robbed?",
+   "pause_after": 0.55,
+   "scene": "S12",
+   "banner": null,
+   "claim_ids": [
+    "c5"
+   ]
+  },
+  {
+   "i": 10,
+   "block": "CTA",
+   "vo": "More football news, analysis and forecasts at aboutfootball dot UK.",
+   "pause_after": 0.0,
+   "scene": "S13",
+   "banner": {
+    "type": "LOWER",
+    "text": "aboutfootball.uk",
+    "sub": "News, analysis, forecasts",
+    "anchor_word": "aboutfootball",
+    "lead_s": 0.2,
+    "hold_s": 2.0
+   },
+   "claim_ids": []
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "kind": "POSTER",
+   "distance": "medium",
+   "lines": [
+    1
+   ],
+   "seconds": 1.2,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#0E9AA7",
+   "images": [
+    {
+     "slot": "S01a",
+     "role": "poster frame, same art as poster.png (do not generate again)",
+     "prompt": "Reuse poster.png",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S02",
+   "kind": "HOOK",
+   "distance": "close",
+   "lines": [
+    1
+   ],
+   "seconds": 1.58,
+   "motion": "push-in",
+   "palette_a": "#E02430",
+   "palette_b": "#F28C28",
+   "images": [
+    {
+     "slot": "S02a",
+     "role": "hook frame",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball), extreme smug calm face, gold ball held under chin, red-and-gold speed lines behind. ",
+     "art_text": null,
+     "art_text_orig": "GOLDEN BALL"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S03",
+   "kind": "GAG",
+   "distance": "insert",
+   "lines": [
+    1
+   ],
+   "seconds": 1.23,
+   "motion": "shake",
+   "palette_a": "#1D3F8A",
+   "palette_b": "#2B2B2B",
+   "images": [
+    {
+     "slot": "S03a",
+     "role": "one-second visual pun: the gold ball sits inside the hole of a giant scoreboard zero",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. A giant scoreboard digit 0 in a cartoon stadium; the gold ball-on-a-stand sits exactly in the hole of the zero like a perfect fit; a tiny caricature Rodri (name label RODRI) leans on the scoreboard with a shrug.",
+     "art_text": null,
+     "art_text_orig": "0"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S04",
+   "kind": "BACKGROUND",
+   "distance": "wide",
+   "lines": [
+    2,
+    3
+   ],
+   "seconds": 4.0,
+   "motion": "parallax",
+   "palette_a": "#0E9AA7",
+   "palette_b": "#7BC96F",
+   "images": [
+    {
+     "slot": "S04a",
+     "role": "start: chaos around calm",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) standing still in the centre of a roaring blurred stadium crowd, fans waving red and yellow scarves, confetti, speed lines; he is the only calm figure.",
+     "art_text": null
+    },
+    {
+     "slot": "S04b",
+     "role": "end: same shot, crowd frozen, cooler grade",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) same composition, crowd now still and muted blue-grey, his eyes closed with a small smile, a calm halo of pale light.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S05",
+   "kind": "QUOTE_SCENE",
+   "distance": "close",
+   "lines": [
+    3
+   ],
+   "seconds": 4.79,
+   "motion": "push-in",
+   "palette_a": "#F28C28",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S05a",
+     "role": "start: quote portrait",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) close portrait, one open palm raised in a soothing gesture, soft teal background, empty clear space at mid-height for a speech bubble (editor adds the bubble text).",
+     "art_text": null
+    },
+    {
+     "slot": "S05b",
+     "role": "end: palm lowered, eyes half closed",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) same composition, hand lowered, eyes half closed, warmer teal-to-orange colour grade.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": "I try to instill a sense of calm in the group."
+  },
+  {
+   "id": "S06",
+   "kind": "STAT_SCENE",
+   "distance": "medium",
+   "lines": [
+    4
+   ],
+   "seconds": 4.48,
+   "motion": "pan",
+   "palette_a": "#2B2B2B",
+   "palette_b": "#C6D8E8",
+   "images": [
+    {
+     "slot": "S06a",
+     "role": "start",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) jogging past a giant empty goal; a tumbleweed rolls across the penalty area; the net has a cobweb. Gold ball under his arm.",
+     "art_text": null,
+     "art_text_orig": "0 GOALS"
+    },
+    {
+     "slot": "S06b",
+     "role": "end",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) same composition, gold ball now in the other arm, a pigeon sits in the net looking at the camera, colour grade warmer.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S07",
+   "kind": "REACTION",
+   "distance": "extreme-close",
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "seconds": 4.3,
+   "motion": "colour-morph",
+   "palette_a": "#7BC96F",
+   "palette_b": "#101010",
+   "images": [
+    {
+     "slot": "S07a",
+     "role": "start: fan reacts",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Extreme close-up of a caricature fan with huge round eyes, mouth wide open, both hands on his cheeks, wearing a plain red-and-yellow scarf, no text, no logos.",
+     "art_text": null
+    },
+    {
+     "slot": "S07b",
+     "role": "end: same fan, doubting",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Same fan, same framing, now one eyebrow raised, scratching his head, scarf slipping, colour grade shifted from red to yellow.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S08",
+   "kind": "PRESENT",
+   "distance": "wide",
+   "lines": [
+    6
+   ],
+   "seconds": 4.4,
+   "motion": "pull-out",
+   "palette_a": "#FFD90F",
+   "palette_b": "#F2C230",
+   "images": [
+    {
+     "slot": "S08a",
+     "role": "start: bored defence",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Spain caricature goalkeeper (red shirt, tall gloves) asleep in a deckchair inside an empty penalty area, a single cobweb on the post; RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) tiny in the background centre circle.",
+     "art_text": null,
+     "art_text_orig": "1 GOAL CONCEDED"
+    },
+    {
+     "slot": "S08b",
+     "role": "end: same pitch, after the final",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Same composition, now light-blue and white striped caricature players sulk on the grass while red-shirted players cheer in the distance; Rodri raises the gold ball.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S09",
+   "kind": "BLACK_BEAT",
+   "distance": "close",
+   "lines": [
+    6
+   ],
+   "seconds": 0.4,
+   "motion": "shake",
+   "palette_a": "#C6D8E8",
+   "palette_b": "#E8E1D0",
+   "images": [],
+   "speech_bubble": null,
+   "black_beat_word": "BUT"
+  },
+  {
+   "id": "S10",
+   "kind": "REVEAL",
+   "distance": "wide",
+   "lines": [
+    7
+   ],
+   "seconds": 3.4,
+   "motion": "push-in",
+   "palette_a": "#101010",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S10a",
+     "role": "start: podium",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Cartoon awards stage with a tall three-step podium: KANE (short light-brown hair, dark suit) on top, MBAPPE (short black hair, dark suit) second, YAMAL (dark curly hair, dark suit) third, name labels on each; RODRI in a black suit and bow tie (name label RODRI) stands alone on a tiny wooden stool at the far right, fourth. Gold curtains, spotlights.",
+     "art_text": null,
+     "art_text_orig": "4TH"
+    },
+    {
+     "slot": "S10b",
+     "role": "end: spotlight moves",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Same stage, spotlights now swing to Rodri, his eyebrows raised, a small grey cloud above his head; others look down at him.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S11",
+   "kind": "PRESENT",
+   "distance": "medium",
+   "lines": [
+    7,
+    8
+   ],
+   "seconds": 5.78,
+   "motion": "push-in",
+   "palette_a": "#F2C230",
+   "palette_b": "#FFD90F",
+   "images": [
+    {
+     "slot": "S11a",
+     "role": "start",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI in a black suit and bow tie (name label RODRI) medium shot on the fourth stool, clapping politely, a smile that is slightly stiff.",
+     "art_text": null
+    },
+    {
+     "slot": "S11b",
+     "role": "middle",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI in a black suit and bow tie (name label RODRI) same composition, holding a small gold ball-on-a-stand and glancing at it proudly.",
+     "art_text": null
+    },
+    {
+     "slot": "S11c",
+     "role": "end",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI in a black suit and bow tie (name label RODRI) same composition, both palms up in a calm shrug, colour grade cooler.",
+     "art_text": null
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S12",
+   "kind": "QUESTION",
+   "distance": "close",
+   "lines": [
+    9
+   ],
+   "seconds": 4.01,
+   "motion": "colour-morph",
+   "palette_a": "#E8E1D0",
+   "palette_b": "#E02430",
+   "images": [
+    {
+     "slot": "S12a",
+     "role": "start: full-screen question card",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Full-screen flat yellow (#FFD90F) card with one bold hand-drawn black outline question, centre, inside x=60..900 and y=300..1400, a small caricature Rodri head peeks from the lower corner.",
+     "art_text": null,
+     "art_text_orig": "FAIR OR ROBBED?"
+    },
+    {
+     "slot": "S12b",
+     "role": "end: same card, colour change",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Same composition, background now bold red (#E02430), text same.",
+     "art_text": null,
+     "art_text_orig": "FAIR OR ROBBED?"
+    }
+   ],
+   "speech_bubble": null
+  },
+  {
+   "id": "S13",
+   "kind": "CTA",
+   "distance": "medium",
+   "lines": [
+    10
+   ],
+   "seconds": 3.85,
+   "motion": "push-in",
+   "palette_a": "#FFD90F",
+   "palette_b": "#1D3F8A",
+   "images": [
+    {
+     "slot": "S13a",
+     "role": "start",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. RODRI: caricature midfielder, short dark hair, calm half-closed eyes, Spain red shirt with navy shorts, name label RODRI, carries a gold ball-on-a-stand prop (the Golden Ball) waving at a giant laptop screen that shows a plain generic website page with the words aboutfootball.uk; green-and-yellow flat colours.",
+     "art_text": null,
+     "art_text_orig": "aboutfootball.uk"
+    },
+    {
+     "slot": "S13b",
+     "role": "end",
+     "prompt": "sitcom-yellow caricature style, flat colours, 3px dark outline, round eyes, yellow skin, overbite, 1080x1920 vertical, full-bleed, no frame, no logos, no crests, no sponsors, top 12% and bottom 20% empty of lettering and key action. Same composition, Rodri now thumbs-up, the laptop screen glows brighter, colour grade warmer.",
+     "art_text": null,
+     "art_text_orig": "aboutfootball.uk"
+    }
+   ],
+   "speech_bubble": null
+  }
+ ],
+ "sfx": [
+  {
+   "line": 1,
+   "type": "whoosh",
+   "why": "punch the first cut from poster into the hook"
+  },
+  {
+   "line": 7,
+   "type": "hit",
+   "why": "lands the fourth-place twist on 'fourth'"
+  }
+ ],
+ "music_mood": "calm steady groove, light tension, dry comic stings",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "Rodri won the 2026 World Cup Golden Ball (Fox Sports, 19 July 2026); Spain beat Argentina 1-0 after extra time in the final.",
+   "type": "fact",
+   "source_url": "https://www.foxsports.com/stories/soccer/world-cup-rodri-spain-golden-ball",
+   "source_date": "2026-07-19",
+   "verbatim": false
+  },
+  {
+   "id": "c2",
+   "text": "Rodri started all eight Spain matches at the 2026 World Cup with 0 goals and 0 assists.",
+   "type": "stat",
+   "source_url": "https://en.wikipedia.org/wiki/Rodri",
+   "source_date": "2026-11-26",
+   "verbatim": false
+  },
+  {
+   "id": "c3",
+   "text": "Spain conceded only one goal in the whole tournament.",
+   "type": "stat",
+   "source_url": "https://www.foxnews.com/sports/i-want-to-thank-myself-rodri-shocked-by-world-cup-success-with-spain-after-coming-through-tough-time-to-land-tournament-golden-ball.amp",
+   "source_date": "2026-07-20",
+   "verbatim": false
+  },
+  {
+   "id": "c4",
+   "text": "Spain beat Argentina 1-0 after extra time in the 2026 World Cup final.",
+   "type": "fact",
+   "source_url": "https://amp.foxsports.com/stories/soccer/world-cup-spain-wins-argentina-lamine-yamal-lionel-messi",
+   "source_date": "2026-07-19",
+   "verbatim": false
+  },
+  {
+   "id": "c5",
+   "text": "2026 Ballon d'Or (26 Oct 2026): Kane 1,055, Mbappe 1,027, Yamal 881, Rodri 726 (4th).",
+   "type": "stat",
+   "source_url": "https://en.wikipedia.org/wiki/2026_Ballon_d'Or",
+   "source_date": "2026-10-26",
+   "verbatim": false
+  },
+  {
+   "id": "c6",
+   "text": "Rodri quote on calm in the Barcelona dressing room (translated).",
+   "type": "quote",
+   "source_url": "https://sports.yahoo.com/articles/rodri-winning-champions-league-objective-230000736.html",
+   "source_date": "2026-11-17",
+   "verbatim": true
+  },
+  {
+   "id": "c7",
+   "text": "Rodri joined Barcelona in August 2026 (Man City accepted Barcelona's bid on 17 August).",
+   "type": "fact",
+   "source_url": "https://www.skysports.com/football/news/11095/13572836/rodri-transfer-news-man-city-accept-bid-from-barcelona-for-world-cup-winning-midfielder-and-former-ballon-dor-holder",
+   "source_date": "2026-08-17",
+   "verbatim": false
+  },
+  {
+   "id": "c9",
+   "text": "Thesis line: opinion that calm wins trophies but not always votes, supported by c1, c5 and c6 (editorial, not a factual claim).",
+   "type": "fact",
+   "source_url": "https://sports.yahoo.com/articles/rodri-winning-champions-league-objective-230000736.html",
+   "source_date": "2026-11-17",
+   "verbatim": false
+  }
+ ],
+ "quotes": [
+  {
+   "speaker": "Rodri",
+   "exact_words": "I try to instill a sense of calm in the group.",
+   "translated": true,
+   "outlet": "Yahoo Sports (SB Nation), from a Diario SPORT interview",
+   "date": "2026-11-17",
+   "url": "https://sports.yahoo.com/articles/rodri-winning-champions-league-objective-230000736.html",
+   "line": 3
+  }
+ ]
+}

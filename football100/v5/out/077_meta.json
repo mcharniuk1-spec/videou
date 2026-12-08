@@ -1,0 +1,108 @@
+{
+ "no": 77,
+ "file": "<VIDEO_OPS>/research/football100/v5/stage/077_wrexham_owners_reynolds_and_mac_watc.mp4",
+ "total": 52.766666666666666,
+ "outro_start": 45.13,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 4.2,
+   "end": 6.466666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s02.mp4",
+   "clip_dur": 2.266,
+   "frames": 54
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.533333333333333,
+   "end": 12.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "PROVOC",
+   "start": 16.833333333333332,
+   "end": 18.333333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s04.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 24.733333333333334,
+   "end": 26.733333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "NEWS",
+   "start": 28.233333333333334,
+   "end": 30.233333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "COMIC3",
+   "start": 32.93333333333333,
+   "end": 34.93333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s07.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s08",
+   "kind": "STATS",
+   "start": 41.2,
+   "end": 42.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/077/s08.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Wolves denied top",
+   "a": 21.266666666666666,
+   "b": 23.466666666666665
+  },
+  {
+   "text": "Non-league to Championship",
+   "a": 38.4,
+   "b": 40.6
+  }
+ ],
+ "caption_sprites": 94,
+ "whoosh": [
+  0.0,
+  4.05,
+  10.383333333333333,
+  16.683333333333334,
+  24.583333333333336,
+  28.083333333333336,
+  32.78333333333333,
+  41.050000000000004,
+  45.03
+ ],
+ "shots": 16
+}

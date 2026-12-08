@@ -1,0 +1,123 @@
+{
+ "no": 20,
+ "file": "<VIDEO_OPS>/research/football100/v3/stage/020_ousmane_dembele.mp4",
+ "total": 36.6,
+ "outro_start": 30.76,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s51",
+   "kind": "ZOOMFACE",
+   "start": 2.033333333333333,
+   "end": 2.8,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s51.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.033333333333333,
+   "end": 7.033333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 8.466666666666667,
+   "end": 9.966666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 10.566666666666666,
+   "end": 12.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 14.033333333333333,
+   "end": 15.8,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 17.2,
+   "end": 19.2,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s52",
+   "kind": "TICKER",
+   "start": 19.666666666666668,
+   "end": 20.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s52.mp4",
+   "clip_dur": 0.767,
+   "frames": 18
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 21.666666666666668,
+   "end": 23.166666666666668,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s53",
+   "kind": "REACTION",
+   "start": 23.633333333333333,
+   "end": 24.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s53.mp4",
+   "clip_dur": 1.0,
+   "frames": 24
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "105m, then 50.4m",
+   "a": 24.8,
+   "b": 26.0
+  }
+ ],
+ "caption_sprites": 84,
+ "whoosh": [
+  0.08,
+  2.013333333333333,
+  5.013333333333334,
+  8.446666666666667,
+  10.546666666666667,
+  14.013333333333334,
+  17.18,
+  19.64666666666667,
+  21.64666666666667,
+  23.613333333333333,
+  30.71
+ ],
+ "shots": 11
+}

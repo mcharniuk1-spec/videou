@@ -1,0 +1,43 @@
+{
+  "frames": 790,
+  "duration_seconds": 32.916666666666664,
+  "aac_sample_rate": 44100,
+  "shots": 13,
+  "actual_camera_files": [
+    "real-madrid-Se_I2WYUEvw.mp4",
+    "real-madrid-WHhiath5fC8.mp4"
+  ],
+  "actual_camera_shots": 12,
+  "actual_camera_frames": 780,
+  "actual_camera_seconds": 32.5,
+  "actual_camera_percent": 98.7342,
+  "still_only_frames": 10,
+  "generated_only_frames": 0,
+  "generated_overlay_frames": 21,
+  "generated_overlay_seconds": 0.875,
+  "generated_overlay_percent": 2.6582,
+  "generated_overlay_range": [
+    277,
+    298
+  ],
+  "maximum_source_window_greyscale_mae_0_to_255": 2.1293425035612534,
+  "source_window_mae": [
+    1.9599045535261288,
+    1.9362847222222221,
+    1.6919266381766382,
+    1.7562867430922986,
+    1.5996314102564102,
+    1.7585803620784963,
+    1.6717642914653785,
+    1.7927781452087008,
+    1.805920584045584,
+    1.8743521973466004,
+    1.79601817302377,
+    2.1293425035612534
+  ],
+  "caps_cues": 26,
+  "cover_second": 0.35,
+  "lufs": -14.48,
+  "true_peak_dbtp": -3.36,
+  "sha256": "7e0e464d882a2e791b42acae83fc2c7623c8ada2dfcd22df5987e5f79336e420"
+}

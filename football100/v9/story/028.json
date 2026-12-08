@@ -1,0 +1,563 @@
+{
+ "no": 28,
+ "title": "R9: the goals and the sorry haircut",
+ "logline": "Ronaldo's finishing won everything it needed to; his famous haircut later got an apology.",
+ "recurring_prop": "A round barber's hand mirror with a green handle",
+ "cast": [
+  {
+   "id": "ronaldo",
+   "name": "Ronaldo Nazario (R9)",
+   "real_person": true,
+   "role": "Brazilian striker, later club owner",
+   "look": "Yellow-sitcom skin with warm golden-brown shading; warm open face, broad grin with visible front teeth, dark brows, athletic powerful build. Hair by era: scenes 1 and 4 shaved head with one half-moon patch of short dark hair at the front hairline; scenes 2-3 close buzz cut; scenes 5-7 short neat dark hair",
+   "outfit": "Scenes 1 and 7: plain pale blue polo; scene 2: plain yellow shirt with green collar, number 9; scene 3: blue-and-garnet striped shirt; scene 4: plain yellow shirt with green collar, number 9, blue shorts; scenes 5-6: charcoal suit, open white collar",
+   "signature_prop": "a round barber's hand mirror with a green handle"
+  },
+  {
+   "id": "beto",
+   "name": "Beto the barber",
+   "real_person": false,
+   "role": "Original barber who made the haircut and follows him everywhere",
+   "look": "Skinny, tall pompadour of grey hair, pencil moustache, big ears, long neck",
+   "outfit": "white barber's tunic, black comb behind one ear",
+   "signature_prop": "electric hair clippers with a coiled cord"
+  },
+  {
+   "id": "marlene",
+   "name": "Dona Marlene",
+   "real_person": false,
+   "role": "Original mum waiting for an explanation",
+   "look": "Short, round, curly auburn hair in rollers, heavy lids, folded arms",
+   "outfit": "green floral dress, pink slippers",
+   "signature_prop": "a handbag she swings onto her elbow"
+  }
+ ],
+ "locations": [
+  {
+   "id": "barbershop",
+   "desc": "A cosy retro barbershop: red leather chair, big mirror, checkered floor, a shelf for trophies, a back door that opens straight onto a pitch. No lettering or logos."
+  },
+  {
+   "id": "club_pitch",
+   "desc": "Sunny Spanish stadium pitch through the barbershop back door; plain boards, blue-garnet crowd."
+  },
+  {
+   "id": "final_pitch",
+   "desc": "Floodlit World Cup final stadium, gold confetti cannons, opposing keeper in plain dark kit, opponents in white shirts and black shorts."
+  },
+  {
+   "id": "boardroom",
+   "desc": "Club president's office overlooking a stadium with violet-and-white seats; long table, leather chair, a big brass ground-floor-to-top-floor lift indicator."
+  },
+  {
+   "id": "lift_hall",
+   "desc": "Two glass lifts beside the pitch: one in a violet-white shaft, one in a blue shaft."
+  }
+ ],
+ "beats": [
+  {
+   "n": 1,
+   "role": "hook",
+   "vo": "One of football's great finishers once apologised. Not for a miss. For a haircut.",
+   "card": "Sorry, about the haircut",
+   "link_from_previous": "Opening image.",
+   "scene": {
+    "location": "barbershop",
+    "summary": "Under the barber's cape, Ronaldo sees the forelock haircut in a hand mirror while a mum waits at the window.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "Clippers buzz up the back of a head hidden by a white towel",
+      "action_mid": "Beto whips the towel away",
+      "action_end": "The shaved head with one half-moon forelock is revealed",
+      "expression": "Beto proud; Ronaldo eyes still shut",
+      "camera": "Fast pull-back from the clippers",
+      "on_screen_text": ""
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "Ronaldo raises the green-handled mirror",
+      "action_mid": "He opens his eyes and tilts it to see the forelock",
+      "action_end": "He pats the patch and winces",
+      "expression": "Curious, then a wince",
+      "camera": "Over the mirror push-in, reflection sharp",
+      "on_screen_text": "a haircut"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "ronaldo",
+       "beto",
+       "marlene"
+      ],
+      "action_start": "Marlene marches up outside the shop window",
+      "action_mid": "She taps the glass hard with one finger and points at his hair",
+      "action_end": "Ronaldo slides down the chair behind the mirror",
+      "expression": "Marlene stern; Ronaldo guilty; Beto suddenly busy sweeping",
+      "camera": "Pan from window to chair",
+      "on_screen_text": "apologised"
+     }
+    ],
+    "sfx": []
+   }
+  },
+  {
+   "n": 2,
+   "role": "context",
+   "vo": "This is Brazil's Ronaldo, R nine, twice winner of the Ballon d'Or, football's top individual prize.",
+   "card": "R9: two Ballon d'Or",
+   "link_from_previous": "Hiding in the chair, he spins away from the window to the trophy shelf, which tells us who he is.",
+   "scene": {
+    "location": "barbershop",
+    "summary": "The chair spin introduces R9: two golden balls on the shelf and a number nine shirt.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "The red chair spins, cape flying, Ronaldo now with a buzz cut in a yellow shirt (a memory of earlier years)",
+      "action_mid": "The cape flies off to show the number 9",
+      "action_end": "The chair stops with him facing camera, mirror in hand",
+      "expression": "Big open grin",
+      "camera": "Rotate with the chair",
+      "on_screen_text": "R9"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [
+       "beto"
+      ],
+      "action_start": "An empty shelf above the mirror",
+      "action_mid": "Beto sets down one golden ball trophy, then a second",
+      "action_end": "He buffs them with his tunic",
+      "expression": "Beto glowing",
+      "camera": "Tilt up to the shelf",
+      "on_screen_text": "two Ballon d'Or"
+     },
+     {
+      "k": 3,
+      "framing": "over-shoulder",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "Ronaldo checks the mirror, which reflects the back door",
+      "action_mid": "The door swings open on a sunlit pitch",
+      "action_end": "He leaps from the chair, tosses the mirror to Beto and runs through",
+      "expression": "Eager; Beto fumbling the catch",
+      "camera": "Follow him through the doorway",
+      "on_screen_text": "Brazil"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "role": "build",
+   "vo": "In one Barcelona season, nineteen ninety-six to ninety-seven, he scored forty-seven goals in forty-nine games.",
+   "card": "47 goals, 49 games",
+   "link_from_previous": "He runs through the barbershop door and comes out on a Barcelona pitch.",
+   "scene": {
+    "location": "club_pitch",
+    "summary": "A blur of goals; Beto cannot keep count on his comb.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "Ronaldo in blue-and-garnet stripes collects the ball at halfway, Beto trailing with the mirror",
+      "action_mid": "He bursts past two defenders",
+      "action_end": "A third is left spinning as he reaches the box",
+      "expression": "Joyful concentration",
+      "camera": "Fast side track",
+      "on_screen_text": "Barcelona"
+     },
+     {
+      "k": 2,
+      "framing": "low-angle",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "He steps over the ball in front of the keeper",
+      "action_mid": "He slides past him",
+      "action_end": "He rolls it into an empty net",
+      "expression": "Easy grin",
+      "camera": "Low track at boot height",
+      "on_screen_text": ""
+     },
+     {
+      "k": 3,
+      "framing": "insert",
+      "chars": [
+       "beto"
+      ],
+      "action_start": "Beto snips a mark into a long paper streamer for each goal",
+      "action_mid": "The streamer pours faster than he can cut",
+      "action_end": "He is wrapped head to foot in paper, only the pompadour showing",
+      "expression": "Beto overwhelmed",
+      "camera": "Overhead spin-down",
+      "on_screen_text": "47 goals"
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "Ronaldo jogs back with the ball",
+      "action_mid": "Beto breaks out of the paper and holds up the mirror",
+      "action_end": "Ronaldo looks in it, sees a yellow shirt reflected and runs into the reflection",
+      "expression": "Playful",
+      "camera": "Push into the mirror glass",
+      "on_screen_text": "49 games"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_chant",
+      "shot": 4
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "role": "build",
+   "vo": "That haircut appeared at the two thousand and two World Cup, where he scored eight goals, two in the final.",
+   "card": "2002: Golden Boot",
+   "link_from_previous": "Through the mirror reflection we land at the World Cup final, and the forelock from the opening is on his head.",
+   "scene": {
+    "location": "final_pitch",
+    "summary": "The haircut from the hook is worn in glory: two goals past Germany's keeper and a golden boot.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "close-up",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "Buzzed head bowed",
+      "action_mid": "He looks up and the half-moon forelock catches the floodlight",
+      "action_end": "He sets his eyes on goal",
+      "expression": "Fierce focus",
+      "camera": "Push-in on the forelock",
+      "on_screen_text": "2002"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "The dark-kitted keeper parries a ball loose",
+      "action_mid": "Ronaldo pounces and pokes it home",
+      "action_end": "He wheels away wagging one finger",
+      "expression": "Elation",
+      "camera": "Track the rebound into the net",
+      "on_screen_text": "two in the final"
+     },
+     {
+      "k": 3,
+      "framing": "low-angle",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "Second ball rolls to him at the edge of the box",
+      "action_mid": "He sweeps it low past the keeper",
+      "action_end": "He raises two fingers as confetti cannons fire",
+      "expression": "Huge open shout",
+      "camera": "Behind the ball into the corner",
+      "on_screen_text": "eight goals"
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "ronaldo",
+       "beto",
+       "marlene"
+      ],
+      "action_start": "Beto runs on holding a golden boot",
+      "action_mid": "Ronaldo lifts it beside his forelock",
+      "action_end": "In the stand Marlene lowers binoculars and stares at the hair, not the boot",
+      "expression": "Ronaldo beaming; Marlene deeply unimpressed",
+      "camera": "Pan from boot to stand",
+      "on_screen_text": "Golden Boot"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "net_swish",
+      "shot": 2
+     },
+     {
+      "name": "crowd_roar",
+      "shot": 3
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "role": "turn",
+   "vo": "Years later the finisher turned owner, buying fifty-one per cent of Spain's Real Valladolid.",
+   "card": "Now he's the owner",
+   "link_from_previous": "The confetti settles into paperwork as the golden boot is set down on a boardroom table.",
+   "scene": {
+    "location": "boardroom",
+    "summary": "Boots off, suit on: he takes the owner's chair of a Spanish club, mirror and all.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "Golden boot lands on a polished table with the last confetti",
+      "action_mid": "A plain contract slides beside it",
+      "action_end": "A pen drops across the signature line",
+      "expression": "No faces",
+      "camera": "Overhead, slow push",
+      "on_screen_text": "Real Valladolid"
+     },
+     {
+      "k": 2,
+      "framing": "medium",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "Ronaldo in a charcoal suit, short dark hair, stands by the leather chair",
+      "action_mid": "Beto presents a round pie chart on a tray and slices just over half",
+      "action_end": "Ronaldo takes the bigger piece with a flourish",
+      "expression": "Confident owner's smile",
+      "camera": "Push-in on the slice",
+      "on_screen_text": "fifty-one per cent"
+     },
+     {
+      "k": 3,
+      "framing": "wide",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "He sits and swivels to the window over violet-and-white seats",
+      "action_mid": "He holds up the mirror to admire the view behind him",
+      "action_end": "The brass lift indicator on the wall begins to twitch",
+      "expression": "Contented, not noticing",
+      "camera": "Pull back to reveal the indicator",
+      "on_screen_text": "owner"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "role": "consequence",
+   "vo": "Owning was less clinical: three relegations, two promotions. He also bought Cruzeiro, then sold it in twenty twenty-four.",
+   "card": "Up, down, sold",
+   "link_from_previous": "The twitching indicator turns out to be a lift beside the pitch, and he steps in.",
+   "scene": {
+    "location": "lift_hall",
+    "summary": "The owner's life as a lift ride: down, up, down; then a quick in-and-out of a second lift.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "wide",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "Ronaldo and Beto stand in the violet-white glass lift, mirror under his arm",
+      "action_mid": "It plunges a floor, shoots up one, plunges again",
+      "action_end": "They end pressed to the floor, Beto's pompadour flattened",
+      "expression": "Alarm; Beto green around the gills",
+      "camera": "Camera rides the shaft with the lift",
+      "on_screen_text": "Real Valladolid"
+     },
+     {
+      "k": 2,
+      "framing": "insert",
+      "chars": [],
+      "action_start": "A brass indicator with a needle between two arrows",
+      "action_mid": "The needle swings down three times and up twice, in alternation",
+      "action_end": "It stops pointing down",
+      "expression": "No faces",
+      "camera": "Static close, needle snaps on beat",
+      "on_screen_text": "three relegations, two promotions"
+     },
+     {
+      "k": 3,
+      "framing": "medium",
+      "chars": [
+       "ronaldo"
+      ],
+      "action_start": "Ronaldo steps out dizzy and sees a blue lift",
+      "action_mid": "He hops in with a blue scarf and a handshake with a gloved doorman",
+      "action_end": "The doors close behind him",
+      "expression": "Fresh optimism",
+      "camera": "Whip pan from violet to blue",
+      "on_screen_text": "Cruzeiro"
+     },
+     {
+      "k": 4,
+      "framing": "medium",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "The blue doors open again almost at once",
+      "action_mid": "He hands the blue scarf to the doorman with a sold tag tied on",
+      "action_end": "He walks off briskly toward a familiar barbershop door, Beto scurrying after",
+      "expression": "Businesslike nod",
+      "camera": "Track out with them",
+      "on_screen_text": "sold 2024"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "crowd_groan",
+      "shot": 1
+     },
+     {
+      "name": "whistle_full_time",
+      "shot": 4
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "role": "payoff",
+   "vo": "In twenty twenty-one he called that haircut horrible, apologising to mothers whose sons copied it. Defenders got nothing.",
+   "card": "One apology, no defenders",
+   "link_from_previous": "He walks back through the barbershop door; the narration dates the apology to twenty twenty-one, and the same chair and window return.",
+   "scene": {
+    "location": "barbershop",
+    "summary": "The opening pays off: he turns the mirror on the old haircut, admits it was horrible and apologises to Marlene.",
+    "shots": [
+     {
+      "k": 1,
+      "framing": "medium",
+      "chars": [
+       "ronaldo",
+       "beto"
+      ],
+      "action_start": "Ronaldo, short-haired, sits in the red chair and looks in the green mirror",
+      "action_mid": "The reflection shows the old forelock staring back",
+      "action_end": "He grimaces and turns the mirror face down",
+      "expression": "Honest cringe; Beto offended",
+      "camera": "Match framing of beat 1 shot 2",
+      "on_screen_text": "horrible"
+     },
+     {
+      "k": 2,
+      "framing": "wide",
+      "chars": [
+       "ronaldo",
+       "marlene"
+      ],
+      "action_start": "He opens the shop door to Marlene, handbag on elbow",
+      "action_mid": "He holds out the mirror with both hands and bows his head",
+      "action_end": "She takes it, checks her own curlers and gives a small nod",
+      "expression": "Ronaldo sincere; Marlene softening",
+      "camera": "Slow push-in",
+      "on_screen_text": "apologised"
+     },
+     {
+      "k": 3,
+      "framing": "close-up",
+      "chars": [
+       "beto",
+       "ronaldo"
+      ],
+      "action_start": "Beto lifts the clippers hopefully behind Ronaldo",
+      "action_mid": "Ronaldo catches his wrist without looking",
+      "action_end": "He pulls the plug and the buzzing cord drops",
+      "expression": "Ronaldo firm, half smile; Beto crushed",
+      "camera": "Snap zoom to the plug",
+      "on_screen_text": "haircut"
+     }
+    ],
+    "sfx": [
+     {
+      "name": "applause",
+      "shot": 2
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "role": "cta",
+   "vo": "Football news, deep analysis and forecasts at aboutfootball dot UK.",
+   "card": "aboutfootball.uk"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Two Ballon d'Or wins",
+   "source": "src 028 lines"
+  },
+  {
+   "claim": "47 goals in 49 games for Barcelona in 1996-97",
+   "source": "src 028 facts_used (wikipedia)"
+  },
+  {
+   "claim": "2002 World Cup: 8 goals, both in the 2-0 final against Germany, Golden Boot",
+   "source": "src 028 facts_used (wikipedia)"
+  },
+  {
+   "claim": "Bought 51% of Real Valladolid; three relegations and two promotions under his ownership",
+   "source": "src 028 facts_used (infobae)"
+  },
+  {
+   "claim": "Cruzeiro: bought control December 2021, sold April 2024",
+   "source": "src 028 facts_used (wikipedia)"
+  },
+  {
+   "claim": "2021 interview: called the haircut horrible and apologised to mothers whose sons copied it",
+   "source": "src 028 facts_used (notife.com)"
+  }
+ ],
+ "dropped_or_changed": [
+  "Sports city promise dropped: it did not serve the story.",
+  "The two-nil score and the name Germany are left out of narration; the final opponent appears only as generic kit.",
+  "Purchase year and price of Valladolid and the Cruzeiro purchase month are left out of narration.",
+  "'Two promotions' rests on one source (Infobae), as the editor note says; recheck before publishing.",
+  "'Football's top individual prize', 'Brazil's' and 'Spain's' are plain-language glosses for new viewers.",
+  "Mothers appear only as one adult original character; no children are drawn.",
+  "'Wearing that haircut he scored eight goals' replaced: the notife page says he wore it for only part of the 2002 World Cup.",
+  "Sources re-opened by the fact-checker: Infobae states 51 per cent, three relegations and two promotions; notife has the 'horrible' and apology quotes (page dated March 2021, interview date not given)."
+ ]
+}

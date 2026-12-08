@@ -1,0 +1,98 @@
+{
+ "no": 83,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/083_bayern_reportedly_still_chasing_live.mp4",
+ "total": 37.4,
+ "outro_start": 31.85,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/083/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.266666666666667,
+   "end": 7.266666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/083/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "NEWS",
+   "start": 9.666666666666666,
+   "end": 11.433333333333334,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/083/s03.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 14.533333333333333,
+   "end": 16.533333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/083/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "INTERVIEW",
+   "start": 23.266666666666666,
+   "end": 25.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/083/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "PROVOC",
+   "start": 27.8,
+   "end": 29.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/083/s06.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 29.7,
+   "end": 31.2,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/083/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Liverpool say no",
+   "a": 18.966666666666665,
+   "b": 21.166666666666668
+  },
+  {
+   "text": "Bayern patience",
+   "a": 25.666666666666668,
+   "b": 27.666666666666668
+  }
+ ],
+ "caption_sprites": 99,
+ "whoosh": [
+  0.0,
+  5.116666666666666,
+  9.516666666666666,
+  14.383333333333333,
+  23.116666666666667,
+  27.650000000000002,
+  29.55,
+  31.75
+ ],
+ "shots": 12
+}

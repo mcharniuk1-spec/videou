@@ -1,0 +1,219 @@
+{
+  "total_frames": 755,
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 6.649751,
+      "spoken": "Man United sold him. Nine months later, Scott McCatominay scored the goal that won Napoli the title."
+    },
+    {
+      "start": 6.958333333333333,
+      "end": 17.673549,
+      "spoken": "Napoli started the final day one point above in Turre. Against Akaliari, Apolietano's cross came in behind him. Maketomene twisted in midair and volleyed it home."
+    },
+    {
+      "start": 18.0,
+      "end": 25.187551,
+      "spoken": "Lukaku made it 2 -0, Inter won their game 2, Napoli finished one point clear and lifted their fourth Scudetto."
+    },
+    {
+      "start": 25.666666666666668,
+      "end": 29.33322,
+      "spoken": "That night, Iseriah named McCatominet its player of the season."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.62,
+      "text": "MAN UNITED",
+      "beat": 0
+    },
+    {
+      "start": 0.62,
+      "end": 1.72,
+      "text": "SOLD HIM.",
+      "beat": 0
+    },
+    {
+      "start": 1.72,
+      "end": 3.08,
+      "text": "9 MONTHS LATER,",
+      "beat": 0
+    },
+    {
+      "start": 3.08,
+      "end": 4.04,
+      "text": "SCOTT MCTOMINAY",
+      "beat": 0
+    },
+    {
+      "start": 4.04,
+      "end": 4.84,
+      "text": "SCORED THE GOAL",
+      "beat": 0
+    },
+    {
+      "start": 4.84,
+      "end": 5.38,
+      "text": "THAT WON",
+      "beat": 0
+    },
+    {
+      "start": 5.38,
+      "end": 6.6498,
+      "text": "NAPOLI THE TITLE.",
+      "beat": 0
+    },
+    {
+      "start": 6.9583,
+      "end": 7.6383,
+      "text": "NAPOLI STARTED",
+      "beat": 1
+    },
+    {
+      "start": 7.6383,
+      "end": 8.4383,
+      "text": "THE FINAL DAY",
+      "beat": 1
+    },
+    {
+      "start": 8.4383,
+      "end": 9.3183,
+      "text": "1 POINT ABOVE",
+      "beat": 1
+    },
+    {
+      "start": 9.3183,
+      "end": 10.4983,
+      "text": "INTER.",
+      "beat": 1
+    },
+    {
+      "start": 10.4983,
+      "end": 11.6583,
+      "text": "AGAINST CAGLIARI,",
+      "beat": 1
+    },
+    {
+      "start": 11.6583,
+      "end": 12.8183,
+      "text": "POLITANO’S CROSS",
+      "beat": 1
+    },
+    {
+      "start": 12.8183,
+      "end": 13.2983,
+      "text": "CAME IN",
+      "beat": 1
+    },
+    {
+      "start": 13.2983,
+      "end": 14.4783,
+      "text": "BEHIND HIM.",
+      "beat": 1
+    },
+    {
+      "start": 14.4783,
+      "end": 15.4183,
+      "text": "MCTOMINAY TWISTED",
+      "beat": 1
+    },
+    {
+      "start": 15.4183,
+      "end": 16.1983,
+      "text": "IN MID-AIR",
+      "beat": 1
+    },
+    {
+      "start": 16.1983,
+      "end": 17.0983,
+      "text": "AND VOLLEYED",
+      "beat": 1
+    },
+    {
+      "start": 17.0983,
+      "end": 17.6735,
+      "text": "IT HOME.",
+      "beat": 1
+    },
+    {
+      "start": 18.0,
+      "end": 18.78,
+      "text": "LUKAKU MADE IT",
+      "beat": 2
+    },
+    {
+      "start": 18.78,
+      "end": 19.72,
+      "text": "2–0.",
+      "beat": 2
+    },
+    {
+      "start": 19.72,
+      "end": 20.24,
+      "text": "INTER WON",
+      "beat": 2
+    },
+    {
+      "start": 20.24,
+      "end": 21.52,
+      "text": "THEIR GAME TOO.",
+      "beat": 2
+    },
+    {
+      "start": 21.52,
+      "end": 22.2,
+      "text": "NAPOLI FINISHED",
+      "beat": 2
+    },
+    {
+      "start": 22.2,
+      "end": 23.04,
+      "text": "1 POINT CLEAR",
+      "beat": 2
+    },
+    {
+      "start": 23.04,
+      "end": 23.78,
+      "text": "AND LIFTED",
+      "beat": 2
+    },
+    {
+      "start": 23.78,
+      "end": 25.1876,
+      "text": "THEIR 4TH SCUDETTO.",
+      "beat": 2
+    },
+    {
+      "start": 25.6667,
+      "end": 26.3267,
+      "text": "THAT NIGHT,",
+      "beat": 3
+    },
+    {
+      "start": 26.3267,
+      "end": 27.1467,
+      "text": "SERIE A NAMED",
+      "beat": 3
+    },
+    {
+      "start": 27.1467,
+      "end": 28.1667,
+      "text": "MCTOMINAY ITS",
+      "beat": 3
+    },
+    {
+      "start": 28.1667,
+      "end": 28.6667,
+      "text": "PLAYER OF",
+      "beat": 3
+    },
+    {
+      "start": 28.6667,
+      "end": 29.3332,
+      "text": "THE SEASON.",
+      "beat": 3
+    }
+  ]
+}

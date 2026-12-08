@@ -1,0 +1,103 @@
+{
+ "no": 93,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/093_bruno_guimaraes_faces_his_old_club_n.mp4",
+ "total": 42.833333333333336,
+ "outro_start": 36.28,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.0,
+   "end": 7.0,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 12.2,
+   "end": 13.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 15.733333333333333,
+   "end": 17.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 19.333333333333332,
+   "end": 21.333333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 25.466666666666665,
+   "end": 27.466666666666665,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 30.133333333333333,
+   "end": 31.633333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 33.666666666666664,
+   "end": 35.43333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/093/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "31 for Newcastle",
+   "a": 10.366666666666667,
+   "b": 12.033333333333333
+  }
+ ],
+ "caption_sprites": 104,
+ "whoosh": [
+  0.0,
+  4.85,
+  12.049999999999999,
+  15.583333333333332,
+  19.183333333333334,
+  25.316666666666666,
+  29.983333333333334,
+  33.516666666666666,
+  36.18
+ ],
+ "shots": 14
+}

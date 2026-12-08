@@ -1,0 +1,725 @@
+{
+  "fps": 24,
+  "frames": 673,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "Genuine Nasri and Guardiola cover",
+      "original_upload_in": null,
+      "native_band": null,
+      "main_crop": null
+    },
+    {
+      "first": 10,
+      "end": 36,
+      "camera": "zack-city.mkv",
+      "source_in": 228.9,
+      "source_out": 229.9833333,
+      "context": "Nasri turns to tell what happened when Pep arrived",
+      "original_upload_in": 7498.921,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        428,
+        7,
+        892,
+        566
+      ]
+    },
+    {
+      "first": 36,
+      "end": 66,
+      "camera": "zack-city.mkv",
+      "source_in": 232.4,
+      "source_out": 233.65,
+      "context": "Direct close of Nasri explaining his meeting with Guardiola",
+      "original_upload_in": 7502.421,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        463,
+        17,
+        823,
+        445
+      ]
+    },
+    {
+      "first": 66,
+      "end": 93,
+      "camera": "mylo-kaye-etihad-2021.mp4",
+      "source_in": 3.8,
+      "source_out": 4.925,
+      "context": "Independent 2021 Etihad native aerial with venue context",
+      "original_upload_in": 3.8,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        254,
+        1,
+        736,
+        575
+      ]
+    },
+    {
+      "first": 93,
+      "end": 125,
+      "camera": "zack-city.mkv",
+      "source_in": 235.45,
+      "source_out": 236.7833333,
+      "context": "Nasri’s hands as he recounts the first interview",
+      "original_upload_in": 7505.471,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        415,
+        79,
+        855,
+        597
+      ]
+    },
+    {
+      "first": 125,
+      "end": 152,
+      "camera": "zack-city.mkv",
+      "source_in": 188.85,
+      "source_out": 189.975,
+      "context": "Original table-wide studio camera",
+      "original_upload_in": 7458.871,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        27,
+        38,
+        489,
+        592
+      ]
+    },
+    {
+      "first": 152,
+      "end": 176,
+      "camera": "zack-city.mkv",
+      "source_in": 29.7,
+      "source_out": 30.7,
+      "context": "ZACK actively listens on his native separate camera",
+      "original_upload_in": 7299.721,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        307,
+        7,
+        747,
+        529
+      ]
+    },
+    {
+      "first": 176,
+      "end": 199,
+      "camera": "zack-city.mkv",
+      "source_in": 305.1,
+      "source_out": 306.0583333,
+      "context": "Nasri relays the coach’s demands",
+      "original_upload_in": 7575.121,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        463,
+        17,
+        823,
+        445
+      ]
+    },
+    {
+      "first": 199,
+      "end": 220,
+      "camera": "zack-city.mkv",
+      "source_in": 296.38,
+      "source_out": 297.255,
+      "context": "Original studio close while Nasri recalls the preseason standard",
+      "original_upload_in": 7566.401,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        428,
+        7,
+        892,
+        566
+      ]
+    },
+    {
+      "first": 220,
+      "end": 261,
+      "camera": "mylo-kaye-etihad-2021.mp4",
+      "source_in": 32.8,
+      "source_out": 34.5083333,
+      "context": "Independent Etihad archive, second genuine approach",
+      "original_upload_in": 32.8,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        300,
+        6,
+        780,
+        577
+      ]
+    },
+    {
+      "first": 261,
+      "end": 282,
+      "camera": "zack-city.mkv",
+      "source_in": 263.18,
+      "source_out": 264.055,
+      "context": "Own camera holds Nasri as he recalls his injury and return",
+      "original_upload_in": 7533.201,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        428,
+        7,
+        892,
+        566
+      ]
+    },
+    {
+      "first": 282,
+      "end": 306,
+      "camera": "zack-city.mkv",
+      "source_in": 264.055,
+      "source_out": 265.055,
+      "context": "Original French speech continues on the same actor",
+      "original_upload_in": 7534.076,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        463,
+        17,
+        823,
+        445
+      ]
+    },
+    {
+      "first": 306,
+      "end": 333,
+      "camera": "zack-city.mkv",
+      "source_in": 261.4,
+      "source_out": 262.525,
+      "context": "Nasri straightens in the native guest shot",
+      "original_upload_in": 7531.421,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        463,
+        17,
+        823,
+        445
+      ]
+    },
+    {
+      "first": 333,
+      "end": 357,
+      "camera": "mylo-kaye-etihad-2021.mp4",
+      "source_in": 21.7,
+      "source_out": 22.7,
+      "context": "Independent Etihad archive with real green pitch",
+      "original_upload_in": 21.7,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        300,
+        6,
+        780,
+        577
+      ]
+    },
+    {
+      "first": 357,
+      "end": 381,
+      "camera": "zack-city.mkv",
+      "source_in": 279.7,
+      "source_out": 280.7,
+      "context": "Nasri gestures in his own filmed account",
+      "original_upload_in": 7549.721,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        415,
+        79,
+        855,
+        597
+      ]
+    },
+    {
+      "first": 381,
+      "end": 408,
+      "camera": "zack-city.mkv",
+      "source_in": 84.9,
+      "source_out": 86.025,
+      "context": "Two original independent interview viewpoints",
+      "original_upload_in": 7354.921,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        60,
+        7,
+        518,
+        551
+      ]
+    },
+    {
+      "first": 408,
+      "end": 439,
+      "camera": "zack-city.mkv",
+      "source_in": 303.69,
+      "source_out": 304.9816667,
+      "context": "Nasri punctuates the on-pitch reversal with his authentic hands and gaze",
+      "original_upload_in": 7573.711,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        463,
+        17,
+        823,
+        445
+      ]
+    },
+    {
+      "first": 439,
+      "end": 466,
+      "camera": "zack-city.mkv",
+      "source_in": 309.1,
+      "source_out": 310.225,
+      "context": "Native guest camera on the first weeks under Guardiola",
+      "original_upload_in": 7579.121,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        428,
+        7,
+        892,
+        566
+      ]
+    },
+    {
+      "first": 466,
+      "end": 496,
+      "camera": "zack-city.mkv",
+      "source_in": 193.75,
+      "source_out": 195.0,
+      "context": "The full studio table shows the original interview setup",
+      "original_upload_in": 7463.771,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        27,
+        38,
+        489,
+        592
+      ]
+    },
+    {
+      "first": 496,
+      "end": 523,
+      "camera": "zack-city.mkv",
+      "source_in": 142.1,
+      "source_out": 143.225,
+      "context": "Clean close on Nasri gesturing to the interviewer",
+      "original_upload_in": 7412.121,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        415,
+        79,
+        855,
+        597
+      ]
+    },
+    {
+      "first": 523,
+      "end": 547,
+      "camera": "zack-city.mkv",
+      "source_in": 94.2,
+      "source_out": 95.2,
+      "context": "Nasri’s direct animated reply, no external footage",
+      "original_upload_in": 7364.221,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        463,
+        17,
+        823,
+        445
+      ]
+    },
+    {
+      "first": 547,
+      "end": 571,
+      "camera": "zack-city.mkv",
+      "source_in": 91.6,
+      "source_out": 92.6,
+      "context": "Authentic interview gestures as the decision changes",
+      "original_upload_in": 7361.621,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        428,
+        7,
+        892,
+        566
+      ]
+    },
+    {
+      "first": 571,
+      "end": 597,
+      "camera": "zack-city.mkv",
+      "source_in": 111.3,
+      "source_out": 112.3833333,
+      "context": "Nasri moves his hands on the season-long loan reveal",
+      "original_upload_in": 7381.321,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        415,
+        79,
+        855,
+        597
+      ]
+    },
+    {
+      "first": 597,
+      "end": 621,
+      "camera": "zack-city.mkv",
+      "source_in": 58.2,
+      "source_out": 59.2,
+      "context": "Real guest visibly engaged in his recollections",
+      "original_upload_in": 7328.221,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        463,
+        17,
+        823,
+        445
+      ]
+    },
+    {
+      "first": 621,
+      "end": 673,
+      "camera": "zack-city.mkv",
+      "source_in": 60.8,
+      "source_out": 62.9666667,
+      "context": "Native camera meets his final thought",
+      "original_upload_in": 7330.821,
+      "native_band": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "main_crop": [
+        415,
+        79,
+        855,
+        597
+      ]
+    }
+  ],
+  "caption_pulses": [
+    [
+      10,
+      21,
+      "PEP LEFT"
+    ],
+    [
+      21,
+      51,
+      "SAMIR NASRI OUT"
+    ],
+    [
+      54,
+      71,
+      "A MONTH LATER"
+    ],
+    [
+      71,
+      86,
+      "HE WANTED HIM"
+    ],
+    [
+      86,
+      99,
+      "TO STAY"
+    ],
+    [
+      124,
+      136,
+      "IN JULY"
+    ],
+    [
+      136,
+      165,
+      "2016"
+    ],
+    [
+      168,
+      183,
+      "GUARDIOLA SAID"
+    ],
+    [
+      183,
+      206,
+      "NASRI HADN’T MET"
+    ],
+    [
+      206,
+      240,
+      "CITY’S FITNESS STANDARDS"
+    ],
+    [
+      261,
+      275,
+      "I HADN’T PLAYED"
+    ],
+    [
+      275,
+      290,
+      "FOR SIX MONTHS"
+    ],
+    [
+      290,
+      306,
+      "I WAS HUNGRY"
+    ],
+    [
+      312,
+      323,
+      "THEN CAME"
+    ],
+    [
+      323,
+      338,
+      "15 MINUTES"
+    ],
+    [
+      338,
+      364,
+      "AGAINST WEST HAM"
+    ],
+    [
+      371,
+      386,
+      "IN THAT TIME"
+    ],
+    [
+      386,
+      404,
+      "HE NEARLY SCORED"
+    ],
+    [
+      404,
+      416,
+      "TWICE"
+    ],
+    [
+      440,
+      451,
+      "PEP LEFT"
+    ],
+    [
+      451,
+      470,
+      "THE DOOR OPEN"
+    ],
+    [
+      479,
+      498,
+      "THREE DAYS LATER"
+    ],
+    [
+      498,
+      515,
+      "NASRI JOINED"
+    ],
+    [
+      515,
+      538,
+      "JORGE SAMPAOLI’S"
+    ],
+    [
+      538,
+      545,
+      "SEVILLA"
+    ],
+    [
+      545,
+      559,
+      "ON LOAN"
+    ],
+    [
+      578,
+      591,
+      "HIS CHOICE"
+    ],
+    [
+      591,
+      610,
+      "HE WANTED TO"
+    ],
+    [
+      610,
+      626,
+      "ENJOY PLAYING"
+    ],
+    [
+      626,
+      664,
+      "FOOTBALL AGAIN"
+    ]
+  ],
+  "generated_overlay": {
+    "first": 323,
+    "end": 343,
+    "asset": "art/tactics-clipboard.png",
+    "region": "illustrated tactics board briefly over genuine camera, separated from captions and source mark"
+  },
+  "original_audio": [
+    {
+      "first": 261,
+      "end": 306,
+      "camera": "zack-city.mkv",
+      "source_in": 263.18,
+      "source_out": 265.045,
+      "speaker": "Samir Nasri",
+      "language": "fr",
+      "original_upload_in": 7533.201,
+      "original_upload_out": 7535.066
+    }
+  ],
+  "confirmed_context_cues": [
+    [
+      10,
+      36,
+      "NASRI · APRIL 2023"
+    ],
+    [
+      36,
+      66,
+      "NASRI · APRIL 2023"
+    ],
+    [
+      66,
+      93,
+      "ETIHAD · 2021"
+    ],
+    [
+      220,
+      261,
+      "ETIHAD · 2021"
+    ],
+    [
+      261,
+      282,
+      "NASRI · APRIL 2023"
+    ],
+    [
+      333,
+      357,
+      "ETIHAD · 2021"
+    ]
+  ],
+  "documentary_stills_overlay": []
+}

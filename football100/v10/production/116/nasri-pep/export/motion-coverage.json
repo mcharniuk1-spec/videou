@@ -1,0 +1,26 @@
+{
+  "master": "116-nasri-pep.mp4",
+  "sha256": "bd0808b2c33ae8833430fe2914c61c66064549fd7e420b613f9b037b5369b19c",
+  "fps": 24,
+  "frames": 673,
+  "real_motion_ranges": [
+    [
+      10,
+      323
+    ],
+    [
+      343,
+      673
+    ]
+  ],
+  "generated_ranges": [
+    [
+      323,
+      343
+    ]
+  ],
+  "real_motion_frames": 643,
+  "generated_frames": 20,
+  "real_motion_pct": 95.5423,
+  "generated_pct": 2.9718
+}

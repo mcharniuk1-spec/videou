@@ -1,0 +1,814 @@
+{
+  "duration_s": 31.25,
+  "total_frames": 750,
+  "cuts": 24,
+  "closer_native_windows": 23,
+  "source_matched_frames": 750,
+  "still_only_frames": 0,
+  "all_overlay_frames": 67,
+  "authentic_photo_overlay_frames": 16,
+  "clean_moving_frames": 683,
+  "original_quote_correlation": 0.81988,
+  "clean_moving_percent": 91.06666666666666,
+  "generated_overlay_frames": 37,
+  "generated_overlay_percent": 4.933333333333334,
+  "near_identical_clean_frames": [],
+  "srt_cues": 36,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -13.9,
+  "true_peak_dbfs": -1.4,
+  "media_sha256": {
+    "9xt17i6APTY.mp4": "9c537788eb54ea127cb828f689a0fff8e7df8785c5356ea97ea988af27097956",
+    "BBWIPL66Fpc.mp4": "baaa708f2fea9033d51d8b61d700c508edb49b202451dbb2397fd24b21d0f448",
+    "LPDjS8fs9H0.mp4": "7b180c85178b7a361b180be0eef974f966e59a18a4d8d6ab5360706900e4744d",
+    "archimadrid-lmillan-2022-19.jpg": "34648c79ce8a7a5f0254d49e14703790a5a60ae0c8877f2d587bb1cf71326809",
+    "archimadrid-lmillan-2022-50.jpg": "08e8993c6a4b1e0121204809be90a14302e80da606e780cd89d4ca47a887fd62",
+    "9xt17i6APTY-audio.m4a": "8daa13ab258dc2594fde0ff0bb4148a80de834727afb569308f61ec2482bba31"
+  },
+  "master_sha256": "d3f7a715a3b918045b6e49edd645244737f18b95e64622114ec04de35e40b32c",
+  "camera_checks": [
+    {
+      "first": 0,
+      "end": 32,
+      "camera": "unveiling",
+      "source_in": 127.04,
+      "source_out": 128.373333,
+      "scene": "Courtois carries a ball onto the Bernabéu pitch at his unveiling",
+      "native_crop": [
+        286,
+        12,
+        840,
+        577
+      ],
+      "picture_window": [
+        0,
+        232,
+        1080,
+        1100
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 2.03379,
+      "max_original_mark_mae_luma": 1.38547
+    },
+    {
+      "first": 32,
+      "end": 51,
+      "camera": "unveiling",
+      "source_in": 128.46,
+      "source_out": 129.251667,
+      "scene": "The new goalkeeper waves to the fans on the pitch",
+      "native_crop": [
+        274,
+        0,
+        810,
+        557
+      ],
+      "picture_window": [
+        0,
+        220,
+        1080,
+        1124
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 19,
+      "max_mae_rgb": 2.23558,
+      "max_original_mark_mae_luma": 1.35588
+    },
+    {
+      "first": 51,
+      "end": 81,
+      "camera": "interview",
+      "source_in": 39.82,
+      "source_out": 41.07,
+      "scene": "Courtois speaks on the day of his move to Real Madrid",
+      "native_crop": [
+        71,
+        0,
+        557,
+        478
+      ],
+      "picture_window": [
+        0,
+        230,
+        1080,
+        1064
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 30,
+      "max_mae_rgb": 2.32826,
+      "max_original_mark_mae_luma": 1.46601
+    },
+    {
+      "first": 81,
+      "end": 114,
+      "camera": "unveiling",
+      "source_in": 86.63,
+      "source_out": 88.005,
+      "scene": "Dark tunnel as the new player approaches the pitch",
+      "native_crop": [
+        300,
+        28,
+        917,
+        595
+      ],
+      "picture_window": [
+        0,
+        240,
+        1080,
+        992
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 33,
+      "max_mae_rgb": 1.8515,
+      "max_original_mark_mae_luma": 1.85689
+    },
+    {
+      "first": 114,
+      "end": 143,
+      "camera": "unveiling",
+      "source_in": 12.46,
+      "source_out": 13.668333,
+      "scene": "Courtois and Florentino Pérez by the trophy display",
+      "native_crop": [
+        360,
+        0,
+        954,
+        594
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        1080
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 2.81697,
+      "max_original_mark_mae_luma": 1.53491
+    },
+    {
+      "first": 143,
+      "end": 176,
+      "camera": "unveiling",
+      "source_in": 80.45,
+      "source_out": 81.825,
+      "scene": "Courtois waits in his dark goalkeeping kit",
+      "native_crop": [
+        259,
+        0,
+        795,
+        587
+      ],
+      "picture_window": [
+        0,
+        224,
+        1080,
+        1184
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 33,
+      "max_mae_rgb": 1.60998,
+      "max_original_mark_mae_luma": 1.58944
+    },
+    {
+      "first": 176,
+      "end": 210,
+      "camera": "unveiling",
+      "source_in": 84.5,
+      "source_out": 85.916667,
+      "scene": "Close-up of the goalkeeper gloves and ball in the tunnel",
+      "native_crop": [
+        262,
+        13,
+        824,
+        603
+      ],
+      "picture_window": [
+        0,
+        244,
+        1080,
+        1132
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 34,
+      "max_mae_rgb": 1.87427,
+      "max_original_mark_mae_luma": 1.9732
+    },
+    {
+      "first": 210,
+      "end": 242,
+      "camera": "interview",
+      "source_in": 55.63,
+      "source_out": 56.963333,
+      "scene": "A close angle on Courtois during his introduction interview",
+      "native_crop": [
+        64,
+        0,
+        543,
+        480
+      ],
+      "picture_window": [
+        0,
+        232,
+        1080,
+        1084
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 2.28606,
+      "max_original_mark_mae_luma": 1.35359
+    },
+    {
+      "first": 242,
+      "end": 276,
+      "camera": "unveiling",
+      "source_in": 14.62,
+      "source_out": 16.036667,
+      "scene": "Courtois and Pérez hold up the club shirt in the trophy room",
+      "native_crop": [
+        261,
+        8,
+        891,
+        599
+      ],
+      "picture_window": [
+        0,
+        239,
+        1080,
+        1012
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 34,
+      "max_mae_rgb": 2.74432,
+      "max_original_mark_mae_luma": 1.51079
+    },
+    {
+      "first": 276,
+      "end": 311,
+      "camera": "unveiling",
+      "source_in": 5.81,
+      "source_out": 7.268333,
+      "scene": "Courtois sits for the official signing",
+      "native_crop": [
+        274,
+        0,
+        953,
+        608
+      ],
+      "picture_window": [
+        0,
+        244,
+        1080,
+        968
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 35,
+      "max_mae_rgb": 2.34168,
+      "max_original_mark_mae_luma": 1.40265
+    },
+    {
+      "first": 311,
+      "end": 348,
+      "camera": "unveiling",
+      "source_in": 8.52,
+      "source_out": 10.061667,
+      "scene": "Both sign the contract in front of the club-owned camera",
+      "native_crop": [
+        163,
+        0,
+        911,
+        598
+      ],
+      "picture_window": [
+        0,
+        246,
+        1080,
+        864
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 37,
+      "max_mae_rgb": 2.10657,
+      "max_original_mark_mae_luma": 1.14549
+    },
+    {
+      "first": 348,
+      "end": 380,
+      "camera": "unveiling",
+      "source_in": 17.83,
+      "source_out": 19.163333,
+      "scene": "A close up of the shirt presented by Pérez and Courtois",
+      "native_crop": [
+        242,
+        10,
+        887,
+        597
+      ],
+      "picture_window": [
+        0,
+        244,
+        1080,
+        984
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 2.02971,
+      "max_original_mark_mae_luma": 1.70554
+    },
+    {
+      "first": 380,
+      "end": 414,
+      "camera": "interview",
+      "source_in": 164.72,
+      "source_out": 166.136667,
+      "scene": "Courtois discusses what it takes to win trophies",
+      "native_crop": [
+        86,
+        2,
+        572,
+        483
+      ],
+      "picture_window": [
+        0,
+        232,
+        1080,
+        1068
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 34,
+      "max_mae_rgb": 2.4365,
+      "max_original_mark_mae_luma": 1.45255
+    },
+    {
+      "first": 414,
+      "end": 445,
+      "camera": "training",
+      "source_in": 24.13,
+      "source_out": 25.421667,
+      "scene": "The Madrid goalkeepers start the 2020 session at Valdebebas",
+      "native_crop": [
+        310,
+        0,
+        891,
+        599
+      ],
+      "picture_window": [
+        0,
+        235,
+        1080,
+        1112
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 2.46034,
+      "max_original_mark_mae_luma": 1.43464
+    },
+    {
+      "first": 445,
+      "end": 472,
+      "camera": "training",
+      "source_in": 40.98,
+      "source_out": 42.105,
+      "scene": "The camera frames a goalkeeper in front of the net",
+      "native_crop": [
+        171,
+        19,
+        883,
+        608
+      ],
+      "picture_window": [
+        0,
+        252,
+        1080,
+        892
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 27,
+      "max_mae_rgb": 2.67575,
+      "max_original_mark_mae_luma": 1.26822
+    },
+    {
+      "first": 472,
+      "end": 499,
+      "camera": "training",
+      "source_in": 76.22,
+      "source_out": 77.345,
+      "scene": "The goalkeeper moves quickly through the marked drill",
+      "native_crop": [
+        294,
+        0,
+        955,
+        602
+      ],
+      "picture_window": [
+        0,
+        243,
+        1080,
+        984
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 27,
+      "max_mae_rgb": 2.33807,
+      "max_original_mark_mae_luma": 1.68833
+    },
+    {
+      "first": 499,
+      "end": 536,
+      "camera": "training",
+      "source_in": 92.45,
+      "source_out": 93.991667,
+      "scene": "Native pitch-level footage of a goalkeeper diving in practice",
+      "native_crop": [
+        287,
+        0,
+        949,
+        608
+      ],
+      "picture_window": [
+        0,
+        233,
+        1080,
+        992
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 37,
+      "max_mae_rgb": 2.67475,
+      "max_original_mark_mae_luma": 1.74461
+    },
+    {
+      "first": 536,
+      "end": 560,
+      "camera": "training",
+      "source_in": 104.62,
+      "source_out": 105.62,
+      "scene": "Wide low camera on the club’s goalkeeper drill",
+      "native_crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "picture_window": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "compared_frames": 24,
+      "max_mae_rgb": 1.93383,
+      "max_original_mark_mae_luma": 1.21607
+    },
+    {
+      "first": 560,
+      "end": 592,
+      "camera": "unveiling",
+      "source_in": 149.48,
+      "source_out": 150.813333,
+      "scene": "Courtois waves with the ball in front of Bernabéu fans",
+      "native_crop": [
+        263,
+        0,
+        913,
+        607
+      ],
+      "picture_window": [
+        0,
+        244,
+        1080,
+        1008
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 32,
+      "max_mae_rgb": 3.76743,
+      "max_original_mark_mae_luma": 1.67034
+    },
+    {
+      "first": 592,
+      "end": 623,
+      "camera": "unveiling",
+      "source_in": 100.1,
+      "source_out": 101.391667,
+      "scene": "The new Madrid goalkeeper emerges from the stadium tunnel",
+      "native_crop": [
+        287,
+        0,
+        880,
+        580
+      ],
+      "picture_window": [
+        0,
+        219,
+        1080,
+        1056
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 2.2514,
+      "max_original_mark_mae_luma": 1.78394
+    },
+    {
+      "first": 623,
+      "end": 652,
+      "camera": "interview",
+      "source_in": 270.24,
+      "source_out": 271.448333,
+      "scene": "Courtois speaks close to the camera in the trophy room",
+      "native_crop": [
+        55,
+        0,
+        561,
+        488
+      ],
+      "picture_window": [
+        0,
+        220,
+        1080,
+        1040
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 29,
+      "max_mae_rgb": 2.29494,
+      "max_original_mark_mae_luma": 1.39017
+    },
+    {
+      "first": 652,
+      "end": 685,
+      "camera": "unveiling",
+      "source_in": 140.43,
+      "source_out": 141.805,
+      "scene": "Courtois signals to the home crowd in full goalkeeping gear",
+      "native_crop": [
+        285,
+        0,
+        907,
+        583
+      ],
+      "picture_window": [
+        0,
+        224,
+        1080,
+        1012
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 33,
+      "max_mae_rgb": 2.54454,
+      "max_original_mark_mae_luma": 1.36764
+    },
+    {
+      "first": 685,
+      "end": 716,
+      "camera": "unveiling",
+      "source_in": 171.22,
+      "source_out": 172.511667,
+      "scene": "Courtois walks towards the goal at his unveiling",
+      "native_crop": [
+        178,
+        0,
+        900,
+        599
+      ],
+      "picture_window": [
+        0,
+        253,
+        1080,
+        896
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 31,
+      "max_mae_rgb": 2.74319,
+      "max_original_mark_mae_luma": 1.49282
+    },
+    {
+      "first": 716,
+      "end": 750,
+      "camera": "unveiling",
+      "source_in": 129.32,
+      "source_out": 130.736667,
+      "scene": "Close sunlit face of Courtois after greeting the Bernabéu",
+      "native_crop": [
+        260,
+        0,
+        811,
+        580
+      ],
+      "picture_window": [
+        0,
+        220,
+        1080,
+        1136
+      ],
+      "original_mark_box": [
+        950,
+        15,
+        1066,
+        133
+      ],
+      "original_mark_position": [
+        950,
+        4
+      ],
+      "compared_frames": 34,
+      "max_mae_rgb": 2.20473,
+      "max_original_mark_mae_luma": 1.35873
+    }
+  ]
+}

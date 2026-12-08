@@ -1,0 +1,422 @@
+[
+ {
+  "id": "m01",
+  "desc": "Dembele spot-kick v Roma, live wide angle: run-up, strike at t_event, keeper dives, scorebug 61:27 PSG 1-1 ROM (UCL MD5, 25 Nov 2026). Kicker is Dembele by sequence (cut to #10 DEMBELE immediately after, GOAL graphic).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=t44GB6UeeDM",
+  "title": "Match nul face à l'AS ROMA - Le résumé",
+  "channel": "PSG - Paris Saint-Germain (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 3.92,
+  "t_event": 3.25,
+  "in": 0.9,
+  "out": 3.92,
+  "subject_hint": {
+   "t": 3.25,
+   "bbox": [
+    0.31,
+    0.49,
+    0.08,
+    0.12
+   ],
+   "how_identified": "sequence continuity: ball placed -> strike -> next shot shows #10 DEMBELE back + GOAL graphic; kicker too small for face/shirt"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Subject small in wide shot: needs punch-in/track. Scorebug top-left, small PSG crest top-right (own channel). Same angle exists in Roma feed (71.6-75.7 s of wVxDDEYlgbY) but not cut."
+ },
+ {
+  "id": "m02",
+  "desc": "Dembele #10 (name+number on back) turning after the penalty, GOAL graphic, hug with team mates (2-1).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=t44GB6UeeDM",
+  "title": "Match nul face à l'AS ROMA - Le résumé",
+  "channel": "PSG - Paris Saint-Germain (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 3.32,
+  "t_event": null,
+  "in": 0.0,
+  "out": 3.3,
+  "subject_hint": {
+   "t": 0.4,
+   "bbox": [
+    0.48,
+    0.52,
+    0.37,
+    0.47
+   ],
+   "how_identified": "#10 and DEMBELE on shirt back, face visible 0.9 s; scoreboard flips to 2-1 at 1.9 s"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Celebration clip; GOAL banner at ~1.6 s, scoreboard 2-1 at ~2.9 s. Doue is NOT in it (he is injured); the hugging players are #12 and #24 (names not verified)."
+ },
+ {
+  "id": "m03",
+  "desc": "Replay from behind/side: Dembele #10 run-up and strike of the penalty (contact at t_event), Roma keeper (yellow) dives the wrong way, ball in the net. Best clip of the exact spot-kick.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=t44GB6UeeDM",
+  "title": "Match nul face à l'AS ROMA - Le résumé",
+  "channel": "PSG - Paris Saint-Germain (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 3.04,
+  "t_event": 1.12,
+  "in": 0.0,
+  "out": 3.04,
+  "subject_hint": {
+   "t": 1.12,
+   "bbox": [
+    0.11,
+    0.41,
+    0.19,
+    0.27
+   ],
+   "how_identified": "#10 on shirt, same sequence as m01/m02"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Only a tiny PSG crest top-right; no scorebug. Strike 1.12 s, keeper dive 1.4-2.2 s, ball in net by ~2.9 s. Roma #5, #22, #43, #18 visible (no hero conflict). Camera pans: good for punch-in."
+ },
+ {
+  "id": "m04",
+  "desc": "59th-minute attack: PSG ball carrier runs at the Roma keeper in yellow, is brought down on the edge of the box, second PSG player follows up and the keeper gets the ball. Scorebug 59:00-59:05. Probable 'solo chance after coming on' but carrier identity NOT verified.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=wVxDDEYlgbY",
+  "title": "PSG 2-2 ROMA | UCL HIGHLIGHTS 2026-27",
+  "channel": "AS Roma (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 4.72,
+  "t_event": 2.1,
+  "in": 0.0,
+  "out": 4.72,
+  "subject_hint": {
+   "t": 1.6,
+   "bbox": [
+    0.42,
+    0.68,
+    0.05,
+    0.12
+   ],
+   "how_identified": "NOT verified; wide shot, carrier too small. Dembele is seen next to the carded Roma defender 10 s later (m05) at 59:14"
+  },
+  "quality": 2,
+  "has_burned_in_graphics": true,
+  "notes": "Eurobet.live watermark top-right + scorebug. Foul contact ~2.1 s. Do not caption this as 'Hakimi fouled' or 'saved by Svilar' without another source: nothing in the frames names the players."
+ },
+ {
+  "id": "m05",
+  "desc": "Referee shows a yellow card to the Roma captain, Dembele (PSG #10, face visible) stands beside them. Scorebug 59:14 PSG 1-1 ROM. Confirms Dembele is on the pitch at 59'.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=wVxDDEYlgbY",
+  "title": "PSG 2-2 ROMA | UCL HIGHLIGHTS 2026-27",
+  "channel": "AS Roma (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 1.16,
+  "t_event": 0.3,
+  "in": 0.0,
+  "out": 1.16,
+  "subject_hint": {
+   "t": 0.5,
+   "bbox": [
+    0.0,
+    0.38,
+    0.19,
+    0.62
+   ],
+   "how_identified": "face recognised (see also m09 close-up); PSG away-dark kit with Qatar Airways"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Short; Dembele is at the left edge, partly cut: reframe with a left-biased crop. Eurobet watermark top-right."
+ },
+ {
+  "id": "m06",
+  "desc": "Top-down tactical camera of the penalty: kicker runs in, keeper (yellow) dives, ball placed. Unique angle, subjects are dots.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=wVxDDEYlgbY",
+  "title": "PSG 2-2 ROMA | UCL HIGHLIGHTS 2026-27",
+  "channel": "AS Roma (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 1.84,
+  "t_event": 0.67,
+  "in": 0.0,
+  "out": 1.84,
+  "subject_hint": {
+   "t": 0.7,
+   "bbox": [
+    0.44,
+    0.3,
+    0.1,
+    0.2
+   ],
+   "how_identified": "NOT identified (top-down); ties to the penalty by timing (61:27 -> goal 2-1 at 77.8 s of source)"
+  },
+  "quality": 2,
+  "has_burned_in_graphics": true,
+  "notes": "Use only as a graphic-style cutaway; Eurobet watermark. Kick at ~0.7 s, keeper down by 1.0 s."
+ },
+ {
+  "id": "m07",
+  "desc": "VAR 'POTENTIAL PENALTY REVIEW' split-screen (two angles + VAR booth) then the referee signalling, whistling and pointing: the Roma penalty check, 76th minute. Ends on the back of a PSG player (#10-looking, name unreadable).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=wVxDDEYlgbY",
+  "title": "PSG 2-2 ROMA | UCL HIGHLIGHTS 2026-27",
+  "channel": "AS Roma (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 7.2,
+  "t_event": null,
+  "in": 0.0,
+  "out": 7.2,
+  "subject_hint": {
+   "t": 3.0,
+   "bbox": [
+    0.3,
+    0.3,
+    0.4,
+    0.6
+   ],
+   "how_identified": "referee and graphic readable; players not named"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "VAR graphic and Eurobet watermark burned in (usable: it IS the story). Frames 0-2.0 s = review screens, 2.0-6.5 s = referee closeups, last 0.7 s = PSG player back."
+ },
+ {
+  "id": "m08",
+  "desc": "Malen penalty sequence (Roma 2-2): Malen close-up (bald, white-gold Roma shirt), behind-goal camera (keeper in red dives), then side replay with Malen #14 striking, keeper down, Dembele #10 and Roma #5/#22 watching.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=wVxDDEYlgbY",
+  "title": "PSG 2-2 ROMA | UCL HIGHLIGHTS 2026-27",
+  "channel": "AS Roma (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 6.88,
+  "t_event": 4.2,
+  "in": 0.0,
+  "out": 6.88,
+  "subject_hint": {
+   "t": 4.2,
+   "bbox": [
+    0.5,
+    0.35,
+    0.08,
+    0.45
+   ],
+   "how_identified": "Roma #14 in side replay; name not printed. Dembele #10 (PSG) stands at the right of the side replay"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Two strikes: behind-goal cam contact at ~2.2 s (keeper dive 2.5-3.2 s), side replay contact ~4.2 s. Dembele visible right of frame 4.5-6.9 s (bbox [0.80,0.28,0.06,0.3]). Eurobet watermark top-right."
+ },
+ {
+  "id": "m09",
+  "desc": "Dembele close-up before an earlier-season penalty at Strasbourg (Ligue 1, 17 Oct 2026): intense face, profile. Great reaction cutaway.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=Xd_qKvnCJso",
+  "title": "RC STRASBOURG ALSACE - PARIS SAINT-GERMAIN (1-3) | Week 7 - Ligue 1 McDonald's 26/27",
+  "channel": "Ligue 1 McDonald's (official)",
+  "published": "2026-10-18",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 2.4,
+  "t_event": null,
+  "in": 0.0,
+  "out": 2.4,
+  "subject_hint": {
+   "t": 1.0,
+   "bbox": [
+    0.05,
+    0.0,
+    0.55,
+    1.0
+   ],
+   "how_identified": "face + O.DEMBELE 10 on shirt in m10, same shot sequence (continuous, 5 s later)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Small Ligue 1 scorebug top-left (RCSA 1-0 PSG 71:34). Use only as 'Dembele, concentrating' cutaway, not as the Roma match (date/opponent differ: label 'Strasbourg, Oct 2026')."
+ },
+ {
+  "id": "m10",
+  "desc": "Dembele (O.DEMBELE 10) walks to the spot, run-up, strikes the penalty, keeper dives, Dembele turns away (Strasbourg v PSG, 17 Oct 2026, 72nd min). Name and number on the shirt back.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=Xd_qKvnCJso",
+  "title": "RC STRASBOURG ALSACE - PARIS SAINT-GERMAIN (1-3) | Week 7 - Ligue 1 McDonald's 26/27",
+  "channel": "Ligue 1 McDonald's (official)",
+  "published": "2026-10-18",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 6.08,
+  "t_event": 3.8,
+  "in": 0.0,
+  "out": 6.08,
+  "subject_hint": {
+   "t": 3.8,
+   "bbox": [
+    0.01,
+    0.26,
+    0.2,
+    0.61
+   ],
+   "how_identified": "O.DEMBELE and 10 printed on the shirt, readable"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Only the first 0.2 s carries the Ligue 1 scorebug. Different match (Strasbourg): archive/'back in October' usage only. Back view from behind goal; keeper orange, Reyna #10 (Strasbourg) is standing in frame."
+ },
+ {
+  "id": "m11",
+  "desc": "Dembele celebrates with arms out and index finger up, hugs Doue (#14) after PSG's goal at Strasbourg; very relevant as Doue is now out with an ACL rupture.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=Xd_qKvnCJso",
+  "title": "RC STRASBOURG ALSACE - PARIS SAINT-GERMAIN (1-3) | Week 7 - Ligue 1 McDonald's 26/27",
+  "channel": "Ligue 1 McDonald's (official)",
+  "published": "2026-10-18",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 2.56,
+  "t_event": null,
+  "in": 0.0,
+  "out": 2.56,
+  "subject_hint": {
+   "t": 1.2,
+   "bbox": [
+    0.15,
+    0.35,
+    0.7,
+    0.64
+   ],
+   "how_identified": "O.DEMBELE 10 on shirt, D.DOUE 14 on the next player"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Ligue 1 scorebug/BUT banner burned in top-left (small). Strasbourg player in blue crosses the frame at ~1.7 s."
+ },
+ {
+  "id": "m12",
+  "desc": "PSG bench celebrating the goal; the grey-haired man in the dark jacket in the centre is probably Luis Enrique (NOT verified, no caption).",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=Xd_qKvnCJso",
+  "title": "RC STRASBOURG ALSACE - PARIS SAINT-GERMAIN (1-3) | Week 7 - Ligue 1 McDonald's 26/27",
+  "channel": "Ligue 1 McDonald's (official)",
+  "published": "2026-10-18",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 1.56,
+  "t_event": null,
+  "in": 0.0,
+  "out": 1.56,
+  "subject_hint": {
+   "t": 0.8,
+   "bbox": [
+    0.45,
+    0.1,
+    0.25,
+    0.8
+   ],
+   "how_identified": "NOT verified"
+  },
+  "quality": 2,
+  "has_burned_in_graphics": true,
+  "notes": "Use as 'PSG bench' only. Scorebug + BUT banner top-left."
+ },
+ {
+  "id": "m13",
+  "desc": "4K clip: Dembele (#10) scores at Man City (UCL, 15 Oct 2026, 31st minute, 0-2). He meets the ball at the edge of the six-yard box, keeper (orange) dives, ball in the net. Hakimi (#2) next to him.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m13.mp4",
+  "src_url": "https://www.youtube.com/watch?v=GiK8cwvu9BE",
+  "title": "HIGHLIGHTS | Man City 2-4 PSG | Six goal thriller at the Etihad!",
+  "channel": "Man City (official)",
+  "published": "2026-10-15",
+  "res": "3840x2160 (2160p (3840x2160, VP9 source re-encoded H.264 CRF10))",
+  "fps": 25.0,
+  "duration_s": 2.48,
+  "t_event": 1.15,
+  "in": 0.0,
+  "out": 2.48,
+  "subject_hint": {
+   "t": 1.15,
+   "bbox": [
+    0.31,
+    0.52,
+    0.22,
+    0.46
+   ],
+   "how_identified": "#10 on the PSG shirt, no name visible; PSG #2 (Hakimi) beside him; scoreboard 31:17 MCI 0-2 PSG right after"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "No graphics inside the clip (scoreboard only appears right after). Ball touched at 1.15 s (looks like a header/glanced finish), keeper dive 1.3-2.0 s, ball in net by ~2.35 s. 4K gives room for a 9:16 punch-in without upscaling."
+ },
+ {
+  "id": "m14",
+  "desc": "Hakimi (hands over mouth, stunned, after the Malen penalty 2-2) then the back of ZAIRE-EMERY (name readable). Reaction cutaway: the winning run ends.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m14.mp4",
+  "src_url": "https://www.youtube.com/watch?v=t44GB6UeeDM",
+  "title": "Match nul face à l'AS ROMA - Le résumé",
+  "channel": "PSG - Paris Saint-Germain (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 1.36,
+  "t_event": null,
+  "in": 0.0,
+  "out": 0.62,
+  "subject_hint": {
+   "t": 0.3,
+   "bbox": [
+    0.1,
+    0.1,
+    0.55,
+    0.9
+   ],
+   "how_identified": "Hakimi by facial likeness only (no caption text); ZAIRE-EMERY readable on shirt from 1.0 s"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Hakimi face usable 0.0-0.62 s only; 0.7-1.36 s is Zaire-Emery's back (use as 'PSG players dejected'). Scorebug 90:00 PSG 2-2 ROM +5."
+ },
+ {
+  "id": "m15",
+  "desc": "Full-time dejection: PSG players with heads down (85-91 s of source), rain, three shots. Final whistle mood: perfect run over.",
+  "file": "<VIDEO_OPS>/research/football100/v13/work/p06/raw/m15.mp4",
+  "src_url": "https://www.youtube.com/watch?v=t44GB6UeeDM",
+  "title": "Match nul face à l'AS ROMA - Le résumé",
+  "channel": "PSG - Paris Saint-Germain (official)",
+  "published": "2026-11-26",
+  "res": "1920x1080 (1080p)",
+  "fps": 25.0,
+  "duration_s": 5.8,
+  "t_event": null,
+  "in": 0.0,
+  "out": 5.8,
+  "subject_hint": {
+   "t": 2.0,
+   "bbox": [
+    0.2,
+    0.1,
+    0.6,
+    0.9
+   ],
+   "how_identified": "players NOT identified by name (one has long hair, one applauds); do not caption names"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Scorebug only in the first shot. Last 0.1 s is a cut; no clean-out needed."
+ }
+]

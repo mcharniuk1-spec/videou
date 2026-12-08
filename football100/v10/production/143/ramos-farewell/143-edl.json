@@ -1,0 +1,117 @@
+{
+  "fps": 24,
+  "frames": 755,
+  "shots": [
+    {
+      "first": 0,
+      "end": 10,
+      "camera": null,
+      "source_in": null,
+      "source_out": null,
+      "context": "farewell cover with Ramos, P\u00e9rez, and actual trophy display"
+    },
+    {
+      "first": 10,
+      "end": 71,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 803.85,
+      "source_out": 806.391667,
+      "context": "Ramos beside a European Cup, filmed from table height"
+    },
+    {
+      "first": 71,
+      "end": 135,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 790.15,
+      "source_out": 792.816667,
+      "context": "camera pulls back to reveal the trophy display"
+    },
+    {
+      "first": 135,
+      "end": 196,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 656.69,
+      "source_out": 659.231667,
+      "context": "tight portrait of Ramos at the farewell"
+    },
+    {
+      "first": 196,
+      "end": 266,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 765.3,
+      "source_out": 768.216667,
+      "context": "Ramos walks beside the trophy table"
+    },
+    {
+      "first": 266,
+      "end": 338,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 784.8,
+      "source_out": 787.8,
+      "context": "Ramos settles between the European Cups"
+    },
+    {
+      "first": 338,
+      "end": 407,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 618.85,
+      "source_out": 621.725,
+      "context": "P\u00e9rez and Ramos show the badge box to photographers"
+    },
+    {
+      "first": 407,
+      "end": 472,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 631.64,
+      "source_out": 634.348333,
+      "context": "P\u00e9rez attaches the club badge to Ramos\u2019s jacket"
+    },
+    {
+      "first": 472,
+      "end": 532,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 777.1,
+      "source_out": 779.6,
+      "context": "camera tracks Ramos through the line of cups"
+    },
+    {
+      "first": 532,
+      "end": 598,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 665.7,
+      "source_out": 668.45,
+      "context": "side-angle portrait of Ramos and P\u00e9rez during the farewell"
+    },
+    {
+      "first": 598,
+      "end": 662,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 641.5,
+      "source_out": 644.166667,
+      "context": "Ramos and P\u00e9rez stand next to each other"
+    },
+    {
+      "first": 662,
+      "end": 717,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 796.02,
+      "source_out": 798.311667,
+      "context": "wide trophy table before the last portrait"
+    },
+    {
+      "first": 717,
+      "end": 755,
+      "camera": "real-madrid-farewell.mp4",
+      "source_in": 808.66,
+      "source_out": 810.243333,
+      "context": "Ramos smiles beside the silverware"
+    }
+  ],
+  "trophy_pulse_first": 41,
+  "generated_overlay": {
+    "first": 618,
+    "end": 640,
+    "asset": "hourglass.png",
+    "region": "lower right margin, below complete original picture"
+  }
+}

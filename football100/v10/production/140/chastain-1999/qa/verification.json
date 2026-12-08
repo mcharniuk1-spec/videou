@@ -1,0 +1,209 @@
+{
+  "duration_s": 32.0,
+  "total_frames": 768,
+  "cuts": 16,
+  "moving_source_frames": 768,
+  "still_only_frames": 0,
+  "all_overlay_frames": 66,
+  "all_overlay_pct": 8.59375,
+  "generated_overlay_frames": 28,
+  "generated_overlay_pct": 3.6458333333333335,
+  "clean_motion_frames": 702,
+  "clean_motion_pct": 91.40625,
+  "near_identical_source_frames": [
+    727
+  ],
+  "strictly_changed_clean_pct": 91.27604166666667,
+  "srt_cues": 47,
+  "thumbnail_frame": 10,
+  "thumbnail_s": 0.4166666666666667,
+  "loudness_lufs": -14.1,
+  "true_peak_dbfs": -2.7,
+  "media_sha256": {
+    "whtv-1999-rose-bowl-locker.mp4": "3702540ab604f4635a3f5f174befd33905dff9dbbf296e4a85df35d6992274a3",
+    "whtv-1999-white-house-meeting.mp4": "68ca9f1afbddcff567e6951753dd26714a948c87d12b53f61c3b0dd71974f2cc",
+    "whtv-1999-world-cup-reception.webm": "9f479ab943efe9b11b257eba134204ef33d762aabea31debe15bdce3834125ec",
+    "P74327-29-original.jpg": "1af696b082d88ce433d2fa49fab74cdfd291f1044ba4ba2eff852a5f25bbdd69",
+    "P74327-35-original.jpg": "848de344fdf84b277e9ccd394d8bfc79ed853952b39c926824ee11053b86c63e",
+    "P74337-20-original.jpg": "29a5fc550d1ce25034e99137b99518b9cf442bf7df323b421888bbc5f10cfe28"
+  },
+  "master_sha256": "2f18ab8af3f1e369aa998bbee7d8f9290845d79293b5856e154b21fd598f8c62",
+  "camera_frame_checks": [
+    {
+      "first": 0,
+      "end": 54,
+      "camera": "meeting",
+      "source_in": 223.28,
+      "source_out": 225.53,
+      "scene": "Brandi Chastain in lavender waits, then shakes hands",
+      "compared_frames": 54,
+      "max_mae_rgb": 1.66477,
+      "mean_mae_rgb": 1.58536
+    },
+    {
+      "first": 54,
+      "end": 105,
+      "camera": "meeting",
+      "source_in": 235.22,
+      "source_out": 237.345,
+      "scene": "Chastain seen clearly again across the State Dining Room",
+      "compared_frames": 51,
+      "max_mae_rgb": 1.62484,
+      "mean_mae_rgb": 1.54942
+    },
+    {
+      "first": 105,
+      "end": 154,
+      "camera": "locker",
+      "source_in": 153.33,
+      "source_out": 155.371667,
+      "scene": "U.S. locker room after the Rose Bowl final",
+      "compared_frames": 49,
+      "max_mae_rgb": 1.84386,
+      "mean_mae_rgb": 1.65496
+    },
+    {
+      "first": 154,
+      "end": 205,
+      "camera": "locker",
+      "source_in": 182.18,
+      "source_out": 184.305,
+      "scene": "U.S. team members in yellow with champions’ medals",
+      "compared_frames": 51,
+      "max_mae_rgb": 1.74577,
+      "mean_mae_rgb": 1.61724
+    },
+    {
+      "first": 205,
+      "end": 253,
+      "camera": "locker",
+      "source_in": 16.12,
+      "source_out": 18.12,
+      "scene": "China players in their Rose Bowl locker room after the final",
+      "compared_frames": 48,
+      "max_mae_rgb": 1.67191,
+      "mean_mae_rgb": 1.53174
+    },
+    {
+      "first": 253,
+      "end": 305,
+      "camera": "locker",
+      "source_in": 121.0,
+      "source_out": 123.166667,
+      "scene": "China players in red emerge from a group after the match",
+      "compared_frames": 52,
+      "max_mae_rgb": 1.63995,
+      "mean_mae_rgb": 1.53259
+    },
+    {
+      "first": 305,
+      "end": 348,
+      "camera": "locker",
+      "source_in": 198.95,
+      "source_out": 200.741667,
+      "scene": "Back to the champions in the U.S. dressing room",
+      "compared_frames": 43,
+      "max_mae_rgb": 1.65935,
+      "mean_mae_rgb": 1.5761
+    },
+    {
+      "first": 348,
+      "end": 396,
+      "camera": "locker",
+      "source_in": 204.4,
+      "source_out": 206.4,
+      "scene": "Yellow-shirted U.S. players after the match, shot among the media",
+      "compared_frames": 48,
+      "max_mae_rgb": 1.79946,
+      "mean_mae_rgb": 1.54636
+    },
+    {
+      "first": 396,
+      "end": 433,
+      "camera": "locker",
+      "source_in": 218.17,
+      "source_out": 219.711667,
+      "scene": "U.S. players and spectators in the locker room",
+      "compared_frames": 37,
+      "max_mae_rgb": 1.74881,
+      "mean_mae_rgb": 1.57138
+    },
+    {
+      "first": 433,
+      "end": 485,
+      "camera": "meeting",
+      "source_in": 409.72,
+      "source_out": 411.886667,
+      "scene": "Clear moving medium shot of Briana Scurry in white",
+      "compared_frames": 52,
+      "max_mae_rgb": 1.59299,
+      "mean_mae_rgb": 1.45102
+    },
+    {
+      "first": 485,
+      "end": 541,
+      "camera": "meeting",
+      "source_in": 240.82,
+      "source_out": 243.153333,
+      "scene": "Scurry’s greeting in the State Dining Room",
+      "compared_frames": 56,
+      "max_mae_rgb": 1.60034,
+      "mean_mae_rgb": 1.48652
+    },
+    {
+      "first": 541,
+      "end": 592,
+      "camera": "locker",
+      "source_in": 266.68,
+      "source_out": 268.805,
+      "scene": "The actual match-day locker room begins to cheer under the illustration",
+      "compared_frames": 51,
+      "max_mae_rgb": 1.83393,
+      "mean_mae_rgb": 1.65856
+    },
+    {
+      "first": 592,
+      "end": 625,
+      "camera": "locker",
+      "source_in": 269.21,
+      "source_out": 270.585,
+      "scene": "Hands shoot into the air in the U.S. locker room",
+      "compared_frames": 33,
+      "max_mae_rgb": 1.78176,
+      "mean_mae_rgb": 1.68258
+    },
+    {
+      "first": 625,
+      "end": 674,
+      "camera": "meeting",
+      "source_in": 412.75,
+      "source_out": 414.791667,
+      "scene": "Scurry with a team-mate during the 19 July visit",
+      "compared_frames": 49,
+      "max_mae_rgb": 1.53708,
+      "mean_mae_rgb": 1.3897
+    },
+    {
+      "first": 674,
+      "end": 726,
+      "camera": "lawn",
+      "source_in": 1806.52,
+      "source_out": 1808.686667,
+      "scene": "Carla Overbeck and the champions approach for the jersey presentation",
+      "compared_frames": 52,
+      "max_mae_rgb": 1.71507,
+      "mean_mae_rgb": 1.60564
+    },
+    {
+      "first": 726,
+      "end": 768,
+      "camera": "lawn",
+      "source_in": 1815.32,
+      "source_out": 1817.07,
+      "scene": "The champions and their presentation on the South Lawn",
+      "compared_frames": 42,
+      "max_mae_rgb": 1.73886,
+      "mean_mae_rgb": 1.57737
+    }
+  ]
+}

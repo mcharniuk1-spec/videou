@@ -1,0 +1,158 @@
+{
+  "fps": 24,
+  "frames": 852,
+  "full_archive_window": [
+    0,
+    400,
+    1080,
+    608
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "end": 73,
+      "camera": "arrival-awards",
+      "source_in": 2019.65,
+      "source_out": 2022.691667,
+      "scene": "Donnarumma stands alongside his team with the European trophy"
+    },
+    {
+      "first": 73,
+      "end": 127,
+      "camera": "arrival-awards",
+      "source_in": 1796.12,
+      "source_out": 1798.37,
+      "scene": "Donnarumma walks to the award, named by the original announcer"
+    },
+    {
+      "first": 127,
+      "end": 180,
+      "camera": "arrival-awards",
+      "source_in": 13.95,
+      "source_out": 16.158333,
+      "scene": "Supporters raise their phones as the Italy bus arrives"
+    },
+    {
+      "first": 180,
+      "end": 236,
+      "camera": "speech-edit",
+      "source_in": 64.15,
+      "source_out": 66.483333,
+      "scene": "Original elevated angle of the Palazzo Chigi courtyard"
+    },
+    {
+      "first": 236,
+      "end": 291,
+      "camera": "arrival-awards",
+      "source_in": 174.35,
+      "source_out": 176.641667,
+      "scene": "The street arrival beside the Italy team bus"
+    },
+    {
+      "first": 291,
+      "end": 348,
+      "camera": "arrival-awards",
+      "source_in": 1799.32,
+      "source_out": 1801.695,
+      "scene": "Donnarumma turns towards his own team on the stage"
+    },
+    {
+      "first": 348,
+      "end": 401,
+      "camera": "speech-edit",
+      "source_in": 219.28,
+      "source_out": 221.488333,
+      "scene": "Coach Roberto Mancini and team-mates applaud"
+    },
+    {
+      "first": 401,
+      "end": 453,
+      "camera": "arrival-awards",
+      "source_in": 312.0,
+      "source_out": 314.166667,
+      "scene": "The European Championship trophy on its official courtyard stand"
+    },
+    {
+      "first": 453,
+      "end": 487,
+      "camera": "arrival-awards",
+      "source_in": 121.9,
+      "source_out": 123.316667,
+      "scene": "Actual crowd cameras and the team near the entrance"
+    },
+    {
+      "first": 487,
+      "end": 542,
+      "camera": "arrival-awards",
+      "source_in": 2004.55,
+      "source_out": 2006.841667,
+      "scene": "The silver trophy at the team presentation under the illustrated save"
+    },
+    {
+      "first": 542,
+      "end": 599,
+      "camera": "arrival-awards",
+      "source_in": 2022.88,
+      "source_out": 2025.255,
+      "scene": "Donnarumma is applauding in the row behind the cup"
+    },
+    {
+      "first": 599,
+      "end": 652,
+      "camera": "speech-edit",
+      "source_in": 224.23,
+      "source_out": 226.438333,
+      "scene": "Award ceremony cutaway to the seated team applauding"
+    },
+    {
+      "first": 652,
+      "end": 705,
+      "camera": "arrival-awards",
+      "source_in": 2014.99,
+      "source_out": 2017.198333,
+      "scene": "Italy and the trophy come together in the official group photo"
+    },
+    {
+      "first": 705,
+      "end": 765,
+      "camera": "arrival-awards",
+      "source_in": 1958.82,
+      "source_out": 1961.32,
+      "scene": "Chiellini and Mancini display the Italy shirt at the reception"
+    },
+    {
+      "first": 765,
+      "end": 805,
+      "camera": "arrival-awards",
+      "source_in": 47.93,
+      "source_out": 49.596667,
+      "scene": "Handheld cameras and fans lift their hands outside the Palace"
+    },
+    {
+      "first": 805,
+      "end": 852,
+      "camera": "arrival-awards",
+      "source_in": 2025.4,
+      "source_out": 2027.358333,
+      "scene": "Trophy and players, including Donnarumma, complete the homecoming"
+    }
+  ],
+  "archive": "12 July 2021 Italy team reception, filmed by Palazzo Chigi",
+  "active_overlays": [
+    {
+      "layer": "cover",
+      "first": 0,
+      "end": 14
+    },
+    {
+      "layer": "reception context",
+      "first": 14,
+      "end": 33
+    },
+    {
+      "layer": "comic accent",
+      "first": 487,
+      "end": 522
+    }
+  ]
+}

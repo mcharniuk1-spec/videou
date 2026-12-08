@@ -1,0 +1,11 @@
+W1202 01:08:14.294000 78516 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-02 01:08:19.091] [ctranslate2] [thread 16037697] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+69 timed words 26 captions 80% exact ASR token alignment
+Champions League clubs wanted Brian Burmo. He picked 15th place United, 20 league goals for Brentford. United had just lost the Europa League final, but a meeting with United's directors made up his mind. It was the shirt he wore growing up, Brentford's record sale. By the next May, United beat Liverpool 3 -2. Burmo was going to the Champions League after all.
+28.308s

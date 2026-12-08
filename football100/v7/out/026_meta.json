@@ -1,0 +1,113 @@
+{
+ "no": 26,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/026_ronaldinho.mp4",
+ "total": 45.06666666666667,
+ "outro_start": 38.83,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/026/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 3.7,
+   "end": 5.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/026/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC2",
+   "start": 10.733333333333333,
+   "end": 12.733333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/026/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 14.733333333333333,
+   "end": 16.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/026/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "STATS",
+   "start": 18.3,
+   "end": 19.8,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/026/s05.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s06",
+   "kind": "INTERVIEW",
+   "start": 24.6,
+   "end": 26.366666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/026/s06.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 31.666666666666668,
+   "end": 33.166666666666664,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/026/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Forty yards, 2002",
+   "a": 7.133333333333334,
+   "b": 9.333333333333334
+  },
+  {
+   "text": "Sent off",
+   "a": 12.866666666666667,
+   "b": 14.566666666666666
+  },
+  {
+   "text": "Applause at the Bernab\u00e9u",
+   "a": 22.6,
+   "b": 24.466666666666665
+  },
+  {
+   "text": "Nine games, zero goals",
+   "a": 28.1,
+   "b": 30.3
+  },
+  {
+   "text": "Eight assists, none",
+   "a": 33.3,
+   "b": 35.46666666666667
+  }
+ ],
+ "caption_sprites": 102,
+ "whoosh": [
+  0.0,
+  3.5500000000000003,
+  10.583333333333332,
+  14.583333333333332,
+  18.150000000000002,
+  24.450000000000003,
+  31.51666666666667,
+  38.73
+ ],
+ "shots": 15
+}

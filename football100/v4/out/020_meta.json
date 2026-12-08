@@ -1,0 +1,97 @@
+{
+ "no": 20,
+ "file": "<VIDEO_OPS>/research/football100/v4/stage/020_ousmane_dembele.mp4",
+ "total": 39.333333333333336,
+ "outro_start": 33.51,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "COMIC1",
+   "start": 5.566666666666666,
+   "end": 7.566666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s02.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s03",
+   "kind": "STATS",
+   "start": 9.033333333333333,
+   "end": 10.533333333333333,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s03.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s04",
+   "kind": "COMIC2",
+   "start": 11.666666666666666,
+   "end": 13.666666666666666,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s04.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s05",
+   "kind": "NEWS",
+   "start": 15.133333333333333,
+   "end": 16.9,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s05.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 18.866666666666667,
+   "end": 20.866666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "PROVOC",
+   "start": 23.333333333333332,
+   "end": 24.833333333333332,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 26.533333333333335,
+   "end": 28.3,
+   "clip": "<VIDEO_OPS>/research/football100/v3/seq/020/s08.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [],
+ "caption_sprites": 84,
+ "whoosh": [
+  0.0,
+  5.416666666666666,
+  8.883333333333333,
+  11.516666666666666,
+  14.983333333333333,
+  18.71666666666667,
+  23.183333333333334,
+  26.383333333333336,
+  33.41
+ ],
+ "shots": 12
+}

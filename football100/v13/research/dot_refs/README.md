@@ -1,0 +1,1 @@
+Reference frames (REFERENCE ONLY, third-party, not for reuse in any video): screenshots of two Instagram reels taken 2026-12-06 for style study. A_* = reel DgXwbgDIaEp (tohidgolkar), B_* = reel DgaLJ7OIoUV (ahmedhanwar). File name = time in seconds + what to look at. Colours measured: accent ~#FF5620, dark ~#070707, light ~#EDEDED. See v13/DOT_STYLE.md.

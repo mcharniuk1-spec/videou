@@ -1,0 +1,38 @@
+{
+  "master": "164-amorim-sporting-90-points.mp4",
+  "sha256": "b52a968d83210856f6b281abfd4629ac25bb4fbb2667fbe8b750d819f5e9f76b",
+  "fps": 24,
+  "frames": 736,
+  "real_motion_ranges": [
+    [
+      14,
+      150
+    ],
+    [
+      153,
+      411
+    ],
+    [
+      443,
+      456
+    ],
+    [
+      457,
+      703
+    ],
+    [
+      704,
+      736
+    ]
+  ],
+  "generated_ranges": [
+    [
+      411,
+      443
+    ]
+  ],
+  "real_motion_frames": 685,
+  "generated_frames": 32,
+  "real_motion_pct": 93.0707,
+  "generated_pct": 4.3478
+}

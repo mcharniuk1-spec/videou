@@ -1,0 +1,87 @@
+{
+ "id": "p03",
+ "master": "<VIDEO_OPS>/research/football100/v13/out/p03/p03-v13.mp4",
+ "size_mb": 150.5,
+ "duration_s": 57.766,
+ "video_duration_s": 57.766,
+ "audio_duration_s": 57.766,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 20569,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 264,
+ "loudness": {
+  "integrated_lufs": -13.9,
+  "true_peak_dbtp": -1.7,
+  "lra": 1.3
+ },
+ "black_intervals": [
+  [
+   "48.9",
+   "49.033333"
+  ]
+ ],
+ "cuts_planned_total": 25,
+ "cuts_planned_hard": 21,
+ "cuts_scene_detected_gt0.30": 3,
+ "dissolves_planned": 4,
+ "beats_snapped": 8,
+ "music_vs_voice_db_in_speech": -10.0,
+ "music_vs_voice_db_in_pauses": -4.79,
+ "sfx_count": 1,
+ "gfx_overlay_applied": true,
+ "captions": 33,
+ "hud_items": 18,
+ "plan_warnings": [
+  "line 11 (lock_in): gap_s 0.08 forced to 0 so the think silence is exactly hold_s",
+  "line 13 (reveal): lead_s 0.05 forced to 0 so the think silence is exactly hold_s",
+  "line 12 shot 1 (clip 19, 0.60s) is 1.90s too short for its 2.50s slot: freeze_last. Give the story a longer clip or another shot.",
+  "line 12 (think): hard cut clip 24 -> 19 at 46.50s replaced by a 6-frame dissolve"
+ ],
+ "upload": {
+  "path": "<VIDEO_OPS>/research/football100/v13/out/p03/p03-v13-upload.mp4",
+  "size_bytes": 9045940,
+  "size_mb": 9.046,
+  "le_9_4MB": true,
+  "video_kbps_target": 1110
+ },
+ "black_designed": [
+  {
+   "black": [
+    48.9,
+    49.033333
+   ],
+   "len_s": 0.133,
+   "cover": "quiz think+reveal pinch"
+  }
+ ],
+ "black_unplanned": [],
+ "srt": {
+  "cues": 25,
+  "errors": []
+ },
+ "loop_echo": {
+  "mean_abs_diff": 1.15,
+  "mask_frac": 0.277,
+  "target": "< 6",
+  "pass": true
+ },
+ "warnings": [],
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_unplanned_black_frames": true,
+  "srt_valid": true,
+  "duration_<=58s": true,
+  "sfx_<=2": true,
+  "upload_<=9.4MB": true,
+  "music_audible_speech_-9..-11": true
+ },
+ "pass": true
+}

@@ -1,0 +1,108 @@
+{
+  "fps": 24,
+  "frames": 719,
+  "shots": [
+    {
+      "first": 0,
+      "end": 54,
+      "camera": "iniesta",
+      "source_in": 7.35,
+      "source_out": 9.6,
+      "context": "Iniesta alongside the World Cup"
+    },
+    {
+      "first": 54,
+      "end": 108,
+      "camera": "reception",
+      "source_in": 13.95,
+      "source_out": 16.2,
+      "context": "Madrid fans greeting the team"
+    },
+    {
+      "first": 108,
+      "end": 166,
+      "camera": "iniesta",
+      "source_in": 18.9,
+      "source_out": 21.316667,
+      "context": "Iniesta addresses the crowd with Spain behind him"
+    },
+    {
+      "first": 166,
+      "end": 218,
+      "camera": "reception",
+      "source_in": 41.56,
+      "source_out": 43.726667,
+      "context": "Casillas and the trophy"
+    },
+    {
+      "first": 218,
+      "end": 280,
+      "camera": "iniesta",
+      "source_in": 12.57,
+      "source_out": 15.153333,
+      "context": "Iniesta straightens at the microphone"
+    },
+    {
+      "first": 280,
+      "end": 334,
+      "camera": "iniesta",
+      "source_in": 4.93,
+      "source_out": 7.18,
+      "context": "Iniesta and Casillas in the same picture"
+    },
+    {
+      "first": 334,
+      "end": 398,
+      "camera": "iniesta",
+      "source_in": 15.45,
+      "source_out": 18.116667,
+      "context": "Iniesta adjusts the microphone by the trophy"
+    },
+    {
+      "first": 398,
+      "end": 459,
+      "camera": "iniesta",
+      "source_in": 21.55,
+      "source_out": 24.091667,
+      "context": "Close original of Iniesta and the trophy"
+    },
+    {
+      "first": 459,
+      "end": 519,
+      "camera": "iniesta",
+      "source_in": 24.36,
+      "source_out": 26.86,
+      "context": "Casillas applauds behind Iniesta"
+    },
+    {
+      "first": 519,
+      "end": 578,
+      "camera": "iniesta",
+      "source_in": 30.15,
+      "source_out": 32.608333,
+      "context": "Wide original from the right of the Moncloa stage"
+    },
+    {
+      "first": 578,
+      "end": 640,
+      "camera": "iniesta",
+      "source_in": 27.1,
+      "source_out": 29.683333,
+      "context": "End of Iniesta's speech and applause"
+    },
+    {
+      "first": 640,
+      "end": 719,
+      "camera": "iniesta",
+      "source_in": 32.92,
+      "source_out": 36.211667,
+      "context": "Teammates greet Iniesta as he walks off"
+    }
+  ],
+  "generated_overlay": {
+    "first": 362,
+    "end": 406,
+    "asset": "original animated shirt and lettering",
+    "region": "below the preserved moving picture panel"
+  }
+}

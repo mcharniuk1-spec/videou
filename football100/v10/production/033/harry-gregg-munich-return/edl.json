@@ -1,0 +1,580 @@
+{
+  "fps": 24,
+  "total_frames": 743,
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 33,
+      "source_id": "newsreel",
+      "source_start_seconds": 42.17,
+      "source_end_seconds": 43.545,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "United team travel archival moment and authentic dated Gregg portrait",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 33,
+      "end_frame": 70,
+      "source_id": "newsreel",
+      "source_start_seconds": 37.0,
+      "source_end_seconds": 38.5416667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Original British street newsstand and newspaper readers",
+      "portrait_window": [
+        489,
+        530,
+        64,
+        672
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 70,
+      "end_frame": 106,
+      "source_id": "newsreel",
+      "source_start_seconds": 30.35,
+      "source_end_seconds": 31.85,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Clean close angle of the stationary aircraft propeller and moving archive camera",
+      "portrait_window": [
+        613,
+        644,
+        16,
+        684
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 106,
+      "end_frame": 135,
+      "source_id": "newsreel",
+      "source_start_seconds": 32.1,
+      "source_end_seconds": 33.3083333,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Separate close mechanical exterior at the crash site, no people visible",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 135,
+      "end_frame": 168,
+      "source_id": "newsreel",
+      "source_start_seconds": 39.11,
+      "source_end_seconds": 40.485,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "British readers move together in the street under contemporary coverage",
+      "portrait_window": [
+        455,
+        475,
+        66,
+        683
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 168,
+      "end_frame": 203,
+      "source_id": "newsreel",
+      "source_start_seconds": 43.7,
+      "source_end_seconds": 45.1583333,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Newsreel\u2019s moving view of the team during air travel",
+      "portrait_window": [
+        515,
+        574,
+        55,
+        710
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 203,
+      "end_frame": 239,
+      "source_id": "newsreel",
+      "source_start_seconds": 54.31,
+      "source_end_seconds": 55.81,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Exterior footage of responders passing by snow-covered wreckage",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 239,
+      "end_frame": 279,
+      "source_id": "newsreel",
+      "source_start_seconds": 57.34,
+      "source_end_seconds": 59.0066667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Two adults walking together past fuselage in the snow",
+      "portrait_window": [
+        550,
+        584,
+        37,
+        701
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 279,
+      "end_frame": 321,
+      "source_id": "newsreel",
+      "source_start_seconds": 62.09,
+      "source_end_seconds": 63.84,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Securely identified propeller and aircraft nose in daylight",
+      "portrait_window": [
+        558,
+        617,
+        50,
+        697
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 321,
+      "end_frame": 362,
+      "source_id": "newsreel",
+      "source_start_seconds": 64.36,
+      "source_end_seconds": 66.0683333,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "A wider pan reveals the aircraft body in daylight",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 362,
+      "end_frame": 399,
+      "source_id": "newsreel",
+      "source_start_seconds": 66.34,
+      "source_end_seconds": 67.8816667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Contemporary exterior of the damaged building from a distance",
+      "portrait_window": [
+        511,
+        558,
+        55,
+        718
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 399,
+      "end_frame": 430,
+      "source_id": "newsreel",
+      "source_start_seconds": 68.24,
+      "source_end_seconds": 69.5316667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "The snow-covered surroundings beyond the crash site",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 430,
+      "end_frame": 467,
+      "source_id": "newsreel",
+      "source_start_seconds": 45.67,
+      "source_end_seconds": 47.2116667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Earlier team travel clearly separated from the match account; dated Foulkes photograph",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 467,
+      "end_frame": 504,
+      "source_id": "newsreel",
+      "source_start_seconds": 47.22,
+      "source_end_seconds": 48.7616667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Period team travel, with original source picture and time context intact",
+      "portrait_window": [
+        543,
+        593,
+        52,
+        701
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 504,
+      "end_frame": 541,
+      "source_id": "newsreel",
+      "source_start_seconds": 40.6,
+      "source_end_seconds": 42.1416667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Contemporary news coverage in Britain",
+      "portrait_window": [
+        536,
+        557,
+        34,
+        711
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 541,
+      "end_frame": 577,
+      "source_id": "newsreel",
+      "source_start_seconds": 59.17,
+      "source_end_seconds": 60.67,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Non-graphic daylight responders, with clear source chronology",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 577,
+      "end_frame": 613,
+      "source_id": "newsreel",
+      "source_start_seconds": 35.47,
+      "source_end_seconds": 36.97,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "British street archive and physically separate symbolic illustrated goalkeeper",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 613,
+      "end_frame": 647,
+      "source_id": "newsreel",
+      "source_start_seconds": 52.86,
+      "source_end_seconds": 54.2766667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Original exterior archive as the narration closes",
+      "full_source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ]
+    },
+    {
+      "start_frame": 647,
+      "end_frame": 678,
+      "source_id": "newsreel",
+      "source_start_seconds": 48.81,
+      "source_end_seconds": 50.1016667,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Natural closer view of the travelling United players",
+      "portrait_window": [
+        551,
+        555,
+        39,
+        698
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    },
+    {
+      "start_frame": 678,
+      "end_frame": 743,
+      "source_id": "newsreel",
+      "source_start_seconds": 50.12,
+      "source_end_seconds": 52.8283333,
+      "source_rectangle": [
+        0,
+        451,
+        1080,
+        810
+      ],
+      "native_fps": 29.97002997002997,
+      "content": "Intact archive team faces for the final clean frame",
+      "portrait_window": [
+        602,
+        574,
+        30,
+        699
+      ],
+      "portrait_rectangle": [
+        0,
+        145,
+        1080,
+        1140
+      ],
+      "full_source_rectangle": [
+        60,
+        1500,
+        432,
+        324
+      ]
+    }
+  ],
+  "clean_thumbnail_time": 30.458333333333332,
+  "photo_inset": {
+    "start_frame": 0,
+    "end_frame": 25,
+    "licence": "PD-Sweden-photo"
+  },
+  "companion_photo": {
+    "start_frame": 446,
+    "end_frame": 466,
+    "licence": "PD-Sweden-photo"
+  },
+  "art_overlay": {
+    "start_frame": 588,
+    "end_frame": 612,
+    "box": [
+      60,
+      1480,
+      1020,
+      1890
+    ],
+    "description": "Symbolic Gregg set and catch poses, period football and goal net below the intact 1958 archival camera."
+  }
+}

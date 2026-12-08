@@ -1,0 +1,27 @@
+{
+  "provenance": "Original procedural instruments, crowd-like filtered noise, and percussion. No sampled recordings.",
+  "bpm": 128,
+  "ducking": "speech-driven envelope with momentary drops at the three contact points",
+  "cues": [
+    {
+      "time": 0.1,
+      "sound": "original turnstile-style opening chime"
+    },
+    {
+      "time": 20.019,
+      "sound": "HEAD / DULL BALL IMPACT / crowd lift"
+    },
+    {
+      "time": 28.629,
+      "sound": "RIGHT / HARD BOOT STRIKE / crowd lift"
+    },
+    {
+      "time": 37.133,
+      "sound": "LEFT / BOOT AND NET / crowd lift"
+    },
+    {
+      "time": 46.648,
+      "sound": "original two-note brand close"
+    }
+  ]
+}

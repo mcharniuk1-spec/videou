@@ -1,0 +1,108 @@
+{
+ "no": 35,
+ "file": "<VIDEO_OPS>/research/football100/v7/stage/035_drone_films_12_minutes_of_pochettino.mp4",
+ "total": 40.3,
+ "outro_start": 33.75,
+ "cover": true,
+ "seq": [
+  {
+   "id": "s01",
+   "kind": "HOOK",
+   "start": 0.1,
+   "end": 1.6,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s01.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s02",
+   "kind": "PROVOC",
+   "start": 4.666666666666667,
+   "end": 6.166666666666667,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s02.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s03",
+   "kind": "COMIC1",
+   "start": 8.4,
+   "end": 10.4,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s03.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s04",
+   "kind": "NEWS",
+   "start": 11.933333333333334,
+   "end": 13.7,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s04.mp4",
+   "clip_dur": 1.767,
+   "frames": 42
+  },
+  {
+   "id": "s05",
+   "kind": "COMIC2",
+   "start": 14.5,
+   "end": 16.5,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s05.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s06",
+   "kind": "COMIC3",
+   "start": 20.033333333333335,
+   "end": 22.033333333333335,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s06.mp4",
+   "clip_dur": 2.0,
+   "frames": 48
+  },
+  {
+   "id": "s07",
+   "kind": "STATS",
+   "start": 25.8,
+   "end": 27.3,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s07.mp4",
+   "clip_dur": 1.5,
+   "frames": 36
+  },
+  {
+   "id": "s08",
+   "kind": "INTERVIEW",
+   "start": 29.333333333333332,
+   "end": 31.1,
+   "clip": "<VIDEO_OPS>/research/football100/v2/seq/035/s08.mp4",
+   "clip_dur": 1.766,
+   "frames": 42
+  }
+ ],
+ "missing": [],
+ "dropped": [],
+ "cards": [
+  {
+   "text": "Iraola's view",
+   "a": 22.2,
+   "b": 23.2
+  },
+  {
+   "text": "Anfield, the 22nd",
+   "a": 27.466666666666665,
+   "b": 29.166666666666668
+  }
+ ],
+ "caption_sprites": 97,
+ "whoosh": [
+  0.0,
+  4.516666666666667,
+  8.25,
+  11.783333333333333,
+  14.35,
+  19.883333333333336,
+  25.650000000000002,
+  29.183333333333334,
+  33.65
+ ],
+ "shots": 12
+}

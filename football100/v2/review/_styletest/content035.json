@@ -1,0 +1,444 @@
+{
+ "no": 35,
+ "style": "RUBBER-SLAPSTICK",
+ "prop": "camera",
+ "cast": {
+  "striker": {
+   "role": "striker",
+   "shirt": "#d94f4f",
+   "number": "7"
+  },
+  "keeper": {
+   "role": "keeper"
+  },
+  "coach": {
+   "role": "coach"
+  },
+  "rival": {
+   "role": "coach",
+   "shirt": "#3f6fb5",
+   "hair": "#d6d2c6"
+  }
+ },
+ "sequences": {
+  "s03": {
+   "type": "COMIC",
+   "bg": "training",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "striker",
+       "x": 270,
+       "y": 1440,
+       "pose": "wave",
+       "emote": "happy",
+       "scale": 1.35
+      },
+      {
+       "id": "keeper",
+       "x": 760,
+       "y": 1440,
+       "pose": "crouch",
+       "emote": "sweat",
+       "scale": 1.3,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "camera",
+       "x": 540,
+       "y": 520,
+       "scale": 1.5,
+       "anim": "float",
+       "face": "smug"
+      },
+      {
+       "kind": "ball",
+       "x": 760,
+       "y": 1260,
+       "scale": 2.2
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.5,
+     "actors": [
+      {
+       "id": "striker",
+       "x": 270,
+       "y": 1440,
+       "pose": "point",
+       "emote": "smug",
+       "scale": 1.35
+      },
+      {
+       "id": "keeper",
+       "x": 760,
+       "y": 1440,
+       "pose": "crouch",
+       "emote": "sweat",
+       "scale": 1.3,
+       "flip": true
+      }
+     ],
+     "props": [
+      {
+       "kind": "camera",
+       "x": 540,
+       "y": 520,
+       "scale": 1.5,
+       "anim": "float",
+       "face": "smug"
+      },
+      {
+       "kind": "ball",
+       "x": 350,
+       "y": 1330,
+       "scale": 2.2,
+       "anim": "spin"
+      }
+     ],
+     "cam": "push",
+     "sfx": {
+      "text": "WHOOSH",
+      "x": 560,
+      "y": 1000
+     }
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.5,
+     "t1": 0.62
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.62,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "striker",
+       "x": 270,
+       "y": 1440,
+       "pose": "shock",
+       "emote": "shock",
+       "scale": 1.35
+      },
+      {
+       "id": "keeper",
+       "x": 760,
+       "y": 1440,
+       "pose": "thumbsup",
+       "emote": "wink",
+       "scale": 1.3,
+       "flip": true,
+       "hold": {
+        "kind": "thumbs-up",
+        "hand": "R",
+        "scale": 0.55
+       }
+      }
+     ],
+     "props": [
+      {
+       "kind": "camera",
+       "x": 540,
+       "y": 520,
+       "scale": 1.5,
+       "face": "happy"
+      },
+      {
+       "kind": "ball",
+       "x": 350,
+       "y": 1330,
+       "scale": 2.2
+      }
+     ],
+     "sfx": {
+      "text": "DING",
+      "x": 780,
+      "y": 780
+     }
+    }
+   ]
+  },
+  "s05": {
+   "type": "COMIC",
+   "bg": "press-room",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "coach",
+       "x": 330,
+       "y": 1440,
+       "pose": "present",
+       "emote": "smug",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "pitch-board",
+       "x": 700,
+       "y": 1000,
+       "scale": 2.6
+      },
+      {
+       "kind": "camera",
+       "x": 860,
+       "y": 500,
+       "scale": 1.0,
+       "anim": "float",
+       "face": "neutral"
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.52,
+     "actors": [
+      {
+       "id": "coach",
+       "x": 330,
+       "y": 1440,
+       "pose": "dance",
+       "emote": "happy",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "pitch-board",
+       "x": 700,
+       "y": 1000,
+       "scale": 2.6,
+       "anim": "wobble",
+       "rot": 40
+      },
+      {
+       "kind": "camera",
+       "x": 860,
+       "y": 500,
+       "scale": 1.0,
+       "anim": "spin",
+       "face": "happy"
+      },
+      {
+       "kind": "ball",
+       "x": 540,
+       "y": 1250,
+       "scale": 1.0
+      }
+     ],
+     "cam": "shake"
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.52,
+     "t1": 0.64
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "coach",
+       "x": 330,
+       "y": 1440,
+       "pose": "facepalm",
+       "emote": "sweat",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "pitch-board",
+       "x": 700,
+       "y": 1000,
+       "scale": 2.6,
+       "rot": 180
+      },
+      {
+       "kind": "camera",
+       "x": 860,
+       "y": 500,
+       "scale": 1.0,
+       "face": "smug"
+      },
+      {
+       "kind": "ball",
+       "x": 540,
+       "y": 1250,
+       "scale": 1.0
+      }
+     ],
+     "bubble": {
+      "who": "camera",
+      "icon": "question"
+     }
+    }
+   ]
+  },
+  "s06": {
+   "type": "COMIC",
+   "bg": "street",
+   "beats": [
+    {
+     "phase": "SETUP",
+     "t0": 0,
+     "t1": 0.26,
+     "actors": [
+      {
+       "id": "rival",
+       "x": 300,
+       "y": 1440,
+       "pose": "present",
+       "emote": "angry-cheeky",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "net",
+       "x": 420,
+       "y": 860,
+       "scale": 2.2,
+       "rot": -20
+      },
+      {
+       "kind": "camera",
+       "x": 780,
+       "y": 560,
+       "scale": 1.2,
+       "anim": "float",
+       "face": "smug"
+      },
+      {
+       "kind": "ball",
+       "x": 720,
+       "y": 1400,
+       "scale": 0.9
+      }
+     ]
+    },
+    {
+     "phase": "GAG",
+     "t0": 0.26,
+     "t1": 0.52,
+     "actors": [
+      {
+       "id": "rival",
+       "x": 330,
+       "y": 1440,
+       "pose": "kick",
+       "emote": "angry-cheeky",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "net",
+       "x": 600,
+       "y": 780,
+       "scale": 2.4,
+       "rot": 25
+      },
+      {
+       "kind": "camera",
+       "x": 820,
+       "y": 640,
+       "scale": 1.2,
+       "anim": "orbit",
+       "face": "smug"
+      },
+      {
+       "kind": "ball",
+       "x": 720,
+       "y": 1400,
+       "scale": 0.9
+      }
+     ],
+     "sfx": {
+      "text": "WHOOSH",
+      "x": 560,
+      "y": 700
+     },
+     "cam": "pan"
+    },
+    {
+     "phase": "BEAT",
+     "t0": 0.52,
+     "t1": 0.64
+    },
+    {
+     "phase": "TWIST",
+     "t0": 0.64,
+     "t1": 1.0,
+     "actors": [
+      {
+       "id": "rival",
+       "x": 330,
+       "y": 1440,
+       "pose": "cry",
+       "emote": "sad",
+       "scale": 1.4
+      }
+     ],
+     "props": [
+      {
+       "kind": "net",
+       "x": 600,
+       "y": 780,
+       "scale": 2.4,
+       "rot": 25
+      },
+      {
+       "kind": "camera",
+       "x": 780,
+       "y": 560,
+       "scale": 1.4,
+       "face": "happy"
+      },
+      {
+       "kind": "chart-up",
+       "x": 800,
+       "y": 860,
+       "scale": 1.4,
+       "anim": "pop"
+      },
+      {
+       "kind": "thumbs-up",
+       "x": 500,
+       "y": 1140,
+       "scale": 1.0,
+       "anim": "pop"
+      },
+      {
+       "kind": "ball",
+       "x": 720,
+       "y": 1400,
+       "scale": 0.9
+      }
+     ],
+     "sfx": {
+      "text": "DING",
+      "x": 820,
+      "y": 380
+     }
+    }
+   ]
+  }
+ }
+}

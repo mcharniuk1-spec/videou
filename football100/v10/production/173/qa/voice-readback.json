@@ -1,0 +1,476 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.88,
+    "text": "Beijing packed the stadium, Messi scored inside two minutes.",
+    "words": [
+      {
+        "word": "Beijing",
+        "start": 0.0,
+        "end": 0.52,
+        "probability": 0.7668232321739197
+      },
+      {
+        "word": "packed",
+        "start": 0.52,
+        "end": 0.92,
+        "probability": 0.9823735952377319
+      },
+      {
+        "word": "the",
+        "start": 0.92,
+        "end": 1.12,
+        "probability": 0.9978020787239075
+      },
+      {
+        "word": "stadium,",
+        "start": 1.12,
+        "end": 1.58,
+        "probability": 0.9816423654556274
+      },
+      {
+        "word": "Messi",
+        "start": 2.06,
+        "end": 2.22,
+        "probability": 0.980268120765686
+      },
+      {
+        "word": "scored",
+        "start": 2.22,
+        "end": 2.68,
+        "probability": 0.9989725351333618
+      },
+      {
+        "word": "inside",
+        "start": 2.68,
+        "end": 3.06,
+        "probability": 0.9902597069740295
+      },
+      {
+        "word": "two",
+        "start": 3.06,
+        "end": 3.54,
+        "probability": 0.6364951133728027
+      },
+      {
+        "word": "minutes.",
+        "start": 3.54,
+        "end": 3.88,
+        "probability": 0.9986227750778198
+      }
+    ]
+  },
+  {
+    "start": 4.86,
+    "end": 9.6,
+    "text": "Two hours before kickoff, the plaza was already a sea of Argentina shirts.",
+    "words": [
+      {
+        "word": "Two",
+        "start": 4.86,
+        "end": 5.12,
+        "probability": 0.9636054039001465
+      },
+      {
+        "word": "hours",
+        "start": 5.12,
+        "end": 5.52,
+        "probability": 0.9989894032478333
+      },
+      {
+        "word": "before",
+        "start": 5.52,
+        "end": 5.84,
+        "probability": 0.9989098310470581
+      },
+      {
+        "word": "kickoff,",
+        "start": 5.84,
+        "end": 6.44,
+        "probability": 0.764313668012619
+      },
+      {
+        "word": "the",
+        "start": 6.9,
+        "end": 6.94,
+        "probability": 0.9932103753089905
+      },
+      {
+        "word": "plaza",
+        "start": 6.94,
+        "end": 7.3,
+        "probability": 0.7550951540470123
+      },
+      {
+        "word": "was",
+        "start": 7.3,
+        "end": 7.54,
+        "probability": 0.9986715316772461
+      },
+      {
+        "word": "already",
+        "start": 7.54,
+        "end": 8.0,
+        "probability": 0.9988219141960144
+      },
+      {
+        "word": "a",
+        "start": 8.0,
+        "end": 8.16,
+        "probability": 0.9953585267066956
+      },
+      {
+        "word": "sea",
+        "start": 8.16,
+        "end": 8.44,
+        "probability": 0.9615235924720764
+      },
+      {
+        "word": "of",
+        "start": 8.44,
+        "end": 8.6,
+        "probability": 0.9988388419151306
+      },
+      {
+        "word": "Argentina",
+        "start": 8.6,
+        "end": 9.04,
+        "probability": 0.9299035668373108
+      },
+      {
+        "word": "shirts.",
+        "start": 9.04,
+        "end": 9.6,
+        "probability": 0.8113071322441101
+      }
+    ]
+  },
+  {
+    "start": 10.74,
+    "end": 14.26,
+    "text": "It was the world champions first match abroad since Qatar.",
+    "words": [
+      {
+        "word": "It",
+        "start": 10.74,
+        "end": 10.88,
+        "probability": 0.9909207820892334
+      },
+      {
+        "word": "was",
+        "start": 10.88,
+        "end": 11.0,
+        "probability": 0.999365508556366
+      },
+      {
+        "word": "the",
+        "start": 11.0,
+        "end": 11.16,
+        "probability": 0.9916447997093201
+      },
+      {
+        "word": "world",
+        "start": 11.16,
+        "end": 11.5,
+        "probability": 0.792582631111145
+      },
+      {
+        "word": "champions",
+        "start": 11.5,
+        "end": 12.1,
+        "probability": 0.7050569653511047
+      },
+      {
+        "word": "first",
+        "start": 12.1,
+        "end": 12.76,
+        "probability": 0.6488980054855347
+      },
+      {
+        "word": "match",
+        "start": 12.76,
+        "end": 13.14,
+        "probability": 0.9902196526527405
+      },
+      {
+        "word": "abroad",
+        "start": 13.14,
+        "end": 13.54,
+        "probability": 0.9978936314582825
+      },
+      {
+        "word": "since",
+        "start": 13.54,
+        "end": 13.82,
+        "probability": 0.9948535561561584
+      },
+      {
+        "word": "Qatar.",
+        "start": 13.82,
+        "end": 14.26,
+        "probability": 0.9792831540107727
+      }
+    ]
+  },
+  {
+    "start": 15.32,
+    "end": 20.14,
+    "text": "Enzo found Messi outside the box, one left-footed curl passed Matt Ryan.",
+    "words": [
+      {
+        "word": "Enzo",
+        "start": 15.32,
+        "end": 15.72,
+        "probability": 0.9361920952796936
+      },
+      {
+        "word": "found",
+        "start": 15.72,
+        "end": 16.04,
+        "probability": 0.9950416684150696
+      },
+      {
+        "word": "Messi",
+        "start": 16.04,
+        "end": 16.32,
+        "probability": 0.994848370552063
+      },
+      {
+        "word": "outside",
+        "start": 16.32,
+        "end": 16.66,
+        "probability": 0.9921522736549377
+      },
+      {
+        "word": "the",
+        "start": 16.66,
+        "end": 16.94,
+        "probability": 0.9925475716590881
+      },
+      {
+        "word": "box,",
+        "start": 16.94,
+        "end": 17.26,
+        "probability": 0.9977987408638
+      },
+      {
+        "word": "one",
+        "start": 17.74,
+        "end": 17.98,
+        "probability": 0.982826828956604
+      },
+      {
+        "word": "left",
+        "start": 17.98,
+        "end": 18.22,
+        "probability": 0.9952911138534546
+      },
+      {
+        "word": "-footed",
+        "start": 18.22,
+        "end": 18.62,
+        "probability": 0.9783004323641459
+      },
+      {
+        "word": "curl",
+        "start": 18.62,
+        "end": 18.96,
+        "probability": 0.9458861947059631
+      },
+      {
+        "word": "passed",
+        "start": 18.96,
+        "end": 19.52,
+        "probability": 0.4783037006855011
+      },
+      {
+        "word": "Matt",
+        "start": 19.52,
+        "end": 19.76,
+        "probability": 0.9676733016967773
+      },
+      {
+        "word": "Ryan.",
+        "start": 19.76,
+        "end": 20.14,
+        "probability": 0.9948927164077759
+      }
+    ]
+  },
+  {
+    "start": 21.2,
+    "end": 23.88,
+    "text": "Messi's fastest career goal at the time.",
+    "words": [
+      {
+        "word": "Messi's",
+        "start": 21.2,
+        "end": 21.74,
+        "probability": 0.9896438419818878
+      },
+      {
+        "word": "fastest",
+        "start": 21.74,
+        "end": 22.22,
+        "probability": 0.9921460747718811
+      },
+      {
+        "word": "career",
+        "start": 22.22,
+        "end": 22.7,
+        "probability": 0.9900385141372681
+      },
+      {
+        "word": "goal",
+        "start": 22.7,
+        "end": 23.12,
+        "probability": 0.9988264441490173
+      },
+      {
+        "word": "at",
+        "start": 23.12,
+        "end": 23.4,
+        "probability": 0.9892998933792114
+      },
+      {
+        "word": "the",
+        "start": 23.4,
+        "end": 23.48,
+        "probability": 0.9962091445922852
+      },
+      {
+        "word": "time.",
+        "start": 23.48,
+        "end": 23.88,
+        "probability": 0.9996782541275024
+      }
+    ]
+  },
+  {
+    "start": 24.900000000000006,
+    "end": 32.28,
+    "text": "Herman Pacella made it 2-0. More than 50,000 came for a friendly, it felt like a home game.",
+    "words": [
+      {
+        "word": "Herman",
+        "start": 24.900000000000006,
+        "end": 25.42,
+        "probability": 0.07662804424762726
+      },
+      {
+        "word": "Pacella",
+        "start": 25.42,
+        "end": 25.94,
+        "probability": 0.8125292460123698
+      },
+      {
+        "word": "made",
+        "start": 25.94,
+        "end": 26.46,
+        "probability": 0.9693996906280518
+      },
+      {
+        "word": "it",
+        "start": 26.46,
+        "end": 26.6,
+        "probability": 0.9967026114463806
+      },
+      {
+        "word": "2",
+        "start": 26.6,
+        "end": 26.84,
+        "probability": 0.9231138825416565
+      },
+      {
+        "word": "-0.",
+        "start": 26.84,
+        "end": 27.04,
+        "probability": 0.9137056171894073
+      },
+      {
+        "word": "More",
+        "start": 28.16,
+        "end": 28.34,
+        "probability": 0.9742005467414856
+      },
+      {
+        "word": "than",
+        "start": 28.34,
+        "end": 28.5,
+        "probability": 0.9973668456077576
+      },
+      {
+        "word": "50",
+        "start": 28.5,
+        "end": 28.9,
+        "probability": 0.8466264605522156
+      },
+      {
+        "word": ",000",
+        "start": 28.9,
+        "end": 29.42,
+        "probability": 0.9517242610454559
+      },
+      {
+        "word": "came",
+        "start": 29.42,
+        "end": 29.86,
+        "probability": 0.9824318289756775
+      },
+      {
+        "word": "for",
+        "start": 29.86,
+        "end": 30.1,
+        "probability": 0.997894823551178
+      },
+      {
+        "word": "a",
+        "start": 30.1,
+        "end": 30.18,
+        "probability": 0.9837433695793152
+      },
+      {
+        "word": "friendly,",
+        "start": 30.18,
+        "end": 30.52,
+        "probability": 0.9776795506477356
+      },
+      {
+        "word": "it",
+        "start": 31.04,
+        "end": 31.12,
+        "probability": 0.9392287731170654
+      },
+      {
+        "word": "felt",
+        "start": 31.12,
+        "end": 31.3,
+        "probability": 0.9572761654853821
+      },
+      {
+        "word": "like",
+        "start": 31.3,
+        "end": 31.54,
+        "probability": 0.9973663687705994
+      },
+      {
+        "word": "a",
+        "start": 31.54,
+        "end": 31.66,
+        "probability": 0.9859230518341064
+      },
+      {
+        "word": "home",
+        "start": 31.66,
+        "end": 31.92,
+        "probability": 0.9962032437324524
+      },
+      {
+        "word": "game.",
+        "start": 31.92,
+        "end": 32.28,
+        "probability": 0.9919297695159912
+      }
+    ]
+  }
+]

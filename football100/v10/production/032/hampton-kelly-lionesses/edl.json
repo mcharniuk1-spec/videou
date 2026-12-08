@@ -1,0 +1,227 @@
+{
+  "fps": 24,
+  "total_frames": 677,
+  "source_rectangle": [
+    0,
+    0,
+    1080,
+    1920
+  ],
+  "camera_windows": [
+    {
+      "start_frame": 0,
+      "end_frame": 35,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 23.12,
+      "source_end_seconds": 24.5783333,
+      "yaw": -121,
+      "pitch": -14,
+      "hfov": 44,
+      "content": "First red champions\u2019 bus arrives"
+    },
+    {
+      "start_frame": 35,
+      "end_frame": 72,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 25.0,
+      "source_end_seconds": 26.5416667,
+      "yaw": -109,
+      "pitch": -13,
+      "hfov": 45,
+      "content": "First bus above the crowd as phones rise"
+    },
+    {
+      "start_frame": 72,
+      "end_frame": 105,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 27.12,
+      "source_end_seconds": 28.495,
+      "yaw": -98,
+      "pitch": -16,
+      "hfov": 48,
+      "content": "Moving first double-decker and crowd reaction"
+    },
+    {
+      "start_frame": 105,
+      "end_frame": 139,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 13.5,
+      "source_end_seconds": 14.9166667,
+      "yaw": 83,
+      "pitch": -25,
+      "hfov": 54,
+      "content": "Nearby fans with England flags on the other side of the sphere"
+    },
+    {
+      "start_frame": 139,
+      "end_frame": 174,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 29.25,
+      "source_end_seconds": 30.7083333,
+      "yaw": -90,
+      "pitch": -14,
+      "hfov": 46,
+      "content": "Champions signage follows fans along the Mall"
+    },
+    {
+      "start_frame": 174,
+      "end_frame": 211,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 31.18,
+      "source_end_seconds": 32.7216667,
+      "yaw": -85,
+      "pitch": -12,
+      "hfov": 44,
+      "content": "Fans follow the first bus in original motion"
+    },
+    {
+      "start_frame": 211,
+      "end_frame": 253,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 33.62,
+      "source_end_seconds": 35.37,
+      "yaw": -75,
+      "pitch": -15,
+      "hfov": 47,
+      "content": "The front bus passes flags"
+    },
+    {
+      "start_frame": 253,
+      "end_frame": 281,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 18.0,
+      "source_end_seconds": 19.1666667,
+      "yaw": -142,
+      "pitch": -21,
+      "hfov": 48,
+      "content": "Supporters across the Mall look towards the approaching buses"
+    },
+    {
+      "start_frame": 281,
+      "end_frame": 316,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 35.7,
+      "source_end_seconds": 37.1583333,
+      "yaw": -88,
+      "pitch": -11,
+      "hfov": 52,
+      "content": "Fan perspective follows the bus procession"
+    },
+    {
+      "start_frame": 316,
+      "end_frame": 360,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 37.31,
+      "source_end_seconds": 39.1433333,
+      "yaw": -125,
+      "pitch": -13,
+      "hfov": 44,
+      "content": "The second champions\u2019 bus draws into view"
+    },
+    {
+      "start_frame": 360,
+      "end_frame": 395,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 39.62,
+      "source_end_seconds": 41.0783333,
+      "yaw": -118,
+      "pitch": -12,
+      "hfov": 44,
+      "content": "The second bus draws cheers from the near crowd"
+    },
+    {
+      "start_frame": 395,
+      "end_frame": 438,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 41.39,
+      "source_end_seconds": 43.1816667,
+      "yaw": -108,
+      "pitch": -16,
+      "hfov": 48,
+      "content": "Close crowd-and-bus view from the exact event"
+    },
+    {
+      "start_frame": 438,
+      "end_frame": 482,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 44.11,
+      "source_end_seconds": 45.9433333,
+      "yaw": -93,
+      "pitch": -14,
+      "hfov": 47,
+      "content": "Fans wave as the second bus moves through"
+    },
+    {
+      "start_frame": 482,
+      "end_frame": 522,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 60.2,
+      "source_end_seconds": 61.8666667,
+      "yaw": 0,
+      "pitch": -12,
+      "hfov": 53,
+      "content": "Across the live crowd near the source\u2019s original front-facing credit"
+    },
+    {
+      "start_frame": 522,
+      "end_frame": 562,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 46.3,
+      "source_end_seconds": 47.9666667,
+      "yaw": -82,
+      "pitch": -15,
+      "hfov": 47,
+      "content": "The bus progresses along the flag-lined Mall"
+    },
+    {
+      "start_frame": 562,
+      "end_frame": 607,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 48.39,
+      "source_end_seconds": 50.265,
+      "yaw": -66,
+      "pitch": -13,
+      "hfov": 49,
+      "content": "The two buses and street spectators"
+    },
+    {
+      "start_frame": 607,
+      "end_frame": 637,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 51.0,
+      "source_end_seconds": 52.25,
+      "yaw": -56,
+      "pitch": -14,
+      "hfov": 49,
+      "content": "Live second bus beyond the crowd"
+    },
+    {
+      "start_frame": 637,
+      "end_frame": 677,
+      "source_id": "5NZU3qOYaEg",
+      "source_start_seconds": 53.0,
+      "source_end_seconds": 54.6666667,
+      "yaw": -48,
+      "pitch": -15,
+      "hfov": 48,
+      "content": "Clean moving bus and supporters at the close"
+    }
+  ],
+  "clean_thumbnail_time": 27.708333333333332,
+  "photo_inset": {
+    "start_frame": 34,
+    "end_frame": 62,
+    "licence": "OGL 3.0"
+  },
+  "art_overlay": {
+    "start_frame": 120,
+    "end_frame": 144,
+    "box": [
+      78,
+      1470,
+      982,
+      1830
+    ],
+    "description": "Original keeper and ball poses below the central parade action."
+  }
+}
