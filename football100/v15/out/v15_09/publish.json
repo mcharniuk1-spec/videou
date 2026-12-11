@@ -1,0 +1,79 @@
+{
+ "id": "v15_09",
+ "title": "Ronaldo's league will allow 16 foreign players. He'll be 43 by then",
+ "description": "The Saudi federation will raise the foreign-player limit from 10 to 16 from 2028-29, with new minutes rules for young Saudi players (ESPN, 9 Dec 2026).\nSources: ESPN (9 Dec 2026); ESPN (30 Oct 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Daylight Robbery\" - Michael Ramir C. (Mixkit, Mixkit Stock Music Free License).",
+ "tags": [
+  "Ronaldo",
+  "Cristiano Ronaldo",
+  "Saudi Pro League",
+  "Al Nassr",
+  "football rules",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 46.067,
+ "caption_file": "v15_09.srt",
+ "cover_frame": "v15_09-first-frame.png",
+ "status_tag": "OFFICIAL",
+ "news_date": "2026-12-09",
+ "music": {
+  "track": "trap-daylight-robbery",
+  "title": "Daylight Robbery",
+  "artist": "Michael Ramir C.",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": null,
+  "source_url": "https://assets.mixkit.co/music/1136/1136.mp3"
+ },
+ "hook_source": {
+  "source": "ESPN",
+  "date": "9 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": null,
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Foreign limit 10→16 from 2028-29; 3,000 combined league minutes for Saudi U23s per club from next season; four Saudis in King's Cup from 2028-29",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50736918/saudi-pro-league-expand-foreign-players-limit-16-club",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Ronaldo's Al Nassr contract expires June 2027",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50326867/ac-milan-gerry-cardinale-buying-cristiano-ronaldo-al-nassr",
+   "date": "2026-10-30",
+   "show": false
+  },
+  {
+   "id": "s3",
+   "claim": "Ronaldo born 5 Feb 1985 (age 43 in the 2028-29 season)",
+   "name": "Wikipedia (player profile)",
+   "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+   "date": "2026-12-11",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Al Nassr official media, Dec 2026",
+  "Saudi FF official highlights, King's Cup",
+  "Saudi Pro League official highlights",
+  "Saudi Pro League official highlights, Dec 2026",
+  "Saudi Pro League official media",
+  "typographic card (no footage)"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

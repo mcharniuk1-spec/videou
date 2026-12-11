@@ -1,0 +1,19 @@
+story 'v15_03' valid (11 lines)
+timeline: 1638 frames = 54.60s, 13 shots, speech 52.6s, beats used=True snapped=1
+caption suppress: hook: dropped 'RAPHINHA JUST REACHED'
+caption suppress: hook: dropped 'ONE HUNDRED'
+caption suppress: hero_word '2-1' @31.915: dropped ['winner'] from 'THE WINNER AGAINST'
+caption suppress: hero_word '5 min' @37.803: dropped ['five', 'minutes'] from 'FIVE MINUTES LATER'
+caption suppress: hero_word '80' @44.421: dropped ['Eighty,'] from 'EIGHTY IN ONE HUNDRED'
+caption suppress: hide ranges: dropped 'THE ANSWER IS A'
+gfx.json: 38 captions, 14 items, 13 subject tracks; contract check: OK
+gfx_dot validate: validate: 38 captions (3 inside hidden-subtitle ranges), 14 items (3 transitions, 4 hero_word, 0 interludes, 1 quiz), 13 tracks, duration 54.6s -> 0 errors, 2 warnings
+WARN items[3](quiz_card): t_opt[2] 5.577s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[3](quiz_card): rows A+B+C complete only 0.61 s before the pill (< 2.2 s hold)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_03/v15_03.srt (21 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_03/publish.json errors=[]
+audio: {"voice_rms_dbfs": -12.36, "music_vs_voice_db_in_speech": -14.03, "music_vs_voice_db_in_pauses": -8.51, "final_I_lufs": -14.0, "final_TP_dbtp": -1.5, "final_LRA": 1.2, "sfx": [{"name": "sub_drop", "type": "sub_drop", "t": 0.01, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -21.28, "speech_cut_db": 0.36}, {"name": "ui_tick", "type": "ui_tick", "t": 8.418, "gain_db_rel_voice_rms": -28.0, "peak_db_rel_vo_peak": -26.43}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 23.756, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.67}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 28.885, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.67}, {"name": "crowd_swell", "type": "crowd_swell", "t": 34.603, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -21.66}, {"name": "card_ding", "type": "card_ding", "t": 43.091, "gain_db_rel_voice_rms": -16.0, "peak_db_rel_vo_peak": -19.61, "voice_onset_s": 43.312, "attack_s": 0.097, "requested_t": 43.091, "speech_cut_db": 1.8}]}
+v15 picture fx: [(27.73, 30.03, 'gblur'), (48.06, 50.26, 'gblur')] grade: dot
+master encoded in 120s: 140.2 MB
+QC: {"duration_s": 54.6, "resolution": "1080x1920", "fps": "30/1", "size_mb": 140.21, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.4, "lra": 1.2}, "cuts_planned_hard": 12, "cuts_scene_detected_gt0.30": 0, "black_intervals": [["9.633333", "9.866667"], ["29", "29.266667"], ["43.2", "43.333333"], ["48.1", "48.3"], ["50.466667", "50.766667"]], "music_vs_voice_db_in_speech": -14.03, "music_vs_voice_db_in_pauses": -8.51, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_unplanned_black_frames": false, "srt_valid": true, "duration_<=58s": true, "upload_<=9.4MB": true, "sfx_<=7": true, "music_speech_-14_+-1.5": true, "music_pauses_-8_+-2.5_or_no_pauses": true, "true_peak_<=-1.4": true, "sfx_peak_<=vo_peak-6": true}, "pass": false}
+upload: {'path': '<VIDEO_OPS>/research/football100/v15/out/v15_03/v15_03-v15-upload.mp4', 'size_bytes': 8967763, 'size_mb': 8.968, 'le_9_4MB': True, 'video_kbps_target': 1182}

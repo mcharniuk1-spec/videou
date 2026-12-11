@@ -1,0 +1,8 @@
+v15_08: Mbappé lost the Ballon d'Or by 28 points. Now: 'Kane deserved it'
+  L2 blur_to_text -> blur_type 'PHOTO FINISH' (hand-tuned)
+  L3 split_move -> card
+  sfx when 'counter roll start' -> generic at_word 0 +0.45 s (event inside the first shot)
+  sfx when 'quote card appears' -> generic at_word 0 +0.45 s (event inside the first shot)
+  sfx when 'trophy-lift frame' -> generic at_word 0 +0.45 s (event inside the first shot)
+  L9 closer word_slam ['KANE', 'OR', 'MBAPPÉ?']
+  closer -> clip 99 plate, loop_echo off; think continues lock_in at 1.45 s

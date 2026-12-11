@@ -1,0 +1,16 @@
+story 'v15_04' valid (11 lines)
+timeline: 1652 frames = 55.07s, 12 shots, speech 53.1s, beats used=True snapped=0
+caption suppress: hook: dropped 'HAALAND EARNED ABOUT'
+caption suppress: hero_word '$85M' @1.29: dropped ['eighty-five', 'million', 'dollars'] from 'EIGHTY-FIVE MILLION DOLLARS'
+caption suppress: hero_word 'PILLAGE' @20.379: dropped ['Pillage.'] from 'PILLAGE'
+caption suppress: hero_word '$2.7M' @36.244: dropped ['two', 'point'] from 'TWO POINT'
+caption suppress: hero_word '$2.7M' @36.244: dropped ['seven', 'million', 'dollars'] from 'SEVEN MILLION DOLLARS'
+caption suppress: hero_word 'CHESS' @47.82: dropped ['Chess.'] from 'CHESS'
+caption suppress: hide ranges: dropped 'THE ANSWER IS B'
+gfx.json: 39 captions, 15 items, 12 subject tracks; contract check: OK
+gfx_dot validate: validate: 39 captions (2 inside hidden-subtitle ranges), 15 items (4 transitions, 4 hero_word, 0 interludes, 1 quiz), 12 tracks, duration 55.0667s -> 0 errors, 3 warnings
+WARN items[3](quiz_card): t_opt[2] 3.98s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[3](quiz_card): rows A+B+C complete only 1.39 s before the pill (< 2.2 s hold)
+WARN hero_word@20.379-22.78 spans the cut at 22.57s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_04/v15_04.srt (22 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_04/publish.json errors=[]

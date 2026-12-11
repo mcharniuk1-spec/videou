@@ -1,0 +1,493 @@
+{
+ "id": "v15_04",
+ "title": "Haaland earned $85M in 2026. Guess which game he bought into",
+ "topic": "HAALAND, INC.",
+ "hook": {
+  "text": "$85 MILLION. NOT ALL ON FOOTBALL.",
+  "source": "Sports Illustrated (Forbes figure)",
+  "date": "2026-12-08"
+ },
+ "status": {
+  "tag": "REPORTED",
+  "color": "#FFAA1E"
+ },
+ "news_date": "2026-12-08",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "dot-brainiac",
+  "start_s": 6.3,
+  "level": 0,
+  "bpm": 118,
+  "title": "Brainiac",
+  "artist": "Alejandro Magaña",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution_required": false,
+  "file": "v13/music/dot-brainiac.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "dot",
+  "variant": "V4 PORTFOLIO MOSAIC → BOARD",
+  "accent": "champagne",
+  "accent_hex": "#C9A24B",
+  "drift": 0.03,
+  "signature": "Brand tiles (headphones, watch, card, Viking shield) slide into a 3x3 portfolio mosaic; on the reveal the mosaic flips into an 8x8 board pattern. No board, piece or square motif appears before the reveal.",
+  "lux_variant": "V4 PORTFOLIO MOSAIC → BOARD"
+ },
+ "quiz": {
+  "type": "who",
+  "question": "WHICH GAME DID HAALAND INVEST IN?",
+  "question_short": "HAALAND INVESTED IN?",
+  "options": [
+   {
+    "key": "A",
+    "text": "POKER"
+   },
+   {
+    "key": "B",
+    "text": "CHESS"
+   },
+   {
+    "key": "C",
+    "text": "PADEL"
+   }
+  ],
+  "correct": "B",
+  "answer_text": "CHESS",
+  "answer_spoken": [
+   "chess"
+  ],
+  "answer_source": "FIDE, Mar 2026",
+  "answer_sub": "Chess Mates → Norway Chess",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Haaland earned about eighty-five million dollars this year.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Man City official highlights, Dec 2026",
+      "moment": "Haaland goal celebration, the 'meditation' pose",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "eighty-five million"
+   ],
+   "hero": {
+    "kicker": "2026 earnings",
+    "word": "$85M",
+    "sub": "Forbes via SI · 8 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "eighty-five",
+    "sweep": true
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "gain": -18,
+     "at_word": 0,
+     "t_offset": -0.02
+    }
+   ],
+   "beat": 1
+  },
+  {
+   "role": "quiz_q",
+   "vo": "Which game did he invest in? A, poker. B, chess. C, padel.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Norway Chess / FIDE press video, Mar 2026",
+      "moment": "Haaland at the investor press event, smiling, wide (no board in frame)",
+      "tc": "Mar 2026"
+     }
+    }
+   ],
+   "hi": [
+    "game"
+   ],
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "gain": -28,
+     "at_word": "A",
+     "t_offset": -0.03
+    }
+   ],
+   "beat": 2
+  },
+  {
+   "role": "story",
+   "vo": "That is the Forbes figure, and not all of it is football. His face sells Beats headphones, Breitling watches and Visa cards.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "Breitling official campaign film (brand channel)",
+      "moment": "Haaland close-up with watch, studio light",
+      "tc": "2025-26"
+     }
+    },
+    {
+     "clip": "04",
+     "plan": {
+      "source": "Beats official ad (brand channel)",
+      "moment": "Haaland wearing headphones, walking",
+      "tc": "2025-26"
+     }
+    }
+   ],
+   "hi": [
+    "Beats",
+    "Breitling",
+    "Visa"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ],
+   "beat": 3,
+   "items": [
+    {
+     "type": "blur_type",
+     "at_word": "Beats",
+     "t_offset": -0.1,
+     "len": 2.3,
+     "props": {
+      "text": "BEATS BREITLING VISA",
+      "kicker": "Forbes 2026",
+      "accent": "VISA"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "He even has his own investment company. Its name? Pillage. Very Viking.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "PILLAGE 3 AS company card, shield icon",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "Pillage",
+    "Viking"
+   ],
+   "hero": {
+    "kicker": "His investment firm",
+    "word": "PILLAGE",
+    "sub": "SI · 8 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "Pillage"
+   },
+   "transition_in": {
+    "kind": "card"
+   },
+   "beat": 4
+  },
+  {
+   "role": "story",
+   "vo": "This year he co-founded a firm with Norwegian businessman Morten Borge. Its first big move: a stake in a tournament company back home.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Norway Chess / FIDE press video, Mar 2026",
+      "moment": "Haaland and Morten Borge shake hands at the announcement",
+      "tc": "Mar 2026"
+     }
+    }
+   ],
+   "hi": [
+    "co-founded",
+    "stake"
+   ],
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "sfx": [
+    {
+     "name": "camera_shutter",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": 0.45
+    }
+   ],
+   "beat": 5
+  },
+  {
+   "role": "story",
+   "vo": "The new world tour starts in twenty twenty-seven. Four events a season, and at least two point seven million dollars in prizes.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "TOUR 2027 · 4 EVENTS · $2.7M+ prize card",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "twenty twenty-seven",
+    "million"
+   ],
+   "hero": {
+    "kicker": "Yearly prize pool",
+    "word": "$2.7M",
+    "sub": "FIDE / AP · Mar 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "two"
+   },
+   "beat": 6,
+   "items": [
+    {
+     "type": "blur_type",
+     "at_word": "starts",
+     "t_offset": -0.2,
+     "len": 1.9,
+     "props": {
+      "text": "WORLD TOUR 2027",
+      "kicker": "Chess Mates",
+      "accent": "2027"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "No sprinting, no tackles. Just thinking.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Man City official highlights, Dec 2026",
+      "moment": "Haaland sprint in behind, full speed",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Just thinking"
+   ],
+   "transition_in": {
+    "kind": "whip",
+    "dir": "left"
+   },
+   "beat": 7
+  },
+  {
+   "role": "lock_in",
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.0,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Man City official media",
+      "moment": "Haaland thinking pose on the bench, freeze + push-in",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "beat": 8
+  },
+  {
+   "role": "think",
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "same",
+      "moment": "freeze continues",
+      "tc": "Dec 2026"
+     },
+     "freeze_continue": true,
+     "in_s": 1.45
+    }
+   ],
+   "hold_s": 2.5,
+   "beat": 8
+  },
+  {
+   "role": "reveal",
+   "vo": "The answer is B. Chess. The man who never stops running bought into a game where you sit still for hours.",
+   "lead_s": 0.0,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "Norway Chess / FIDE press video, Mar 2026",
+      "moment": "Haaland moving a piece at the launch board",
+      "tc": "Mar 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Chess"
+   ],
+   "hero": {
+    "kicker": "Chess Mates",
+    "word": "CHESS",
+    "sub": "FIDE · Mar 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "Chess"
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "gain": -16,
+     "at_word": 0,
+     "t_offset": -0.15
+    }
+   ],
+   "beat": 8
+  },
+  {
+   "role": "closer",
+   "vo": "Would you watch Haaland play chess?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "99",
+     "plan": {
+      "source": "generated card plate",
+      "moment": "closer question card",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "beat": 8,
+   "items": [
+    {
+     "type": "word_slam",
+     "at_word": "Haaland",
+     "t_offset": -0.05,
+     "len": 1.9,
+     "props": {
+      "words": [
+       "HAALAND",
+       "CHESS?"
+      ],
+      "step_s": 0.38,
+      "flash": 0.0
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Forbes puts Haaland's 2026 earnings at $85m; Beats, Breitling, Visa; investment company Pillage 3 AS",
+   "name": "Sports Illustrated",
+   "url": "https://si.com/soccer/in-2026-erling-haaland-conquered-the-world",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Haaland co-founded Chess Mates with Morten Borge; significant owner of Norway Chess",
+   "name": "FIDE press release",
+   "url": "https://www.fide.com/erling-haaland-invests-in-norway-chess-to-launch-the-new-total-chess-world-championship-tour/",
+   "date": "2026-03-20",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Total Chess tour launches 2027; four events a season; minimum $2.7m prize pool",
+   "name": "AP via WTOP",
+   "url": "https://wtop.com/news/2026/03/check-out-soccer-star-erling-haalands-latest-business-venture-in-chess/",
+   "date": "2026-03-20",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Beats official ad (brand channel)",
+  "Breitling official campaign film (brand channel)",
+  "Man City official highlights, Dec 2026",
+  "Man City official media",
+  "Norway Chess / FIDE press video, Mar 2026",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "publish": {
+  "title": "Haaland earned $85M in 2026. Guess which game he bought into",
+  "description": "Forbes puts Erling Haaland's 2026 earnings at about $85m (via Sports Illustrated, 8 Dec 2026). Beyond the ads, he co-founded an investment firm in March 2026. Which game?\nSources: Sports Illustrated (8 Dec 2026); FIDE press release (Mar 2026); AP via WTOP (Mar 2026). Not an ad: no brand paid for this video.\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Brainiac\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+  "pinned": "Which did you pick: A, B or C? Tell me why.",
+  "tags": [
+   "Haaland",
+   "Erling Haaland",
+   "Manchester City",
+   "football business",
+   "Norway",
+   "football quiz",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "players' business / brand + quiz",
+  "logline": "Бізнес Голанда: $85M за 2026, реклама, фірма Pillage і ставка в шахи; глядач угадує гру.",
+  "why_new": "Голанд у каналі лише про голи/контракт/Golden Boot; бізнес-кут (шахи) новий.",
+  "dedup_checked": [
+   "Haaland",
+   "chess",
+   "Forbes",
+   "Pillage"
+  ]
+ },
+ "loop_echo": false
+}

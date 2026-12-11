@@ -1,0 +1,405 @@
+{
+ "id": "v15_08",
+ "title": "Mbappé lost the Ballon d'Or by 28 points. Now: 'Kane deserved it'",
+ "topic": "THE 28-POINT GAP",
+ "hook": {
+  "text": "28 POINTS.",
+  "source": "TNT Sports / SI",
+  "date": "2026-10-27"
+ },
+ "status": {
+  "tag": "REPORTED",
+  "color": "#FFAA1E"
+ },
+ "news_date": "2026-12-10",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "dot-digital-clouds",
+  "start_s": 20.0,
+  "level": 0,
+  "bpm": 129,
+  "title": "Digital Clouds",
+  "artist": "Alejandro Magaña",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution_required": false,
+  "file": "v13/music/dot-digital-clouds.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "V8 PHOTO-FINISH",
+  "accent": "champagne",
+  "accent_hex": "#C9A24B",
+  "drift": 0.03,
+  "signature": "A vertical photo-finish line splits the frame: Kane left, Mbappé right, two point totals racing up on an odometer and stopping 28 apart; slit-scan smear on transitions; one gold hairline only."
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Twenty-eight points. That was the gap between Kylian Mbappé and the Ballon d'Or.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Real Madrid official media, Dec 2026",
+      "moment": "Mbappé walks out of the tunnel, close-up",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Twenty-eight",
+    "Ballon d'Or"
+   ],
+   "hero": {
+    "kicker": "Points short",
+    "word": "28",
+    "sub": "TNT Sports · Oct 2026",
+    "src": "s2",
+    "at_word": "Twenty-eight",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "hook title",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Out of more than a thousand points each. That is basically a photo finish.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Ballon d'Or 2026 ceremony official stream (France Football)",
+      "moment": "Wide shot of the ceremony stage in London",
+      "tc": "26 Oct 2026"
+     }
+    }
+   ],
+   "hi": [
+    "photo finish"
+   ],
+   "transition_in": {
+    "kind": "blur_to_text",
+    "frames": 8,
+    "audio": "whoosh_soft"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "blur-to-text",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Harry Kane got one thousand and fifty-five. Mbappé got one thousand and twenty-seven.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "photo-finish odometer 1055 | 1027",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "Kane",
+    "Mbappé"
+   ],
+   "hero": {
+    "kicker": "Kane v Mbappé",
+    "word": "1055–1027",
+    "sub": "TNT Sports · Oct 2026",
+    "src": "s2",
+    "at_word": "fifty-five",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "split_move",
+    "frames": 6,
+    "audio": "mech_roll under the counters"
+   },
+   "sfx": [
+    {
+     "name": "mech_roll",
+     "when": "counter roll start",
+     "purpose": "odometer digits roll",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Weeks later, Mbappé finally spoke about it on American TV. His verdict: | Harry Kane deserved it.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "CBS Sports interview clip (official channel), Dec 2026",
+      "moment": "Mbappé seated interview, 1.5 s, captioned",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Harry Kane deserved it"
+   ],
+   "transition_in": {
+    "kind": "card",
+    "frames": 6,
+    "audio": "music dips for the quote"
+   },
+   "sfx": [
+    {
+     "name": "camera_shutter",
+     "when": "quote card appears",
+     "purpose": "interview quote card",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "He admitted he was sad the night after. Fair. Kane had scored seventy-three goals in a season, the most since Messi's eighty-two.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Bundesliga / FC Bayern official highlights 2025-26",
+      "moment": "Kane penalty-box finish, celebration",
+      "tc": "2025-26"
+     }
+    },
+    {
+     "clip": "06",
+     "plan": {
+      "source": "FC Bayern official media",
+      "moment": "Kane lifting the Ballon d'Or trophy on stage",
+      "tc": "26 Oct 2026"
+     }
+    }
+   ],
+   "hi": [
+    "sad",
+    "seventy-three"
+   ],
+   "hero": {
+    "kicker": "Kane's season",
+    "word": "73",
+    "sub": "Al Jazeera · Sep 2026",
+    "src": "s3",
+    "at_word": "seventy-three",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "dot_wipe",
+    "frames": 6,
+    "audio": "music lift"
+   },
+   "sfx": [
+    {
+     "name": "applause",
+     "when": "trophy-lift frame",
+     "purpose": "award moment in frame",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Lamine Yamal finished third. Two strikers and a teenager on the podium.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "Ballon d'Or 2026 ceremony official stream",
+      "moment": "Yamal on stage receiving the third-place applause",
+      "tc": "26 Oct 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Yamal",
+    "teenager"
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Even José Mourinho said it plainly: he has class.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Real Madrid TV press conference",
+      "moment": "Mourinho at the press table, 1.2 s",
+      "tc": "Oct 2026"
+     }
+    }
+   ],
+   "hi": [
+    "class and respect"
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "And this week Mbappé answered on the pitch, with two goals at the Emirates.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "UEFA official highlights, Arsenal 2-4 Real Madrid, 9 Dec 2026",
+      "moment": "Mbappé solo goal finish (19'), single take",
+      "tc": "19'"
+     }
+    }
+   ],
+   "hi": [
+    "two goals"
+   ],
+   "transition_in": {
+    "kind": "streak",
+    "frames": 6,
+    "audio": "whoosh_soft"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "streak",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "Right winner, or wrong winner? | Kane or Mbappé?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Real Madrid official media, Dec 2026",
+      "moment": "echo of frame 1 (loop)",
+      "tc": "Dec 2026"
+     },
+     "echo_of_frame1": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Mbappé told CBS 'Harry Kane deserved it'; admitted he was sad the night after",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50739884/kylian-mbappe-ballon-dor-real-madrid",
+   "date": "2026-12-10",
+   "show": true,
+   "risk": "CBS interview itself not found by search on 2026-12-11; ESPN report verified by v14 research"
+  },
+  {
+   "id": "s2",
+   "claim": "Kane 1055 points, Mbappé 1027 (gap 28)",
+   "name": "TNT Sports",
+   "url": "https://www.tntsports.co.uk/_sto23351566/story.shtml",
+   "date": "2026-10-27",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Kane 73-goal season, most since Messi's 82 in 2011-12",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/9/18/kane-not-focused-on-ballon-dor-despite-73-goal-season",
+   "date": "2026-09-18",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Mourinho: Mbappé showed class and respect",
+   "name": "Sports Illustrated",
+   "url": "https://www.si.com/soccer/kylian-mbappe-2026-ballon-dor-disappointment-his-fault",
+   "date": "2026-10-28",
+   "show": false,
+   "risk": "quote seen in search summary; confirm wording"
+  },
+  {
+   "id": "s5",
+   "claim": "Mbappé brace v Arsenal, 9 Dec 2026",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
+   "date": "2026-12-10",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Ballon d'Or 2026 ceremony official stream",
+  "Ballon d'Or 2026 ceremony official stream (France Football)",
+  "Bundesliga / FC Bayern official highlights 2025-26",
+  "CBS Sports interview clip (official channel), Dec 2026",
+  "FC Bayern official media",
+  "Real Madrid TV press conference",
+  "Real Madrid official media, Dec 2026",
+  "UEFA official highlights, Arsenal 2-4 Real Madrid, 9 Dec 2026",
+  "typographic card (no footage)"
+ ],
+ "publish": {
+  "title": "Mbappé lost the Ballon d'Or by 28 points. Now: 'Kane deserved it'",
+  "description": "Kane 1055, Mbappé 1027: the 2026 Ballon d'Or gap. In December Mbappé said Kane deserved it (ESPN, 10 Dec 2026).\nSources: ESPN (10 Dec 2026); TNT Sports (Oct 2026); Al Jazeera (Sep 2026); Sports Illustrated (Oct 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Digital Clouds\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+  "pinned": "Kane or Mbappé: who would you have voted for?",
+  "tags": [
+   "Mbappe",
+   "Harry Kane",
+   "Ballon d'Or",
+   "Real Madrid",
+   "Bayern Munich",
+   "Yamal",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "interview / award reaction (no quiz)",
+  "logline": "Мбаппе програв Золотий м'яч 28 очками й тепер визнав: Кейн заслужив.",
+  "why_new": "Опублікований Mbappé-контент: Golden Shoe, 7 матчів поспіль, Париж у 19; реакція на 28-очковий програш нова.",
+  "dedup_checked": [
+   "Mbappe Ballon d'Or",
+   "28 points",
+   "Kane deserved"
+  ]
+ }
+}

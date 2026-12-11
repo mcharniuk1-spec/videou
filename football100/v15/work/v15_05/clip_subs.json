@@ -1,0 +1,37 @@
+{
+ "03": {
+  "planned": "Emirates wide shot, teams line up (pre-match)",
+  "used": "Arsenal extended highlights: aerial Emirates, then teams walk out with Arteta (m01 0-8.3 s)",
+  "why": "No clean official wide line-up shot found; the aerial plus tunnel walkout is the closest official pre-match footage"
+ },
+ "02": {
+  "planned": "City players surround referee John Brooks (90+6')",
+  "used": "Arsenal extended highlights full-time: City players round the referee, tracked on the referee with earpiece (m09 10.8-14.8, slowed 0.58x)",
+  "why": "Only official angle of City players confronting the referee; the 90+6' moment itself is not shown in a close shot"
+ },
+ "07": {
+  "planned": "Referee listening to earpiece / VAR check on the handball",
+  "used": "Referee Brooks waves play on after the VAR check, graphics 'VAR' then 2-2 bug (m07 2.0-5.0, slowed 0.62x)",
+  "why": "The earpiece shot in the City highlights belongs to the Timber-goal check at 83', not the handball; the play-on signal after the 90+6' check is the matching official shot"
+ },
+ "08": {
+  "planned": "Maresca press conference (Man City official post-match)",
+  "used": "Sky Sports Premier League post-match interview with Maresca, 29 Nov (m08 3.5-10.5 s)",
+  "why": "Official City post-match audio is not available; the Sky Sports Premier League interview has the apology words. Sky mic and name strip are burned in"
+ },
+ "09": {
+  "planned": "Arteta and players applaud fans at full time",
+  "used": "Arteta walks the touchline and shakes hands with Maresca at full time (m09 0.4-6.8 s)",
+  "why": "No official applause-to-fans shot found in the highlights or extended cuts"
+ },
+ "10": {
+  "planned": "Gyokeres looks at his arm, freeze",
+  "used": "Gyokeres back-of-shirt #14 before the corner, slowed 0.46x (m10 4.3-7.0 s)",
+  "why": "No clean face or 'looks at arm' shot in any official source; back shot with name and number identifies the player"
+ },
+ "11": {
+  "planned": "typographic card (no footage)",
+  "used": "none - no clip is made for 11",
+  "why": "Story footage_credits lists 'typographic card (no footage)'"
+ }
+}

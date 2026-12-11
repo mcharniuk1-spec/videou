@@ -1,0 +1,80 @@
+{
+ "id": "v15_07",
+ "title": "United are 19th. Lord Coe says the 100,000-seat stadium still happens",
+ "description": "Lord Coe says relegation would not stop Manchester United's planned 100,000-seat stadium (ESPN/PA, 9 Dec 2026). Cost: about £2bn by industry estimates; the club has not confirmed a figure.\nSources: ESPN/PA (9 Dec 2026); Football Ground Guide (Dec 2026); ESPN (10 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Cyberpunk City\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+ "tags": [
+  "Manchester United",
+  "Old Trafford",
+  "Lord Coe",
+  "new stadium",
+  "Premier League",
+  "football business",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 48.9,
+ "caption_file": "v15_07.srt",
+ "cover_frame": "v15_07-first-frame.png",
+ "status_tag": "REPORTED",
+ "news_date": "2026-12-09",
+ "music": {
+  "track": "synth-cyberpunk-city",
+  "title": "Cyberpunk City",
+  "artist": "Alejandro Magaña (A. M.)",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": null,
+  "source_url": "https://assets.mixkit.co/music/140/140.mp3"
+ },
+ "hook_source": {
+  "source": "ESPN (PA)",
+  "date": "9 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": null,
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Coe: stadium goes ahead even if relegated; 100,000 seats; 15,000 homes; Norman Foster designs",
+   "name": "ESPN (PA)",
+   "url": "https://www.espn.com/soccer/story/_/id/50729832/man-united-old-trafford-lord-coe",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Coe quote 'No, it doesn't' (to MEN); ~£2bn industry estimate, club has not committed to a figure; target 2030/31; recommendation due towards end of year",
+   "name": "Football Ground Guide",
+   "url": "https://footballgroundguide.com/news/sebastian-coe-reveals-whether-man-utd-relegation-would-actually-affect-new-2bn-stadium-plans.html",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "United 19th after 14 games; club-record 17 games without a clean sheet",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
+   "date": "2026-12-10",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Manchester United / task force press footage",
+  "Manchester United official stadium reveal film",
+  "Manchester United official stadium reveal film (Foster + Partners render), Mar 2025",
+  "Old Trafford exterior, official club b-roll",
+  "Premier League official highlights, Dec 2026",
+  "typographic card (no footage)"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

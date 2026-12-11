@@ -1,0 +1,100 @@
+{
+ "id": "v15_01",
+ "master": "<VIDEO_OPS>/research/football100/v15/out/v15_01/v15_01-v15.mp4",
+ "size_mb": 127.87,
+ "duration_s": 50.1,
+ "video_duration_s": 50.1,
+ "audio_duration_s": 50.1,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 20140,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 269,
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.4
+ },
+ "black_intervals": [
+  [
+   "31.166667",
+   "31.266667"
+  ],
+  [
+   "40.566667",
+   "40.7"
+  ]
+ ],
+ "cuts_planned_total": 14,
+ "cuts_planned_hard": 14,
+ "cuts_scene_detected_gt0.30": 4,
+ "dissolves_planned": 0,
+ "beats_snapped": 0,
+ "music_vs_voice_db_in_speech": -14.11,
+ "music_vs_voice_db_in_pauses": -8.49,
+ "sfx_count": 7,
+ "gfx_overlay_applied": true,
+ "captions": 32,
+ "hud_items": 15,
+ "plan_warnings": [],
+ "upload": {
+  "path": "<VIDEO_OPS>/research/football100/v15/out/v15_01/v15_01-v15-upload.mp4",
+  "size_bytes": 9015603,
+  "size_mb": 9.016,
+  "le_9_4MB": true,
+  "video_kbps_target": 1300
+ },
+ "black_designed": [
+  {
+   "black": [
+    31.166667,
+    31.266667
+   ],
+   "len_s": 0.1,
+   "cover": "transition:whip:cover"
+  },
+  {
+   "black": [
+    40.566667,
+    40.7
+   ],
+   "len_s": 0.133,
+   "cover": "quiz think+reveal pinch"
+  }
+ ],
+ "black_unplanned": [],
+ "srt": {
+  "cues": 22,
+  "errors": []
+ },
+ "loop_echo": {
+  "mean_abs_diff": 52.89,
+  "mask_frac": 0.335,
+  "target": "< 6",
+  "pass": false
+ },
+ "warnings": [
+  "loop echo: last vs first base-frame mean abs diff 52.89 (target < 6)"
+ ],
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_unplanned_black_frames": true,
+  "srt_valid": true,
+  "duration_<=58s": true,
+  "upload_<=9.4MB": true,
+  "sfx_<=7": true,
+  "music_speech_-14_+-1.5": true,
+  "music_pauses_-8_+-2.5_or_no_pauses": true,
+  "true_peak_<=-1.4": true,
+  "sfx_peak_<=vo_peak-6": true
+ },
+ "pass": true,
+ "engine": "build15"
+}

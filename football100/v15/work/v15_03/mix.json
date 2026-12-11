@@ -1,0 +1,91 @@
+{
+ "mix": "<VIDEO_OPS>/research/football100/v15/work/v15_03/mix.wav",
+ "engine": "build15",
+ "duration_s": 54.6,
+ "voice_rms_dbfs": -12.36,
+ "voice_chain": "highpass=f=75:poles=2,deesser=i=0.45:m=0.6:f=0.55:s=o,equalizer=f=260:t=q:w=1.1:g=-1.5,equalizer=f=3400:t=q:w=0.9:g=2.5,equalizer=f=10000:t=h:w=0.7:g=1.0",
+ "sibilance_5_10k_db": {
+  "before": -18.35,
+  "after": -19.51
+ },
+ "music_vs_voice_db_in_speech": -14.03,
+ "music_vs_voice_db_in_pauses": -8.51,
+ "music_target_db": {
+  "speech": -14.0,
+  "pauses": -7.0
+ },
+ "music_level_correction_db": 0.0,
+ "music_rises_at_s": [
+  9.733,
+  28.076,
+  29.1,
+  48.411
+ ],
+ "music_rise_db": 3.0,
+ "music_sfx_dip_db": 2.0,
+ "duck": {
+  "attack_tau_s": 0.09,
+  "release_tau_s": 0.3,
+  "lookahead_s": 0.06
+ },
+ "music_file": "<VIDEO_OPS>/research/football100/v13/music/dot-tech-house-vibes.mp3",
+ "sfx": [
+  {
+   "name": "sub_drop",
+   "type": "sub_drop",
+   "t": 0.01,
+   "gain_db_rel_voice_rms": -18.0,
+   "peak_db_rel_vo_peak": -21.28,
+   "speech_cut_db": 0.36
+  },
+  {
+   "name": "ui_tick",
+   "type": "ui_tick",
+   "t": 8.418,
+   "gain_db_rel_voice_rms": -28.0,
+   "peak_db_rel_vo_peak": -26.43
+  },
+  {
+   "name": "whoosh_soft",
+   "type": "whoosh_soft",
+   "t": 23.756,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -17.67
+  },
+  {
+   "name": "whoosh_soft",
+   "type": "whoosh_soft",
+   "t": 28.885,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -17.67
+  },
+  {
+   "name": "crowd_swell",
+   "type": "crowd_swell",
+   "t": 34.603,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -21.66
+  },
+  {
+   "name": "card_ding",
+   "type": "card_ding",
+   "t": 43.091,
+   "gain_db_rel_voice_rms": -16.0,
+   "peak_db_rel_vo_peak": -19.61,
+   "voice_onset_s": 43.312,
+   "attack_s": 0.097,
+   "requested_t": 43.091,
+   "speech_cut_db": 1.8
+  }
+ ],
+ "sfx_peak_rule_db": -6.0,
+ "loudnorm_pass1_in": {
+  "input_i": "-10.84",
+  "input_tp": "3.12",
+  "input_lra": "1.20"
+ },
+ "final_I_lufs": -14.0,
+ "final_TP_dbtp": -1.5,
+ "final_LRA": 1.2,
+ "final_sample_peak": 0.8414
+}

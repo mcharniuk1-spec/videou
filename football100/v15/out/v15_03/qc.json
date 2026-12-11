@@ -1,0 +1,131 @@
+{
+ "id": "v15_03",
+ "master": "<VIDEO_OPS>/research/football100/v15/out/v15_03/v15_03-v15.mp4",
+ "size_mb": 140.21,
+ "duration_s": 54.6,
+ "video_duration_s": 54.6,
+ "audio_duration_s": 54.6,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 20272,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 263,
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.4,
+  "lra": 1.2
+ },
+ "black_intervals": [
+  [
+   "9.633333",
+   "9.866667"
+  ],
+  [
+   "29",
+   "29.266667"
+  ],
+  [
+   "43.2",
+   "43.333333"
+  ],
+  [
+   "48.1",
+   "48.3"
+  ],
+  [
+   "50.466667",
+   "50.766667"
+  ]
+ ],
+ "cuts_planned_total": 12,
+ "cuts_planned_hard": 12,
+ "cuts_scene_detected_gt0.30": 0,
+ "dissolves_planned": 0,
+ "beats_snapped": 1,
+ "music_vs_voice_db_in_speech": -14.03,
+ "music_vs_voice_db_in_pauses": -8.51,
+ "sfx_count": 6,
+ "gfx_overlay_applied": true,
+ "captions": 38,
+ "hud_items": 14,
+ "plan_warnings": [],
+ "upload": {
+  "path": "<VIDEO_OPS>/research/football100/v15/out/v15_03/v15_03-v15-upload.mp4",
+  "size_bytes": 8967763,
+  "size_mb": 8.968,
+  "le_9_4MB": true,
+  "video_kbps_target": 1182
+ },
+ "black_designed": [
+  {
+   "black": [
+    9.633333,
+    9.866667
+   ],
+   "len_s": 0.233,
+   "cover": "transition:halftone:cover"
+  },
+  {
+   "black": [
+    29.0,
+    29.266667
+   ],
+   "len_s": 0.267,
+   "cover": "transition:streak:cover"
+  },
+  {
+   "black": [
+    43.2,
+    43.333333
+   ],
+   "len_s": 0.133,
+   "cover": "quiz think+reveal pinch"
+  }
+ ],
+ "black_unplanned": [
+  [
+   48.1,
+   48.3
+  ],
+  [
+   50.466667,
+   50.766667
+  ]
+ ],
+ "srt": {
+  "cues": 21,
+  "errors": []
+ },
+ "loop_echo": {
+  "mean_abs_diff": 71.3,
+  "mask_frac": 0.327,
+  "target": "< 6",
+  "pass": false
+ },
+ "warnings": [
+  "designed cover 'transition:halftone:cover' is black for 0.23s (> 0.2 s) at 9.63-9.87",
+  "designed cover 'transition:streak:cover' is black for 0.27s (> 0.2 s) at 29.00-29.27",
+  "loop echo: last vs first base-frame mean abs diff 71.3 (target < 6)"
+ ],
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_unplanned_black_frames": false,
+  "srt_valid": true,
+  "duration_<=58s": true,
+  "upload_<=9.4MB": true,
+  "sfx_<=7": true,
+  "music_speech_-14_+-1.5": true,
+  "music_pauses_-8_+-2.5_or_no_pauses": true,
+  "true_peak_<=-1.4": true,
+  "sfx_peak_<=vo_peak-6": true
+ },
+ "pass": false,
+ "engine": "build15"
+}

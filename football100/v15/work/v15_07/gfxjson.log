@@ -1,0 +1,15 @@
+warn: 4 non-UI SFX types (['crowd_groan', 'stamp_thud', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_07' valid (9 lines)
+timeline: 1467 frames = 48.90s, 10 shots, speech 46.9s, beats used=False snapped=0
+caption suppress: hook: dropped 'MANCHESTER UNITED'
+caption suppress: hero_word '100,000' @4.643: dropped ['one'] from 'STILL HAVE ONE'
+caption suppress: hero_word '100,000' @4.643: dropped ['hundred', 'thousand'] from 'HUNDRED THOUSAND SEATS'
+caption suppress: hero_word '£2BN' @19.189: dropped ['two', 'billion', 'pounds.'] from 'TWO BILLION POUNDS'
+caption suppress: hero_word '15,000' @27.345: dropped ['fifteen', 'thousand'] from 'PROMISES FIFTEEN THOUSAND'
+caption suppress: hero_word '17' @34.394: dropped ['seventeen', 'games'] from 'SEVENTEEN GAMES WITHOUT'
+gfx.json: 40 captions, 12 items, 10 subject tracks; contract check: OK
+gfx_dot validate: validate: 40 captions (2 inside hidden-subtitle ranges), 12 items (3 transitions, 4 hero_word, 0 interludes, 0 quiz), 10 tracks, duration 48.9s -> 0 errors, 2 warnings
+WARN transitions: cuts at 12.23s and 17.00s are 4.77s apart (builder rule: about one cover per 6 s; a denser rhythm hides footage)
+WARN hero_word@27.345-29.74 spans the cut at 29.47s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_07/v15_07.srt (16 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_07/publish.json errors=[]

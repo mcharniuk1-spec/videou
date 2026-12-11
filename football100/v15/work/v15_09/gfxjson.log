@@ -1,0 +1,14 @@
+story 'v15_09' valid (8 lines)
+timeline: 1382 frames = 46.07s, 9 shots, speech 44.3s, beats used=False snapped=0
+caption suppress: hook: dropped 'SAUDI ARABIA JUST'
+caption suppress: hero_word '16' @5.79: dropped ['sixteen.'] from 'IS SIXTEEN'
+caption suppress: hero_word '11+5' @15.876: dropped ['eleven,'] from 'STARTING ELEVEN'
+caption suppress: hero_word '3,000' @23.982: dropped ['three', 'thousand'] from 'PLAYERS THREE THOUSAND'
+caption suppress: hero_word '4' @28.212: dropped ['four'] from 'HAVE FOUR SAUDIS'
+caption suppress: hero_word '43' @38.543: dropped ['forty-three.'] from 'WILL BE FORTY-THREE'
+gfx.json: 44 captions, 14 items, 9 subject tracks; contract check: OK
+gfx_dot validate: validate: 44 captions (2 inside hidden-subtitle ranges), 14 items (3 transitions, 5 hero_word, 0 interludes, 0 quiz), 9 tracks, duration 46.0667s -> 0 errors, 2 warnings
+WARN transitions: cuts at 13.67s and 18.47s are 4.80s apart (builder rule: about one cover per 6 s; a denser rhythm hides footage)
+WARN hero_word@28.212-30.61 spans the cut at 29.83s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_09/v15_09.srt (16 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_09/publish.json errors=[]

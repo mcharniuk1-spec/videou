@@ -1,0 +1,12 @@
+warn: 4 non-UI SFX types (['crowd_swell', 'stamp_thud', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_06' valid (9 lines)
+timeline: 1429 frames = 47.63s, 10 shots, speech 45.7s, beats used=False snapped=0
+caption suppress: hook: dropped 'PORTO HAD NEVER'
+caption suppress: hook: dropped 'WON A GAME'
+caption suppress: hero_word '80'' @15.077: dropped ['Eighty', 'minutes.'] from 'EIGHTY MINUTES'
+caption suppress: hero_word '89'' @24.154: dropped ['eighty-nine.'] from 'MINUTE EIGHTY-NINE'
+caption suppress: hero_word '7th' @36.629: dropped ['seventh'] from 'TO SEVENTH IN THE'
+gfx.json: 44 captions, 11 items, 10 subject tracks; contract check: OK
+gfx_dot validate: validate: 44 captions (1 inside hidden-subtitle ranges), 11 items (2 transitions, 3 hero_word, 0 interludes, 0 quiz), 10 tracks, duration 47.6333s -> 0 errors, 0 warnings
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_06/v15_06.srt (20 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_06/publish.json errors=[]

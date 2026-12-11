@@ -1,0 +1,37 @@
+{
+ "02": {
+  "planned": "Man Utd / task force press footage of Lord Coe",
+  "used": "Sky Sports News interview with Coe, 11 Mar 2025 (Sky Sports News official)",
+  "why": "No official club footage of Coe found; Sky clip is older (Mar 2025) and has a Sky logo top-right"
+ },
+ "03": {
+  "planned": "quote card, no footage",
+  "used": "blurred seating render from the Man Utd stadium reveal film",
+  "why": "Background for quote card"
+ },
+ "04": {
+  "planned": "official stadium render, night aerial",
+  "used": "night aerial render from reveal film at 1136 s (slowed 0.78x)",
+  "why": "Matches; slowed to reach required length"
+ },
+ "06": {
+  "planned": "defender on knees / goal conceded",
+  "used": "Man Utd 0-4 Brentford goal build-up and keeper beaten (first goal)",
+  "why": "No clean defender-on-knees shot in official sources"
+ },
+ "07": {
+  "planned": "defender on knees",
+  "used": "Brentford 0-2 goal replay: Maguire beaten, keeper down",
+  "why": "Closest official shot; different window from clip 06"
+ },
+ "08": {
+  "planned": "East Stand slow tilt up",
+  "used": "Sky drone aerial of Old Trafford",
+  "why": "No East Stand tilt in an official source; Sky logo small top-right"
+ },
+ "09": {
+  "planned": "fan plaza",
+  "used": "plaza crowd render from reveal film",
+  "why": "Render has black-square artefacts on flags"
+ }
+}

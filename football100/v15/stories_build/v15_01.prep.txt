@@ -1,0 +1,8 @@
+v15_01: 11 goals in one game. Antony set up the last one
+  L3 blur_to_text -> blur_type '2-0' (hero replaced)
+  sfx when 'Atlético fifth goal frame' -> generic at_word 0 +0.45 s (event inside the first shot)
+  L6 zoom_punch transition -> zoom_punch item (no white flash)
+  L7 whip_blur -> whip
+  L11 closer word_slam ['SWITCH OFF', 'AT 5-4?']
+  closer -> clip 99 plate, loop_echo off; think continues lock_in at 1.45 s
+  L5 transition_in dropped (validator spacing)

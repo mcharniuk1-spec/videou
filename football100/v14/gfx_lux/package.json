@@ -1,0 +1,22 @@
+{
+  "name": "football100-v13-gfx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Broadcast-luxury HUD + Impact subtitles overlay (Remotion)",
+  "scripts": {
+    "render": "bash render.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/bundler": "4.0.548",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

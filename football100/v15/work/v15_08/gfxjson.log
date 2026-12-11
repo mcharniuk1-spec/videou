@@ -1,0 +1,12 @@
+warn: 4 non-UI SFX types (['applause', 'camera_shutter', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_08' valid (9 lines)
+timeline: 1456 frames = 48.53s, 10 shots, speech 46.6s, beats used=True snapped=0
+caption suppress: hook: dropped 'TWENTY-EIGHT POINTS'
+caption suppress: hook: dropped 'THAT WAS THE GAP'
+caption suppress: hero_word '1055–1027' @11.972: dropped ['fifty-five.'] from 'AND FIFTY-FIVE'
+caption suppress: hero_word '73' @27.893: dropped ['seventy-three', 'goals'] from 'SEVENTY-THREE GOALS'
+gfx.json: 44 captions, 12 items, 10 subject tracks; contract check: OK
+gfx_dot validate: validate: 44 captions (2 inside hidden-subtitle ranges), 12 items (4 transitions, 3 hero_word, 0 interludes, 0 quiz), 10 tracks, duration 48.5333s -> 0 errors, 1 warnings
+WARN transitions: cuts at 10.00s and 15.93s are 5.93s apart (builder rule: about one cover per 6 s; a denser rhythm hides footage)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_08/v15_08.srt (20 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_08/publish.json errors=[]

@@ -1,0 +1,16 @@
+warn: 5 non-UI SFX types (['crowd_groan', 'crowd_swell', 'riser_short', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_01' valid (11 lines)
+timeline: 1503 frames = 50.10s, 15 shots, speech 48.1s, beats used=False snapped=0
+caption suppress: hook: dropped 'ELEVEN GOALS'
+caption suppress: hook: dropped 'ANTONY SET UP'
+caption suppress: hero_word '4-2' @18.666: dropped ['four-two'] from 'AND LED FOUR-TWO EARLY'
+caption suppress: hero_word '5-4' @23.414: dropped ['Five-four.'] from 'FIVE-FOUR GAME'
+caption suppress: hero_word '86'' @27.99: dropped ['four', 'minutes'] from 'WITH FOUR MINUTES LEFT'
+caption suppress: hero_word '90+9'' @42.173: dropped ['Ninety'] from 'NINETY PLUS NINE'
+caption suppress: hide ranges: dropped 'THE ANSWER IS C'
+gfx.json: 32 captions, 15 items, 15 subject tracks; contract check: OK
+gfx_dot validate: validate: 32 captions (3 inside hidden-subtitle ranges), 15 items (3 transitions, 5 hero_word, 0 interludes, 1 quiz), 15 tracks, duration 50.1s -> 0 errors, 2 warnings
+WARN items[3](quiz_card): t_opt[2] 5.28s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[3](quiz_card): rows A+B+C complete only 1.71 s before the pill (< 2.2 s hold)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_01/v15_01.srt (22 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_01/publish.json errors=[]

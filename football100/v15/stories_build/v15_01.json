@@ -1,0 +1,559 @@
+{
+ "id": "v15_01",
+ "title": "11 goals in one game. Antony set up the last one",
+ "topic": "BETIS 6-5 ATLÉTICO",
+ "hook": {
+  "text": "ELEVEN GOALS. ONE GAME.",
+  "source": "ESPN match report",
+  "date": "2026-12-06"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-06",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "latin-industries",
+  "start_s": 100.0,
+  "level": 0,
+  "bpm": 122,
+  "title": "Latin Industries",
+  "artist": "Kevin MacLeod",
+  "library": "Incompetech",
+  "licence": "CC BY 4.0",
+  "attribution_required": true,
+  "file": "v13/music/latin-industries.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "dot",
+  "variant": "V1 STOPPAGE-TIME ODOMETER",
+  "accent": "ember",
+  "accent_hex": "#FF5620",
+  "drift": 0.03,
+  "signature": "A giant stoppage-time clock (90:00 ->) rolls on every late beat and freezes unreadable at 9X:XX before the reveal; scoreline chips stack like a pinball counter (2-0, 4-2, 4-5, 5-5).",
+  "lux_variant": "V1 STOPPAGE-TIME ODOMETER"
+ },
+ "quiz": {
+  "type": "date_or_count",
+  "question": "WHEN DID THE WINNER ARRIVE?",
+  "question_short": "WINNER: WHEN?",
+  "options": [
+   {
+    "key": "A",
+    "text": "90+3'"
+   },
+   {
+    "key": "B",
+    "text": "90+6'"
+   },
+   {
+    "key": "C",
+    "text": "90+9'"
+   }
+  ],
+  "correct": "C",
+  "answer_text": "90+9'",
+  "answer_spoken": [
+   "ninety plus nine",
+   "90+9",
+   "ninety-ninth",
+   "99th"
+  ],
+  "answer_source": "ESPN, 6 Dec 2026",
+  "answer_sub": "Ezzalzouli, assist Antony",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Eleven goals. Antony set up the last one.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "LaLiga official highlights, Atlético v Betis, 6 Dec 2026",
+      "moment": "Ezzalzouli winner: ball hits net + bench sprint",
+      "tc": "~90+9'"
+     }
+    }
+   ],
+   "hi": [
+    "Eleven",
+    "Antony"
+   ],
+   "hero": {
+    "kicker": "One game",
+    "word": "11",
+    "sub": "LaLiga · 6 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "Antony",
+    "sweep": true
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "gain": -18,
+     "at_word": 0,
+     "t_offset": -0.02
+    }
+   ],
+   "beat": 1
+  },
+  {
+   "role": "quiz_q",
+   "vo": "When did the winner arrive? A, ninety plus three. B, ninety plus six. C, ninety plus nine.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Antony wide on the right, wind-up before the cross (no contact shown)",
+      "tc": "~90+9'"
+     }
+    },
+    {
+     "clip": "03",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Fourth official raises the stoppage-time board",
+      "tc": "90'"
+     }
+    }
+   ],
+   "hi": [
+    "winner"
+   ],
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "gain": -28,
+     "at_word": "A",
+     "t_offset": -0.03
+    }
+   ],
+   "beat": 2
+  },
+  {
+   "role": "story",
+   "vo": "One LaLiga game, and Atlético Madrid went two-nil up. A normal Sunday, right? | Wrong.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Atlético's second goal, celebration at the corner flag",
+      "tc": "first half"
+     }
+    }
+   ],
+   "hi": [
+    "two-nil",
+    "Wrong"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ],
+   "beat": 3,
+   "items": [
+    {
+     "type": "blur_type",
+     "len": 2.3,
+     "props": {
+      "text": "2-0",
+      "accent": "2-0",
+      "kicker": "Atlético first",
+      "sub": "ESPN · 6 Dec 2026"
+     },
+     "at_word": "two-nil",
+     "t_offset": -0.1
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Betis hit back and led four-two early in the second half.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Betis third goal (go-ahead), players run to the crowd",
+      "tc": "second half"
+     }
+    },
+    {
+     "clip": "06",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Betis fourth goal, net ripple close-up",
+      "tc": "second half"
+     }
+    }
+   ],
+   "hi": [
+    "four-two"
+   ],
+   "hero": {
+    "kicker": "Turned around",
+    "word": "4-2",
+    "sub": "Flashscore · 6 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "four-two",
+    "neon": true
+   },
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "beat": 4
+  },
+  {
+   "role": "story",
+   "vo": "Then Atlético scored three in a row. Five-four. Game over, surely.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Atlético equaliser at 4-4, striker slides on knees",
+      "tc": "second half"
+     }
+    },
+    {
+     "clip": "08",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Atlético fifth goal, Simeone fist pump on touchline",
+      "tc": "second half"
+     }
+    }
+   ],
+   "hi": [
+    "three",
+    "Five-four"
+   ],
+   "hero": {
+    "kicker": "Atlético again",
+    "word": "5-4",
+    "sub": "ESPN · 6 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "Five-four"
+   },
+   "sfx": [
+    {
+     "name": "crowd_groan",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": 0.45
+    }
+   ],
+   "beat": 5
+  },
+  {
+   "role": "story",
+   "vo": "Troy Parrott made it five-five with four minutes left. Then the clock kept running.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Parrott equaliser (86'), strike from the box",
+      "tc": "86'"
+     }
+    },
+    {
+     "clip": "10",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Referee checks watch, crowd on its feet",
+      "tc": "90+5'"
+     }
+    }
+   ],
+   "hi": [
+    "five-five",
+    "clock"
+   ],
+   "hero": {
+    "kicker": "Parrott",
+    "word": "86'",
+    "sub": "ESPN · 6 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "four",
+    "neon": true
+   },
+   "sfx": [
+    {
+     "name": "riser_short",
+     "gain": -24,
+     "at_word": 13,
+     "t_offset": -1.5
+    }
+   ],
+   "beat": 6,
+   "items": [
+    {
+     "type": "zoom_punch",
+     "at_word": 0,
+     "t_offset": 0.02,
+     "len": 0.4,
+     "props": {
+      "strength": 0.1,
+      "flash": 0.0,
+      "color": "dot"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Deep in stoppage time, Antony crossed and Abde Ezzalzouli scored his second goal of the game.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Ezzalzouli header/finish, keeper beaten (cut before the clock graphic)",
+      "tc": "90+9'"
+     }
+    }
+   ],
+   "hi": [
+    "Antony",
+    "Ezzalzouli"
+   ],
+   "transition_in": {
+    "kind": "whip",
+    "dir": "left"
+   },
+   "sfx": [
+    {
+     "name": "crowd_swell",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": 0.5
+    }
+   ],
+   "beat": 7
+  },
+  {
+   "role": "lock_in",
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.0,
+   "shots": [
+    {
+     "clip": "12",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Antony celebration close-up, freeze + slow push-in",
+      "tc": "after winner"
+     }
+    }
+   ],
+   "beat": 8
+  },
+  {
+   "role": "think",
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "12",
+     "plan": {
+      "source": "same",
+      "moment": "freeze continues (countdown ring)",
+      "tc": "after winner"
+     },
+     "freeze_continue": true,
+     "in_s": 1.45
+    }
+   ],
+   "hold_s": 2.5,
+   "beat": 8
+  },
+  {
+   "role": "reveal",
+   "vo": "The answer is C. Ninety plus nine. Atlético defended for ninety-eight minutes and forgot the ninety-ninth.",
+   "lead_s": 0.0,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "13",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Betis squad pile-on by the corner flag",
+      "tc": "full time"
+     }
+    }
+   ],
+   "hi": [
+    "Ninety plus nine"
+   ],
+   "hero": {
+    "kicker": "The winner",
+    "word": "90+9'",
+    "sub": "ESPN / Livescore · 6 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "Ninety",
+    "neon": true
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "gain": -16,
+     "at_word": 0,
+     "t_offset": -0.15
+    }
+   ],
+   "beat": 8
+  },
+  {
+   "role": "closer",
+   "vo": "Would you have switched off at five-four?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "99",
+     "plan": {
+      "source": "generated card plate",
+      "moment": "closer question card",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "beat": 8,
+   "items": [
+    {
+     "type": "word_slam",
+     "at_word": "switched",
+     "t_offset": -0.05,
+     "len": 1.9,
+     "props": {
+      "words": [
+       "SWITCH OFF",
+       "AT 5-4?"
+      ],
+      "step_s": 0.38,
+      "flash": 0.0
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "2-0 Atlético lead, Betis trailed 5-4, Parrott 86', winner 90+9'",
+   "name": "ESPN match report",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401882784",
+   "date": "2026-12-06",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Betis 4-2 up early in the second half; 11-goal game",
+   "name": "Flashscore UK",
+   "url": "https://www.flashscore.co.uk/news/football-laliga-betis-mount-stunning-late-comeback-against-atletico-madrid-to-edge-11-goal-classic/IRJM2N7s/",
+   "date": "2026-12-06",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Winner in the 99th minute (90+9)",
+   "name": "Livescore",
+   "url": "https://www.livescore.com/en/news/football/more/atltico-madrid-lose-5-6-winner-comes-in-99th-minute-of-wild-clash-goal/",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Ezzalzouli stoppage-time winner, his second goal",
+   "name": "Fanatik (EN)",
+   "url": "https://www.fanatik.com.tr/en/abde-ezzalzouli-scores-stoppage-time-winner-as-real-betis-beat-atletico-madrid-6-5-in-laliga-thriller-2647400",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "id": "s5",
+   "claim": "Antony credited with the assist for the winner (line-up record)",
+   "name": "SoccerNews match page",
+   "url": "https://www.soccernews.com/matches/club-atletico-de-madrid-vs-real-betis-balompie-primera-division-2026-27-564771/",
+   "date": "2026-12-06",
+   "show": false,
+   "risk": "assist credited in one record only; re-check on build day"
+  }
+ ],
+ "footage_credits": [
+  "LaLiga official highlights",
+  "LaLiga official highlights, Atlético v Betis, 6 Dec 2026",
+  "same"
+ ],
+ "publish": {
+  "title": "11 goals in one game. Antony set up the last one",
+  "description": "Atlético Madrid v Real Betis, LaLiga, 6 Dec 2026: 2-0, 4-2, 4-5, 5-5... and a winner very late. Guess the minute before the reveal.\nSources: ESPN match report (6 Dec 2026); Flashscore (6 Dec 2026); Livescore (6 Dec 2026); Fanatik (6 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Latin Industries\" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "pinned": "Which did you pick: A, B or C? Tell me why.",
+  "tags": [
+   "Antony",
+   "Real Betis",
+   "Atletico Madrid",
+   "LaLiga",
+   "Ezzalzouli",
+   "football quiz",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "news/result + quiz",
+  "logline": "Найбожевільніший матч тижня: 11 голів, переможний на 90+9', асист Антоні; глядач угадує хвилину.",
+  "why_new": "Матч Betis-Atlético ніде не публікувався (0 збігів у v1-v14); Антоні як герой вперше.",
+  "dedup_checked": [
+   "Betis",
+   "Antony",
+   "Ezzalzouli",
+   "6-5"
+  ]
+ },
+ "loop_echo": false
+}

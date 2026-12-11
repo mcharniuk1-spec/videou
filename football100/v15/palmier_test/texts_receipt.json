@@ -1,0 +1,225 @@
+{
+ "actionId": "0D919044",
+ "clips": [
+  {
+   "frames": [
+    76,
+    118
+   ],
+   "id": "B7006C0E",
+   "mediaRef": "",
+   "mediaType": "text",
+   "textAnimation": {
+    "delivery": "clip",
+    "effect": "pop",
+    "highlight": "none"
+   },
+   "textContent": "\u25cf",
+   "textStyle": {
+    "color": {
+     "b": 0.125,
+     "g": 0.337
+    },
+    "fontName": "Inter",
+    "fontSize": 44
+   },
+   "trackId": "FCBB5255",
+   "transform": {
+    "x": 0.5,
+    "y": 0.31
+   }
+  },
+  {
+   "frames": [
+    70,
+    118
+   ],
+   "id": "AE52E534",
+   "mediaRef": "",
+   "mediaType": "text",
+   "textAnimation": {
+    "delivery": "line",
+    "effect": "rise",
+    "highlight": "none"
+   },
+   "textContent": "The dribble that broke the press",
+   "textStyle": {
+    "color": {
+     "b": 0.557,
+     "g": 0.557,
+     "r": 0.557
+    },
+    "fontName": "Poppins",
+    "fontSize": 38
+   },
+   "trackId": "1F844610",
+   "transform": {
+    "x": 0.5,
+    "y": 0.49
+   }
+  },
+  {
+   "frames": [
+    64,
+    118
+   ],
+   "id": "BB2BF1F1",
+   "mediaRef": "",
+   "mediaType": "text",
+   "textAnimation": {
+    "delivery": "clip",
+    "effect": "blurIn",
+    "highlight": "none"
+   },
+   "textContent": "VIN\u00cdCIUS",
+   "textStyle": {
+    "color": {
+     "b": 0.918,
+     "g": 0.945,
+     "r": 0.957
+    },
+    "fontCase": "uppercase",
+    "fontName": "Anton",
+    "fontSize": 230,
+    "shadow": {
+     "blur": 22,
+     "color": {
+      "a": 0.55,
+      "b": 0.125,
+      "g": 0.337,
+      "r": 1
+     },
+     "enabled": true,
+     "offsetY": 0
+    }
+   },
+   "trackId": "38510839",
+   "transform": {
+    "x": 0.5,
+    "y": 0.4
+   }
+  },
+  {
+   "frames": [
+    172,
+    200
+   ],
+   "id": "0B91F8F4",
+   "mediaRef": "",
+   "mediaType": "text",
+   "textAnimation": {
+    "delivery": "word",
+    "effect": "pop",
+    "highlight": "none"
+   },
+   "textContent": "WHAT A RUN",
+   "textStyle": {
+    "border": {
+     "enabled": true,
+     "width": 8
+    },
+    "fontName": "Impact",
+    "isBold": true
+   },
+   "trackId": "38510839",
+   "transform": {
+    "x": 0.5,
+    "y": 0.69
+   }
+  },
+  {
+   "frames": [
+    205,
+    240
+   ],
+   "id": "50548039",
+   "mediaRef": "",
+   "mediaType": "text",
+   "textAnimation": {
+    "delivery": "clip",
+    "effect": "punchIn",
+    "highlight": "none"
+   },
+   "textContent": "7",
+   "textFillMode": "footage",
+   "textStyle": {
+    "color": {
+     "b": 0.031,
+     "g": 0.024,
+     "r": 0.02
+    },
+    "fontCase": "uppercase",
+    "fontName": "Anton",
+    "fontSize": 300,
+    "heightScale": 1.6,
+    "widthScale": 1.6
+   },
+   "trackId": "38510839",
+   "transform": {
+    "x": 0.5,
+    "y": 0.45
+   }
+  },
+  {
+   "frames": [
+    240,
+    284
+   ],
+   "id": "EC0EAEC2",
+   "mediaRef": "",
+   "mediaType": "text",
+   "textAnimation": {
+    "delivery": "clip",
+    "effect": "punchIn",
+    "highlight": "none"
+   },
+   "textContent": "NO. 7",
+   "textStyle": {
+    "color": {
+     "b": 0.918,
+     "g": 0.945,
+     "r": 0.957
+    },
+    "fontCase": "uppercase",
+    "fontName": "Anton",
+    "fontSize": 260,
+    "shadow": {
+     "blur": 22,
+     "color": {
+      "a": 0.55,
+      "b": 0.125,
+      "g": 0.337,
+      "r": 1
+     },
+     "enabled": true,
+     "offsetY": 0
+    }
+   },
+   "trackId": "38510839",
+   "transform": {
+    "x": 0.5,
+    "y": 0.4
+   }
+  }
+ ],
+ "createdTracks": [
+  {
+   "index": 0,
+   "label": "V4",
+   "trackId": "FCBB5255",
+   "type": "video"
+  },
+  {
+   "index": 1,
+   "label": "V3",
+   "trackId": "1F844610",
+   "type": "video"
+  },
+  {
+   "index": 2,
+   "label": "V2",
+   "trackId": "38510839",
+   "type": "video"
+  }
+ ]
+}

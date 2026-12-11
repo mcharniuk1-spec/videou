@@ -1,0 +1,101 @@
+{
+ "id": "v15_08",
+ "title": "Mbappé lost the Ballon d'Or by 28 points. Now: 'Kane deserved it'",
+ "description": "Kane 1055, Mbappé 1027: the 2026 Ballon d'Or gap. In December Mbappé said Kane deserved it (ESPN, 10 Dec 2026).\nSources: ESPN (10 Dec 2026); TNT Sports (Oct 2026); Al Jazeera (Sep 2026); Sports Illustrated (Oct 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Digital Clouds\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+ "tags": [
+  "Mbappe",
+  "Harry Kane",
+  "Ballon d'Or",
+  "Real Madrid",
+  "Bayern Munich",
+  "Yamal",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 48.533,
+ "caption_file": "v15_08.srt",
+ "cover_frame": "v15_08-first-frame.png",
+ "status_tag": "REPORTED",
+ "news_date": "2026-12-10",
+ "music": {
+  "track": "dot-digital-clouds",
+  "title": "Digital Clouds",
+  "artist": "Alejandro Magaña (A. M.)",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": "NONE required (Mixkit Stock Music Free License). Courtesy credit optional: \"Digital Clouds - Alejandro Magaña (A. M.), Mixkit\".",
+  "source_url": "https://assets.mixkit.co/music/175/175.mp3"
+ },
+ "hook_source": {
+  "source": "TNT Sports / SI",
+  "date": "27 Oct 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": null,
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Mbappé told CBS 'Harry Kane deserved it'; admitted he was sad the night after",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50739884/kylian-mbappe-ballon-dor-real-madrid",
+   "date": "2026-12-10",
+   "show": true,
+   "risk": "CBS interview itself not found by search on 2026-12-11; ESPN report verified by v14 research"
+  },
+  {
+   "id": "s2",
+   "claim": "Kane 1055 points, Mbappé 1027 (gap 28)",
+   "name": "TNT Sports",
+   "url": "https://www.tntsports.co.uk/_sto23351566/story.shtml",
+   "date": "2026-10-27",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Kane 73-goal season, most since Messi's 82 in 2011-12",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/9/18/kane-not-focused-on-ballon-dor-despite-73-goal-season",
+   "date": "2026-09-18",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Mourinho: Mbappé showed class and respect",
+   "name": "Sports Illustrated",
+   "url": "https://www.si.com/soccer/kylian-mbappe-2026-ballon-dor-disappointment-his-fault",
+   "date": "2026-10-28",
+   "show": false,
+   "risk": "quote seen in search summary; confirm wording"
+  },
+  {
+   "id": "s5",
+   "claim": "Mbappé brace v Arsenal, 9 Dec 2026",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
+   "date": "2026-12-10",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Ballon d'Or 2026 ceremony official stream",
+  "Ballon d'Or 2026 ceremony official stream (France Football)",
+  "Bundesliga / FC Bayern official highlights 2025-26",
+  "CBS Sports interview clip (official channel), Dec 2026",
+  "FC Bayern official media",
+  "Real Madrid TV press conference",
+  "Real Madrid official media, Dec 2026",
+  "UEFA official highlights, Arsenal 2-4 Real Madrid, 9 Dec 2026",
+  "typographic card (no footage)"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

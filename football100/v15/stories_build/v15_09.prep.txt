@@ -1,0 +1,8 @@
+v15_09: Ronaldo's league will allow 16 foreign players. He'll be 43 by then
+  L2 blur_to_text -> blur_type '16 FOREIGN' (hand-tuned)
+  L4 kicker 'Minutes for Saudi U23s' -> 'Saudi U23 minutes'
+  L5 kicker 'Saudis on the pitch' -> 'Saudis on pitch'
+  L7 zoom_punch transition -> zoom_punch item (no white flash)
+  sfx when 'strike frame' -> generic at_word 0 +0.45 s (event inside the first shot)
+  L8 closer word_slam ['GOOD', 'OR', 'BAD?']
+  closer -> clip 99 plate, loop_echo off; think continues lock_in at 1.45 s

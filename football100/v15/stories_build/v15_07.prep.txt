@@ -1,0 +1,8 @@
+v15_07: United are 19th. Lord Coe says the 100,000-seat stadium still happens
+  L2 blur_to_text -> blur_type 'LORD COE' (hand-tuned)
+  sfx when 'quote card lands' -> generic at_word 0 +0.45 s (event inside the first shot)
+  L6 kicker 'Games, no clean sheet' -> 'No clean sheet'
+  L6 split_move -> card
+  sfx when 'goal-against frame' -> generic at_word 0 +0.45 s (event inside the first shot)
+  L9 closer word_slam ['STADIUM', 'OR', 'TEAM?']
+  closer -> clip 99 plate, loop_echo off; think continues lock_in at 1.45 s

@@ -1,0 +1,398 @@
+{
+ "id": "v15_09",
+ "title": "Ronaldo's league will allow 16 foreign players. He'll be 43 by then",
+ "topic": "SAUDI RULE CHANGE",
+ "hook": {
+  "text": "10 FOREIGN STARS? NOT ENOUGH.",
+  "source": "ESPN",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "OFFICIAL",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "trap-daylight-robbery",
+  "start_s": 34.0,
+  "level": 0,
+  "bpm": 120,
+  "title": "Daylight Robbery",
+  "artist": "Michael Ramir C.",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution_required": false,
+  "file": "v13/music/trap-daylight-robbery.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "dot",
+  "variant": "V9 SQUAD BOARD 16",
+  "accent": "volt",
+  "accent_hex": "#D4FF3A",
+  "drift": 0.03,
+  "signature": "A tactics board with 16 shirt slots fills one by one (10 lit, then 6 more in volt); a separate 3,000-minute progress ring for the young-players rule; age counter 41 → 43 on the Ronaldo beat.",
+  "lux_variant": "V9 SQUAD BOARD 16"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Saudi Arabia just decided ten foreign stars per team is not enough. The new number is sixteen.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Saudi Pro League official highlights, Dec 2026",
+      "moment": "Al Nassr attack: foreign stars combine for a goal",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "not enough",
+    "sixteen"
+   ],
+   "hero": {
+    "kicker": "Foreign players",
+    "word": "16",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "sixteen",
+    "sweep": true
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "gain": -18,
+     "at_word": 0,
+     "t_offset": -0.02
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "From the twenty twenty-eight, twenty-nine season, every Saudi Pro League club can register sixteen foreign players.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Saudi Pro League official media",
+      "moment": "SPL trophy and logo wall at a league event",
+      "tc": "2026"
+     }
+    }
+   ],
+   "hi": [
+    "twenty twenty-eight",
+    "sixteen"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ],
+   "items": [
+    {
+     "type": "blur_type",
+     "at_word": "sixteen",
+     "t_offset": -0.1,
+     "len": 2.3,
+     "props": {
+      "text": "16 FOREIGN",
+      "kicker": "From 2028-29",
+      "accent": "16"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "That is more foreigners than a full starting eleven, with five more for the bench.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "squad board: 11 slots lit + 5 bench slots",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "starting eleven",
+    "five more"
+   ],
+   "transition_in": {
+    "kind": "card"
+   },
+   "hero": {
+    "kicker": "XI plus bench",
+    "word": "11+5",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "eleven"
+   }
+  },
+  {
+   "role": "story",
+   "vo": "But there is a catch for the clubs. From next season, each club must give young Saudi players three thousand league minutes.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "Saudi Pro League official highlights",
+      "moment": "Young Saudi player dribbles past a defender",
+      "tc": "2026-27"
+     }
+    }
+   ],
+   "hi": [
+    "catch",
+    "three thousand"
+   ],
+   "hero": {
+    "kicker": "Saudi U23 minutes",
+    "word": "3,000",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "thousand"
+   },
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "And from twenty twenty-eight, King's Cup teams must have four Saudis on the pitch.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Saudi FF official highlights, King's Cup",
+      "moment": "King's Cup match, Saudi players celebrate",
+      "tc": "2025-26"
+     }
+    }
+   ],
+   "hi": [
+    "King's Cup",
+    "four"
+   ],
+   "hero": {
+    "kicker": "Saudis on pitch",
+    "word": "4",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "four",
+    "neon": true
+   }
+  },
+  {
+   "role": "story",
+   "vo": "Cristiano Ronaldo is forty-one. His Al Nassr contract runs to June twenty twenty-seven.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Al Nassr official media, Dec 2026",
+      "moment": "Ronaldo warm-up, close-up",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Ronaldo",
+    "forty-one"
+   ],
+   "transition_in": {
+    "kind": "streak",
+    "frames": 27
+   }
+  },
+  {
+   "role": "story",
+   "vo": "When the sixteen rule starts, he will be forty-three. | Knowing Ronaldo, he will still be taking the free-kicks.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "Saudi Pro League official highlights",
+      "moment": "Ronaldo free-kick stance, the deep breath",
+      "tc": "2026"
+     }
+    },
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Saudi Pro League official highlights",
+      "moment": "Ronaldo free-kick strike, ball flight",
+      "tc": "2026"
+     }
+    }
+   ],
+   "hi": [
+    "forty-three",
+    "free-kicks"
+   ],
+   "hero": {
+    "kicker": "Ronaldo in 2028",
+    "word": "43",
+    "sub": "born 5 Feb 1985",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "forty-three",
+    "neon": true
+   },
+   "sfx": [
+    {
+     "name": "ball_kick",
+     "gain": -14,
+     "at_word": 0,
+     "t_offset": 0.45
+    }
+   ],
+   "items": [
+    {
+     "type": "zoom_punch",
+     "at_word": 0,
+     "t_offset": 0.02,
+     "len": 0.4,
+     "props": {
+      "strength": 0.1,
+      "flash": 0.0,
+      "color": "dot"
+     }
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "So is this good for Saudi football, or bad for it?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "99",
+     "plan": {
+      "source": "generated card plate",
+      "moment": "closer question card",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "items": [
+    {
+     "type": "word_slam",
+     "at_word": "good",
+     "t_offset": -0.05,
+     "len": 1.9,
+     "props": {
+      "words": [
+       "GOOD",
+       "OR",
+       "BAD?"
+      ],
+      "step_s": 0.38,
+      "flash": 0.0
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Foreign limit 10→16 from 2028-29; 3,000 combined league minutes for Saudi U23s per club from next season; four Saudis in King's Cup from 2028-29",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50736918/saudi-pro-league-expand-foreign-players-limit-16-club",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Ronaldo's Al Nassr contract expires June 2027",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50326867/ac-milan-gerry-cardinale-buying-cristiano-ronaldo-al-nassr",
+   "date": "2026-10-30",
+   "show": false
+  },
+  {
+   "id": "s3",
+   "claim": "Ronaldo born 5 Feb 1985 (age 43 in the 2028-29 season)",
+   "name": "Wikipedia (player profile)",
+   "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+   "date": "2026-12-11",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Al Nassr official media, Dec 2026",
+  "Saudi FF official highlights, King's Cup",
+  "Saudi Pro League official highlights",
+  "Saudi Pro League official highlights, Dec 2026",
+  "Saudi Pro League official media",
+  "typographic card (no footage)"
+ ],
+ "publish": {
+  "title": "Ronaldo's league will allow 16 foreign players. He'll be 43 by then",
+  "description": "The Saudi federation will raise the foreign-player limit from 10 to 16 from 2028-29, with new minutes rules for young Saudi players (ESPN, 9 Dec 2026).\nSources: ESPN (9 Dec 2026); ESPN (30 Oct 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Daylight Robbery\" - Michael Ramir C. (Mixkit, Mixkit Stock Music Free License).",
+  "pinned": "16 foreigners per team: good idea or not?",
+  "tags": [
+   "Ronaldo",
+   "Cristiano Ronaldo",
+   "Saudi Pro League",
+   "Al Nassr",
+   "football rules",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "league business / rule change (no quiz)",
+  "logline": "Саудівська ліга: 16 легіонерів з 2028-29 і 3 000 хвилин для молоді; Роналду тоді буде 43.",
+  "why_new": "Роналду-контент каналу — голи/рекорди/1 000; правило 16 легіонерів ніде не було; без '1 000'.",
+  "dedup_checked": [
+   "Saudi",
+   "16 foreign",
+   "Ronaldo 1,000 (excluded)"
+  ]
+ },
+ "loop_echo": false
+}

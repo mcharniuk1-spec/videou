@@ -1,0 +1,382 @@
+[
+  {
+    "id": "m01",
+    "desc": "Raphinha 81' goal build-up (Adeyemi dribble, Raphinha tap-in); wide only, UNUSED",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m01.mp4",
+    "src_url": "https://www.youtube.com/watch?v=xNidC3u8yLw",
+    "title": "FC BARCELONA 4 - 1 CELTA | RESUMEN LALIGA EA SPORTS",
+    "channel": "LALIGA ",
+    "published": "2026-12-05",
+    "res": "1920x1080",
+    "fps": 50.0,
+    "duration_s": 16.0,
+    "t_event": null,
+    "in": 130,
+    "out": 146,
+    "subject_hint": {
+      "t": 10.8,
+      "bbox": [
+        0.4562,
+        0.4556,
+        0.338,
+        0.5398
+      ],
+      "how_identified": "wide, tiny; not used"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": true,
+    "notes": "LaLiga orange name captions burned in; Raphinha too small for 9:16; no celebration in window",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m02",
+    "desc": "Raphinha 68' goal wide, arms-out celebration, captain close-ups, Fermin hug",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m02.mp4",
+    "src_url": "https://www.youtube.com/watch?v=TaBq2OVa9iM",
+    "title": "FC BARCELONA 4 vs 1 CELTA DE VIGO | LALIGA 2026/27 MD15 🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2026-12-05",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 8.52,
+    "t_event": 1.5,
+    "in": 96.5,
+    "out": 105,
+    "subject_hint": {
+      "t": 2.0,
+      "bbox": [
+        0.0594,
+        0.3333,
+        0.7474,
+        0.6565
+      ],
+      "how_identified": "number 11 shirt + armband, visible from behind"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": true,
+    "notes": "FC Barcelona edit has small LaLiga / club bug top corners; this is the 68' goal, not the 81' 100th",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m03",
+    "desc": "Hansi Flick on touchline, staff clapping and celebrating (archive match, not 5 Dec)",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m03.mp4",
+    "src_url": "https://www.youtube.com/watch?v=V8VTdggTOGM",
+    "title": "HANSI FLICK's BEST REACTIONS from the TOUCHLINE | FC Barcelona",
+    "channel": "FC Barcelona",
+    "published": "2024-10-10",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 12.0,
+    "t_event": null,
+    "in": 150,
+    "out": 162,
+    "subject_hint": {
+      "t": 4.2,
+      "bbox": [
+        0.3406,
+        0.1222,
+        0.2505,
+        0.7065
+      ],
+      "how_identified": "Flick = black top, centre of staff group"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": false,
+    "notes": "not Celta match; generic Flick reaction",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m04",
+    "desc": "Raphinha 2022 presentation: suit at poster, then kit juggling on training pitch",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m04.mp4",
+    "src_url": "https://www.youtube.com/watch?v=mShkLIGvEZE",
+    "title": "RAPHINHA'S FIRST TOUCHES AS A BARÇA PLAYER I OFFICIAL PRESENTATION ⚽🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2022-07-15",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 16.0,
+    "t_event": null,
+    "in": 24,
+    "out": 40,
+    "subject_hint": {
+      "t": 1.0,
+      "bbox": [
+        0.2687,
+        0.1944,
+        0.1849,
+        0.7954
+      ],
+      "how_identified": "only person in frame"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": false,
+    "notes": "Ciutat Esportiva, not Camp Nou; slowed 0.8 in clip",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m05",
+    "desc": "Raphinha subbed off for Fermin v Mallorca 2023/24, hug, walks past Xavi",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m05.mp4",
+    "src_url": "https://www.youtube.com/watch?v=4ooSlQy4K9A",
+    "title": "FC BARCELONA 1 vs 0 MALLORCA | LALIGA 2023/24 MD28",
+    "channel": "FC Barcelona",
+    "published": "2024-03-08",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 9.52,
+    "t_event": null,
+    "in": 82.5,
+    "out": 92,
+    "subject_hint": {
+      "t": 5.0,
+      "bbox": [
+        0.4062,
+        0.2611,
+        0.2161,
+        0.7287
+      ],
+      "how_identified": "number 11, hugs Fermin #16"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": true,
+    "notes": "burned-in SALE RAPHINHA / ENTRA FERMIN lower-third bottom-left (cropped by 9:16, check)",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m06",
+    "desc": "Flick post-match interview, talking head (Barcelona v Man City 8 Dec)",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m06.mp4",
+    "src_url": "https://www.youtube.com/watch?v=Azj5LIjcLic",
+    "title": "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE 🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2026-12-09",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 12.0,
+    "t_event": null,
+    "in": 222,
+    "out": 234,
+    "subject_hint": {
+      "t": 7.0,
+      "bbox": [
+        0.2594,
+        0.1111,
+        0.5286,
+        0.8787
+      ],
+      "how_identified": "Flick in interview frame"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": true,
+    "notes": "UEFA backdrop logos behind head, off-centre",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m07",
+    "desc": "Raphinha armband close-ups, then wide (Barcelona v Man City)",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m07.mp4",
+    "src_url": "https://www.youtube.com/watch?v=Azj5LIjcLic",
+    "title": "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE 🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2026-12-09",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 8.0,
+    "t_event": null,
+    "in": 26,
+    "out": 34,
+    "subject_hint": {
+      "t": 3.0,
+      "bbox": [
+        0.2469,
+        0.0722,
+        0.5161,
+        0.9176
+      ],
+      "how_identified": "armband close-up, number 11 team"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": false,
+    "notes": "only ~2 s of close-up; clip slowed 0.5",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m08",
+    "desc": "Raphinha celebration after the City winner: hug with Fermin, point up, run to corner",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m08.mp4",
+    "src_url": "https://www.youtube.com/watch?v=Azj5LIjcLic",
+    "title": "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE 🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2026-12-09",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 14.0,
+    "t_event": 0.8,
+    "in": 100,
+    "out": 114,
+    "subject_hint": {
+      "t": 0.8,
+      "bbox": [
+        0.2313,
+        0.2556,
+        0.2599,
+        0.7343
+      ],
+      "how_identified": "number 11 hugging Fermin"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": false,
+    "notes": "replay build-up after 7.5 s unused",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m09",
+    "desc": "Raphinha fists/arms crossed to fans, crouch, full-time hugs",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m09.mp4",
+    "src_url": "https://www.youtube.com/watch?v=Azj5LIjcLic",
+    "title": "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE 🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2026-12-09",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 14.0,
+    "t_event": null,
+    "in": 114,
+    "out": 128,
+    "subject_hint": {
+      "t": 1.5,
+      "bbox": [
+        0.1,
+        0.1278,
+        0.5943,
+        0.862
+      ],
+      "how_identified": "Raphinha with armband close"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": false,
+    "notes": "",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m10",
+    "desc": "Replay from behind goal; keeper punch / City header; no clear Haaland goal; UNUSED",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m10.mp4",
+    "src_url": "https://www.youtube.com/watch?v=Azj5LIjcLic",
+    "title": "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE 🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2026-12-09",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 8.0,
+    "t_event": null,
+    "in": 86,
+    "out": 94,
+    "subject_hint": {
+      "t": null,
+      "bbox": null,
+      "how_identified": "n/a"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": false,
+    "notes": "not usable for clip 08",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m11",
+    "desc": "Raphinha 78' winner: wide build-up, '78' Raphinha GOAL' caption, slide-in",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m11.mp4",
+    "src_url": "https://www.youtube.com/watch?v=3SaPwy_SGjw",
+    "title": "HIGHLIGHTS | Barcelona 2-1 Man City | Haaland scores in spirited defeat",
+    "channel": "Man City",
+    "published": "2026-12-10",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 14.0,
+    "t_event": 8.4,
+    "in": 92,
+    "out": 106,
+    "subject_hint": {
+      "t": 9.0,
+      "bbox": [
+        0.5993,
+        0.3712,
+        0.0763,
+        0.3219
+      ],
+      "how_identified": "number 11 + GOAL caption"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": true,
+    "notes": "Man City highlights; caption bottom-left; Raphinha small in wide shot",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m12",
+    "desc": "Raphinha armband close-up (5-6.3 s only); UNUSED",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m12.mp4",
+    "src_url": "https://www.youtube.com/watch?v=Azj5LIjcLic",
+    "title": "HIGHLIGHTS | FC BARCELONA 2 vs 1 MAN CITY | UEFA CHAMPIONS LEAGUE 🔵🔴",
+    "channel": "FC Barcelona",
+    "published": "2026-12-09",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 10.0,
+    "t_event": null,
+    "in": 64,
+    "out": 74,
+    "subject_hint": {
+      "t": 5.5,
+      "bbox": null,
+      "how_identified": "armband"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": false,
+    "notes": "",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m13",
+    "desc": "Haaland 73' goal wide, knee-slide celebration, replay of header with '73' Erling Haaland GOAL' caption, heart-hands close-up",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_03/raw/m13.mp4",
+    "src_url": "https://www.youtube.com/watch?v=3SaPwy_SGjw",
+    "title": "HIGHLIGHTS | Barcelona 2-1 Man City | Haaland scores in spirited defeat",
+    "channel": "Man City",
+    "published": "2026-12-10",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 18.0,
+    "t_event": 12.6,
+    "in": 74,
+    "out": 92,
+    "subject_hint": {
+      "t": 12.6,
+      "bbox": [
+        0.456,
+        0.456,
+        0.0625,
+        0.19
+      ],
+      "how_identified": "Haaland #9 header in replay, caption names him"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": true,
+    "notes": "Haaland small in replay; clip 08 uses replay 10.6-15.9 s of raw",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  }
+]

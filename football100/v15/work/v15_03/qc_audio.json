@@ -1,0 +1,59 @@
+{
+ "work": "v15/work/v15_03",
+ "duration_s": 54.6,
+ "voice_rms_dbfs": -9.41,
+ "music_vs_voice_speech_db": -14.24,
+ "music_vs_voice_speech_p90_db": -9.5,
+ "music_vs_voice_pauses_db": -9.02,
+ "pause_seconds_measured": 4.86,
+ "music_share_of_voice_pct_speech": 19.4,
+ "speech_band_voice_over_music_db": 19.97,
+ "sfx_peak_vs_vo_peak_db": -14.54,
+ "sfx_cues": [
+  {
+   "t0": 0.02,
+   "t1": 0.64,
+   "peak_vs_vo_peak_db": -18.16
+  },
+  {
+   "t0": 8.42,
+   "t1": 8.44,
+   "peak_vs_vo_peak_db": -23.31
+  },
+  {
+   "t0": 23.76,
+   "t1": 25.0,
+   "peak_vs_vo_peak_db": -14.54
+  },
+  {
+   "t0": 28.89,
+   "t1": 30.13,
+   "peak_vs_vo_peak_db": -14.54
+  },
+  {
+   "t0": 34.76,
+   "t1": 37.85,
+   "peak_vs_vo_peak_db": -18.53
+  },
+  {
+   "t0": 43.09,
+   "t1": 43.84,
+   "peak_vs_vo_peak_db": -16.48
+  }
+ ],
+ "sfx_over_speech_worst_db": -11.79,
+ "sfx_over_local_voice_worst_db": -3.19,
+ "mix": {
+  "I": -14.0,
+  "LRA": 1.2,
+  "TP": -1.5
+ },
+ "master": {
+  "path": "v15/out/v15_03/v15_03-v15.mp4",
+  "I": -14.0,
+  "LRA": 1.2,
+  "TP": -1.4
+ },
+ "flags": [],
+ "pass": true
+}

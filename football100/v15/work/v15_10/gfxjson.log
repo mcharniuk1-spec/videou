@@ -1,0 +1,14 @@
+warn: 5 non-UI SFX types (['camera_shutter', 'crowd_swell', 'riser_short', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_10' valid (10 lines)
+timeline: 1389 frames = 46.30s, 11 shots, speech 44.1s, beats used=True snapped=1
+caption suppress: hook: dropped 'PSG ARE THE CHAMPIONS'
+caption suppress: hero_word '1-0' @12.729: dropped ['ahead.'] from 'SIDE AHEAD'
+caption suppress: hero_word '88'' @22.285: dropped ['eighty-eighth', 'minute.'] from 'EIGHTY-EIGHTH MINUTE'
+caption suppress: hero_word '4W 2D' @32.469: dropped ['four', 'wins,'] from 'UNBEATEN FOUR WINS'
+caption suppress: hero_word '16 DEC' @39.232: dropped ['sixteenth.'] from 'FINAL ON THE SIXTEENTH'
+gfx.json: 43 captions, 13 items, 11 subject tracks; contract check: OK
+gfx_dot validate: validate: 43 captions (3 inside hidden-subtitle ranges), 13 items (3 transitions, 4 hero_word, 0 interludes, 0 quiz), 11 tracks, duration 46.3s -> 0 errors, 2 warnings
+WARN hero_word@12.729-15.13 spans the cut at 13.37s (a hero should not be cut mid-hold; start it after the cut)
+WARN hero_word@22.285-24.68 spans the cut at 24.47s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_10/v15_10.srt (20 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_10/publish.json errors=[]

@@ -1,0 +1,435 @@
+{
+ "id": "v15_10",
+ "title": "Luis Enrique: 'one of our worst games.' PSG still scored at 88'",
+ "topic": "VILLA 1-1 PSG",
+ "hook": {
+  "text": "THE CHAMPIONS. 'ONE OF OUR WORST.'",
+  "source": "Al Jazeera",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "dot-loner",
+  "start_s": 5.0,
+  "level": 0,
+  "bpm": 117.5,
+  "title": "Loner",
+  "artist": "Arulo",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution_required": false,
+  "file": "v13/music/dot-loner.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "dot",
+  "variant": "V10 HONESTY MIC",
+  "accent": "magenta",
+  "accent_hex": "#FF3DA8",
+  "drift": 0.03,
+  "signature": "A single press-conference microphone silhouette sits bottom-left; quotes grow out of it as giant Anton type with a live waveform under the words; a red REC dot blinks only during the quote line.",
+  "lux_variant": "V10 HONESTY MIC"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "PSG are the champions of Europe. Their coach just called this one of their worst games.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "UEFA official highlights, Aston Villa 1-1 PSG, 8 Dec 2026",
+      "moment": "Luis Enrique on the touchline, arms out in frustration",
+      "tc": "second half"
+     }
+    }
+   ],
+   "hi": [
+    "champions",
+    "worst"
+   ],
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "gain": -18,
+     "at_word": 0,
+     "t_offset": -0.02
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Aston Villa against PSG, eighth of December, Champions League.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Villa Park wide shot under lights, kick-off",
+      "tc": "0'"
+     }
+    }
+   ],
+   "hi": [
+    "Villa",
+    "PSG"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ],
+   "items": [
+    {
+     "type": "blur_type",
+     "at_word": "Aston",
+     "t_offset": -0.1,
+     "len": 2.3,
+     "props": {
+      "text": "VILLA v PSG",
+      "kicker": "8 Dec · Champions League",
+      "accent": "PSG"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Leon Goretzka, now a Villa player, put the home side ahead.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Goretzka goal for Villa, finish + celebration",
+      "tc": "first goal"
+     }
+    }
+   ],
+   "hi": [
+    "Goretzka",
+    "ahead"
+   ],
+   "hero": {
+    "kicker": "Villa",
+    "word": "1-0",
+    "sub": "Al Jazeera · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "ahead",
+    "sweep": true
+   }
+  },
+  {
+   "role": "story",
+   "vo": "PSG pushed and pushed. Nothing. Eighty-seven minutes gone, still losing.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "PSG shot saved by the Villa keeper",
+      "tc": "second half"
+     }
+    },
+    {
+     "clip": "05",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "PSG player hands on head after a miss",
+      "tc": "~85'"
+     }
+    }
+   ],
+   "hi": [
+    "Nothing",
+    "still losing"
+   ],
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "sfx": [
+    {
+     "name": "riser_short",
+     "gain": -24,
+     "at_word": 9,
+     "t_offset": -1.5
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Then Willian Pacho, a centre-back, rose for a header in the eighty-eighth minute. One-one.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Pacho header from a set piece into the net",
+      "tc": "88'"
+     }
+    }
+   ],
+   "hi": [
+    "Pacho",
+    "eighty-eighth"
+   ],
+   "hero": {
+    "kicker": "Pacho",
+    "word": "88'",
+    "sub": "Al Jazeera · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "eighty-eighth",
+    "neon": true
+   },
+   "sfx": [
+    {
+     "name": "crowd_swell",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": 0.5
+    }
+   ],
+   "items": [
+    {
+     "type": "zoom_punch",
+     "at_word": 0,
+     "t_offset": 0.02,
+     "len": 0.4,
+     "props": {
+      "strength": 0.1,
+      "flash": 0.0,
+      "color": "dot"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Luis Enrique did not celebrate the point. He said it was one of the worst matches they had played.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "UEFA / PSG TV post-match interview",
+      "moment": "Luis Enrique interview, 1.5 s, captioned",
+      "tc": "post-match"
+     }
+    }
+   ],
+   "hi": [
+    "did not celebrate",
+    "worst matches"
+   ],
+   "transition_in": {
+    "kind": "card"
+   },
+   "sfx": [
+    {
+     "name": "camera_shutter",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": 0.45
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "PSG are still unbeaten: four wins, two draws, third in the table.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "PSG players walk off at full time, Dembélé in frame",
+      "tc": "full time"
+     }
+    }
+   ],
+   "hi": [
+    "unbeaten",
+    "third"
+   ],
+   "hero": {
+    "kicker": "PSG, league phase",
+    "word": "4W 2D",
+    "sub": "Al Jazeera · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "four",
+    "neon": true
+   },
+   "transition_in": {
+    "kind": "streak",
+    "frames": 27
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "And next week they fly to Qatar for the Intercontinental Cup final on the sixteenth.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "FIFA official media",
+      "moment": "Intercontinental Cup trophy on a plinth",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Qatar",
+    "sixteenth"
+   ],
+   "hero": {
+    "kicker": "Intercontinental Cup final",
+    "word": "16 DEC",
+    "sub": "FIFA · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "sixteenth"
+   }
+  },
+  {
+   "role": "story",
+   "vo": "Brutal honesty, from a coach who just escaped with a draw.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Luis Enrique handshake with Villa coach, straight face",
+      "tc": "full time"
+     }
+    }
+   ],
+   "hi": [
+    "Brutal honesty"
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "Is honesty like that good for a team?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "99",
+     "plan": {
+      "source": "generated card plate",
+      "moment": "closer question card",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "items": [
+    {
+     "type": "word_slam",
+     "at_word": "honesty",
+     "t_offset": -0.05,
+     "len": 1.9,
+     "props": {
+      "words": [
+       "HONESTY",
+       "GOOD?"
+      ],
+      "step_s": 0.38,
+      "flash": 0.0
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Aston Villa 1-1 PSG: Goretzka scored for Villa, Pacho 88' header; Luis Enrique: 'one of the worst matches that we played'; PSG 4W 2D, third",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Intercontinental Cup final 16 Dec, Al Rayyan (Qatar); PSG face the Palmeiras/Sundowns winner",
+   "name": "FIFA",
+   "url": "https://inside.fifa.com/news/qatar-host-final-matches-intercontinental-cup-2026",
+   "date": "2026-12-09",
+   "show": true
+  }
+ ],
+ "footage_credits": [
+  "FIFA official media",
+  "UEFA / PSG TV post-match interview",
+  "UEFA official highlights",
+  "UEFA official highlights, Aston Villa 1-1 PSG, 8 Dec 2026"
+ ],
+ "publish": {
+  "title": "Luis Enrique: 'one of our worst games.' PSG still scored at 88'",
+  "description": "Aston Villa 1-1 PSG, Champions League, 8 Dec 2026. Pacho equalised in the 88th minute; Luis Enrique called it one of PSG's worst matches.\nSources: Al Jazeera (9 Dec 2026); FIFA (9 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Loner\" - Arulo (Mixkit, Mixkit Stock Music Free License).",
+  "pinned": "Honest coach or harsh coach? What do you think?",
+  "tags": [
+   "Luis Enrique",
+   "PSG",
+   "Aston Villa",
+   "Champions League",
+   "Pacho",
+   "Goretzka",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "interview / press-conference honesty (no quiz)",
+  "logline": "Чемпіони Європи рятуються на 88', а Луїс Енріке каже: один із найгірших матчів.",
+  "why_new": "PSG у каналі — лише фінал 5-0 (v10); матч з Віллою і цитата тренера нові.",
+  "dedup_checked": [
+   "Luis Enrique",
+   "Villa",
+   "Pacho",
+   "Goretzka"
+  ]
+ },
+ "loop_echo": false
+}

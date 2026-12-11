@@ -1,0 +1,14 @@
+story 'v15_05' valid (11 lines)
+timeline: 1651 frames = 55.03s, 13 shots, speech 53.1s, beats used=False snapped=0
+caption suppress: hook: dropped 'TWO WRONG CALLS SAVED'
+caption suppress: hero_word '96'' @24.103: dropped ['ninety-sixth', 'minute,'] from 'NINETY-SIXTH MINUTE'
+caption suppress: hero_word '+4' @39.44: dropped ['four', 'points'] from 'FOUR POINTS CLEAR'
+caption suppress: hero_word '5-0' @46.067: dropped ['Five-nil:'] from 'FIVE-NIL'
+caption suppress: hide ranges: dropped 'THE ANSWER IS C'
+gfx.json: 36 captions, 14 items, 13 subject tracks; contract check: OK
+gfx_dot validate: validate: 36 captions (0 inside hidden-subtitle ranges), 14 items (3 transitions, 3 hero_word, 0 interludes, 1 quiz), 13 tracks, duration 55.0333s -> 0 errors, 3 warnings
+WARN items[2](quiz_card): answer_sub "KMI panel: penalty should have been given" > 28 chars (one line under the answer)
+WARN items[2](quiz_card): t_opt[2] 5.68s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[2](quiz_card): rows A+B+C complete only 1.21 s before the pill (< 2.2 s hold)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_05/v15_05.srt (23 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_05/publish.json errors=[]

@@ -1,0 +1,376 @@
+{
+ "id": "v15_07",
+ "title": "United are 19th. Lord Coe says the 100,000-seat stadium still happens",
+ "topic": "THE £2BN QUESTION",
+ "hook": {
+  "text": "19TH IN THE LEAGUE. 100,000 SEATS.",
+  "source": "ESPN (PA)",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "REPORTED",
+  "color": "#FFAA1E"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "synth-cyberpunk-city",
+  "start_s": 2.2,
+  "level": 0,
+  "bpm": 100,
+  "title": "Cyberpunk City",
+  "artist": "Alejandro Magaña",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution_required": false,
+  "file": "v13/music/synth-cyberpunk-city.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "V7 BLUEPRINT vs TABLE",
+  "accent": "ice",
+  "accent_hex": "#6FD3FF",
+  "drift": 0.03,
+  "signature": "Cyan architect blueprint lines draw the stadium bowl over dark footage; a live league-table strip pinned at 19th slides in from the right on every United fact. Split-screen blueprint | table on the roast line."
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Manchester United are nineteenth. Their new stadium will still have one hundred thousand seats.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Manchester United official stadium reveal film (Foster + Partners render), Mar 2025",
+      "moment": "Render flythrough: bowl from above, crowd lit",
+      "tc": "render"
+     }
+    }
+   ],
+   "hi": [
+    "nineteenth",
+    "hundred thousand"
+   ],
+   "hero": {
+    "kicker": "Seats",
+    "word": "100,000",
+    "sub": "ESPN (PA) · 9 Dec 2026",
+    "src": "s1",
+    "at_word": "hundred",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "hook title",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Lord Sebastian Coe, the Olympic legend, leads the Old Trafford regeneration task force.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Manchester United / task force press footage",
+      "moment": "Lord Coe at the Old Trafford regeneration briefing",
+      "tc": "2025-26"
+     }
+    }
+   ],
+   "hi": [
+    "Sebastian Coe",
+    "task force"
+   ],
+   "transition_in": {
+    "kind": "blur_to_text",
+    "frames": 8,
+    "audio": "whoosh_soft"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "blur-to-text",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Asked if relegation would change the plan, he said: | No, it doesn't.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "quote card: 'NO, IT DOESN'T.' — Lord Coe to MEN",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "No, it doesn't"
+   ],
+   "transition_in": {
+    "kind": "card",
+    "frames": 6,
+    "audio": "music dips to -4 dB on the quote pause"
+   },
+   "sfx": [
+    {
+     "name": "stamp_thud",
+     "when": "quote card lands",
+     "purpose": "quote stamp",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Industry estimates put the bill at around two billion pounds. The club has not confirmed a figure.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "Manchester United official stadium reveal film",
+      "moment": "Render: exterior canopy and masts at night",
+      "tc": "render"
+     }
+    }
+   ],
+   "hi": [
+    "two billion",
+    "not confirmed"
+   ],
+   "hero": {
+    "kicker": "Estimate (not confirmed)",
+    "word": "£2BN",
+    "sub": "Football Ground Guide · Dec 2026",
+    "src": "s2",
+    "at_word": "two",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "dot_wipe",
+    "frames": 6,
+    "audio": "music lift"
+   }
+  },
+  {
+   "role": "story",
+   "vo": "Norman Foster's team is designing it. The wider project promises fifteen thousand new homes.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Manchester United official stadium reveal film",
+      "moment": "Foster + Partners render: regeneration district aerial",
+      "tc": "render"
+     }
+    }
+   ],
+   "hi": [
+    "Foster's",
+    "fifteen thousand"
+   ],
+   "hero": {
+    "kicker": "New homes",
+    "word": "15,000",
+    "sub": "ESPN (PA) · 9 Dec 2026",
+    "src": "s1",
+    "at_word": "fifteen",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "vo": "The target opening is the twenty thirty season. | Right now, United have gone seventeen games without a clean sheet. A club record.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Premier League official highlights, Dec 2026",
+      "moment": "United concede: ball past the keeper, defenders appeal",
+      "tc": "Dec 2026"
+     }
+    },
+    {
+     "clip": "07",
+     "plan": {
+      "source": "Premier League official highlights, Dec 2026",
+      "moment": "United defender on his knees after another goal against",
+      "tc": "Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "seventeen",
+    "club record"
+   ],
+   "hero": {
+    "kicker": "Games, no clean sheet",
+    "word": "17",
+    "sub": "ESPN · 10 Dec 2026",
+    "src": "s3",
+    "at_word": "seventeen",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "split_move",
+    "frames": 6,
+    "audio": "stop-hit on the '|' pause"
+   },
+   "sfx": [
+    {
+     "name": "crowd_groan",
+     "when": "goal-against frame",
+     "purpose": "real goal against in frame",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "So the stands are getting bigger while the defence keeps getting thinner.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Old Trafford exterior, official club b-roll",
+      "moment": "Old Trafford East Stand, slow tilt up",
+      "tc": "b-roll"
+     }
+    }
+   ],
+   "hi": [
+    "bigger",
+    "thinner"
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "The task force still has to deliver its full recommendation.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Manchester United official stadium reveal film",
+      "moment": "Render: crowd entering the new bowl, low angle",
+      "tc": "render"
+     }
+    }
+   ],
+   "hi": [
+    "end of the year"
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "Build the stadium first, or fix the team first?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Manchester United official stadium reveal film",
+      "moment": "echo of frame 1 (loop)",
+      "tc": "render"
+     },
+     "echo_of_frame1": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Coe: stadium goes ahead even if relegated; 100,000 seats; 15,000 homes; Norman Foster designs",
+   "name": "ESPN (PA)",
+   "url": "https://www.espn.com/soccer/story/_/id/50729832/man-united-old-trafford-lord-coe",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Coe quote 'No, it doesn't' (to MEN); ~£2bn industry estimate, club has not committed to a figure; target 2030/31; recommendation due towards end of year",
+   "name": "Football Ground Guide",
+   "url": "https://footballgroundguide.com/news/sebastian-coe-reveals-whether-man-utd-relegation-would-actually-affect-new-2bn-stadium-plans.html",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "United 19th after 14 games; club-record 17 games without a clean sheet",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
+   "date": "2026-12-10",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Manchester United / task force press footage",
+  "Manchester United official stadium reveal film",
+  "Manchester United official stadium reveal film (Foster + Partners render), Mar 2025",
+  "Old Trafford exterior, official club b-roll",
+  "Premier League official highlights, Dec 2026",
+  "typographic card (no footage)"
+ ],
+ "publish": {
+  "title": "United are 19th. Lord Coe says the 100,000-seat stadium still happens",
+  "description": "Lord Coe says relegation would not stop Manchester United's planned 100,000-seat stadium (ESPN/PA, 9 Dec 2026). Cost: about £2bn by industry estimates; the club has not confirmed a figure.\nSources: ESPN/PA (9 Dec 2026); Football Ground Guide (Dec 2026); ESPN (10 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Cyberpunk City\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+  "pinned": "Stadium first or squad first? Pick one.",
+  "tags": [
+   "Manchester United",
+   "Old Trafford",
+   "Lord Coe",
+   "new stadium",
+   "Premier League",
+   "football business",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "business / club project (no quiz)",
+  "logline": "МЮ 19-й, але Коу каже: стадіон на 100 000 буде навіть при вильоті.",
+  "why_new": "МЮ-контент каналу — про таблицю/тренерів; стадіон і Коу ніде не було.",
+  "dedup_checked": [
+   "Old Trafford",
+   "Coe",
+   "100,000",
+   "stadium"
+  ]
+ }
+}

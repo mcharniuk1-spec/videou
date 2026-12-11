@@ -1,0 +1,34 @@
+[prep] tracking ...
+[track] seed frame pts=1.291 size=1920x1080 fps=24.0
+[track fwd] frames=1 tracked=0 det=0 hold=1
+[track bwd] frames=31 tracked=28 det=0 hold=3
+[track] seed frame pts=1.291 size=1920x1080 fps=24.0
+[track fwd] frames=18 tracked=17 det=0 hold=1
+[track] seed frame pts=2.707666666666667 size=1920x1080 fps=24.0
+[track fwd] frames=12 tracked=12 det=0 hold=0
+[track bwd] frames=17 tracked=16 det=1 hold=0
+[track] seed frame pts=3.707666666666667 size=1920x1080 fps=24.0
+[track fwd] frames=10 tracked=10 det=0 hold=0
+[track bwd] frames=13 tracked=12 det=1 hold=0
+[track] seed frame pts=4.499333333333333 size=1920x1080 fps=24.0
+[track fwd] frames=13 tracked=11 det=2 hold=0
+[track bwd] frames=10 tracked=10 det=0 hold=0
+[track] seed frame pts=5.499333333333333 size=1920x1080 fps=24.0
+[track fwd] frames=17 tracked=15 det=2 hold=0
+[track bwd] frames=12 tracked=11 det=1 hold=0
+[track] seed frame pts=6.832666666666666 size=1920x1080 fps=24.0
+[track fwd] frames=60 tracked=49 det=2 hold=9
+[track bwd] frames=16 tracked=0 det=0 hold=16
+[prep] tracking took 5.3s
+[prep] output 270 frames = 9.00s (source 8.10s)
+[render] 30/270  2.2s
+[render] 60/270  4.0s
+[render] 90/270  6.8s
+[render] 120/270  10.2s
+[render] 150/270  14.2s
+[render] 180/270  17.6s
+[render] 210/270  20.7s
+[render] 240/270  23.9s
+[render] 270/270  27.7s
+[render] done 270 frames in 27.7s (mask hits 198, fails 72, vt used 263, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v15/work/v15_01/clips/01.mp4  (9.00s, 39.0s total, 4.3 s/out-s, upscale x1.78)

@@ -1,0 +1,252 @@
+[
+ {
+  "id": "m01",
+  "desc": "Render of new Old Trafford bowl, crowd lit, slow drift",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=tqDgYdzmvqA&t=226s",
+  "title": "EVERY Detail Of Our New Stadium REVEALED",
+  "channel": "Manchester United (official)",
+  "published": "2025-03-18",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 14.72,
+  "t_event": null,
+  "in": 0.0,
+  "out": 14.72,
+  "subject_hint": {
+   "t": 1,
+   "bbox": null,
+   "how_identified": "render, no person"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "notes": "Source 226.5-241.2; sub-window of 223.5-241.5. Tiny club crest top-right only.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Lord Coe Sky Sports News interview, stadium model behind",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=v75ndC3BXfE&t=204s",
+  "title": "Game changer: Berrada and Seb Coe (Sky Sports News)",
+  "channel": "Sky Sports News (official)",
+  "published": "2025-03-11",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 12.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 12.0,
+  "subject_hint": {
+   "t": 4.0,
+   "bbox": [
+    0.0531,
+    0.0889,
+    0.4505,
+    0.9065
+   ],
+   "how_identified": "Coe, Sky mic flag"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 204-216. Sky Sports logo top-right. Interview is Mar 2025, not Dec 2026.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Blurred seating render of new stadium (quote card background)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=tqDgYdzmvqA&t=418s",
+  "title": "EVERY Detail Of Our New Stadium REVEALED",
+  "channel": "Manchester United (official)",
+  "published": "2025-03-18",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 6.8,
+  "t_event": null,
+  "in": 0.0,
+  "out": 6.8,
+  "subject_hint": {
+   "t": 1,
+   "bbox": null,
+   "how_identified": "render, no person"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "notes": "Source 417.8-424.6.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "Night aerial render of stadium and Wharfside district",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=tqDgYdzmvqA&t=1136s",
+  "title": "EVERY Detail Of Our New Stadium REVEALED",
+  "channel": "Manchester United (official)",
+  "published": "2025-03-18",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 6.2,
+  "t_event": null,
+  "in": 0.0,
+  "out": 6.2,
+  "subject_hint": {
+   "t": 2,
+   "bbox": [
+    0.4,
+    0.28,
+    0.2,
+    0.2
+   ],
+   "how_identified": "stadium glow on render"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Source 1136.2-1142.4; hard cut to interview at 1142.6 excluded.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Masterplan aerial of the Trafford Wharfside area, stadium in orange",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=JUw49Bqe-Qs&t=93s",
+  "title": "The Location Of Our New Stadium Is Revealed!",
+  "channel": "Manchester United (official)",
+  "published": "2026-07-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 8.72,
+  "t_event": null,
+  "in": 0.0,
+  "out": 8.72,
+  "subject_hint": {
+   "t": 3,
+   "bbox": [
+    0.4,
+    0.45,
+    0.2,
+    0.2
+   ],
+   "how_identified": "stadium in stylised map"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Source 93-101.7. A later frame carries a '15,000 new homes' caption.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Man Utd 0-4 Brentford: goal-mouth scramble and keeper beaten (first goal)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=-eYtIrrHYos&t=31s",
+  "title": "HIGHLIGHTS | Man Utd 0-4 Brentford",
+  "channel": "Manchester United (official)",
+  "published": "2026-11-28",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 9.4,
+  "t_event": 6.0,
+  "in": 0.0,
+  "out": 9.4,
+  "subject_hint": {
+   "t": 5.2,
+   "bbox": null,
+   "how_identified": "Brentford #11 header into the net, goal sequence"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 31-40.4. Scorebug top-left (0-0, 1st half) and crest top-right. Broadcast-angle cuts.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Man Utd 0-4 Brentford: 0-2 goal replay, Maguire #5 beaten, keeper down",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=-eYtIrrHYos&t=64s",
+  "title": "HIGHLIGHTS | Man Utd 0-4 Brentford",
+  "channel": "Manchester United (official)",
+  "published": "2026-11-28",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.8,
+  "t_event": 6.5,
+  "in": 0.0,
+  "out": 7.8,
+  "subject_hint": {
+   "t": 5.0,
+   "bbox": null,
+   "how_identified": "#5 Maguire tackled by #11"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 64.6-72.4. Scorebug top-left (0-2).",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Drone aerial of Old Trafford",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=7fNfxUhZgmk&t=17s",
+  "title": "Sky Sports News: Old Trafford aerial",
+  "channel": "Sky Sports News (official)",
+  "published": "2025-03-11",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 9.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 9.0,
+  "subject_hint": {
+   "t": 3,
+   "bbox": [
+    0.2,
+    0.4,
+    0.3,
+    0.4
+   ],
+   "how_identified": "stadium left of frame"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Source 17.5-26.5. Small Sky logo top-right.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Crowd and flags in the fan-plaza render",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_07/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=tqDgYdzmvqA&t=1167s",
+  "title": "EVERY Detail Of Our New Stadium REVEALED",
+  "channel": "Manchester United (official)",
+  "published": "2025-03-18",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.52,
+  "t_event": null,
+  "in": 0.0,
+  "out": 7.52,
+  "subject_hint": {
+   "t": 3,
+   "bbox": [
+    0.4,
+    0.55,
+    0.3,
+    0.3
+   ],
+   "how_identified": "crowd render"
+  },
+  "quality": 2,
+  "has_burned_in_graphics": false,
+  "notes": "Source 1167.4-1174.9. Black-square artefacts on flags in the render; weakest clip.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ }
+]

@@ -1,0 +1,93 @@
+{
+ "id": "v15_05",
+ "title": "Gyökeres handball at 96': guess how the panel voted",
+ "description": "The Premier League's Key Match Incidents panel reviewed Arsenal 2-2 Man City (29 Nov 2026). Two calls were wrong. Guess the handball vote. The result does not change.\nSources: ESPN (9 Dec 2026); Al Jazeera (29 Nov 2026); Irish News/PA (30 Nov 2026); ESPN table (11 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"King Paranoia\" - Michael Ramir C. (Mixkit, Mixkit Stock Music Free License).",
+ "tags": [
+  "Gyokeres",
+  "Arsenal",
+  "Manchester City",
+  "VAR",
+  "Premier League",
+  "Donnarumma",
+  "football quiz",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 55.033,
+ "caption_file": "v15_05.srt",
+ "cover_frame": "v15_05-first-frame.png",
+ "status_tag": "OFFICIAL",
+ "news_date": "2026-12-09",
+ "music": {
+  "track": "drill-king-paranoia",
+  "title": "King Paranoia",
+  "artist": "Michael Ramir C.",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": null,
+  "source_url": "https://assets.mixkit.co/music/1102/1102.mp3"
+ },
+ "hook_source": {
+  "source": "ESPN",
+  "date": "9 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": {
+  "correct": "C",
+  "answer_text": "5-0",
+  "answer_source": "ESPN, 9 Dec 2026",
+  "note": "internal only; never in title/description/pinned comment"
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "KMI panel: Gyökeres handball should have been a penalty (5-0); Timber goal should have been ruled out for Gabriel foul on Donnarumma (4-1); handball in 96th minute",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50730607/man-city-arsenal-gyokeres-var",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Arsenal 2-2 Man City at the Emirates, 29 Nov 2026; VAR ruled natural position",
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city",
+   "date": "2026-11-29",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Maresca waiting for an apology",
+   "name": "Irish News (PA)",
+   "url": "https://www.irishnews.com/sport/soccer/enzo-maresca-waiting-for-apology-over-decision-in-man-citys-draw-at-arsenal-SGML2CGWXFMMNCO3C3HX2DHDV4",
+   "date": "2026-11-30",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Arsenal 31, Man City 27 after 14 games",
+   "name": "ESPN standings",
+   "url": "https://www.espn.com/soccer/standings/_/league/eng.1",
+   "date": "2026-12-11",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Man City official post-match",
+  "Premier League official highlights",
+  "Premier League official highlights, Arsenal 2-2 Man City, 29 Nov 2026",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

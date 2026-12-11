@@ -23,6 +23,7 @@ LEDGERS = [
     ("publish/published_v11_neon.json", "v11 neon", "neon tube captions, crowd/coin SFX"),
     ("v12/publish/published_v12.json", "v12 BallBlitz", "full-screen zoomed clips, stat cards, odds"),
     ("publish/published_v13_dot.json", "v13 DOT quiz", "red-dot design, A/B/C quiz hook, Impact captions"),
+    ("v15/publish/published_v15.json", "v15 grand quiz", "blur-to-text, word slams, whip/iris transitions, quiz beats, SRT captions"),
 ]
 ID_RE = re.compile(r"(?:shorts/|v=|youtu\.be/)([A-Za-z0-9_-]{11})")
 

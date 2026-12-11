@@ -1,0 +1,20 @@
+warn: 4 non-UI SFX types (['crowd_groan', 'stamp_thud', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_07' valid (9 lines)
+timeline: 1467 frames = 48.90s, 10 shots, speech 46.9s, beats used=False snapped=0
+caption suppress: hook: dropped 'MANCHESTER UNITED'
+caption suppress: hero_word '100,000' @4.643: dropped ['one'] from 'STILL HAVE ONE'
+caption suppress: hero_word '100,000' @4.643: dropped ['hundred', 'thousand'] from 'HUNDRED THOUSAND SEATS'
+caption suppress: hero_word '£2BN' @19.189: dropped ['two', 'billion', 'pounds.'] from 'TWO BILLION POUNDS'
+caption suppress: hero_word '15,000' @27.345: dropped ['fifteen', 'thousand'] from 'PROMISES FIFTEEN THOUSAND'
+caption suppress: hero_word '17' @34.394: dropped ['seventeen', 'games'] from 'SEVENTEEN GAMES WITHOUT'
+gfx.json: 40 captions, 12 items, 10 subject tracks; contract check: OK
+gfx_dot validate: validate: 40 captions (2 inside hidden-subtitle ranges), 12 items (3 transitions, 4 hero_word, 0 interludes, 0 quiz), 10 tracks, duration 48.9s -> 0 errors, 2 warnings
+WARN transitions: cuts at 12.23s and 17.00s are 4.77s apart (builder rule: about one cover per 6 s; a denser rhythm hides footage)
+WARN hero_word@27.345-29.74 spans the cut at 29.47s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_07/v15_07.srt (16 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_07/publish.json errors=[]
+audio: {"voice_rms_dbfs": -12.45, "music_vs_voice_db_in_speech": -14.02, "music_vs_voice_db_in_pauses": -9.41, "final_I_lufs": -14.0, "final_TP_dbtp": -1.5, "final_LRA": 1.0, "sfx": [{"name": "sub_drop", "type": "sub_drop", "t": 0.01, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -21.26, "speech_cut_db": 0.36}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 6.172, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.65}, {"name": "stamp_thud", "type": "stamp_thud", "t": 12.719, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -16.29}, {"name": "crowd_groan", "type": "crowd_groan", "t": 29.944, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -21.73}]}
+v15 picture fx: [(6.32, 8.62, 'gblur')] grade: dot
+master encoded in 115s: 133.8 MB
+QC: {"duration_s": 48.9, "resolution": "1080x1920", "fps": "30/1", "size_mb": 133.82, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra": 1.0}, "cuts_planned_hard": 9, "cuts_scene_detected_gt0.30": 7, "black_intervals": [["12.166667", "12.333333"], ["29.4", "29.566667"]], "music_vs_voice_db_in_speech": -14.02, "music_vs_voice_db_in_pauses": -9.41, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_unplanned_black_frames": true, "srt_valid": true, "duration_<=58s": true, "upload_<=9.4MB": true, "sfx_<=7": true, "music_speech_-14_+-1.5": true, "music_pauses_-8_+-2.5_or_no_pauses": true, "true_peak_<=-1.4": true, "sfx_peak_<=vo_peak-6": true}, "pass": true}
+upload: {'path': '<VIDEO_OPS>/research/football100/v15/out/v15_07/v15_07-v15-upload.mp4', 'size_bytes': 8949232, 'size_mb': 8.949, 'le_9_4MB': True, 'video_kbps_target': 1335}

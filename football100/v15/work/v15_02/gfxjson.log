@@ -1,0 +1,19 @@
+story 'v15_02' valid (11 lines)
+timeline: 1704 frames = 56.80s, 15 shots, speech 54.8s, beats used=False snapped=0
+caption suppress: hook: dropped 'SLAVIA PRAGUE JUST'
+caption suppress: hero_word '5' @1.55: dropped ['five'] from 'SCORED FIVE IN MUNICH'
+caption suppress: hero_word '19' @25.579: dropped ['nineteen', 'years.'] from 'IN NINETEEN YEARS'
+caption suppress: hero_word '2+2' @29.2: dropped ['Two', 'goals,'] from 'TWO GOALS'
+caption suppress: hero_word '5' @36.745: dropped ['five'] from 'FIVE IN MUNICH'
+caption suppress: hero_word '16th' @41.708: dropped ['sixteenth'] from 'BAYERN ARE SIXTEENTH'
+caption suppress: hero_word '2013' @48.974: dropped ['Twenty', 'thirteen,'] from 'TWENTY THIRTEEN'
+caption suppress: hide ranges: dropped 'THE ANSWER IS A'
+gfx.json: 37 captions, 16 items, 15 subject tracks; contract check: OK
+gfx_dot validate: validate: 37 captions (1 inside hidden-subtitle ranges), 16 items (4 transitions, 6 hero_word, 0 interludes, 1 quiz), 15 tracks, duration 56.8s -> 0 errors, 5 warnings
+WARN items[3](quiz_card): answer_sub "Bayern 2-3 Man City, Dec 2013" > 28 chars (one line under the answer)
+WARN items[3](quiz_card): t_opt[2] 6.3s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[3](quiz_card): rows A+B+C complete only 1.40 s before the pill (< 2.2 s hold)
+WARN transitions: cuts at 26.80s and 32.50s are 5.70s apart (builder rule: about one cover per 6 s; a denser rhythm hides footage)
+WARN hero_word@25.579-27.98 spans the cut at 26.80s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_02/v15_02.srt (21 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_02/publish.json errors=[]

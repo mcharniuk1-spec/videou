@@ -1,0 +1,8 @@
+[prep] output 155 frames = 5.17s (source 4.60s)
+[render] 30/155  1.6s
+[render] 60/155  3.7s
+[render] 90/155  5.9s
+[render] 120/155  8.6s
+[render] 150/155  10.7s
+[render] done 155 frames in 11.0s (mask hits 0, fails 0, vt used 143, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v15/work/v15_07/clips/06.mp4  (5.17s, 18.4s total, 3.6 s/out-s, upscale x1.78)

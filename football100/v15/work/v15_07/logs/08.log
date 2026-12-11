@@ -1,0 +1,12 @@
+[prep] output 270 frames = 9.00s (source 9.00s)
+[render] 30/270  0.5s
+[render] 60/270  1.0s
+[render] 90/270  1.8s
+[render] 120/270  4.6s
+[render] 150/270  7.2s
+[render] 180/270  9.3s
+[render] 210/270  10.4s
+[render] 240/270  11.3s
+[render] 270/270  12.7s
+[render] done 270 frames in 12.7s (mask hits 0, fails 0, vt used 0, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v15/work/v15_07/clips/08.mp4  (9.00s, 16.4s total, 1.8 s/out-s, upscale x2.67)

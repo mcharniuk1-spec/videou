@@ -1,0 +1,272 @@
+[
+ {
+  "id": "m01",
+  "desc": "Sainz winner (89'), wide broadcast shot of the finish, then the scorer's run, knee-slide and Porto bench hugging",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=UuhKu0ikRoE&t=107s",
+  "title": "Highlights: Liverpool 1-2 FC Porto | Wirtz opener, but late heartbreak",
+  "channel": "Liverpool FC (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 13.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 13.0,
+  "subject_hint": {
+   "t": 7.8,
+   "bbox": [
+    0.3719,
+    0.3278,
+    0.1755,
+    0.6065
+   ],
+   "how_identified": "peek.py box 1 at t=7.8 (looked at)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Source window 1:47-2:00, 50 fps. 0-3.3 s wide build-up (scorebug LIV 1-1 POR), ball in the net ~4-5 s (wide, players tiny), 6.3-9.5 s the scorer runs and knee-slides, 9.5-13 s bench player in bib and staff hug. Scorer identity not captioned in this cut (blue kit/bib); matched to ESPN/UEFA by timing only.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Wirtz opener (60'): build-up, shot, goal-line view, Wirtz celebrates (caption FLORIAN WIRTZ, bug 1-0)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=AUzZRVcHmsw&t=1825s",
+  "title": "EVERY Champions League Goal From Matchday 6 | Highlights",
+  "channel": "UEFA (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 15.0,
+  "t_event": 6.7,
+  "in": 0.0,
+  "out": 15.0,
+  "subject_hint": {
+   "t": 10.0,
+   "bbox": [
+    0.225,
+    0.2556,
+    0.4193,
+    0.7398
+   ],
+   "how_identified": "peek.py box 1 at t=10.0 (Wirtz #7 shirt)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source window 30:25-30:40 of the Matchday 6 goals video. Strike ~6.6-6.8 s (cut to goal-line cam), net 7.5-8.5, Wirtz #7 close-up 9-15 s. UEFA.tv watermark top-right, score bug bottom.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Wirtz celebrates at the touchline right after the opener (LFC highlights, bug GOAL 1-0)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=UuhKu0ikRoE&t=53s",
+  "title": "Highlights: Liverpool 1-2 FC Porto | Wirtz opener, but late heartbreak",
+  "channel": "Liverpool FC (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 9.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 9.0,
+  "subject_hint": {
+   "t": 5.0,
+   "bbox": [
+    0.3781,
+    0.1722,
+    0.2536,
+    0.8176
+   ],
+   "how_identified": "peek.py box 1 at t=5.0 (Wirtz)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source window 0:53-1:02, 50 fps. 0-3 s wide shot of the goal moment, 3.5-9 s Wirtz #7 smiles/points near the corner flag. No Kop crowd shot exists in the Liverpool or UEFA edits.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "Pepe 80' replay: shot deflects off Nyoni, Pepe (caption PEPE, bug 1-1) celebrates",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=AUzZRVcHmsw&t=1864s",
+  "title": "EVERY Champions League Goal From Matchday 6 | Highlights",
+  "channel": "UEFA (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 13.0,
+  "t_event": 3.8,
+  "in": 0.0,
+  "out": 13.0,
+  "subject_hint": {
+   "t": 9.2,
+   "bbox": [
+    0.1375,
+    0.1056,
+    0.7474,
+    0.8843
+   ],
+   "how_identified": "peek.py box 1 at t=9.5 (Pepe close-up)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source window 31:04-31:17. Close low-angle replay 2.0-7.5 s (Nyoni left, red, sticks a leg out; Alisson only partly visible), Pepe celebrating 8-11 s, wide shot with FINAL SCORE bug 11.5 s. Whether Alisson 'goes the wrong way' is not clearly visible.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Porto substitute in a green #FOOTBALL bib jogs along the touchline beside a coach (waiting to come on)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oZpDc9HzvLk&t=546s",
+  "title": "FC Porto VLOG | A vitoria historica em Liverpool",
+  "channel": "FC Porto (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 16.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 16.0,
+  "subject_hint": {
+   "t": 8.5,
+   "bbox": [
+    0.3688,
+    0.3278,
+    0.1661,
+    0.662
+   ],
+   "how_identified": "peek.py box 1 at t=8.5 (looked at)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "notes": "Source window 9:06-9:22 of the club vlog. 3.5-6.0 s away-end fans, 7.3-10.7 s the sub at the touchline, rest = pitch. The player is NOT identified in frames (no name/number visible): do not caption him as Sainz.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Borja Sainz (#17) 89' winner from behind the goal line: strike, keeper dives, ball in (caption BORJA SAINZ, FINAL SCORE 1-2)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=AUzZRVcHmsw&t=1899s",
+  "title": "EVERY Champions League Goal From Matchday 6 | Highlights",
+  "channel": "UEFA (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 10.0,
+  "t_event": 3.7,
+  "in": 0.0,
+  "out": 10.0,
+  "subject_hint": {
+   "t": 3.5,
+   "bbox": [
+    0.5563,
+    0.0111,
+    0.2443,
+    0.7454
+   ],
+   "how_identified": "peek.py box 3 at t=3.5 (Sainz #17, UEFA caption)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source window 31:39-31:49. Strike ~3.6-3.9 s (right foot, edge of the box / near corner), keeper reaction 4.5-6.5 s. Flashscore says Sainz scored on a second attempt after Alisson saved his first strike - check frames of 4-7 s before captioning 'into the corner'.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Porto away end celebrating: flags, scarves, arms up (club vlog)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oZpDc9HzvLk&t=596s",
+  "title": "FC Porto VLOG | A vitoria historica em Liverpool",
+  "channel": "FC Porto (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 16.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 16.0,
+  "subject_hint": {
+   "t": 3.0,
+   "bbox": [
+    0.2969,
+    0.3444,
+    0.2818,
+    0.6509
+   ],
+   "how_identified": "peek.py box 1 at t=3.0"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Source window 9:56-10:12. Porto fans in the Anfield away section. The crowd is jumping, not 'still'.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Full time: Porto players and staff gather on the pitch; staff and subs celebrate at the touchline (club vlog)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=oZpDc9HzvLk&t=712s",
+  "title": "FC Porto VLOG | A vitoria historica em Liverpool",
+  "channel": "FC Porto (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 16.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 16.0,
+  "subject_hint": {
+   "t": 7.0,
+   "bbox": [
+    0.42,
+    0.3,
+    0.16,
+    0.55
+   ],
+   "how_identified": "manual box at t=7.0 (arms-up player)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": false,
+  "notes": "Source window 11:52-12:08. 0-2.2 s bench staff cheering, 2.5-4.2 scoreboard LIVERPOOL 1 PORTO 2, 4.5-10.5 s wide group on the pitch (players small, ~15% of frame height), 11-15.5 away-end fans. No tight hug-circle: the group is a loose gathering.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Iraola, post-match press conference: hand to head (7-9.5 s)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_06/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=6Gd3RfzSkJc&t=1s",
+  "title": "Post-Match Press Conference: Andoni Iraola's reaction to Liverpool vs Porto | Champions League",
+  "channel": "Liverpool FC (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 12.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 12.0,
+  "subject_hint": {
+   "t": 8.0,
+   "bbox": [
+    0.3063,
+    0.1278,
+    0.4318,
+    0.8176
+   ],
+   "how_identified": "peek.py box 1 at t=5.0"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Source window 0:01-0:13. Iraola seated at the UEFA backdrop, runs his hand through his hair at 7-9.5 s in the file. Not a touchline shot (no official touchline footage of Iraola found). Small LFC crest top-right.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ }
+]

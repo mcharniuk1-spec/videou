@@ -1,0 +1,17 @@
+warn: 4 non-UI SFX types (['applause', 'camera_shutter', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_08' valid (9 lines)
+timeline: 1456 frames = 48.53s, 10 shots, speech 46.6s, beats used=True snapped=0
+caption suppress: hook: dropped 'TWENTY-EIGHT POINTS'
+caption suppress: hook: dropped 'THAT WAS THE GAP'
+caption suppress: hero_word '1055–1027' @11.972: dropped ['fifty-five.'] from 'AND FIFTY-FIVE'
+caption suppress: hero_word '73' @27.893: dropped ['seventy-three', 'goals'] from 'SEVENTY-THREE GOALS'
+gfx.json: 44 captions, 12 items, 10 subject tracks; contract check: OK
+gfx_dot validate: validate: 44 captions (2 inside hidden-subtitle ranges), 12 items (4 transitions, 3 hero_word, 0 interludes, 0 quiz), 10 tracks, duration 48.5333s -> 0 errors, 1 warnings
+WARN transitions: cuts at 10.00s and 15.93s are 5.93s apart (builder rule: about one cover per 6 s; a denser rhythm hides footage)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_08/v15_08.srt (20 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_08/publish.json errors=[]
+audio: {"voice_rms_dbfs": -12.38, "music_vs_voice_db_in_speech": -13.82, "music_vs_voice_db_in_pauses": -10.31, "final_I_lufs": -14.0, "final_TP_dbtp": -1.5, "final_LRA": 1.0, "sfx": [{"name": "sub_drop", "type": "sub_drop", "t": 0.01, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -21.64, "speech_cut_db": 0.36}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 4.936, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -18.03}, {"name": "mech_roll", "type": "mech_roll", "t": 10.474, "gain_db_rel_voice_rms": -24.0, "peak_db_rel_vo_peak": -17.98}, {"name": "camera_shutter", "type": "camera_shutter", "t": 16.423, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -13.59}, {"name": "applause", "type": "applause", "t": 24.123, "gain_db_rel_voice_rms": -24.0, "peak_db_rel_vo_peak": -23.6}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 40.14, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -18.03}]}
+v15 picture fx: [(8.69, 10.99, 'gblur')] grade: dot
+master encoded in 71s: 125.4 MB
+QC: {"duration_s": 48.533, "resolution": "1080x1920", "fps": "30/1", "size_mb": 125.45, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra": 1.0}, "cuts_planned_hard": 9, "cuts_scene_detected_gt0.30": 7, "black_intervals": [["9.866667", "10.1"], ["15.8", "16.033333"], ["40.266667", "40.533333"]], "music_vs_voice_db_in_speech": -13.82, "music_vs_voice_db_in_pauses": -10.31, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_unplanned_black_frames": true, "srt_valid": true, "duration_<=58s": true, "upload_<=9.4MB": true, "sfx_<=7": true, "music_speech_-14_+-1.5": true, "music_pauses_-8_+-2.5_or_no_pauses": false, "true_peak_<=-1.4": true, "sfx_peak_<=vo_peak-6": true}, "pass": false}
+upload: {'path': '<VIDEO_OPS>/research/football100/v15/out/v15_08/v15_08-v15-upload.mp4', 'size_bytes': 8935936, 'size_mb': 8.936, 'le_9_4MB': True, 'video_kbps_target': 1346}

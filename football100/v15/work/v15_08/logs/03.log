@@ -1,0 +1,10 @@
+[prep] output 210 frames = 7.00s (source 7.00s)
+[render] 30/210  0.3s
+[render] 60/210  0.7s
+[render] 90/210  1.5s
+[render] 120/210  4.5s
+[render] 150/210  7.5s
+[render] 180/210  10.2s
+[render] 210/210  12.8s
+[render] done 210 frames in 12.8s (mask hits 0, fails 0, vt used 0, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v15/work/v15_08/clips/03.mp4  (7.00s, 21.5s total, 3.1 s/out-s, upscale x2.31)

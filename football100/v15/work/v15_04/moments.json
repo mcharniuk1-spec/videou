@@ -1,0 +1,242 @@
+[
+  {
+    "id": "m01",
+    "desc": "Haaland (captain, #9) after his 73' goal at Camp Nou: walks, kneels, stands, points",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m01.mp4",
+    "src_url": "https://www.youtube.com/watch?v=3SaPwy_SGjw",
+    "title": "HIGHLIGHTS | Barcelona 2-1 Man City | Haaland scores in spirited defeat",
+    "channel": "Man City",
+    "published": "2026-12-10",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 5.2,
+    "t_event": null,
+    "in": 76.8,
+    "out": 82.0,
+    "subject_hint": {
+      "t": 1.5,
+      "bbox": [
+        0.4562,
+        0.4556,
+        0.338,
+        0.5398
+      ],
+      "how_identified": "#9 HAALAND on shirt, armband"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": true,
+    "notes": "UCL graphics top-left; Qatar Airways boards; no literal 'meditation pose'",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m02",
+    "desc": "Norway Chess promo: Haaland studio portrait with shadow, then chess close-ups",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m02.mp4",
+    "src_url": "https://www.youtube.com/watch?v=psubWllZN0U",
+    "title": "What is Total Chess Championship? | Norway Chess 2026",
+    "channel": "Norway Chess",
+    "published": "2026-06-03",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 7.4,
+    "t_event": null,
+    "in": 52.6,
+    "out": 60.0,
+    "subject_hint": {
+      "t": 3.0,
+      "bbox": [
+        0.2156,
+        0.15,
+        0.4536,
+        0.8454
+      ],
+      "how_identified": "only person, Total Chess film"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": true,
+    "notes": "Norway Chess logo top-right; not a press event",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m03",
+    "desc": "Breitling Navitimer 41 film: watch on wrist close-ups, Haaland portrait",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m03.mp4",
+    "src_url": "https://www.youtube.com/watch?v=hsu1j2jsO1g",
+    "title": "Breitling | Navitimer 41 - Erling Haaland",
+    "channel": "BreitlingOfficial",
+    "published": "2024-03-27",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 7.0,
+    "t_event": null,
+    "in": 9.5,
+    "out": 16.5,
+    "subject_hint": {
+      "t": 4.5,
+      "bbox": [
+        0.1906,
+        0.0278,
+        0.6443,
+        0.9676
+      ],
+      "how_identified": "only person"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": false,
+    "notes": "2024 campaign film, brand channel",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m04",
+    "desc": "Beats by Dre film: Haaland wearing blue headphones in forest with wolf",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m04.mp4",
+    "src_url": "https://www.youtube.com/watch?v=Ae8da_A_mMU",
+    "title": "Nothing Ordinary About Erling Haaland I Beats by Dre",
+    "channel": "Beats by Dre",
+    "published": "2024-11-19",
+    "res": "1920x1080",
+    "fps": 23.976,
+    "duration_s": 6.84,
+    "t_event": null,
+    "in": 0.0,
+    "out": 6.8,
+    "subject_hint": {
+      "t": 2.2,
+      "bbox": [
+        0.2906,
+        0.1833,
+        0.5318,
+        0.812
+      ],
+      "how_identified": "only person"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": false,
+    "notes": "2024 campaign film (published 2024-11-19); letterboxed to 2.4:1 source",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m06",
+    "desc": "Total Chess x Norway Chess short: Haaland talking head about chess",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m06.mp4",
+    "src_url": "https://www.youtube.com/watch?v=c2XC7g4hPnU",
+    "title": "Why does Erling Haaland like chess? ♟️⚽️ #TotalChess #Haaland #NorwayChess #Chess",
+    "channel": "Total Chess",
+    "published": "2026-03-30",
+    "res": "1440x1080",
+    "fps": 23.976,
+    "duration_s": 8.22,
+    "t_event": null,
+    "in": 19.8,
+    "out": 28.0,
+    "subject_hint": {
+      "t": 3.0,
+      "bbox": [
+        0.0083,
+        0.05,
+        0.6632,
+        0.9398
+      ],
+      "how_identified": "Haaland in interview"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": true,
+    "notes": "burned-in white subtitles bottom; source 4:3 1440x1080",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m08",
+    "desc": "Haaland 0-1 goal slide at Anfield (Oct 2026), jog back, close-up",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m08.mp4",
+    "src_url": "https://www.youtube.com/watch?v=i_BqweuiZhg",
+    "title": "HIGHLIGHTS | City return with Anfield win | Liverpool 0-3 Man City | Haaland, Doku & Cherki goals",
+    "channel": "Man City",
+    "published": "2026-10-11",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 6.0,
+    "t_event": null,
+    "in": 62.0,
+    "out": 68.0,
+    "subject_hint": {
+      "t": 3.0,
+      "bbox": [
+        0.4281,
+        0.2389,
+        0.2943,
+        0.7343
+      ],
+      "how_identified": "#9 Haaland"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": true,
+    "notes": "GOAL / scorebug overlay top; not a sprint in behind",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m09",
+    "desc": "Haaland frustrated close-up after goal ruled out v Fulham (Nov 2026)",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m09.mp4",
+    "src_url": "https://www.youtube.com/watch?v=HMsCeoinwlA",
+    "title": "HIGHLIGHTS | Man City 1-1 Fulham | Blues take a point after Haaland goal ruled out!",
+    "channel": "Man City",
+    "published": "2026-11-21",
+    "res": "1920x1080",
+    "fps": 25.0,
+    "duration_s": 6.0,
+    "t_event": null,
+    "in": 45.5,
+    "out": 51.5,
+    "subject_hint": {
+      "t": 3.8,
+      "bbox": [
+        0.4625,
+        0.0167,
+        0.5286,
+        0.9731
+      ],
+      "how_identified": "Haaland face"
+    },
+    "quality": "fair",
+    "has_burned_in_graphics": true,
+    "notes": "scorebug top-left; broadcast crop",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  },
+  {
+    "id": "m10",
+    "desc": "Haaland talking head, hand moves a chess piece at ~5 s, thinking pose",
+    "file": "<VIDEO_OPS>/research/football100/v15/work/v15_04/raw/m10.mp4",
+    "src_url": "https://www.youtube.com/watch?v=c2XC7g4hPnU",
+    "title": "Why does Erling Haaland like chess? ♟️⚽️ #TotalChess #Haaland #NorwayChess #Chess",
+    "channel": "Total Chess",
+    "published": "2026-03-30",
+    "res": "1440x1080",
+    "fps": 23.976,
+    "duration_s": 9.01,
+    "t_event": null,
+    "in": 3.0,
+    "out": 12.0,
+    "subject_hint": {
+      "t": 3.0,
+      "bbox": [
+        0.3792,
+        0.15,
+        0.5132,
+        0.8398
+      ],
+      "how_identified": "Haaland"
+    },
+    "quality": "good",
+    "has_burned_in_graphics": true,
+    "notes": "burned-in subtitles; hand moving the piece is a cutaway hand (not shown to be Haaland)",
+    "verified_by_frames": true,
+    "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+  }
+]

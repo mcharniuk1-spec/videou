@@ -1,0 +1,267 @@
+[
+ {
+  "id": "m01",
+  "desc": "Mbappe pitchside close-up, CBS interview at Emirates",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=DpqAHdNBHoo&t=537s",
+  "title": "UCL Today (CBS Sports Golazo)",
+  "channel": "CBS Sports Golazo (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 59.94,
+  "duration_s": 11.01,
+  "t_event": null,
+  "in": 0.0,
+  "out": 11.01,
+  "subject_hint": {
+   "t": 4,
+   "bbox": [
+    0.1906,
+    0.1,
+    0.6536,
+    0.8954
+   ],
+   "how_identified": "Mbappe, Real Madrid interview"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 537.5-548.5. @CBSSPORTSGOLAZO handle bottom-left, Paramount+ bottom-right.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Ballon d'Or 2026 ceremony: hosts on stage then wide stage with Kane at lectern",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=DVsOSfGKUuw&t=1360s",
+  "title": "Harry Kane & Alexia Putellas WIN The Ballon D'Or 2026",
+  "channel": "UEFA (official)",
+  "published": "2026-10-27",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 7.0,
+  "subject_hint": {
+   "t": 1.5,
+   "bbox": [
+    0.5656,
+    0.1056,
+    0.3318,
+    0.8843
+   ],
+   "how_identified": "presenter at right; Kane at lectern in wide"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 1360-1367. UEFA.tv logo top-right.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Ceremony audience (card background)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=DVsOSfGKUuw&t=629s",
+  "title": "Harry Kane & Alexia Putellas WIN The Ballon D'Or 2026",
+  "channel": "UEFA (official)",
+  "published": "2026-10-27",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 7.0,
+  "subject_hint": {
+   "t": 1,
+   "bbox": null,
+   "how_identified": "audience"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Source 628.8-635.8. UEFA.tv logo top-right.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "Mbappe says Kane deserved it (CBS interview)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=DpqAHdNBHoo&t=639s",
+  "title": "UCL Today (CBS Sports Golazo)",
+  "channel": "CBS Sports Golazo (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 59.94,
+  "duration_s": 13.01,
+  "t_event": null,
+  "in": 0.0,
+  "out": 13.01,
+  "subject_hint": {
+   "t": 5,
+   "bbox": [
+    0.1844,
+    0.0833,
+    0.613,
+    0.912
+   ],
+   "how_identified": "Mbappe"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 639.5-652.5. Quote at about 10:38-10:51 confirmed in auto-subs. He is standing pitchside, not seated.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Kane scores from corner scrum (Bayern v Dortmund), celebrates",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=6XKIFLNOKgY&t=350s",
+  "title": "THIS Is How Harry Kane Won the BALLON D'OR",
+  "channel": "Bundesliga (official)",
+  "published": "2026-10-26",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 9.2,
+  "t_event": 4.8,
+  "in": 0.0,
+  "out": 9.2,
+  "subject_hint": {
+   "t": 5.0,
+   "bbox": [
+    0.5,
+    0.2,
+    0.4,
+    0.8
+   ],
+   "how_identified": "Kane #9"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 349.8-359. Bundesliga logo bottom-right. The finish itself is hidden in the scrum; Kane celebration from 5.0.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Kane with Ballon d'Or on stage, fireworks, lifts trophy",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=DVsOSfGKUuw&t=681s",
+  "title": "Harry Kane & Alexia Putellas WIN The Ballon D'Or 2026",
+  "channel": "UEFA (official)",
+  "published": "2026-10-27",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 10.6,
+  "t_event": null,
+  "in": 0.0,
+  "out": 10.6,
+  "subject_hint": {
+   "t": 8,
+   "bbox": [
+    0.3719,
+    0.1333,
+    0.3286,
+    0.8565
+   ],
+   "how_identified": "Kane in tuxedo"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Source 681-691.6. UEFA.tv logo top-right.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Lamine Yamal at podium with Kopa trophy",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=m9lt7hk-I50&t=24s",
+  "title": "Lamine Yamal wins Kopa Trophy",
+  "channel": "FC Barcelona (official)",
+  "published": "2026-10-26",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 8.8,
+  "t_event": null,
+  "in": 0.0,
+  "out": 8.8,
+  "subject_hint": {
+   "t": 5,
+   "bbox": [
+    0.3281,
+    0.1389,
+    0.463,
+    0.812
+   ],
+   "how_identified": "Yamal name caption"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 24-32.8. Club crest top-right, caption bottom. Not a third-place shot.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Mourinho TNT interview after Arsenal 2-4 Real Madrid",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=unHjBUqFpFo&t=6s",
+  "title": "Jose Mourinho REACTS after Real Madrid's win vs Arsenal",
+  "channel": "TNT Sports Football (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 8.0,
+  "t_event": null,
+  "in": 0.0,
+  "out": 8.0,
+  "subject_hint": {
+   "t": 4,
+   "bbox": [
+    0.3312,
+    0.1056,
+    0.5724,
+    0.8898
+   ],
+   "how_identified": "lower-third name"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Copied from v14/work/t14_01/raw/m13.mp4 (source 6-14). Lower-third and ticker bottom.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Mbappe 19' goal at Arsenal, #10 beats Konsa",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_08/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ijx6_HKCjB4",
+  "title": "HIGHLIGHTS | Arsenal 2-4 Real Madrid",
+  "channel": "Real Madrid (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.4,
+  "t_event": 5.26,
+  "in": 0.0,
+  "out": 7.4,
+  "subject_hint": {
+   "t": 5.26,
+   "bbox": [
+    0.1719,
+    0.1889,
+    0.3568,
+    0.6287
+   ],
+   "how_identified": "#10 MBAPPE"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Copied from v14/work/t14_01/raw/m04.mp4. Bug MIN.18 lower-left, crest top-right.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ }
+]

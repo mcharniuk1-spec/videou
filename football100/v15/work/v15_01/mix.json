@@ -1,0 +1,98 @@
+{
+ "mix": "<VIDEO_OPS>/research/football100/v15/work/v15_01/mix.wav",
+ "engine": "build15",
+ "duration_s": 50.1,
+ "voice_rms_dbfs": -12.4,
+ "voice_chain": "highpass=f=75:poles=2,deesser=i=0.45:m=0.6:f=0.55:s=o,equalizer=f=260:t=q:w=1.1:g=-1.5,equalizer=f=3400:t=q:w=0.9:g=2.5,equalizer=f=10000:t=h:w=0.7:g=1.0",
+ "sibilance_5_10k_db": {
+  "before": -18.81,
+  "after": -19.61
+ },
+ "music_vs_voice_db_in_speech": -14.11,
+ "music_vs_voice_db_in_pauses": -8.49,
+ "music_target_db": {
+  "speech": -14.0,
+  "pauses": -7.0
+ },
+ "music_level_correction_db": 0.0,
+ "music_rises_at_s": [
+  13.538,
+  17.267,
+  26.03,
+  31.2
+ ],
+ "music_rise_db": 3.0,
+ "music_sfx_dip_db": 2.0,
+ "duck": {
+  "attack_tau_s": 0.09,
+  "release_tau_s": 0.3,
+  "lookahead_s": 0.06
+ },
+ "music_file": "<VIDEO_OPS>/research/football100/v13/music/latin-industries.mp3",
+ "sfx": [
+  {
+   "name": "sub_drop",
+   "type": "sub_drop",
+   "t": 0.01,
+   "gain_db_rel_voice_rms": -18.0,
+   "peak_db_rel_vo_peak": -20.96,
+   "speech_cut_db": 0.36
+  },
+  {
+   "name": "ui_tick",
+   "type": "ui_tick",
+   "t": 5.24,
+   "gain_db_rel_voice_rms": -28.0,
+   "peak_db_rel_vo_peak": -26.11
+  },
+  {
+   "name": "whoosh_soft",
+   "type": "whoosh_soft",
+   "t": 10.278,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -17.35
+  },
+  {
+   "name": "crowd_groan",
+   "type": "crowd_groan",
+   "t": 21.324,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -21.43
+  },
+  {
+   "name": "riser_short",
+   "type": "riser_short",
+   "t": 28.89,
+   "gain_db_rel_voice_rms": -24.0,
+   "peak_db_rel_vo_peak": -20.89
+  },
+  {
+   "name": "crowd_swell",
+   "type": "crowd_swell",
+   "t": 31.718,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -21.33
+  },
+  {
+   "name": "card_ding",
+   "type": "card_ding",
+   "t": 40.463,
+   "gain_db_rel_voice_rms": -16.0,
+   "peak_db_rel_vo_peak": -19.28,
+   "voice_onset_s": 40.684,
+   "attack_s": 0.097,
+   "requested_t": 40.463,
+   "speech_cut_db": 1.8
+  }
+ ],
+ "sfx_peak_rule_db": -6.0,
+ "loudnorm_pass1_in": {
+  "input_i": "-10.88",
+  "input_tp": "3.31",
+  "input_lra": "1.30"
+ },
+ "final_I_lufs": -14.0,
+ "final_TP_dbtp": -1.5,
+ "final_LRA": 1.4,
+ "final_sample_peak": 0.8415
+}

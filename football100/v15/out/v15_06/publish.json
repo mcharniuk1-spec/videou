@@ -1,0 +1,76 @@
+{
+ "id": "v15_06",
+ "title": "Wirtz scored at Anfield. Porto still won in England for the 1st time",
+ "description": "Liverpool 1-2 Porto, Champions League, 9 Dec 2026: Wirtz 60', Pepê 80', Sainz 89'. Porto's first ever win in England.\nSources: ESPN (9 Dec 2026); Flashscore (9 Dec 2026); ESPN (10 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Killers\" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+ "tags": [
+  "Wirtz",
+  "Liverpool",
+  "Porto",
+  "Anfield",
+  "Champions League",
+  "Borja Sainz",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 47.633,
+ "caption_file": "v15_06.srt",
+ "cover_frame": "v15_06-first-frame.png",
+ "status_tag": "CONFIRMED",
+ "news_date": "2026-12-09",
+ "music": {
+  "track": "orch-killers",
+  "title": "Killers",
+  "artist": "Kevin MacLeod",
+  "library": "Incompetech (Kevin MacLeod)",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "attribution": null,
+  "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Killers.mp3"
+ },
+ "hook_source": {
+  "source": "ESPN",
+  "date": "9 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": null,
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Liverpool 1-2 Porto: Wirtz 60' (8th goal in 9 games), Pepê 80', Sainz 89'; Porto's first ever win in England; Liverpool seventh",
+   "name": "ESPN live",
+   "url": "https://www.espn.com/soccer/story/_/id/50733129/liverpool-porto-live-champions-league-updates",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Pepê shot deflected off Trey Nyoni past Alisson; first away win on English soil",
+   "name": "Flashscore",
+   "url": "https://www.flashscore.com/news/soccer-champions-league-porto-pull-off-late-turnaround-to-stun-liverpool-at-anfield/SlHlvdml/",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Iraola is Liverpool manager (post-match context)",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50739618/virgil-van-dijk-injury-andoni-iraola-liverpool",
+   "date": "2026-12-10",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "UEFA official highlights",
+  "UEFA official highlights, Liverpool 1-2 Porto, 9 Dec 2026"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

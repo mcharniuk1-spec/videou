@@ -1,0 +1,102 @@
+{
+ "id": "v15_09",
+ "master": "<VIDEO_OPS>/research/football100/v15/out/v15_09/v15_09-v15.mp4",
+ "size_mb": 136.39,
+ "duration_s": 46.067,
+ "video_duration_s": 46.067,
+ "audio_duration_s": 46.066,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 23411,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 266,
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra": 0.9
+ },
+ "black_intervals": [
+  [
+   "13.533333",
+   "13.8"
+  ],
+  [
+   "29.7",
+   "30"
+  ]
+ ],
+ "cuts_planned_total": 8,
+ "cuts_planned_hard": 8,
+ "cuts_scene_detected_gt0.30": 4,
+ "dissolves_planned": 0,
+ "beats_snapped": 0,
+ "music_vs_voice_db_in_speech": -14.07,
+ "music_vs_voice_db_in_pauses": -8.42,
+ "sfx_count": 4,
+ "gfx_overlay_applied": true,
+ "captions": 44,
+ "hud_items": 14,
+ "plan_warnings": [],
+ "upload": {
+  "path": "<VIDEO_OPS>/research/football100/v15/out/v15_09/v15_09-v15-upload.mp4",
+  "size_bytes": 9041057,
+  "size_mb": 9.041,
+  "le_9_4MB": true,
+  "video_kbps_target": 1425
+ },
+ "black_designed": [
+  {
+   "black": [
+    13.533333,
+    13.8
+   ],
+   "len_s": 0.267,
+   "cover": "transition:card:cover"
+  },
+  {
+   "black": [
+    29.7,
+    30.0
+   ],
+   "len_s": 0.3,
+   "cover": "transition:streak:cover"
+  }
+ ],
+ "black_unplanned": [],
+ "srt": {
+  "cues": 16,
+  "errors": []
+ },
+ "loop_echo": {
+  "mean_abs_diff": 67.55,
+  "mask_frac": 0.265,
+  "target": "< 6",
+  "pass": false
+ },
+ "warnings": [
+  "designed cover 'transition:card:cover' is black for 0.27s (> 0.2 s) at 13.53-13.80",
+  "designed cover 'transition:streak:cover' is black for 0.30s (> 0.2 s) at 29.70-30.00",
+  "loop echo: last vs first base-frame mean abs diff 67.55 (target < 6)"
+ ],
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_unplanned_black_frames": true,
+  "srt_valid": true,
+  "duration_<=58s": true,
+  "upload_<=9.4MB": true,
+  "sfx_<=7": true,
+  "music_speech_-14_+-1.5": true,
+  "music_pauses_-8_+-2.5_or_no_pauses": true,
+  "true_peak_<=-1.4": true,
+  "sfx_peak_<=vo_peak-6": true
+ },
+ "pass": true,
+ "engine": "build15"
+}

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "m01",
+  "desc": "Betis net bulges, players hug, Fran García and Natan/bench celebrate; slow-mo on the net",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=m424g-sw7aE&t=159s",
+  "title": "Resumen del partido Atlético de Madrid - Real Betis | HIGHLIGHTS",
+  "channel": "Real Betis Balompié (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 24.0,
+  "duration_s": 9.33,
+  "t_event": 1.4,
+  "in": 0.6,
+  "out": 8.7,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.484,
+    0.201,
+    2.0545,
+    0.3357
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 8,
+  "has_burned_in_graphics": false,
+  "notes": "No lower-thirds in club cut; Betis crest only. Window BC 159.7-167.8.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Betis build-up on the flank ending in a pass to Abde; ball carrier identity NOT verified (assumed Antony, #7)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=m424g-sw7aE&t=153s",
+  "title": "Resumen del partido Atlético de Madrid - Real Betis | HIGHLIGHTS",
+  "channel": "Real Betis Balompié (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 24.0,
+  "duration_s": 5.21,
+  "t_event": 4.8,
+  "in": 0.6,
+  "out": 4.6,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    0.105,
+    0.226,
+    1.0104,
+    0.6014
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 6,
+  "has_burned_in_graphics": false,
+  "notes": "Early part is wide and tiny; close at the end. Window BC 153.8-157.8.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Referee whistle, Simeone and assistant gesturing, referee points",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=128s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 6.2,
+  "t_event": null,
+  "in": 0.6,
+  "out": 5.6,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.429,
+    0.087,
+    1.8702,
+    0.9132
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 8,
+  "has_burned_in_graphics": false,
+  "notes": "No fourth-official board exists in any source. Window AC 128.2-133.2.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "Giuliano Simeone 2-0 goal wide, then close celebration (slow-mo)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=22s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 7.1,
+  "t_event": 2.4,
+  "in": 0.6,
+  "out": 6.5,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    0.004,
+    0.342,
+    0.917,
+    0.2495
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 8,
+  "has_burned_in_graphics": false,
+  "notes": "Scorebug 1-0 shows pre-update lag in a nearby frame; goal is the 2-0 (ATM 2 at 38 s). Window AC 22.0-27.9.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Cucho Hernández 3rd Betis goal, wide gantry angle",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=60s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 5.7,
+  "t_event": 3.6,
+  "in": 0.6,
+  "out": 5.1,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    0.065,
+    0.219,
+    0.7115,
+    0.3933
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Soft wide shot; scorebug top-left. Window AC 60.5-65.0.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Deossa 4-2 long-range goal, wide gantry angle",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=71s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 5.6,
+  "t_event": 3.2,
+  "in": 0.6,
+  "out": 5.0,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.053,
+    0.264,
+    1.0937,
+    0.3061
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "Soft wide shot. Window AC 71.0-75.4.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Jonathan David 4-4 goal, wide",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=96s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 5.6,
+  "t_event": 4.0,
+  "in": 0.6,
+  "out": 5.0,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.222,
+    0.284,
+    1.4431,
+    0.4111
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": true,
+  "notes": "Soft wide; LaLiga logo top edge. Window AC 96.0-100.4 (trimmed to avoid next cut).",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Grimaldo close-up, then penalty (81'; retake) wide",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=140s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 9.1,
+  "t_event": 7.2,
+  "in": 0.6,
+  "out": 8.5,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.16,
+    0.126,
+    1.3051,
+    0.8723
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "Source cut shows a set-piece run-up; ESPN/SoccerNews say penalty. Window AC 140.3-148.2.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Parrott 5-5 goal from the box, wide",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=152s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 6.2,
+  "t_event": 2.9,
+  "in": 0.6,
+  "out": 5.6,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.003,
+    0.372,
+    0.9296,
+    0.278
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "Soft wide. Window AC 152.5-157.5.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m10",
+  "desc": "Referee back, yellow card sequence (~78')",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=111s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 5.6,
+  "t_event": null,
+  "in": 0.6,
+  "out": 5.0,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.084,
+    0.118,
+    1.1718,
+    0.8712
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "No watch-check shot exists. Window AC 111.6-116.0.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m11",
+  "desc": "Betis build-up, Abde strike (90+9') into the net, slow punch",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=z1Uoo9P8qxE&t=175s",
+  "title": "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS",
+  "channel": "LALIGA (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 8.9,
+  "t_event": 5.55,
+  "in": 0.6,
+  "out": 8.3,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.019,
+    0.304,
+    1.0149,
+    0.2567
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 8,
+  "has_burned_in_graphics": true,
+  "notes": "LaLiga lower-third fragment 'ABDE EZZALZOULI' at bottom edge near end and LALIGA logo at top; not in centre. Window LR 175.5-183.2.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m12",
+  "desc": "Hug close-up (grey-haired #7-shorts player taken as Antony), legs, Fran García",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=168s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 4.56,
+  "t_event": null,
+  "in": 0.6,
+  "out": 3.95,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    0.056,
+    0.101,
+    0.91,
+    0.8409
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "Antony identified only via #7 shorts; not captioned. Window AC 168.95-172.3.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m13",
+  "desc": "Natan/Betis bench celebration (slow-mo)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_01/raw/m13.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ytgVIVLoN9c&t=173s",
+  "title": "Atlético de Madrid 5-6 Betis | Pubill, Giuliano, Baena, J. David & Grimaldo | HIGHLIGHTS",
+  "channel": "Atlético de Madrid (official)",
+  "published": "2026-12-06",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 4.9,
+  "t_event": null,
+  "in": 0.6,
+  "out": 4.3,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.428,
+    0.071,
+    1.3063,
+    0.9271
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 8,
+  "has_burned_in_graphics": false,
+  "notes": "No corner-flag pile-on in source. Window AC 173.2-176.9.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ }
+]

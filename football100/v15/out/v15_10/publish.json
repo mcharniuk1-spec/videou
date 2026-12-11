@@ -1,0 +1,70 @@
+{
+ "id": "v15_10",
+ "title": "Luis Enrique: 'one of our worst games.' PSG still scored at 88'",
+ "description": "Aston Villa 1-1 PSG, Champions League, 8 Dec 2026. Pacho equalised in the 88th minute; Luis Enrique called it one of PSG's worst matches.\nSources: Al Jazeera (9 Dec 2026); FIFA (9 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Loner\" - Arulo (Mixkit, Mixkit Stock Music Free License).",
+ "tags": [
+  "Luis Enrique",
+  "PSG",
+  "Aston Villa",
+  "Champions League",
+  "Pacho",
+  "Goretzka",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 46.3,
+ "caption_file": "v15_10.srt",
+ "cover_frame": "v15_10-first-frame.png",
+ "status_tag": "CONFIRMED",
+ "news_date": "2026-12-09",
+ "music": {
+  "track": "dot-loner",
+  "title": "Loner",
+  "artist": "Arulo",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": "NONE required (Mixkit Stock Music Free License). Courtesy credit optional: \"Loner - Arulo, Mixkit\".",
+  "source_url": "https://assets.mixkit.co/music/199/199.mp3"
+ },
+ "hook_source": {
+  "source": "Al Jazeera",
+  "date": "9 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": null,
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Aston Villa 1-1 PSG: Goretzka scored for Villa, Pacho 88' header; Luis Enrique: 'one of the worst matches that we played'; PSG 4W 2D, third",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Intercontinental Cup final 16 Dec, Al Rayyan (Qatar); PSG face the Palmeiras/Sundowns winner",
+   "name": "FIFA",
+   "url": "https://inside.fifa.com/news/qatar-host-final-matches-intercontinental-cup-2026",
+   "date": "2026-12-09",
+   "show": true
+  }
+ ],
+ "footage_credits": [
+  "FIFA official media",
+  "UEFA / PSG TV post-match interview",
+  "UEFA official highlights",
+  "UEFA official highlights, Aston Villa 1-1 PSG, 8 Dec 2026"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

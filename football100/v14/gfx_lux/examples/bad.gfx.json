@@ -1,0 +1,12 @@
+{"fps":30,"duration":40,"style":"dot","beat_times":[0,5,10,15,20,25,30,35],
+ "captions":[{"t0":10.0,"t1":11,"text":"NINETY"}],
+ "items":[
+  {"type":"frame_furniture","t":0,"len":40,"props":{"beats":8,"header_left":"ABOUT FOOTBALL","header_right":"6 DEC 2026 · X"}},
+  {"type":"bogus","t":1,"len":1},
+  {"type":"transition","t":5.0,"len":0.6,"props":{"kind":"dot_wipe","hold":0.3}},
+  {"type":"transition","t":7.2,"len":1.0,"kind":"hourglass"},
+  {"type":"transition","t":12.2,"len":1.0,"props":{"kind":"streak","anchor":{"track":"nope"}}},
+  {"type":"hero_word","t":10,"len":2,"props":{"hero":"NINETY","dot":"letter:9"}},
+  {"type":"hero_word","t":11.5,"len":2,"props":{"hero":"ABCDEFGHIJKLMNOP"}},
+  {"type":"quiz_card","t":20,"len":14,"props":{"question":"WHAT NOW","question_short":"X","options":[{"key":"A","text":"75 %"},{"key":"B","text":"61 %"}],"correct":"D","answer_text":"61 %","answer_source":"Opta","t_opt":[1,2,3],"t_pill":8,"t_think":6,"t_reveal":8}}
+ ],"subject_tracks":[]}

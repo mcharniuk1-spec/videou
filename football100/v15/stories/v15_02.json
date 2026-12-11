@@ -1,0 +1,531 @@
+{
+ "id": "v15_02",
+ "title": "Kompany's Bayern: 40 home games unbeaten. Then Slavia scored 5",
+ "topic": "BAYERN 3-5 SLAVIA",
+ "hook": {
+  "text": "ONE POINT IN. FIVE GOALS OUT.",
+  "source": "Al Jazeera",
+  "date": "2026-12-08"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-08",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "orch-aggressor",
+  "start_s": 156.0,
+  "level": 0,
+  "bpm": 150,
+  "title": "Aggressor",
+  "artist": "Kevin MacLeod",
+  "library": "Incompetech",
+  "licence": "CC BY 4.0",
+  "attribution_required": true,
+  "file": "v13/music/orch-aggressor.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "V2 FORTRESS CRACK",
+  "accent": "ice",
+  "accent_hex": "#6FD3FF",
+  "drift": 0.03,
+  "signature": "The number 40 is built as a stone wall tile; each Slavia goal cracks it (5 crack lines, glass-shatter transition on the fifth); cold ice accent instead of ember."
+ },
+ "quiz": {
+  "type": "date_or_count",
+  "question": "WHEN DID BAYERN LAST LOSE AT HOME IN THIS STAGE?",
+  "question_short": "BAYERN: LAST HOME LOSS?",
+  "options": [
+   {
+    "key": "A",
+    "text": "2013"
+   },
+   {
+    "key": "B",
+    "text": "2017"
+   },
+   {
+    "key": "C",
+    "text": "2020"
+   }
+  ],
+  "correct": "A",
+  "answer_text": "2013",
+  "answer_spoken": [
+   "twenty thirteen",
+   "2013",
+   "thirteen years"
+  ],
+  "answer_source": "ESPN, 8 Dec 2026",
+  "answer_sub": "Bayern 2-3 Man City, Dec 2013",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Slavia Prague just scored five in Munich.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "UEFA official highlights, Bayern 3-5 Slavia Praha, 8 Dec 2026",
+      "moment": "Slavia fifth goal: ball in net, away end erupts",
+      "tc": "late"
+     }
+    }
+   ],
+   "hi": [
+    "five",
+    "Munich"
+   ],
+   "hero": {
+    "kicker": "Goals in Munich",
+    "word": "5",
+    "sub": "UEFA · 8 Dec 2026",
+    "src": "s1",
+    "at_word": "five",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "hook title",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "vo": "When did Bayern last lose a group game at home? A, twenty thirteen. B, twenty seventeen. C, twenty twenty.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Allianz Arena exterior lit red, pre-match",
+      "tc": "pre-match"
+     }
+    },
+    {
+     "clip": "03",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Kompany arms folded on touchline",
+      "tc": "first half"
+     }
+    }
+   ],
+   "hi": [
+    "last lose"
+   ],
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "when": "at A/B/C",
+     "purpose": "one tick per option row",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "They arrived with one point from five games. Bayern had gone forty home games without defeat. Kompany's Bayern were the hardest away trip in Europe.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "FC Bayern official archive, 2025-26 home UCL win",
+      "moment": "Bayern players applaud the Südkurve after a home win",
+      "tc": "archive"
+     }
+    }
+   ],
+   "hi": [
+    "Forty",
+    "hardest"
+   ],
+   "hero": {
+    "kicker": "Home unbeaten run",
+    "word": "40",
+    "sub": "ESPN · 8 Dec 2026",
+    "src": "s2",
+    "at_word": "forty",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "blur_to_text",
+    "frames": 8,
+    "audio": "whoosh_soft"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "blur-to-text transition",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "No Harry Kane, but still Bayern. And Slavia had not won a Champions League game in nineteen years.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Bayern starting XI line-up shot in tunnel (no Kane)",
+      "tc": "pre-match"
+     }
+    },
+    {
+     "clip": "06",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Slavia fans' banners in the away block",
+      "tc": "pre-match"
+     }
+    }
+   ],
+   "hi": [
+    "nineteen years"
+   ],
+   "hero": {
+    "kicker": "Years without a UCL win",
+    "word": "19",
+    "sub": "Bayern v Slavia reports · 8 Dec 2026",
+    "src": "s4",
+    "at_word": "nineteen",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "dot_wipe",
+    "frames": 6,
+    "audio": "music lift"
+   }
+  },
+  {
+   "role": "story",
+   "vo": "David Jurásek did not care. Two goals, two assists, one very quiet stadium.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Jurásek first goal, low finish",
+      "tc": "first half"
+     }
+    },
+    {
+     "clip": "08",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Jurásek assist: cutback for a Slavia goal",
+      "tc": "second half"
+     }
+    }
+   ],
+   "hi": [
+    "Jurásek",
+    "quiet"
+   ],
+   "hero": {
+    "kicker": "Jurásek",
+    "word": "2+2",
+    "sub": "AllFootball · 8 Dec 2026",
+    "src": "s5",
+    "at_word": "Two",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "glass_shatter",
+    "frames": 6,
+    "audio": "stop-hit on 'quiet'"
+   },
+   "sfx": [
+    {
+     "name": "impact_hit",
+     "when": "on glass_shatter at line start",
+     "purpose": "the twist: fortress breaks",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Bayern scored three and still lost. No visiting team had ever scored five in Munich in Europe.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Bayern third goal (Olise strike), little celebration",
+      "tc": "second half"
+     }
+    },
+    {
+     "clip": "10",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Empty-looking Bayern rows at full time",
+      "tc": "full time"
+     }
+    }
+   ],
+   "hi": [
+    "ever",
+    "five"
+   ],
+   "hero": {
+    "kicker": "First visitors ever",
+    "word": "5",
+    "sub": "ESPN · 8 Dec 2026",
+    "src": "s2",
+    "at_word": "five",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "streak",
+    "frames": 6,
+    "audio": "whoosh_soft"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "streak transition",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Kompany called it a wake-up call. Bayern are sixteenth in the table.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "UEFA/FC Bayern post-match",
+      "moment": "Kompany post-match interview, 1.5 s, captioned",
+      "tc": "post-match"
+     }
+    }
+   ],
+   "hi": [
+    "wake-up call",
+    "sixteenth"
+   ],
+   "hero": {
+    "kicker": "League phase",
+    "word": "16th",
+    "sub": "ESPN · 8 Dec 2026",
+    "src": "s2",
+    "at_word": "sixteenth",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "lock_in",
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.0,
+   "shots": [
+    {
+     "clip": "12",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Slavia players' huddle on the pitch, freeze + push-in",
+      "tc": "full time"
+     }
+    }
+   ]
+  },
+  {
+   "role": "think",
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "12",
+     "plan": {
+      "source": "same",
+      "moment": "freeze continues",
+      "tc": "full time"
+     },
+     "freeze_continue": true
+    }
+   ],
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "vo": "The answer is A. Twenty thirteen, against Manchester City. Thirteen years of home safety, gone in one night.",
+   "lead_s": 0.0,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "13",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "DEC 2013 · BAYERN 2-3 MAN CITY card, ice crack motif",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "Twenty thirteen"
+   ],
+   "hero": {
+    "kicker": "Last home loss",
+    "word": "2013",
+    "sub": "ESPN · 8 Dec 2026",
+    "src": "s2",
+    "at_word": "Twenty",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "when": "reveal -0.15 s",
+     "purpose": "correct answer",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "Did you pick answer A?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "echo of frame 1 (loop)",
+      "tc": "late"
+     },
+     "echo_of_frame1": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Slavia won 5-3 in Munich; arrived with one point from five games",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "40-game home unbeaten run (group/league phase) ended; last loss Dec 2013 v Man City; first visitors to score five in Munich in UEFA competition; Bayern 16th (ESPN, 8 Dec 2026)",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Kompany: defeat should be a wake-up call",
+   "name": "TimesLIVE (Reuters)",
+   "url": "https://www.timeslive.co.za/sport/soccer/2026-12-09-bayerns-shock-champions-league-defeat-as-slavia-hit-five-should-be-wake-up-call-kompany/",
+   "date": "2026-12-09",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Slavia ended a 19-year wait for a Champions League win",
+   "name": "Flashscore UK",
+   "url": "https://www.flashscore.co.uk/news/football-champions-league-slavia-prague-hit-five-past-shell-shocked-bayern-in-champions-league/OlCdILy9/",
+   "date": "2026-12-08",
+   "show": false,
+   "risk": "19-year figure seen in search summary; confirm wording on build day"
+  },
+  {
+   "id": "s5",
+   "claim": "Jurásek 2 goals + 2 assists",
+   "name": "AllFootball",
+   "url": "https://m.allfootballapp.com/news/Headline/Bayern-Munich-3-5-SK-Praha-annihilation-Jurasek-2-goals%2B2-assists-Olise-worldie-pull-1-back/6164446",
+   "date": "2026-12-08",
+   "show": false,
+   "risk": "aggregator; confirm with UEFA match centre"
+  }
+ ],
+ "footage_credits": [
+  "FC Bayern official archive, 2025-26 home UCL win",
+  "UEFA official highlights",
+  "UEFA official highlights, Bayern 3-5 Slavia Praha, 8 Dec 2026",
+  "UEFA/FC Bayern post-match",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "publish": {
+  "title": "Kompany's Bayern: 40 home games unbeaten. Then Slavia scored 5",
+  "description": "Bayern 3-5 Slavia Praha, Champions League, 8 Dec 2026. A 40-game home run ended. Guess the year of the last defeat.\nSources: ESPN (8 Dec 2026); Al Jazeera (8 Dec 2026); TimesLIVE/Reuters (9 Dec 2026); Flashscore (8 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Aggressor\" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "pinned": "Which did you pick: A, B or C? Tell me why.",
+  "tags": [
+   "Bayern Munich",
+   "Slavia Prague",
+   "Kompany",
+   "Champions League",
+   "Jurasek",
+   "football quiz",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "news/record + quiz",
+  "logline": "Слáвія з 1 очком розбиває Баварію 5-3 і обриває 40-матчеву домашню серію з 2013; глядач угадує рік.",
+  "why_new": "Slavia/Bayern 5-3 у каналі не було; Kompany в заголовку вперше.",
+  "dedup_checked": [
+   "Slavia",
+   "Kompany",
+   "Jurasek"
+  ]
+ }
+}

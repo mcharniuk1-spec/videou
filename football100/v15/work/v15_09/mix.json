@@ -1,0 +1,75 @@
+{
+ "mix": "<VIDEO_OPS>/research/football100/v15/work/v15_09/mix.wav",
+ "engine": "build15",
+ "duration_s": 46.06666666666667,
+ "voice_rms_dbfs": -12.39,
+ "voice_chain": "highpass=f=75:poles=2,deesser=i=0.45:m=0.6:f=0.55:s=o,equalizer=f=260:t=q:w=1.1:g=-1.5,equalizer=f=3400:t=q:w=0.9:g=2.5,equalizer=f=10000:t=h:w=0.7:g=1.0",
+ "sibilance_5_10k_db": {
+  "before": -18.03,
+  "after": -19.06
+ },
+ "music_vs_voice_db_in_speech": -14.07,
+ "music_vs_voice_db_in_pauses": -8.42,
+ "music_target_db": {
+  "speech": -14.0,
+  "pauses": -7.0
+ },
+ "music_level_correction_db": 0.0,
+ "music_rises_at_s": [
+  11.826,
+  13.667,
+  18.467,
+  29.833,
+  36.463
+ ],
+ "music_rise_db": 3.0,
+ "music_sfx_dip_db": 2.0,
+ "duck": {
+  "attack_tau_s": 0.09,
+  "release_tau_s": 0.3,
+  "lookahead_s": 0.06
+ },
+ "music_file": "<VIDEO_OPS>/research/football100/v13/music/trap-daylight-robbery.mp3",
+ "sfx": [
+  {
+   "name": "sub_drop",
+   "type": "sub_drop",
+   "t": 0.01,
+   "gain_db_rel_voice_rms": -18.0,
+   "peak_db_rel_vo_peak": -21.32,
+   "speech_cut_db": 0.36
+  },
+  {
+   "name": "whoosh_soft",
+   "type": "whoosh_soft",
+   "t": 6.586,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -17.71
+  },
+  {
+   "name": "whoosh_soft",
+   "type": "whoosh_soft",
+   "t": 18.24,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -17.71
+  },
+  {
+   "name": "ball_kick",
+   "type": "ball_kick",
+   "t": 36.893,
+   "gain_db_rel_voice_rms": -14.0,
+   "peak_db_rel_vo_peak": -12.61,
+   "speech_cut_db": 5.16
+  }
+ ],
+ "sfx_peak_rule_db": -6.0,
+ "loudnorm_pass1_in": {
+  "input_i": "-10.64",
+  "input_tp": "3.37",
+  "input_lra": "1.00"
+ },
+ "final_I_lufs": -14.0,
+ "final_TP_dbtp": -1.5,
+ "final_LRA": 0.9,
+ "final_sample_peak": 0.8425
+}

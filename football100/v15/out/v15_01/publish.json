@@ -1,0 +1,99 @@
+{
+ "id": "v15_01",
+ "title": "11 goals in one game. Antony set up the last one",
+ "description": "Atlético Madrid v Real Betis, LaLiga, 6 Dec 2026: 2-0, 4-2, 4-5, 5-5... and a winner very late. Guess the minute before the reveal.\nSources: ESPN match report (6 Dec 2026); Flashscore (6 Dec 2026); Livescore (6 Dec 2026); Fanatik (6 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Latin Industries\" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+ "tags": [
+  "Antony",
+  "Real Betis",
+  "Atletico Madrid",
+  "LaLiga",
+  "Ezzalzouli",
+  "football quiz",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 50.1,
+ "caption_file": "v15_01.srt",
+ "cover_frame": "v15_01-first-frame.png",
+ "status_tag": "CONFIRMED",
+ "news_date": "2026-12-06",
+ "music": {
+  "track": "latin-industries",
+  "title": "Latin Industries",
+  "artist": "Kevin MacLeod",
+  "library": "Incompetech (Kevin MacLeod)",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "attribution": null,
+  "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Latin%20Industries.mp3"
+ },
+ "hook_source": {
+  "source": "ESPN match report",
+  "date": "6 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": {
+  "correct": "C",
+  "answer_text": "90+9'",
+  "answer_source": "ESPN, 6 Dec 2026",
+  "note": "internal only; never in title/description/pinned comment"
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "2-0 Atlético lead, Betis trailed 5-4, Parrott 86', winner 90+9'",
+   "name": "ESPN match report",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401882784",
+   "date": "2026-12-06",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Betis 4-2 up early in the second half; 11-goal game",
+   "name": "Flashscore UK",
+   "url": "https://www.flashscore.co.uk/news/football-laliga-betis-mount-stunning-late-comeback-against-atletico-madrid-to-edge-11-goal-classic/IRJM2N7s/",
+   "date": "2026-12-06",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Winner in the 99th minute (90+9)",
+   "name": "Livescore",
+   "url": "https://www.livescore.com/en/news/football/more/atltico-madrid-lose-5-6-winner-comes-in-99th-minute-of-wild-clash-goal/",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Ezzalzouli stoppage-time winner, his second goal",
+   "name": "Fanatik (EN)",
+   "url": "https://www.fanatik.com.tr/en/abde-ezzalzouli-scores-stoppage-time-winner-as-real-betis-beat-atletico-madrid-6-5-in-laliga-thriller-2647400",
+   "date": "2026-12-06",
+   "show": false
+  },
+  {
+   "id": "s5",
+   "claim": "Antony credited with the assist for the winner (line-up record)",
+   "name": "SoccerNews match page",
+   "url": "https://www.soccernews.com/matches/club-atletico-de-madrid-vs-real-betis-balompie-primera-division-2026-27-564771/",
+   "date": "2026-12-06",
+   "show": false,
+   "risk": "assist credited in one record only; re-check on build day"
+  }
+ ],
+ "footage_credits": [
+  "LaLiga official highlights",
+  "LaLiga official highlights, Atlético v Betis, 6 Dec 2026",
+  "same"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

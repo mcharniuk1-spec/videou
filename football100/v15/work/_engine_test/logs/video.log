@@ -1,0 +1,21 @@
+story 'p05' valid (12 lines)
+display vo: line 11: "It's B, Puskas. He needed thirty-nine ga" -> 'The answer is B, Puskas. He needed thirt'
+plan warning: line 9 (lock_in): gap_s 0.1 forced to 0 so the think silence is exactly hold_s
+plan warning: line 11 (reveal): lead_s 0.05 forced to 0 so the think silence is exactly hold_s
+plan warning: line 10 shot 1 (clip 11, 3.50s) is 2.37s too short for its 2.50s slot: freeze_last. Give the story a longer clip or another shot.
+timeline: 1732 frames = 57.73s, 18 shots, speech 54.4s, beats used=True snapped=3
+caption suppress: hook: dropped 'VINÍCIUS JUNIOR'
+caption suppress: hero_word '22' @14.797: dropped ['twenty-two', 'goals'] from 'TWENTY-TWO GOALS'
+caption suppress: hero_word 'HE SCORES' @39.354: dropped ['he', 'scores'] from 'HE SCORES AGAIN'
+caption suppress: hide ranges: dropped 'THE ANSWER'
+caption suppress: hide ranges: dropped 'IS B PUSKÁS'
+caption suppress: hide ranges: dropped 'HE NEEDED'
+gfx.json: 38 captions, 24 items, 18 subject tracks; contract check: OK
+gfx_dot validate: validate: 38 captions (1 inside hidden-subtitle ranges), 24 items (5 transitions, 2 hero_word, 0 interludes, 1 quiz), 18 tracks, duration 57.7333s -> 0 errors, 1 warnings
+WARN items[3](quiz_card): t_opt[2] 4.46s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+.srt: v15/work/_engine_test/out/p05.srt (24 cues) check: OK
+publish.json: v15/work/_engine_test/out/publish.json errors=[]
+v15 picture fx: [(10.1, 10.7, 'avgblur'), (14.91, 16.03, 'scale'), (19.65, 21.95, 'gblur')] grade: dot
+master encoded in 59s: 143.9 MB
+QC: {"duration_s": 57.733, "resolution": "1080x1920", "fps": "30/1", "size_mb": 143.88, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra": 1.8}, "cuts_planned_hard": 16, "cuts_scene_detected_gt0.30": 10, "black_intervals": [["10.366667", "10.466667"], ["36.966667", "37.1"], ["44.2", "44.333333"]], "music_vs_voice_db_in_speech": -14.12, "music_vs_voice_db_in_pauses": -8.53, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_unplanned_black_frames": true, "srt_valid": true, "duration_<=58s": true, "upload_<=9.4MB": true, "sfx_<=7": true, "music_speech_-14_+-1.5": true, "music_pauses_-8_+-2.5_or_no_pauses": true, "true_peak_<=-1.4": true, "sfx_peak_<=vo_peak-6": true}, "pass": true}
+upload: {'path': 'v15/work/_engine_test/out/p05-v15-upload.mp4', 'size_bytes': 9064655, 'size_mb': 9.065, 'le_9_4MB': True, 'video_kbps_target': 1110}

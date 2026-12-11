@@ -1,0 +1,103 @@
+{
+ "id": "v15_02",
+ "title": "Kompany's Bayern: 40 home games unbeaten. Then Slavia scored 5",
+ "description": "Bayern 3-5 Slavia Praha, Champions League, 8 Dec 2026. A 40-game home run ended. Guess the year of the last defeat.\nSources: ESPN (8 Dec 2026); Al Jazeera (8 Dec 2026); TimesLIVE/Reuters (9 Dec 2026); Flashscore (8 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Aggressor\" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+ "tags": [
+  "Bayern Munich",
+  "Slavia Prague",
+  "Kompany",
+  "Champions League",
+  "Jurasek",
+  "football quiz",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 56.8,
+ "caption_file": "v15_02.srt",
+ "cover_frame": "v15_02-first-frame.png",
+ "status_tag": "CONFIRMED",
+ "news_date": "2026-12-08",
+ "music": {
+  "track": "orch-aggressor",
+  "title": "Aggressor",
+  "artist": "Kevin MacLeod",
+  "library": "Incompetech (Kevin MacLeod)",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "attribution": null,
+  "source_url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aggressor.mp3"
+ },
+ "hook_source": {
+  "source": "Al Jazeera",
+  "date": "8 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": {
+  "correct": "A",
+  "answer_text": "2013",
+  "answer_source": "ESPN, 8 Dec 2026",
+  "note": "internal only; never in title/description/pinned comment"
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Slavia won 5-3 in Munich; arrived with one point from five games",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "40-game home unbeaten run (group/league phase) ended; last loss Dec 2013 v Man City; first visitors to score five in Munich in UEFA competition; Bayern 16th (ESPN, 8 Dec 2026)",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Kompany: defeat should be a wake-up call",
+   "name": "TimesLIVE (Reuters)",
+   "url": "https://www.timeslive.co.za/sport/soccer/2026-12-09-bayerns-shock-champions-league-defeat-as-slavia-hit-five-should-be-wake-up-call-kompany/",
+   "date": "2026-12-09",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Slavia ended a 19-year wait for a Champions League win",
+   "name": "Flashscore UK",
+   "url": "https://www.flashscore.co.uk/news/football-champions-league-slavia-prague-hit-five-past-shell-shocked-bayern-in-champions-league/OlCdILy9/",
+   "date": "2026-12-08",
+   "show": false,
+   "risk": "19-year figure seen in search summary; confirm wording on build day"
+  },
+  {
+   "id": "s5",
+   "claim": "Jurásek 2 goals + 2 assists",
+   "name": "AllFootball",
+   "url": "https://m.allfootballapp.com/news/Headline/Bayern-Munich-3-5-SK-Praha-annihilation-Jurasek-2-goals%2B2-assists-Olise-worldie-pull-1-back/6164446",
+   "date": "2026-12-08",
+   "show": false,
+   "risk": "aggregator; confirm with UEFA match centre"
+  }
+ ],
+ "footage_credits": [
+  "FC Bayern official archive, 2025-26 home UCL win",
+  "UEFA official highlights",
+  "UEFA official highlights, Bayern 3-5 Slavia Praha, 8 Dec 2026",
+  "UEFA/FC Bayern post-match",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

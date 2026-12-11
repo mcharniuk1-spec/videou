@@ -1,0 +1,14 @@
+story 'v15_03' valid (11 lines)
+timeline: 1638 frames = 54.60s, 13 shots, speech 52.6s, beats used=True snapped=1
+caption suppress: hook: dropped 'RAPHINHA JUST REACHED'
+caption suppress: hook: dropped 'ONE HUNDRED'
+caption suppress: hero_word '2-1' @31.915: dropped ['winner'] from 'THE WINNER AGAINST'
+caption suppress: hero_word '5 min' @37.803: dropped ['five', 'minutes'] from 'FIVE MINUTES LATER'
+caption suppress: hero_word '80' @44.421: dropped ['Eighty,'] from 'EIGHTY IN ONE HUNDRED'
+caption suppress: hide ranges: dropped 'THE ANSWER IS A'
+gfx.json: 38 captions, 14 items, 13 subject tracks; contract check: OK
+gfx_dot validate: validate: 38 captions (3 inside hidden-subtitle ranges), 14 items (3 transitions, 4 hero_word, 0 interludes, 1 quiz), 13 tracks, duration 54.6s -> 0 errors, 2 warnings
+WARN items[3](quiz_card): t_opt[2] 5.577s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[3](quiz_card): rows A+B+C complete only 0.61 s before the pill (< 2.2 s hold)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_03/v15_03.srt (21 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_03/publish.json errors=[]

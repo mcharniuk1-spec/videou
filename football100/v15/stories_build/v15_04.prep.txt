@@ -1,0 +1,10 @@
+v15_04: Haaland earned $85M in 2026. Guess which game he bought into
+  L3 blur_to_text -> blur_type 'BEATS BREITLING VISA' (hand-tuned)
+  sfx when 'press-photo frame' -> generic at_word 0 +0.45 s (event inside the first shot)
+  L6 kicker 'Prize pool per year (min.)' -> 'Yearly prize pool'
+  L7 whip_blur -> whip
+  L10 kicker 'Norway Chess · Chess Mates' -> 'Chess Mates'
+  L11 closer word_slam ['HAALAND', 'CHESS?']
+  closer -> clip 99 plate, loop_echo off; think continues lock_in at 1.45 s
+  L6 + blur_type 'WORLD TOUR 2027'
+  L5 hero dropped (validator spacing)

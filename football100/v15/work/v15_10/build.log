@@ -1,0 +1,19 @@
+warn: 5 non-UI SFX types (['camera_shutter', 'crowd_swell', 'riser_short', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_10' valid (10 lines)
+timeline: 1389 frames = 46.30s, 11 shots, speech 44.1s, beats used=True snapped=1
+caption suppress: hook: dropped 'PSG ARE THE CHAMPIONS'
+caption suppress: hero_word '1-0' @12.729: dropped ['ahead.'] from 'SIDE AHEAD'
+caption suppress: hero_word '88'' @22.285: dropped ['eighty-eighth', 'minute.'] from 'EIGHTY-EIGHTH MINUTE'
+caption suppress: hero_word '4W 2D' @32.469: dropped ['four', 'wins,'] from 'UNBEATEN FOUR WINS'
+caption suppress: hero_word '16 DEC' @39.232: dropped ['sixteenth.'] from 'FINAL ON THE SIXTEENTH'
+gfx.json: 43 captions, 13 items, 11 subject tracks; contract check: OK
+gfx_dot validate: validate: 43 captions (3 inside hidden-subtitle ranges), 13 items (3 transitions, 4 hero_word, 0 interludes, 0 quiz), 11 tracks, duration 46.3s -> 0 errors, 2 warnings
+WARN hero_word@12.729-15.13 spans the cut at 13.37s (a hero should not be cut mid-hold; start it after the cut)
+WARN hero_word@22.285-24.68 spans the cut at 24.47s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_10/v15_10.srt (20 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_10/publish.json errors=[]
+audio: {"voice_rms_dbfs": -12.42, "music_vs_voice_db_in_speech": -14.21, "music_vs_voice_db_in_pauses": -11.23, "final_I_lufs": -14.0, "final_TP_dbtp": -1.5, "final_LRA": 0.9, "sfx": [{"name": "sub_drop", "type": "sub_drop", "t": 0.01, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -20.9, "speech_cut_db": 0.36}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 5.414, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.28}, {"name": "riser_short", "type": "riser_short", "t": 16.629, "gain_db_rel_voice_rms": -24.0, "peak_db_rel_vo_peak": -20.83}, {"name": "crowd_swell", "type": "crowd_swell", "t": 19.445, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -21.27}, {"name": "camera_shutter", "type": "camera_shutter", "t": 24.935, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -12.84}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 30.419, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.28}]}
+v15 picture fx: [(5.56, 7.86, 'gblur'), (18.96, 20.09, 'scale')] grade: dot
+master encoded in 108s: 126.9 MB
+QC: {"duration_s": 46.3, "resolution": "1080x1920", "fps": "30/1", "size_mb": 126.94, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra": 0.9}, "cuts_planned_hard": 10, "cuts_scene_detected_gt0.30": 5, "black_intervals": [["24.366667", "24.566667"], ["30.566667", "30.766667"]], "music_vs_voice_db_in_speech": -14.21, "music_vs_voice_db_in_pauses": -11.23, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_unplanned_black_frames": true, "srt_valid": true, "duration_<=58s": true, "upload_<=9.4MB": true, "sfx_<=7": true, "music_speech_-14_+-1.5": true, "music_pauses_-8_+-2.5_or_no_pauses": false, "true_peak_<=-1.4": true, "sfx_peak_<=vo_peak-6": true}, "pass": false}
+upload: {'path': '<VIDEO_OPS>/research/football100/v15/out/v15_10/v15_10-v15-upload.mp4', 'size_bytes': 8972158, 'size_mb': 8.972, 'le_9_4MB': True, 'video_kbps_target': 1417}

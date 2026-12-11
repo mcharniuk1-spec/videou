@@ -1,0 +1,109 @@
+{
+ "id": "v15_05",
+ "master": "<VIDEO_OPS>/research/football100/v15/out/v15_05/v15_05-v15.mp4",
+ "size_mb": 136.79,
+ "duration_s": 55.033,
+ "video_duration_s": 55.033,
+ "audio_duration_s": 55.033,
+ "resolution": "1080x1920",
+ "fps": "30/1",
+ "vcodec": "h264 High",
+ "pix_fmt": "yuv420p",
+ "video_kbps": 19617,
+ "acodec": "aac 48000 Hz x2",
+ "audio_kbps": 258,
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.1
+ },
+ "black_intervals": [
+  [
+   "30.933333",
+   "31.133333"
+  ],
+  [
+   "44.466667",
+   "44.6"
+  ],
+  [
+   "51.966667",
+   "52.233333"
+  ]
+ ],
+ "cuts_planned_total": 12,
+ "cuts_planned_hard": 12,
+ "cuts_scene_detected_gt0.30": 6,
+ "dissolves_planned": 0,
+ "beats_snapped": 0,
+ "music_vs_voice_db_in_speech": -14.0,
+ "music_vs_voice_db_in_pauses": -7.74,
+ "sfx_count": 6,
+ "gfx_overlay_applied": true,
+ "captions": 36,
+ "hud_items": 14,
+ "plan_warnings": [],
+ "upload": {
+  "path": "<VIDEO_OPS>/research/football100/v15/out/v15_05/v15_05-v15-upload.mp4",
+  "size_bytes": 8865082,
+  "size_mb": 8.865,
+  "le_9_4MB": true,
+  "video_kbps_target": 1171
+ },
+ "black_designed": [
+  {
+   "black": [
+    30.933333,
+    31.133333
+   ],
+   "len_s": 0.2,
+   "cover": "transition:streak:cover"
+  },
+  {
+   "black": [
+    44.466667,
+    44.6
+   ],
+   "len_s": 0.133,
+   "cover": "quiz think+reveal pinch"
+  }
+ ],
+ "black_unplanned": [
+  [
+   51.966667,
+   52.233333
+  ]
+ ],
+ "srt": {
+  "cues": 23,
+  "errors": []
+ },
+ "loop_echo": {
+  "mean_abs_diff": 53.21,
+  "mask_frac": 0.265,
+  "target": "< 6",
+  "pass": false
+ },
+ "warnings": [
+  "loop echo: last vs first base-frame mean abs diff 53.21 (target < 6)"
+ ],
+ "checks": {
+  "resolution_1080x1920": true,
+  "fps_30": true,
+  "av_len_match_<0.1s": true,
+  "dur_matches_plan_<0.1s": true,
+  "lufs_-14_+-1": true,
+  "true_peak_<=-1.0": true,
+  "no_unplanned_black_frames": false,
+  "srt_valid": true,
+  "duration_<=58s": true,
+  "upload_<=9.4MB": true,
+  "sfx_<=7": true,
+  "music_speech_-14_+-1.5": true,
+  "music_pauses_-8_+-2.5_or_no_pauses": true,
+  "true_peak_<=-1.4": true,
+  "sfx_peak_<=vo_peak-6": true
+ },
+ "pass": false,
+ "engine": "build15"
+}

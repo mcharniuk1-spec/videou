@@ -1,0 +1,17 @@
+warn: 4 non-UI SFX types (['crowd_swell', 'stamp_thud', 'sub_drop', 'whoosh_soft']); SFX_LIBRARY rule 3 says <= 3
+story 'v15_06' valid (9 lines)
+timeline: 1429 frames = 47.63s, 10 shots, speech 45.7s, beats used=False snapped=0
+caption suppress: hook: dropped 'PORTO HAD NEVER'
+caption suppress: hook: dropped 'WON A GAME'
+caption suppress: hero_word '80'' @15.077: dropped ['Eighty', 'minutes.'] from 'EIGHTY MINUTES'
+caption suppress: hero_word '89'' @24.154: dropped ['eighty-nine.'] from 'MINUTE EIGHTY-NINE'
+caption suppress: hero_word '7th' @36.629: dropped ['seventh'] from 'TO SEVENTH IN THE'
+gfx.json: 44 captions, 11 items, 10 subject tracks; contract check: OK
+gfx_dot validate: validate: 44 captions (1 inside hidden-subtitle ranges), 11 items (2 transitions, 3 hero_word, 0 interludes, 0 quiz), 10 tracks, duration 47.6333s -> 0 errors, 0 warnings
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_06/v15_06.srt (20 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_06/publish.json errors=[]
+audio: {"voice_rms_dbfs": -12.35, "music_vs_voice_db_in_speech": -14.2, "music_vs_voice_db_in_pauses": -9.75, "final_I_lufs": -14.0, "final_TP_dbtp": -1.5, "final_LRA": 0.9, "sfx": [{"name": "sub_drop", "type": "sub_drop", "t": 0.01, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -20.78, "speech_cut_db": 0.36}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 5.2, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.17}, {"name": "crowd_swell", "type": "crowd_swell", "t": 10.931, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -21.15}, {"name": "stamp_thud", "type": "stamp_thud", "t": 28.314, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -15.81}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 32.539, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.17}]}
+v15 picture fx: [(8.23, 10.53, 'gblur'), (15.1, 16.22, 'scale'), (23.63, 24.23, 'avgblur')] grade: dot
+master encoded in 104s: 139.6 MB
+QC: {"duration_s": 47.633, "resolution": "1080x1920", "fps": "30/1", "size_mb": 139.59, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra": 0.9}, "cuts_planned_hard": 9, "cuts_scene_detected_gt0.30": 0, "black_intervals": [["23.9", "24"], ["32.666667", "32.933333"]], "music_vs_voice_db_in_speech": -14.2, "music_vs_voice_db_in_pauses": -9.75, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_unplanned_black_frames": true, "srt_valid": true, "duration_<=58s": true, "upload_<=9.4MB": true, "sfx_<=7": true, "music_speech_-14_+-1.5": true, "music_pauses_-8_+-2.5_or_no_pauses": false, "true_peak_<=-1.4": true, "sfx_peak_<=vo_peak-6": true}, "pass": false}
+upload: {'path': '<VIDEO_OPS>/research/football100/v15/out/v15_06/v15_06-v15-upload.mp4', 'size_bytes': 8984092, 'size_mb': 8.984, 'le_9_4MB': True, 'video_kbps_target': 1374}

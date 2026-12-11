@@ -1,0 +1,42 @@
+{
+ "01": {
+  "planned": "Borja Sainz winner hits the net, Porto bench sprints",
+  "used": "Liverpool FC highlights, 50 fps: wide build-up, the scorer's run and knee-slide, bench hug (m01 2.0-10.5 s, slowed 0.5x in the build-up)",
+  "why": "The finish is only available as a wide angle in the Liverpool cut; the close angle is used in clip 06"
+ },
+ "03": {
+  "planned": "Kop celebrating the opener, scarves up",
+  "used": "Wirtz #7 celebrating at the touchline right after the opener (m03 3.0-9.0 s)",
+  "why": "No Kop crowd shot exists in any official Liverpool or UEFA edit found; the story sfx crowd_swell 'real crowd in frame' will have no matching crowd on screen"
+ },
+ "04": {
+  "planned": "Pepe shot deflects off Nyoni, Alisson wrong-footed",
+  "used": "UEFA replay of the Pepe shot and deflection, then Pepe celebrating (m04 1.5-9.5 s)",
+  "why": "Alisson is only partly in the replay; wrong-footing is not clearly visible"
+ },
+ "05": {
+  "planned": "Sainz at touchline waiting for the sub",
+  "used": "Porto substitute in green bib at the touchline, FC Porto vlog (m05 7.3-10.6 s)",
+  "why": "Player is not identified in frames (no name or number visible): must not be captioned as Sainz"
+ },
+ "06": {
+  "planned": "Sainz strike, finds the corner",
+  "used": "UEFA close angle: Sainz #17 first shot saved, second attempt scores (m06 2.8-8.0 s)",
+  "why": "Real sequence is a saved shot then a rebound, not a corner finish"
+ },
+ "07": {
+  "planned": "Porto away end celebrating, Anfield stands still",
+  "used": "Porto away-end fans celebrating (FC Porto vlog, m07 1.0-6.0 s)",
+  "why": "The rest of Anfield is not shown; the fans are jumping, not still"
+ },
+ "08": {
+  "planned": "Porto players hug in a circle at full time",
+  "used": "Wide shot of Porto players and staff gathering on the pitch at full time (FC Porto vlog, m08 4.4-10.6 s, slowed 0.75x)",
+  "why": "No tight hug circle in official footage; the gathering is loose and the players are small in frame"
+ },
+ "09": {
+  "planned": "Iraola on the touchline, hands on head",
+  "used": "Iraola at the post-match press conference, hand through hair (Liverpool FC, m09 3.8-10.8 s)",
+  "why": "No official touchline footage of Iraola found; the Liverpool touchline videos are members-only"
+ }
+}

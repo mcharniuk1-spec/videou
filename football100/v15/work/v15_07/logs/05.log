@@ -1,0 +1,11 @@
+[prep] output 240 frames = 8.00s (source 8.00s)
+[render] 30/240  0.3s
+[render] 60/240  0.4s
+[render] 90/240  0.8s
+[render] 120/240  1.7s
+[render] 150/240  2.6s
+[render] 180/240  3.6s
+[render] 210/240  4.3s
+[render] 240/240  6.1s
+[render] done 240 frames in 6.1s (mask hits 0, fails 0, vt used 0, vt fails 0)
+[prep] done: <VIDEO_OPS>/research/football100/v15/work/v15_07/clips/05.mp4  (8.00s, 12.4s total, 1.6 s/out-s, upscale x2.31)

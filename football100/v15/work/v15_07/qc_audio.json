@@ -1,0 +1,52 @@
+{
+ "work": "v15/work/v15_07",
+ "duration_s": 48.9,
+ "voice_rms_dbfs": -9.5,
+ "music_vs_voice_speech_db": -15.06,
+ "music_vs_voice_speech_p90_db": -12.83,
+ "music_vs_voice_pauses_db": -11.05,
+ "pause_seconds_measured": 2.01,
+ "music_share_of_voice_pct_speech": 17.7,
+ "speech_band_voice_over_music_db": 9.63,
+ "sfx_peak_vs_vo_peak_db": -13.28,
+ "sfx_cues": [
+  {
+   "t0": 0.02,
+   "t1": 0.64,
+   "peak_vs_vo_peak_db": -18.25
+  },
+  {
+   "t0": 6.18,
+   "t1": 7.42,
+   "peak_vs_vo_peak_db": -14.64
+  },
+  {
+   "t0": 12.71,
+   "t1": 13.02,
+   "peak_vs_vo_peak_db": -13.28
+  },
+  {
+   "t0": 30.14,
+   "t1": 32.12,
+   "peak_vs_vo_peak_db": -18.73
+  }
+ ],
+ "sfx_over_speech_worst_db": -11.7,
+ "sfx_over_local_voice_worst_db": -11.35,
+ "mix": {
+  "I": -14.0,
+  "LRA": 1.0,
+  "TP": -1.5
+ },
+ "master": {
+  "path": "v15/out/v15_07/v15_07-v15.mp4",
+  "I": -14.0,
+  "LRA": 1.0,
+  "TP": -1.5
+ },
+ "flags": [
+  "music in pauses -11.05 dB (target -8.0 +-2.5)",
+  "speech band voice/music only 9.63 dB (< 14)"
+ ],
+ "pass": false
+}

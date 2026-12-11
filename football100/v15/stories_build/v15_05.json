@@ -1,0 +1,520 @@
+{
+ "id": "v15_05",
+ "title": "Gyökeres handball at 96': guess how the panel voted",
+ "topic": "THE PANEL VERDICT",
+ "hook": {
+  "text": "TWO WRONG CALLS. ONE POINT KEPT.",
+  "source": "ESPN",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "OFFICIAL",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "drill-king-paranoia",
+  "start_s": 0.0,
+  "level": 0,
+  "bpm": 120,
+  "title": "King Paranoia",
+  "artist": "Michael Ramir C.",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution_required": false,
+  "file": "v13/music/drill-king-paranoia.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "dot",
+  "variant": "V5 TRIBUNAL LIGHTS",
+  "accent": "magenta",
+  "accent_hex": "#FF3DA8",
+  "drift": 0.03,
+  "signature": "Five panel seats as dark pill lights across the top; during the story they stay unlit; on the reveal they light one by one (sound: one ui_tick for the whole row). Freeze-frames get a VAR-style scan line.",
+  "lux_variant": "V5 TRIBUNAL LIGHTS"
+ },
+ "quiz": {
+  "type": "outcome",
+  "question": "HOW DID THE PANEL VOTE?",
+  "question_short": "HANDBALL VOTE?",
+  "options": [
+   {
+    "key": "A",
+    "text": "3-2"
+   },
+   {
+    "key": "B",
+    "text": "4-1"
+   },
+   {
+    "key": "C",
+    "text": "5-0"
+   }
+  ],
+  "correct": "C",
+  "answer_text": "5-0",
+  "answer_spoken": [
+   "five-nil",
+   "5-0",
+   "unanimous",
+   "five votes"
+  ],
+  "answer_source": "ESPN, 9 Dec 2026",
+  "answer_sub": "KMI panel: penalty should have been given",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Two wrong calls saved Arsenal a point.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Premier League official highlights, Arsenal 2-2 Man City, 29 Nov 2026",
+      "moment": "Gyökeres arm block in the box, 96', frozen frame",
+      "tc": "90+6'"
+     }
+    }
+   ],
+   "hi": [
+    "Two wrong calls"
+   ],
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "gain": -18,
+     "at_word": 0,
+     "t_offset": -0.02
+    }
+   ],
+   "beat": 1
+  },
+  {
+   "role": "quiz_q",
+   "vo": "How did the panel vote on Gyökeres' handball? A, three-two. B, four-one. C, five-nil.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "City players surround referee John Brooks",
+      "tc": "90+6'"
+     }
+    }
+   ],
+   "hi": [
+    "panel"
+   ],
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "gain": -28,
+     "at_word": "A",
+     "t_offset": -0.03
+    }
+   ],
+   "beat": 2
+  },
+  {
+   "role": "story",
+   "vo": "Not a fan's opinion: the official panel's verdict. Arsenal against City, twenty-ninth of November. It finished two-two.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "Emirates wide shot, teams line up",
+      "tc": "pre-match"
+     }
+    }
+   ],
+   "hi": [
+    "two-two"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ],
+   "beat": 3,
+   "items": [
+    {
+     "type": "blur_type",
+     "len": 2.3,
+     "props": {
+      "text": "2-2",
+      "accent": "2-2",
+      "kicker": "29 Nov 2026",
+      "sub": "Al Jazeera · 29 Nov 2026"
+     },
+     "at_word": "two-two",
+     "t_offset": -0.1
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Arsenal's second goal came from Jurriën Timber, just after Gabriel had challenged Donnarumma.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "Gabriel and Donnarumma contact at the set piece",
+      "tc": "late"
+     }
+    },
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "Timber finish and celebration",
+      "tc": "late"
+     }
+    }
+   ],
+   "hi": [
+    "Timber",
+    "Donnarumma"
+   ],
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "beat": 4
+  },
+  {
+   "role": "story",
+   "vo": "Then, in the ninety-sixth minute, the ball hit Gyökeres' arm. No penalty. VAR said natural position.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "City shot blocked by Gyökeres' raised right arm, replay angle",
+      "tc": "90+6'"
+     }
+    },
+    {
+     "clip": "07",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "VAR check graphic-free shot of referee listening to earpiece",
+      "tc": "90+6'"
+     }
+    }
+   ],
+   "hi": [
+    "ninety-sixth",
+    "No penalty"
+   ],
+   "hero": {
+    "kicker": "No penalty",
+    "word": "96'",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "ninety-sixth",
+    "neon": true
+   },
+   "sfx": [
+    {
+     "name": "impact_hit",
+     "gain": -18,
+     "at_word": "No",
+     "t_offset": -0.15
+    }
+   ],
+   "beat": 5,
+   "items": [
+    {
+     "type": "zoom_punch",
+     "at_word": 0,
+     "t_offset": 0.02,
+     "len": 0.4,
+     "props": {
+      "strength": 0.1,
+      "flash": 0.0,
+      "color": "dot"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "City fumed. Their coach Enzo Maresca said he was waiting for an apology.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Man City official post-match",
+      "moment": "Maresca press conference, 1.5 s, captioned",
+      "tc": "post-match"
+     }
+    }
+   ],
+   "hi": [
+    "apology"
+   ],
+   "transition_in": {
+    "kind": "streak",
+    "frames": 27
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ],
+   "beat": 6
+  },
+  {
+   "role": "story",
+   "vo": "The result stays two-two. Arsenal are still top, four points clear.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "Arteta and Arsenal players applaud fans at full time",
+      "tc": "full time"
+     }
+    }
+   ],
+   "hi": [
+    "still top",
+    "four points"
+   ],
+   "hero": {
+    "kicker": "Arsenal top",
+    "word": "+4",
+    "sub": "ESPN table · 11 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "four",
+    "neon": true
+   },
+   "beat": 7
+  },
+  {
+   "role": "lock_in",
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.0,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "Premier League official highlights",
+      "moment": "Gyökeres looks at his arm, freeze + push-in",
+      "tc": "90+6'"
+     }
+    }
+   ],
+   "beat": 8
+  },
+  {
+   "role": "think",
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "same",
+      "moment": "freeze continues",
+      "tc": "90+6'"
+     },
+     "freeze_continue": true,
+     "in_s": 1.45
+    }
+   ],
+   "hold_s": 2.5,
+   "beat": 8
+  },
+  {
+   "role": "reveal",
+   "vo": "The answer is C. Five-nil: a clear penalty. And the Timber goal? Four votes to one: it should not have counted.",
+   "lead_s": 0.0,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "five panel lights all on: 5-0; second row 4-1",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "Five-nil"
+   ],
+   "hero": {
+    "kicker": "Panel vote",
+    "word": "5-0",
+    "sub": "Premier League KMI panel via ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "Five-nil"
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "gain": -16,
+     "at_word": 0,
+     "t_offset": -0.15
+    }
+   ],
+   "beat": 8,
+   "items": [
+    {
+     "type": "blur_type",
+     "at_word": "Timber",
+     "t_offset": -0.1,
+     "len": 2.2,
+     "props": {
+      "text": "TIMBER GOAL 4-1",
+      "kicker": "Panel: should not count",
+      "accent": "4-1"
+     }
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "Should these panels be able to change results?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "99",
+     "plan": {
+      "source": "generated card plate",
+      "moment": "closer question card",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "beat": 8,
+   "items": [
+    {
+     "type": "word_slam",
+     "at_word": "change",
+     "t_offset": -0.05,
+     "len": 1.9,
+     "props": {
+      "words": [
+       "CHANGE",
+       "RESULTS?"
+      ],
+      "step_s": 0.38,
+      "flash": 0.0
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "KMI panel: Gyökeres handball should have been a penalty (5-0); Timber goal should have been ruled out for Gabriel foul on Donnarumma (4-1); handball in 96th minute",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50730607/man-city-arsenal-gyokeres-var",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Arsenal 2-2 Man City at the Emirates, 29 Nov 2026; VAR ruled natural position",
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city",
+   "date": "2026-11-29",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Maresca waiting for an apology",
+   "name": "Irish News (PA)",
+   "url": "https://www.irishnews.com/sport/soccer/enzo-maresca-waiting-for-apology-over-decision-in-man-citys-draw-at-arsenal-SGML2CGWXFMMNCO3C3HX2DHDV4",
+   "date": "2026-11-30",
+   "show": false
+  },
+  {
+   "id": "s4",
+   "claim": "Arsenal 31, Man City 27 after 14 games",
+   "name": "ESPN standings",
+   "url": "https://www.espn.com/soccer/standings/_/league/eng.1",
+   "date": "2026-12-11",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Man City official post-match",
+  "Premier League official highlights",
+  "Premier League official highlights, Arsenal 2-2 Man City, 29 Nov 2026",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "publish": {
+  "title": "Gyökeres handball at 96': guess how the panel voted",
+  "description": "The Premier League's Key Match Incidents panel reviewed Arsenal 2-2 Man City (29 Nov 2026). Two calls were wrong. Guess the handball vote. The result does not change.\nSources: ESPN (9 Dec 2026); Al Jazeera (29 Nov 2026); Irish News/PA (30 Nov 2026); ESPN table (11 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"King Paranoia\" - Michael Ramir C. (Mixkit, Mixkit Stock Music Free License).",
+  "pinned": "Which did you pick: A, B or C? Tell me why.",
+  "tags": [
+   "Gyokeres",
+   "Arsenal",
+   "Manchester City",
+   "VAR",
+   "Premier League",
+   "Donnarumma",
+   "football quiz",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "conflict / officiating + quiz",
+  "logline": "Офіційна панель визнала дві помилки в Арсенал-Сіті; глядач угадує, як голосували за руку Дьокереша.",
+  "why_new": "Опублікований Arsenal-контент — про серію пенальті і таблицю; рішення KMI-панелі ніде не було.",
+  "dedup_checked": [
+   "Gyokeres",
+   "KMI",
+   "Timber",
+   "Maresca"
+  ]
+ },
+ "loop_echo": false
+}

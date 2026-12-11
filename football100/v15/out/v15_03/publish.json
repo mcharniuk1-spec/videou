@@ -1,0 +1,95 @@
+{
+ "id": "v15_03",
+ "title": "Raphinha: 100 Barcelona goals. Guess how many came under Flick",
+ "description": "Raphinha reached 100 Barcelona goals v Celta (5 Dec 2026) and beat Man City three days later. How many came under Hansi Flick?\nSources: ESPN (5 Dec 2026); Livescore (5 Dec 2026); Al Jazeera (8 Dec 2026); Sky Sports (8 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Tech House vibes\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+ "tags": [
+  "Raphinha",
+  "Barcelona",
+  "Hansi Flick",
+  "LaLiga",
+  "Champions League",
+  "football quiz",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 54.6,
+ "caption_file": "v15_03.srt",
+ "cover_frame": "v15_03-first-frame.png",
+ "status_tag": "CONFIRMED",
+ "news_date": "2026-12-05",
+ "music": {
+  "track": "dot-tech-house-vibes",
+  "title": "Tech House vibes",
+  "artist": "Alejandro Magaña (A. M.)",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": "NONE required (Mixkit Stock Music Free License). Courtesy credit optional: \"Tech House vibes - Alejandro Magaña (A. M.), Mixkit\".",
+  "source_url": "https://assets.mixkit.co/music/130/130.mp3"
+ },
+ "hook_source": {
+  "source": "ESPN",
+  "date": "5 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": {
+  "correct": "A",
+  "answer_text": "80",
+  "answer_source": "ESPN, 5 Dec 2026",
+  "note": "internal only; never in title/description/pinned comment"
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "100 Barcelona goals v Celta; 80 in 109 games under Flick after 20 in first two seasons",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo",
+   "date": "2026-12-05",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Came off the bench, scored twice, 4-1 v Celta",
+   "name": "Livescore",
+   "url": "https://www.livescore.com/en/news/football/laliga/raphinha-reaches-100-bara-goals-off-the-bench-as-barcelona-beat-celta-vigo-4-1-sempre-bara/",
+   "date": "2026-12-05",
+   "show": false
+  },
+  {
+   "id": "s3",
+   "claim": "Raphinha winner, Barcelona 2-1 Man City",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s4",
+   "claim": "Haaland 73', Raphinha 78'",
+   "name": "Sky Sports report",
+   "url": "https://skysports.com/football/barcelona-vs-manchester-city/report/577689",
+   "date": "2026-12-08",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "FC Barcelona official archive",
+  "FC Barcelona official media",
+  "LaLiga official highlights",
+  "LaLiga official highlights, Barcelona 4-1 Celta, 5 Dec 2026",
+  "UEFA official highlights",
+  "UEFA official highlights, Barcelona 2-1 Man City, 8 Dec 2026",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

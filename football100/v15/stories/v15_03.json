@@ -1,0 +1,474 @@
+{
+ "id": "v15_03",
+ "title": "Raphinha: 100 Barcelona goals. Guess how many came under Flick",
+ "topic": "RAPHINHA 100",
+ "hook": {
+  "text": "RAPHINHA: 100.",
+  "source": "ESPN",
+  "date": "2026-12-05"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-05",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "dot-tech-house-vibes",
+  "start_s": 4.3,
+  "level": 0,
+  "bpm": 122,
+  "title": "Tech House vibes",
+  "artist": "Alejandro Magaña",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution_required": false,
+  "file": "v13/music/dot-tech-house-vibes.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "V3 CENTURY SPLIT BAR",
+  "accent": "volt",
+  "accent_hex": "#D4FF3A",
+  "drift": 0.03,
+  "signature": "One horizontal 100-segment bar fills during the hook; before the reveal it is split into two unlabeled blocks (BEFORE FLICK / FLICK) with the sizes hidden; the reveal snaps the split to 20|80."
+ },
+ "quiz": {
+  "type": "number",
+  "question": "HOW MANY CAME UNDER FLICK?",
+  "question_short": "RAPHINHA: FLICK GOALS?",
+  "options": [
+   {
+    "key": "A",
+    "text": "80"
+   },
+   {
+    "key": "B",
+    "text": "64"
+   },
+   {
+    "key": "C",
+    "text": "50"
+   }
+  ],
+  "correct": "A",
+  "answer_text": "80",
+  "answer_spoken": [
+   "eighty",
+   "80",
+   "twenty in his first",
+   "only twenty"
+  ],
+  "answer_source": "ESPN, 5 Dec 2026",
+  "answer_sub": "80 in 109 games under Flick",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Raphinha just reached one hundred Barcelona goals.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "LaLiga official highlights, Barcelona 4-1 Celta, 5 Dec 2026",
+      "moment": "Raphinha's 100th goal, finish + arms-out celebration",
+      "tc": "second half"
+     }
+    }
+   ],
+   "hi": [
+    "hundred"
+   ],
+   "hero": {
+    "kicker": "Barcelona goals",
+    "word": "100",
+    "sub": "ESPN · 5 Dec 2026",
+    "src": "s1",
+    "at_word": "hundred",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "hook title",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "vo": "How many came under Hansi Flick? A, eighty. B, sixty-four. C, fifty.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "FC Barcelona official media",
+      "moment": "Flick on the touchline, clapping",
+      "tc": "5 Dec 2026"
+     }
+    }
+   ],
+   "hi": [
+    "Flick"
+   ],
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "when": "at A/B/C",
+     "purpose": "option rows",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "He came off the bench against Celta and scored twice. Now rewind to twenty twenty-two. A Leeds winger, a big fee, and lots of doubts.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "FC Barcelona official archive",
+      "moment": "Raphinha unveiling at Camp Nou, July 2022",
+      "tc": "2022"
+     }
+    }
+   ],
+   "hi": [
+    "Leeds",
+    "doubts"
+   ],
+   "transition_in": {
+    "kind": "halftone",
+    "frames": 8,
+    "audio": "music dips (flashback)"
+   }
+  },
+  {
+   "role": "story",
+   "vo": "His first two seasons were fine, not special. The transfer rumours never stopped.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "FC Barcelona official archive",
+      "moment": "Raphinha substituted, walks off head down (2023-24)",
+      "tc": "2023-24"
+     }
+    }
+   ],
+   "hi": [
+    "fine",
+    "rumours"
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Then Hansi Flick arrived, moved him inside and later gave him the captain's armband.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "FC Barcelona official media",
+      "moment": "Flick and Raphinha embrace after a 2024-25 win",
+      "tc": "2024-25"
+     }
+    },
+    {
+     "clip": "06",
+     "plan": {
+      "source": "FC Barcelona official media",
+      "moment": "Raphinha wearing the captain's armband, close-up",
+      "tc": "2026-27"
+     }
+    }
+   ],
+   "hi": [
+    "Flick",
+    "armband"
+   ],
+   "transition_in": {
+    "kind": "blur_to_text",
+    "frames": 8,
+    "audio": "riser into the drop"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "blur-to-text",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Three days after goal one hundred, he scored the winner against Manchester City.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "UEFA official highlights, Barcelona 2-1 Man City, 8 Dec 2026",
+      "moment": "Raphinha winner (78'), slots in from the right",
+      "tc": "78'"
+     }
+    }
+   ],
+   "hi": [
+    "winner",
+    "City"
+   ],
+   "hero": {
+    "kicker": "v Man City",
+    "word": "2-1",
+    "sub": "Al Jazeera · 8 Dec 2026",
+    "src": "s3",
+    "at_word": "winner",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "transition_in": {
+    "kind": "streak",
+    "frames": 6,
+    "audio": "whoosh_soft"
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "streak transition",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Erling Haaland had just scored for City. Raphinha answered five minutes later.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Haaland equaliser (73'), finish",
+      "tc": "73'"
+     }
+    },
+    {
+     "clip": "09",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Raphinha celebration with Fermín in front of fans",
+      "tc": "78'"
+     }
+    }
+   ],
+   "hi": [
+    "Haaland",
+    "five minutes"
+   ],
+   "hero": {
+    "kicker": "73' → 78'",
+    "word": "5 min",
+    "sub": "Sky Sports · 8 Dec 2026",
+    "src": "s4",
+    "at_word": "five",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "crowd_swell",
+     "when": "0.4 s before Raphinha celebration cut",
+     "purpose": "real celebration in frame",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "lock_in",
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.0,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "Raphinha points to the sky after goal 100, freeze + push-in",
+      "tc": "5 Dec 2026"
+     }
+    }
+   ]
+  },
+  {
+   "role": "think",
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "same",
+      "moment": "freeze continues",
+      "tc": "5 Dec 2026"
+     },
+     "freeze_continue": true
+    }
+   ],
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "vo": "The answer is A. Eighty, in one hundred and nine games under Flick. Before him? Only twenty.",
+   "lead_s": 0.0,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "typographic card (no footage)",
+      "moment": "split bar snaps to 20 | 80",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "hi": [
+    "Eighty",
+    "twenty"
+   ],
+   "hero": {
+    "kicker": "Under Flick",
+    "word": "80",
+    "sub": "ESPN · 5 Dec 2026",
+    "src": "s1",
+    "at_word": "Eighty",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "when": "reveal -0.15 s",
+     "purpose": "correct answer",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "Is Raphinha Barcelona's most important player right now?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "LaLiga official highlights",
+      "moment": "echo of frame 1 (loop)",
+      "tc": "second half"
+     },
+     "echo_of_frame1": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "100 Barcelona goals v Celta; 80 in 109 games under Flick after 20 in first two seasons",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo",
+   "date": "2026-12-05",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Came off the bench, scored twice, 4-1 v Celta",
+   "name": "Livescore",
+   "url": "https://www.livescore.com/en/news/football/laliga/raphinha-reaches-100-bara-goals-off-the-bench-as-barcelona-beat-celta-vigo-4-1-sempre-bara/",
+   "date": "2026-12-05",
+   "show": false
+  },
+  {
+   "id": "s3",
+   "claim": "Raphinha winner, Barcelona 2-1 Man City",
+   "name": "Al Jazeera",
+   "url": "https://aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s4",
+   "claim": "Haaland 73', Raphinha 78'",
+   "name": "Sky Sports report",
+   "url": "https://skysports.com/football/barcelona-vs-manchester-city/report/577689",
+   "date": "2026-12-08",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "FC Barcelona official archive",
+  "FC Barcelona official media",
+  "LaLiga official highlights",
+  "LaLiga official highlights, Barcelona 4-1 Celta, 5 Dec 2026",
+  "UEFA official highlights",
+  "UEFA official highlights, Barcelona 2-1 Man City, 8 Dec 2026",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "publish": {
+  "title": "Raphinha: 100 Barcelona goals. Guess how many came under Flick",
+  "description": "Raphinha reached 100 Barcelona goals v Celta (5 Dec 2026) and beat Man City three days later. How many came under Hansi Flick?\nSources: ESPN (5 Dec 2026); Livescore (5 Dec 2026); Al Jazeera (8 Dec 2026); Sky Sports (8 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Tech House vibes\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+  "pinned": "Which did you pick: A, B or C? Tell me why.",
+  "tags": [
+   "Raphinha",
+   "Barcelona",
+   "Hansi Flick",
+   "LaLiga",
+   "Champions League",
+   "football quiz",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "personal story / milestone + quiz",
+  "logline": "Рафінья: 100 голів за Барсу, з них 80 при Фліку; глядач угадує частку Фліка.",
+  "why_new": "Опубліковано лише v12 'Raphinha hat-trick / Ballon d'Or market'; кут '100 голів і ефект Фліка' новий.",
+  "dedup_checked": [
+   "Raphinha",
+   "Flick",
+   "100 goals"
+  ]
+ }
+}

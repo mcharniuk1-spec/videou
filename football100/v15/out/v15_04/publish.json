@@ -1,0 +1,86 @@
+{
+ "id": "v15_04",
+ "title": "Haaland earned $85M in 2026. Guess which game he bought into",
+ "description": "Forbes puts Erling Haaland's 2026 earnings at about $85m (via Sports Illustrated, 8 Dec 2026). Beyond the ads, he co-founded an investment firm in March 2026. Which game?\nSources: Sports Illustrated (8 Dec 2026); FIDE press release (Mar 2026); AP via WTOP (Mar 2026). Not an ad: no brand paid for this video.\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Brainiac\" - Alejandro Magaña (Mixkit, Mixkit Stock Music Free License).",
+ "tags": [
+  "Haaland",
+  "Erling Haaland",
+  "Manchester City",
+  "football business",
+  "Norway",
+  "football quiz",
+  "shorts"
+ ],
+ "pinned_comment": "Which did you pick: A, B or C? Tell me why.",
+ "category": "Sports",
+ "visibility_on_upload": "private",
+ "made_for_kids": false,
+ "altered_content_disclosure": "no (real footage, synthetic narration is disclosed in the description)",
+ "duration_s": 55.067,
+ "caption_file": "v15_04.srt",
+ "cover_frame": "v15_04-first-frame.png",
+ "status_tag": "REPORTED",
+ "news_date": "2026-12-08",
+ "music": {
+  "track": "dot-brainiac",
+  "title": "Brainiac",
+  "artist": "Alejandro Magaña (A. M.)",
+  "library": "Mixkit",
+  "licence": "Mixkit Stock Music Free License",
+  "attribution": "NONE required (Mixkit Stock Music Free License). Courtesy credit optional: \"Brainiac - Alejandro Magaña (A. M.), Mixkit\".",
+  "source_url": "https://assets.mixkit.co/music/167/167.mp3"
+ },
+ "hook_source": {
+  "source": "Sports Illustrated (Forbes figure)",
+  "date": "8 Dec 2026",
+  "from": "story.hook"
+ },
+ "has_odds": false,
+ "quiz": {
+  "correct": "B",
+  "answer_text": "CHESS",
+  "answer_source": "FIDE, Mar 2026",
+  "note": "internal only; never in title/description/pinned comment"
+ },
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Forbes puts Haaland's 2026 earnings at $85m; Beats, Breitling, Visa; investment company Pillage 3 AS",
+   "name": "Sports Illustrated",
+   "url": "https://si.com/soccer/in-2026-erling-haaland-conquered-the-world",
+   "date": "2026-12-08",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Haaland co-founded Chess Mates with Morten Borge; significant owner of Norway Chess",
+   "name": "FIDE press release",
+   "url": "https://www.fide.com/erling-haaland-invests-in-norway-chess-to-launch-the-new-total-chess-world-championship-tour/",
+   "date": "2026-03-20",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Total Chess tour launches 2027; four events a season; minimum $2.7m prize pool",
+   "name": "AP via WTOP",
+   "url": "https://wtop.com/news/2026/03/check-out-soccer-star-erling-haalands-latest-business-venture-in-chess/",
+   "date": "2026-03-20",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Beats official ad (brand channel)",
+  "Breitling official campaign film (brand channel)",
+  "Man City official highlights, Dec 2026",
+  "Man City official media",
+  "Norway Chess / FIDE press video, Mar 2026",
+  "same",
+  "typographic card (no footage)"
+ ],
+ "auto_edits": [],
+ "checks": {
+  "errors": [],
+  "warnings": [],
+  "pass": true
+ }
+}

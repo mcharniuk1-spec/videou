@@ -1,0 +1,402 @@
+{
+ "id": "v15_06",
+ "title": "Wirtz scored at Anfield. Porto still won in England for the 1st time",
+ "topic": "LIVERPOOL 1-2 PORTO",
+ "hook": {
+  "text": "PORTO HAD NEVER WON IN ENGLAND.",
+  "source": "ESPN",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "orch-killers",
+  "start_s": 14.0,
+  "level": 0,
+  "bpm": 105,
+  "title": "Killers",
+  "artist": "Kevin MacLeod",
+  "library": "Incompetech",
+  "licence": "CC BY 4.0",
+  "attribution_required": true,
+  "file": "v13/music/orch-killers.mp3",
+  "mix": "music about 20% of voice: -10 dB under speech, -4 dB in pauses, ducked"
+ },
+ "style": {
+  "renderer": "dot",
+  "variant": "V6 FLIGHT-PATH STAMP",
+  "accent": "ember",
+  "accent_hex": "#FF5620",
+  "drift": 0.03,
+  "signature": "A dotted flight path Porto → Liverpool draws across a dark map on the hook; a passport-style stamp 'FIRST WIN IN ENGLAND' lands on the winner beat (stamp_thud); minute markers 60' 80' 89' pin onto a timeline rail.",
+  "lux_variant": "V6 FLIGHT-PATH STAMP"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "vo": "Porto had never won a game in England. Never. Then they went to Anfield.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "UEFA official highlights, Liverpool 1-2 Porto, 9 Dec 2026",
+      "moment": "Borja Sainz winner hits the net, Porto bench sprints",
+      "tc": "89'"
+     }
+    }
+   ],
+   "hi": [
+    "never",
+    "Anfield"
+   ],
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "gain": -18,
+     "at_word": 0,
+     "t_offset": -0.02
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Florian Wirtz scored first, on the hour. His eighth goal in nine games.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Wirtz opener (60'), finish into far corner",
+      "tc": "60'"
+     }
+    }
+   ],
+   "hi": [
+    "Wirtz",
+    "eighth"
+   ],
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ],
+   "items": [
+    {
+     "type": "blur_type",
+     "len": 2.3,
+     "props": {
+      "text": "8 in 9",
+      "accent": "9",
+      "kicker": "Wirtz",
+      "sub": "ESPN · 9 Dec 2026"
+     },
+     "at_word": "eighth",
+     "t_offset": -0.1
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Liverpool fans did the maths. Win this, and the top eight is right there.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Kop celebrating the opener, scarves up",
+      "tc": "60'"
+     }
+    }
+   ],
+   "hi": [
+    "top eight"
+   ],
+   "sfx": [
+    {
+     "name": "crowd_swell",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": 0.5
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Eighty minutes. Pepê shoots, it flicks off Trey Nyoni, and Alisson has no chance.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Pepê shot deflects off Nyoni, Alisson wrong-footed",
+      "tc": "80'"
+     }
+    }
+   ],
+   "hi": [
+    "Pepê",
+    "wrong way"
+   ],
+   "hero": {
+    "kicker": "Deflection",
+    "word": "80'",
+    "sub": "Flashscore · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "Eighty",
+    "neon": true
+   },
+   "items": [
+    {
+     "type": "zoom_punch",
+     "at_word": 0,
+     "t_offset": 0.02,
+     "len": 0.4,
+     "props": {
+      "strength": 0.1,
+      "flash": 0.0,
+      "color": "dot"
+     }
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "One-one. Then Porto send on Borja Sainz.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Sainz waits at the touchline for the substitution",
+      "tc": "~85'"
+     }
+    }
+   ],
+   "hi": [
+    "Borja Sainz"
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Minute eighty-nine. Alisson saves, Sainz scores the rebound. | Silence at Anfield, except for one small corner full of Porto fans.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Sainz strike from the edge of the box into the corner",
+      "tc": "89'"
+     }
+    },
+    {
+     "clip": "07",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Porto away end celebrating, Anfield stands still",
+      "tc": "89'"
+     }
+    }
+   ],
+   "hi": [
+    "eighty-nine",
+    "Silence"
+   ],
+   "hero": {
+    "kicker": "Sainz",
+    "word": "89'",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "eighty-nine",
+    "neon": true
+   },
+   "transition_in": {
+    "kind": "whip",
+    "dir": "left"
+   },
+   "sfx": [
+    {
+     "name": "stamp_thud",
+     "gain": -18,
+     "at_word": "Silence",
+     "t_offset": 0.0
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "It is Porto's first ever win in England. Liverpool drop to seventh in the Champions League table.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Porto players hug in a circle at full time",
+      "tc": "full time"
+     }
+    }
+   ],
+   "hi": [
+    "first ever",
+    "seventh"
+   ],
+   "hero": {
+    "kicker": "Liverpool, UCL",
+    "word": "7th",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4,
+    "trigger_word": "seventh"
+   },
+   "transition_in": {
+    "kind": "streak",
+    "frames": 27
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "gain": -22,
+     "at_word": 0,
+     "t_offset": -0.25
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "vo": "Andoni Iraola wanted a statement night. He got one, just the wrong way round.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "UEFA official highlights",
+      "moment": "Iraola on touchline, hands on head",
+      "tc": "late"
+     }
+    }
+   ],
+   "hi": [
+    "statement",
+    "wrong way round"
+   ]
+  },
+  {
+   "role": "closer",
+   "vo": "Was it a lucky deflection, or did Porto deserve it?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "99",
+     "plan": {
+      "source": "generated card plate",
+      "moment": "closer question card",
+      "tc": "gfx"
+     }
+    }
+   ],
+   "items": [
+    {
+     "type": "word_slam",
+     "at_word": "lucky",
+     "t_offset": -0.05,
+     "len": 1.9,
+     "props": {
+      "words": [
+       "LUCKY",
+       "OR",
+       "DESERVED?"
+      ],
+      "step_s": 0.38,
+      "flash": 0.0
+     }
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "claim": "Liverpool 1-2 Porto: Wirtz 60' (8th goal in 9 games), Pepê 80', Sainz 89'; Porto's first ever win in England; Liverpool seventh",
+   "name": "ESPN live",
+   "url": "https://www.espn.com/soccer/story/_/id/50733129/liverpool-porto-live-champions-league-updates",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s2",
+   "claim": "Pepê shot deflected off Trey Nyoni past Alisson; first away win on English soil",
+   "name": "Flashscore",
+   "url": "https://www.flashscore.com/news/soccer-champions-league-porto-pull-off-late-turnaround-to-stun-liverpool-at-anfield/SlHlvdml/",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "id": "s3",
+   "claim": "Iraola is Liverpool manager (post-match context)",
+   "name": "ESPN",
+   "url": "https://www.espn.com/soccer/story/_/id/50739618/virgil-van-dijk-injury-andoni-iraola-liverpool",
+   "date": "2026-12-10",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "UEFA official highlights",
+  "UEFA official highlights, Liverpool 1-2 Porto, 9 Dec 2026"
+ ],
+ "publish": {
+  "title": "Wirtz scored at Anfield. Porto still won in England for the 1st time",
+  "description": "Liverpool 1-2 Porto, Champions League, 9 Dec 2026: Wirtz 60', Pepê 80', Sainz 89'. Porto's first ever win in England.\nSources: ESPN (9 Dec 2026); Flashscore (9 Dec 2026); ESPN (10 Dec 2026).\nFootage: short excerpts used for news reporting and commentary; rights remain with the owners (not licensed).\nMusic: \"Killers\" by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/",
+  "pinned": "Lucky deflection or deserved? Porto fans, where were you watching from?",
+  "tags": [
+   "Wirtz",
+   "Liverpool",
+   "Porto",
+   "Anfield",
+   "Champions League",
+   "Borja Sainz",
+   "shorts"
+  ]
+ },
+ "v15": {
+  "format": "news/history first (no quiz)",
+  "logline": "Порту вперше в історії виграє в Англії: Вірц забиває, але 80' і 89' перевертають матч.",
+  "why_new": "Опублікований Wirtz-кут — серія 7 матчів і Челсі; історичний перший виграш Порту в Англії новий.",
+  "dedup_checked": [
+   "Porto",
+   "Wirtz",
+   "Sainz",
+   "Iraola"
+  ]
+ },
+ "loop_echo": false
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "m01",
+  "desc": "Luis Enrique at the UEFA press conference after the draw ('Our worst Champions League match')",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=1XclJNz46Ik",
+  "title": "'Our worst Champions League match' - PSG boss Luis Enrique after Villa draw",
+  "channel": "CGTN Sports Scene (broadcaster, official YouTube)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 33.0,
+  "t_event": null,
+  "in": 1.0,
+  "out": 10.8,
+  "subject_hint": {
+   "t": 5,
+   "bbox": [
+    0.1969,
+    0.1778,
+    0.488,
+    0.812
+   ],
+   "how_identified": "peek.py box 1 (viewed); title names Enrique"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source window 0:00-0:33. Press-room, sponsor wall behind. Audio removed. CGTN is not UEFA; it re-broadcasts the UEFA feed.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Villa Park under floodlights, tifo, teams walk out (pre-match)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=NeZSanJXxmc&t=166s",
+  "title": "A point on the board against PSG | Aston Villa v PSG | PITCHSIDE",
+  "channel": "Aston Villa Football Club (official club channel)",
+  "published": "2026-12-11",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 14.0,
+  "t_event": null,
+  "in": 2.0,
+  "out": 8.0,
+  "subject_hint": {
+   "t": 3,
+   "bbox": [
+    0.4062,
+    0.3111,
+    0.2193,
+    0.4509
+   ],
+   "how_identified": "wide establishing, no subject"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Source window 2:46-3:00. Tifo text reads WE MEET AGAIN (cropped to 'EET A'). Not literally the kick-off.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Goretzka goal for Villa (35'): wide play, ball in net, ear-cup celebration close-up",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=vOAYgGUT9m0&t=37s",
+  "title": "Villa 1-1 PSG | UEFA Champions League Highlights",
+  "channel": "Aston Villa Football Club (official club channel)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 13.0,
+  "t_event": 3.25,
+  "in": 0.8,
+  "out": 7.4,
+  "subject_hint": {
+   "t": 5.8,
+   "bbox": [
+    0.35,
+    0.4611,
+    0.3193,
+    0.5343
+   ],
+   "how_identified": "close-up at 5.8 s; celebrating Villa player, Goretzka per PSG-feed lower third 'GORETZKA 35'"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Source window 0:37-0:50. Goal is seen only in the wide angle, keeper beaten; shirt back not visible in wide. Minute 35' from PSG video lower third (blurry, read once as 55); Al Jazeera says only 'first half'.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "PSG chance saved by Villa keeper: Maatsen v Dembele head-to-head close-ups (66'), low-angle shot, save",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=_wAXAz-s1c0&t=18s",
+  "title": "Paris et Aston Villa se quittent dos à dos. Le résumé du match",
+  "channel": "PSG - Paris Saint-Germain (official club channel)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 13.0,
+  "t_event": 7.2,
+  "in": 4.6,
+  "out": 9.8,
+  "subject_hint": {
+   "t": 5.2,
+   "bbox": [
+    0.4844,
+    0.2056,
+    0.2849,
+    0.7898
+   ],
+   "how_identified": "O.DEMBELE 10 name/number visible (viewed)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 0:18-0:31 (two cuts concatenated). Scorebug AVL 1-0 PSG 66:02-66:07, PSG logo top-right. 25 fps.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "PSG attack ends, keeper down, a PSG player lies in the box then on his back (81:5x)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=_wAXAz-s1c0&t=27s",
+  "title": "Paris et Aston Villa se quittent dos à dos. Le résumé du match",
+  "channel": "PSG - Paris Saint-Germain (official club channel)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 14.0,
+  "t_event": null,
+  "in": 3.4,
+  "out": 8.4,
+  "subject_hint": {
+   "t": 4.8,
+   "bbox": [
+    0.765,
+    0.39,
+    0.06,
+    0.05
+   ],
+   "how_identified": "small figure on ground in box, wide; player not identified"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Source 0:27-0:41. Scorebug 81:52 AVL 1-0 PSG. Player on back not identifiable. Closest match to 'hands on head after a miss'.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Pacho 88' equaliser: header goal wide, Pacho #51 celebrates close-up",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=vOAYgGUT9m0&t=117s",
+  "title": "Villa 1-1 PSG | UEFA Champions League Highlights",
+  "channel": "Aston Villa Football Club (official club channel)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 13.0,
+  "t_event": 2.0,
+  "in": 0.6,
+  "out": 8.0,
+  "subject_hint": {
+   "t": 4.0,
+   "bbox": [
+    0.3063,
+    0.25,
+    0.3974,
+    0.7398
+   ],
+   "how_identified": "Pacho celebrating close-up, shirt #51 seen in m08 and PSG feed"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Source 1:57-2:10. Goal action in wide at start, then celebration and replay close-ups. 88' from Al Jazeera and the PSG scorebug (87:59 1-0 then 1-1).",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Luis Enrique flash interview, Spanish caption ES NECESARIO QUE MEJOREMOS TODOS",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=3yAogytVmUM&t=10s",
+  "title": "LUIS ENRIQUE: ES NECESARIO QUE MEJOREMOS TODOS I ASTON VILLA 1-1 PSG",
+  "channel": "TNT Sports Mexico (UCL broadcaster, official YouTube)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 29.97,
+  "duration_s": 33.0,
+  "t_event": null,
+  "in": 12.0,
+  "out": 25.2,
+  "subject_hint": {
+   "t": 15,
+   "bbox": [
+    0.1375,
+    0.1222,
+    0.3505,
+    0.8676
+   ],
+   "how_identified": "peek.py box 1 (viewed)"
+  },
+  "quality": 3,
+  "has_burned_in_graphics": true,
+  "notes": "Source 0:10-0:43. Lower sponsor caption 'MIRA LA UEFA CHAMPIONS LEAGUE 2026/27 EN' and TNT SPORTS logo top-right; both off-centre. Reporter in frame at right edge in some shots.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Full time: Villa and PSG players shake hands and talk (Maatsen 22, Hemmings 53, Hakimi 2)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=NeZSanJXxmc&t=318s",
+  "title": "A point on the board against PSG | Aston Villa v PSG | PITCHSIDE",
+  "channel": "Aston Villa Football Club (official club channel)",
+  "published": "2026-12-11",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 16.0,
+  "t_event": null,
+  "in": 6.0,
+  "out": 12.6,
+  "subject_hint": {
+   "t": 7.5,
+   "bbox": [
+    0.3344,
+    0.3556,
+    0.2411,
+    0.3565
+   ],
+   "how_identified": "Maatsen 22 name visible"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Source 5:18-5:34. Pacho celebration is in raw 0-3 s (not used). Dembele not identifiable here.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "PSG players lift the Intercontinental Cup trophy (2025 final v Flamengo)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=Xi8gRSKasY8&t=110s",
+  "title": "HIGHLIGHTS: Paris Saint-Germain v CR Flamengo | FIFA Intercontinental Cup 2025 Final",
+  "channel": "FIFA (official)",
+  "published": "2025-12-17",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 10.0,
+  "t_event": null,
+  "in": 6.0,
+  "out": 10.0,
+  "subject_hint": {
+   "t": 8,
+   "bbox": [
+    0.4,
+    0.28,
+    0.22,
+    0.62
+   ],
+   "how_identified": "trophy raised by Marquinhos side of frame (viewed)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": true,
+  "notes": "Source 1:50-2:00. It is the 2025 edition: burned-in banner 'PARIS SAINT-GERMAIN FIFA INTERCONTINENTAL CUP QATAR 2025 CHAMPIONS' sits low centre and stage text 'FIFA INTERCONTINENTAL CUP FINAL' above. Slow-mo 0.6.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m10",
+  "desc": "Enrique and Emery handshake on the touchline after full time",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_10/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=_wAXAz-s1c0&t=68s",
+  "title": "Paris et Aston Villa se quittent dos à dos. Le résumé du match",
+  "channel": "PSG - Paris Saint-Germain (official club channel)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 11.0,
+  "t_event": null,
+  "in": 2.4,
+  "out": 6.6,
+  "subject_hint": {
+   "t": 5.5,
+   "bbox": [
+    0.2938,
+    0.3056,
+    0.313,
+    0.6843
+   ],
+   "how_identified": "Enrique (grey hair, black coat) shaking Emery's hand (viewed)"
+  },
+  "quality": 4,
+  "has_burned_in_graphics": false,
+  "notes": "Source 1:08-1:19. PSG logo top-right. Usable handshake about 4 s before the PSG logo wipe; slow-mo 0.7 used.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ }
+]

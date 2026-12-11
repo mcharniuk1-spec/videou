@@ -1,0 +1,392 @@
+[
+ {
+  "id": "m01",
+  "desc": "Slavia counter ends in the fifth goal (Suleiman, ~78'): ball in net on goal-line cam",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m01.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KVFKkuiFewQ&t=85s",
+  "title": "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap",
+  "channel": "FC Bayern Munich (official)",
+  "published": "2026-12-08",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 9.5,
+  "t_event": 7.6,
+  "in": 0.6,
+  "out": 8.9,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.023,
+    0.284,
+    0.9078,
+    0.5208
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "Fog starts after this goal. Window FB 85.5-93.8. Also used for the closer echo.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m02",
+  "desc": "Allianz Arena exterior glowing red, aerial",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m02.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ASLFs27Jl_A&t=187s",
+  "title": "ZÁZRAK V MNICHOVĚ | Nejkrásnější výhra na světě",
+  "channel": "SK Slavia Praha (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.6,
+  "t_event": null,
+  "in": 0.6,
+  "out": 5.6,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.707,
+    0.34,
+    2.4004,
+    0.3557
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "Heavily cropped to 9:16, reads as red glow. Window SB 187-192.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m03",
+  "desc": "Kompany on the pitch with microphone, post-match, wide-ish shot",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m03.mp4",
+  "src_url": "https://www.youtube.com/watch?v=WEawvADCmVQ&t=60s",
+  "title": "Keine Ausreden. Das war ein Schlag auf den Kopf. | Vincent Kompany nach Bayern vs. Slavia Prag",
+  "channel": "Prime Video Sport Deutschland (official broadcaster)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 6.6,
+  "t_event": null,
+  "in": 0.6,
+  "out": 6.0,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    0.004,
+    0.126,
+    1.0302,
+    0.9323
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 6,
+  "has_burned_in_graphics": true,
+  "notes": "'prime' logo top-right and END BAY 3-5 SLA scorebug in source; crop removes most. Window WV 60.4-65.8.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m04",
+  "desc": "Bayern players arm in arm applauding the Südkurve (Oct 2025 home win v Club Brugge), slow-mo",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m04.mp4",
+  "src_url": "https://www.youtube.com/watch?v=YP6eAOJdjaY&t=114s",
+  "title": "Bayern breeze past Club Brugge to stay perfect | FC Bayern - Brugge | Champions League Highlights",
+  "channel": "FC Bayern Munich (official)",
+  "published": "2025-10-22",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.88,
+  "t_event": null,
+  "in": 0.6,
+  "out": 7.8,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.077,
+    0.037,
+    1.4636,
+    0.9626
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "Archive home win; 25 fps source slowed to 0.65. Window BR 4.3-11.5.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m05",
+  "desc": "Bayern line-up with mascots before kick-off (Neuer in green)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m05.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ASLFs27Jl_A&t=284s",
+  "title": "ZÁZRAK V MNICHOVĚ | Nejkrásnější výhra na světě",
+  "channel": "SK Slavia Praha (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.0,
+  "t_event": null,
+  "in": 0.6,
+  "out": 4.4,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.366,
+    0.401,
+    1.7471,
+    0.268
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "No Kane check possible on the line-up shot. Window SB 284.8-288.6.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m06",
+  "desc": "Slavia fans' PRAHA LOYALS banner in away block through rain bokeh",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m06.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ASLFs27Jl_A&t=616s",
+  "title": "ZÁZRAK V MNICHOVĚ | Nejkrásnější výhra na světě",
+  "channel": "SK Slavia Praha (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.8,
+  "t_event": null,
+  "in": 0.6,
+  "out": 5.5,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.027,
+    0.483,
+    1.0817,
+    0.5179
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "Blurry bokeh, banner readable. Window SB 616.8-621.7.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m07",
+  "desc": "Jurásek 39 goal-celebration then low finish (Slavia 1-1, 19')",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m07.mp4",
+  "src_url": "https://www.youtube.com/watch?v=7u_mBueZVF8&t=19s",
+  "title": "#UCL HIGHLIGHTS | Bayern - Slavia 3:5",
+  "channel": "SK Slavia Praha (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.6,
+  "t_event": 3.2,
+  "in": 0.6,
+  "out": 5.0,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    0.176,
+    0.172,
+    0.7118,
+    0.782
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": true,
+  "notes": "Scorebug 1-0 shows pre-update lag. Window SL 19.0-23.4.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m08",
+  "desc": "Jurásek 39 celebrating (45+1' goal)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m08.mp4",
+  "src_url": "https://www.youtube.com/watch?v=7u_mBueZVF8&t=46s",
+  "title": "#UCL HIGHLIGHTS | Bayern - Slavia 3:5",
+  "channel": "SK Slavia Praha (official)",
+  "published": "2026-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 5.6,
+  "t_event": null,
+  "in": 0.6,
+  "out": 5.0,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.047,
+    0.131,
+    0.9469,
+    0.6724
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "Cutback assist shot not in any official cut. Window SL 46.0-50.4.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m09",
+  "desc": "Olise (17) shoots through a crowded box; ball in net, Karl 42 at the post (3-4)",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m09.mp4",
+  "src_url": "https://www.youtube.com/watch?v=KVFKkuiFewQ&t=98s",
+  "title": "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap",
+  "channel": "FC Bayern Munich (official)",
+  "published": "2026-12-08",
+  "res": "1920x1080",
+  "fps": 50.0,
+  "duration_s": 5.9,
+  "t_event": 3.8,
+  "in": 0.6,
+  "out": 5.3,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.712,
+    0.382,
+    2.3855,
+    0.2483
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 7,
+  "has_burned_in_graphics": false,
+  "notes": "Goal-cam angle; Olise name on shirt. Window FB 98.8-103.5.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m10",
+  "desc": "Bayern end of Allianz Arena after full time, rain bokeh, empty seats",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m10.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ASLFs27Jl_A&t=611s",
+  "title": "ZÁZRAK V MNICHOVĚ | Nejkrásnější výhra na světě",
+  "channel": "SK Slavia Praha (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 4.92,
+  "t_event": null,
+  "in": 0.6,
+  "out": 4.3,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.186,
+    0.244,
+    1.3655,
+    0.5443
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 5,
+  "has_burned_in_graphics": false,
+  "notes": "Closest to 'empty rows'; no clean empty-rows shot exists. Window SB 611-615.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m11",
+  "desc": "Vincent Kompany post-match interview, captioned 'VINCENT KOMPANY / TRAINER'",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m11.mp4",
+  "src_url": "https://www.youtube.com/watch?v=WEawvADCmVQ&t=17s",
+  "title": "Keine Ausreden. Das war ein Schlag auf den Kopf. | Vincent Kompany nach Bayern vs. Slavia Prag",
+  "channel": "Prime Video Sport Deutschland (official broadcaster)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.72,
+  "t_event": null,
+  "in": 0.6,
+  "out": 7.1,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.033,
+    0.027,
+    1.0588,
+    0.9238
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 8,
+  "has_burned_in_graphics": true,
+  "notes": "Prime Video lower-third kept in frame (captioned). Window WV 17.5-24.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m12",
+  "desc": "Slavia players and staff huddle on the pitch",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m12.mp4",
+  "src_url": "https://www.youtube.com/watch?v=ASLFs27Jl_A&t=646s",
+  "title": "ZÁZRAK V MNICHOVĚ | Nejkrásnější výhra na světě",
+  "channel": "SK Slavia Praha (official)",
+  "published": "2026-12-09",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 7.0,
+  "t_event": null,
+  "in": 0.6,
+  "out": 6.4,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    -0.102,
+    0.08,
+    0.9149,
+    0.8578
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 8,
+  "has_burned_in_graphics": false,
+  "notes": "Window SB 648-654.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ },
+ {
+  "id": "m13",
+  "desc": "Bayern 2-3 Man City, Dec 2013: full-time scoreline, City players shake hands",
+  "file": "<VIDEO_OPS>/research/football100/v15/work/v15_02/raw/m13.mp4",
+  "src_url": "https://www.youtube.com/watch?v=MDsyS3xPBwU&t=316s",
+  "title": "HIGHLIGHTS | Bayern Munich 2-3 Man City | A Classic Champions League Comeback from 2013!",
+  "channel": "Manchester City (official)",
+  "published": "2021-12-10",
+  "res": "1920x1080",
+  "fps": 25.0,
+  "duration_s": 8.0,
+  "t_event": null,
+  "in": 0.6,
+  "out": 7.4,
+  "subject_hint": {
+   "t": null,
+   "bbox": [
+    0.159,
+    0.082,
+    0.6923,
+    0.8279
+   ],
+   "how_identified": "first tracked waypoint, estimated by eye from peek/contact sheet; clip QC'd on contact sheet"
+  },
+  "quality": 6,
+  "has_burned_in_graphics": true,
+  "notes": "Man City official 2013 highlights; scorebug/lower-third bottom. Window MC 316.2-323.",
+  "verified_by_frames": true,
+  "rights": "uncleared - third-party broadcast footage; needs clearance or counsel decision"
+ }
+]

@@ -1,0 +1,6 @@
+v15_10: Luis Enrique: 'one of our worst games.' PSG still scored at 88'
+  L2 blur_to_text -> blur_type 'VILLA v PSG' (hand-tuned)
+  L5 zoom_punch transition -> zoom_punch item (no white flash)
+  sfx when 'quote card appears' -> generic at_word 0 +0.45 s (event inside the first shot)
+  L10 closer word_slam ['HONESTY', 'GOOD?']
+  closer -> clip 99 plate, loop_echo off; think continues lock_in at 1.45 s

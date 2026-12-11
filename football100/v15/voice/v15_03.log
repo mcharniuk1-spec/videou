@@ -1,0 +1,10 @@
+W1211 23:57:22.592000 84158 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/modules/rnn.py:1012: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  super().__init__("LSTM", *args, **kwargs)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/nn/utils/weight_norm.py:145: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+<VIDEO_OPS>/research/video_build/kvenv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[2026-12-11 23:57:26.489] [ctranslate2] [thread 44406348] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device="mps".
+WARNING: Defaulting repo_id to hexgrad/Kokoro-82M. Pass repo_id='hexgrad/Kokoro-82M' to suppress this warning.
+v15_03 bm_george speed 1.15 52.6s speech [3.198, 6.093, 8.651, 5.154, 4.909, 4.748, 5.11, 1.308, 2.5, 7.345, 3.602] LUFS [-15.8, -16.0, -16.0, -15.9, -16.0, -16.0, -16.0, -16.0, None, -16.0, -16.0] peaks [0.8301, 0.8407, 0.8414, 0.7884, 0.8382, 0.8414, 0.8374, 0.6649, 0.0, 0.8414, 0.8414]

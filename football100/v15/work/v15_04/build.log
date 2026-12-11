@@ -1,0 +1,21 @@
+story 'v15_04' valid (11 lines)
+timeline: 1652 frames = 55.07s, 12 shots, speech 53.1s, beats used=True snapped=0
+caption suppress: hook: dropped 'HAALAND EARNED ABOUT'
+caption suppress: hero_word '$85M' @1.29: dropped ['eighty-five', 'million', 'dollars'] from 'EIGHTY-FIVE MILLION DOLLARS'
+caption suppress: hero_word 'PILLAGE' @20.379: dropped ['Pillage.'] from 'PILLAGE'
+caption suppress: hero_word '$2.7M' @36.244: dropped ['two', 'point'] from 'TWO POINT'
+caption suppress: hero_word '$2.7M' @36.244: dropped ['seven', 'million', 'dollars'] from 'SEVEN MILLION DOLLARS'
+caption suppress: hero_word 'CHESS' @47.82: dropped ['Chess.'] from 'CHESS'
+caption suppress: hide ranges: dropped 'THE ANSWER IS B'
+gfx.json: 39 captions, 15 items, 12 subject tracks; contract check: OK
+gfx_dot validate: validate: 39 captions (2 inside hidden-subtitle ranges), 15 items (4 transitions, 4 hero_word, 0 interludes, 1 quiz), 12 tracks, duration 55.0667s -> 0 errors, 3 warnings
+WARN items[3](quiz_card): t_opt[2] 3.98s: all three rows should be filled within 1.2 s of the card start (the rows are drawn empty from the entry)
+WARN items[3](quiz_card): rows A+B+C complete only 1.39 s before the pill (< 2.2 s hold)
+WARN hero_word@20.379-22.78 spans the cut at 22.57s (a hero should not be cut mid-hold; start it after the cut)
+.srt: <VIDEO_OPS>/research/football100/v15/out/v15_04/v15_04.srt (22 cues) check: OK
+publish.json: <VIDEO_OPS>/research/football100/v15/out/v15_04/publish.json errors=[]
+audio: {"voice_rms_dbfs": -12.4, "music_vs_voice_db_in_speech": -14.03, "music_vs_voice_db_in_pauses": -8.61, "final_I_lufs": -14.0, "final_TP_dbtp": -1.5, "final_LRA": 1.6, "sfx": [{"name": "sub_drop", "type": "sub_drop", "t": 0.01, "gain_db_rel_voice_rms": -18.0, "peak_db_rel_vo_peak": -21.23, "speech_cut_db": 0.36}, {"name": "ui_tick", "type": "ui_tick", "t": 5.715, "gain_db_rel_voice_rms": -28.0, "peak_db_rel_vo_peak": -26.38}, {"name": "whoosh_soft", "type": "whoosh_soft", "t": 8.916, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -17.61}, {"name": "camera_shutter", "type": "camera_shutter", "t": 23.056, "gain_db_rel_voice_rms": -22.0, "peak_db_rel_vo_peak": -13.17}, {"name": "card_ding", "type": "card_ding", "t": 46.145, "gain_db_rel_voice_rms": -16.0, "peak_db_rel_vo_peak": -19.11, "voice_onset_s": 46.362, "attack_s": 0.097, "requested_t": 46.15, "moved_earlier": true, "speech_cut_db": 1.36}]}
+v15 picture fx: [(13.11, 15.41, 'gblur'), (31.78, 33.68, 'gblur'), (38.8, 39.4, 'avgblur')] grade: dot
+master encoded in 106s: 147.7 MB
+QC: {"duration_s": 55.067, "resolution": "1080x1920", "fps": "30/1", "size_mb": 147.7, "loudness": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.4, "lra": 1.6}, "cuts_planned_hard": 11, "cuts_scene_detected_gt0.30": 11, "black_intervals": [["16.4", "16.633333"], ["20.4", "20.5"], ["31.833333", "32"], ["36.266667", "36.366667"], ["38.8", "38.966667"], ["39.066667", "39.166667"], ["46.266667", "46.4"]], "music_vs_voice_db_in_speech": -14.03, "music_vs_voice_db_in_pauses": -8.61, "checks": {"resolution_1080x1920": true, "fps_30": true, "av_len_match_<0.1s": true, "dur_matches_plan_<0.1s": true, "lufs_-14_+-1": true, "true_peak_<=-1.0": true, "no_unplanned_black_frames": false, "srt_valid": true, "duration_<=58s": true, "upload_<=9.4MB": true, "sfx_<=7": true, "music_speech_-14_+-1.5": true, "music_pauses_-8_+-2.5_or_no_pauses": true, "true_peak_<=-1.4": true, "sfx_peak_<=vo_peak-6": true}, "pass": false}
+upload: {'path': '<VIDEO_OPS>/research/football100/v15/out/v15_04/v15_04-v15-upload.mp4', 'size_bytes': 8999565, 'size_mb': 9.0, 'le_9_4MB': True, 'video_kbps_target': 1171}

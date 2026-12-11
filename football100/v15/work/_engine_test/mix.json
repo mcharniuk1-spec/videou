@@ -1,0 +1,94 @@
+{
+ "mix": "v15/work/_engine_test/mix.wav",
+ "engine": "build15",
+ "duration_s": 57.733333333333334,
+ "voice_rms_dbfs": -12.44,
+ "voice_chain": "highpass=f=75:poles=2,deesser=i=0.45:m=0.6:f=0.55:s=o,equalizer=f=260:t=q:w=1.1:g=-1.5,equalizer=f=3400:t=q:w=0.9:g=2.5,equalizer=f=10000:t=h:w=0.7:g=1.0",
+ "sibilance_5_10k_db": {
+  "before": -18.42,
+  "after": -19.2
+ },
+ "music_vs_voice_db_in_speech": -14.12,
+ "music_vs_voice_db_in_pauses": -8.53,
+ "music_target_db": {
+  "speech": -14.0,
+  "pauses": -7.0
+ },
+ "music_level_correction_db": 0.0,
+ "music_rises_at_s": [
+  10.4,
+  14.907,
+  19.467,
+  20.0,
+  30.667,
+  37.0
+ ],
+ "music_rise_db": 3.0,
+ "music_sfx_dip_db": 2.0,
+ "duck": {
+  "attack_tau_s": 0.09,
+  "release_tau_s": 0.3,
+  "lookahead_s": 0.06
+ },
+ "music_file": "<VIDEO_OPS>/research/football100/v13/music/dot-digital-clouds.mp3",
+ "sfx": [
+  {
+   "name": "whoosh_soft",
+   "type": "whoosh_soft",
+   "t": 9.855,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -17.75
+  },
+  {
+   "name": "sub_drop",
+   "type": "sub_drop",
+   "t": 14.907,
+   "gain_db_rel_voice_rms": -18.0,
+   "peak_db_rel_vo_peak": -21.36,
+   "speech_cut_db": 0.36
+  },
+  {
+   "name": "mech_roll",
+   "type": "mech_roll",
+   "t": 25.399,
+   "gain_db_rel_voice_rms": -24.0,
+   "peak_db_rel_vo_peak": -17.7
+  },
+  {
+   "name": "whoosh_soft",
+   "type": "whoosh_soft",
+   "t": 36.414,
+   "gain_db_rel_voice_rms": -22.0,
+   "peak_db_rel_vo_peak": -17.75
+  },
+  {
+   "name": "ding",
+   "type": "card_ding",
+   "t": 44.11,
+   "gain_db_rel_voice_rms": -16.0,
+   "peak_db_rel_vo_peak": -19.69,
+   "voice_onset_s": 44.327,
+   "attack_s": 0.097,
+   "requested_t": 44.254,
+   "moved_earlier": true,
+   "speech_cut_db": 1.8
+  },
+  {
+   "name": "impact_hit",
+   "type": "impact_hit",
+   "t": 53.977,
+   "gain_db_rel_voice_rms": -18.0,
+   "peak_db_rel_vo_peak": -21.66
+  }
+ ],
+ "sfx_peak_rule_db": -6.0,
+ "loudnorm_pass1_in": {
+  "input_i": "-10.87",
+  "input_tp": "3.75",
+  "input_lra": "1.90"
+ },
+ "final_I_lufs": -14.0,
+ "final_TP_dbtp": -1.5,
+ "final_LRA": 1.7,
+ "final_sample_peak": 0.8418
+}
