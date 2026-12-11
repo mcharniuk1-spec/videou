@@ -86,6 +86,13 @@ def rows_from(path, edition, style, titles):
 def main():
     titles = load_titles()
     rows, seen = [], set()
+    # 020 was logged without an ID in published_v4.json; ID recovered from the live channel 2026-12-11.
+    rows.append({"story": "020", "edition": "v4", "youtube_id": "hjoYEpe96V4",
+                 "url": "https://www.youtube.com/shorts/hjoYEpe96V4",
+                 "title": "DEMBELE COST 105M, SOLD FOR 50.4M. WORTH IT? 🤔", "date": "2026-11-24",
+                 "visibility": "public", "style": "soft SFX, rising music, comic interludes",
+                 "ledger": "live channel (missing from publish/published_v4.json)"})
+    seen.add("hjoYEpe96V4")
     for path, ed, style in LEDGERS:
         for r in rows_from(path, ed, style, titles):
             if r["youtube_id"] in seen:

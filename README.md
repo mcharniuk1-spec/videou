@@ -6,11 +6,54 @@
 
 > **Медіафайлів (MP4, WAV, PNG-кадрів, музики) тут немає.** Вони займають ~375 ГБ і містять сторонні кадри без ліцензії. Скрипти відтворюють їх із джерел. Готові відео — на YouTube, посилання в [каталозі](catalog/YOUTUBE_PUBLISHED.md).
 
-## Коротко в цифрах
+## Результати каналу (знімок 2026-12-11)
+
+Канал **About Football** (`UCn0Kt7EZUh9RTzPsO_qpo4g`). Дані — публічні лічильники YouTube, зібрані `tools/fetch_channel_snapshot.sh`. Повні таблиці: [catalog/PERFORMANCE.md](catalog/PERFORMANCE.md) · сирі рядки: [catalog/performance.csv](catalog/performance.csv).
+
+| Показник | Значення |
+|---|---|
+| Публічних Shorts на каналі | **122** (каталог має 124 ID; 2 відео v10 зараз не видно на каналі) |
+| Перегляди | **39 742** · лайки **584** · коментарі **12** |
+| Медіана / середнє / максимум | **98,5** / **326** / **1 598** |
+| Відео ≥ 1 000 переглядів | **11** (ще 4 — 985–999) |
+| Період публікацій | 23.11 – 07.12.2026, 9 днів публікацій |
+
+![Median views by edition](catalog/charts/by_edition.svg)
+
+| Редакція | Відео | Перегляди | Медіана | Макс |
+|---|---|---|---|---|
+| v4 інтерлюдії | 10 | 7 737 | 842 | 1 531 |
+| v11 neon | 10 | 7 333 | 806 | 999 |
+| v7 ре-експорт | 10 | 5 406 | 422 | 985 |
+| **v13 DOT quiz** | 10 | 1 973 | 132 | **839 (Vinícius)** |
+| v9 комікс (short / full) | 20 | 1 639 | 79 / 50 | 263 |
+| v10 comic realism | 43 | 12 312 | 58 | **1 598** |
+| v1 cut-edit | 9 | 3 060 | 36 | 1 242 |
+| v12 BallBlitz | 10 | 282 | 21 | 79 |
+
+**Як читати:** медіана редакції сильно залежить від дня публікації. Чесне порівняння — лише відео одного дня:
+
+| День | Порівняння | Медіана |
+|---|---|---|
+| 05.12 | v11 neon (реальний футаж, історії) vs v12 BallBlitz (коефіцієнти, ринки) | **806** vs **21** |
+| 07.12 | **v13 DOT quiz** vs v10 (той самий день, 35 відео разом) | **132** vs **26** |
+
+### Головні висновки
+
+1. **Найкращий формат — v13 квіз із великим текстом.** Vinícius (p05, «90 days without a Madrid goal. Then he tied a legend») — 839 переглядів у день, коли 34 інших відео мали медіану 29. Це базовий формат для наступних відео.
+2. **Зірка в заголовку — головний драйвер.** Messi / Ronaldo / Yamal / Mbappé / Dembélé / Vinícius: медіана 416 проти 61 без них.
+3. **Число в заголовку допомагає:** медіана 145 з цифрою проти 62 без.
+4. **Реальний футаж обов'язковий.** Комікс без футажу (v9) і ринково-коефіцієнтний формат (v12) — найслабші.
+5. **Не викладати бекліг одним днем.** 35 відео 07.12 → медіана 29; 10 відео 02.12 → медіана 1 028 (той самий стиль v10).
+6. **Коментарі з'являються лише з квіз-питанням** (10 із 12 — на v13).
+
+Обмеження: без даних утримання, CTR і трафіку зі Studio; вибірка мала; свіжі відео ще ростуть. Для статей і контенту ці висновки розписані в [docs/FOR_ARTICLE_WRITERS.md](docs/FOR_ARTICLE_WRITERS.md).
+
+## Що зроблено (обсяги даних)
 
 | Що | Обсяг | Де |
 |---|---|---|
-| Опубліковані Shorts | **123 унікальні ID** у 9 редакціях стилю | [catalog/](catalog/YOUTUBE_PUBLISHED.md) |
+| Опубліковані Shorts | **124 ID** у 9 редакціях стилю (122 зараз публічні) | [catalog/](catalog/YOUTUBE_PUBLISHED.md) |
 | Сценарії першої програми | 100 сюжетів (+4 службові) | `football100/scripts/NNN.json` |
 | Новини, раунд 1 | 1 104 сирі → 800 дедуплікованих | `football100/news/`, `football100/db/f100.sqlite` |
 | Новини, раунд 2 (v10) | 2 118 статей → 2 042 події | `football100/v10/research/news/` |
@@ -22,14 +65,23 @@
 
 Точні схеми й походження кожного набору — у [docs/DATASET.md](docs/DATASET.md).
 
+## Для команди статей: з чого почати
+
+1. [docs/FOR_ARTICLE_WRITERS.md](docs/FOR_ARTICLE_WRITERS.md) — як ми аналізуємо дані, як пишемо, висновки, де дані.
+2. [catalog/PERFORMANCE.md](catalog/PERFORMANCE.md) — усі таблиці перформансу.
+3. `football100/v13/STORY_CRAFT.md` + `QUIZ_HOOK.md` — правила тексту.
+4. `football100/fdb.py` — пошук по новинах, корпусу й сценаріях.
+
 ## Карта репозиторію
 
 ```
 videou/
 ├── README.md                  ← ви тут
-├── catalog/                   ← каталог опублікованих Shorts (CSV + Markdown)
+├── catalog/                   ← каталог Shorts, PERFORMANCE.md, performance.csv, charts/
+├── data/                      ← знімки публічних лічильників каналу (JSONL)
 ├── docs/
 │   ├── ARCHITECTURE.md        ← пайплайн, потоки даних, інструменти
+│   ├── FOR_ARTICLE_WRITERS.md ← гайд для інтеграції в статті
 │   ├── METHODOLOGY.md         ← як писати, монтувати, перевіряти, публікувати
 │   ├── VIDEO_TYPES.md         ← 13 редакцій: методологія, стиль, файли, уроки
 │   ├── DATASET.md             ← усі дані: схеми, кількості, як запитувати
@@ -53,7 +105,8 @@ videou/
 ├── research/                  ← перший раунд дослідження YouTube + перші три відео (video_build)
 ├── video-operations/          ← загальний стек відеовиробництва (FFmpeg, HyperFrames,
 │                                Remotion, Palmier, CapCut, Resolve, fal), каталоги моделей
-└── tools/                     ← export_repo.py (як зібрано репо), build_catalog.py
+└── tools/                     ← export_repo.py, build_catalog.py, channel_stats.py,
+                                 fetch_channel_snapshot.sh
 ```
 
 Шлях `<VIDEO_OPS>` у файлах означає корінь робочої папки автора (`Video Operations`), `<MAXITO>` — зовнішній диск. Особисті абсолютні шляхи замінено на ці позначки.
@@ -73,7 +126,7 @@ flowchart LR
   F[Футаж<br/>yt-dlp, Wikimedia] --> E
   E --> Q[QC<br/>кадри, гучність, факти, права]
   Q --> U[Публікація<br/>YouTube Studio через браузер]
-  U --> L[Аналітика<br/>xlsx, PERFORMANCE_LOG]
+  U --> L[Аналітика<br/>channel_stats.py, PERFORMANCE.md]
   L --> S
 ```
 
@@ -91,7 +144,7 @@ flowchart LR
 | v10 | Comic realism / neo-synthwave | нові дані 1000×3, реальні кадри як основа | 45 |
 | v11 | Неон | неонові субтитри, лише реальні футбольні звуки | 10 |
 | v12 | BallBlitz-подібний | повноекранні кліпи, stat-картки, коефіцієнти | 10 |
-| v13 | DOT quiz | червона точка, A/B/C-квіз у хуку, Impact-субтитри | 10 |
+| v13 | DOT quiz | червона точка, A/B/C-квіз у хуку, Impact-субтитри, великий текст | 10 — **найкращий формат** |
 
 ## Як використати цей репозиторій
 
@@ -140,7 +193,7 @@ python3 build13.py <id>
 ### 4. Щоб покращити методологію
 
 - **Один змінний чинник за раз**, щонайменше 8 відео на варіант, результати < 1 000 переглядів вважати шумом (`v13/PLAYBOOK.md` §11).
-- Після публікації ведіть `v13/PERFORMANCE_LOG.md` (його ще не створено; колонки описано в `PLAYBOOK.md` §11) за 48 год і 7 днів, потім оновлюйте плейбук. Правила, які не підтвердились, видаляйте.
+- Після публікації знімайте статистику через 48 год і 7 днів (`tools/fetch_channel_snapshot.sh` + `tools/channel_stats.py`), потім оновлюйте плейбук. Правила, які не підтвердились, видаляйте.
 - Додайте нову редакцію як папку `football100/vNN/` з власними `BRIEF.md`, рушієм і журналом публікацій. Додайте ledger у `tools/build_catalog.py`.
 - Числовий чекер не бачить візуальних дефектів: перед публікацією дивіться контакт-шит кожного шоту (урок v9).
 
@@ -154,6 +207,10 @@ python3 build13.py <id>
 
 Як саме збиралося репо — `tools/export_repo.py` (фільтри, заміна шляхів, відсів підписаних URL).
 
+## Ліцензія
+
+Код — [MIT](LICENSE). Власні тексти, методології, сценарії й аналітика — [CC BY 4.0](LICENSE-CONTENT.md). Сторонні субтитри, новини, музика (лише назва + посилання) і футаж ліцензією не покриваються. Деталі — [docs/RIGHTS_AND_LIMITS.md](docs/RIGHTS_AND_LIMITS.md).
+
 ## Пов'язані репозиторії
 
 - [news_on_sport](https://github.com/mcharniuk1-spec/news_on_sport) — перша публікація (стан на 23.11.2026, v2). Її документи скопійовано в `docs/legacy_news_on_sport/`.
@@ -162,6 +219,6 @@ python3 build13.py <id>
 
 ## English summary
 
-**videou** is the complete text archive of the *About Football* YouTube Shorts project: an agent-driven pipeline (Claude Code, Codex, subagents) that harvested football news and a YouTube corpus, wrote fact-checked scripts, voiced them with Kokoro/ElevenLabs, edited them with ffmpeg/Palmier Pro/Remotion/HyperFrames and published **123 Shorts across 9 style editions**. The repo holds pipeline code, datasets (news, YouTube metadata/subtitles, frame notes, SQLite knowledge base, analytics workbook), prompts, per-edition style specs, agent logs and a catalogue of published videos. **No media files** are included (≈375 GB, uncleared third-party footage); scripts rebuild them.
+**videou** is the complete text archive of the *About Football* YouTube Shorts project: an agent-driven pipeline (Claude Code, Codex, subagents) that harvested football news and a YouTube corpus, wrote fact-checked scripts, voiced them with Kokoro/ElevenLabs, edited them with ffmpeg/Palmier Pro/Remotion/HyperFrames and published **124 Shorts across 9 style editions** (122 public on 2026-12-11: 39,742 views, median 98.5, best 1,598). Best format: the v13 DOT quiz (big text + A/B/C question); see [catalog/PERFORMANCE.md](catalog/PERFORMANCE.md) and [docs/FOR_ARTICLE_WRITERS.md](docs/FOR_ARTICLE_WRITERS.md). The repo holds pipeline code, datasets (news, YouTube metadata/subtitles, frame notes, SQLite knowledge base, analytics workbook), prompts, per-edition style specs, agent logs and a catalogue of published videos. **No media files** are included (≈375 GB, uncleared third-party footage); scripts rebuild them.
 
 Start with [docs/METHODOLOGY.md](docs/METHODOLOGY.md), [docs/VIDEO_TYPES.md](docs/VIDEO_TYPES.md) and [docs/DATASET.md](docs/DATASET.md). The most current rule set is `football100/v13/PLAYBOOK.md`.
