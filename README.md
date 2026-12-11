@@ -49,6 +49,17 @@
 
 Обмеження: без даних утримання, CTR і трафіку зі Studio; вибірка мала; свіжі відео ще ростуть. Для статей і контенту ці висновки розписані в [docs/FOR_ARTICLE_WRITERS.md](docs/FOR_ARTICLE_WRITERS.md).
 
+## Наступний крок: v14 і неопубліковані відео
+
+- `football100/v14/` — план наступної партії (документи, без рендерів):
+  - [README](football100/v14/README.md): що змінилося порівняно з v13;
+  - [аналіз каналу й конкурентів](football100/v14/CHANNEL_ANALYSIS.md) і [свіжі новини](football100/v14/NEWS_FRESH.md) (65 датованих подій);
+  - [100 ідей із референсами](football100/v14/RESEARCH_100.md);
+  - [10 детальних сценаріїв](football100/v14/TOP10_SCENARIOS.md) у 10 різних стилях, 5 із квізом;
+  - дизайн-система luxury-neon: [DESIGN_SYSTEM](football100/v14/design_system/DESIGN_SYSTEM.md), [SFX_LIBRARY](football100/v14/design_system/SFX_LIBRARY.md) (30 типів звуків), [MUSIC](football100/v14/design_system/MUSIC.md) (музика лише назвою й посиланням; мікс ≈ 20 % від голосу з ducking);
+  - [архітектура монтажу](football100/v14/MONTAGE_ARCHITECTURE.md): Palmier через MCP, Remotion, ffmpeg.
+- [football100/UNPUBLISHED_INVENTORY.md](football100/UNPUBLISHED_INVENTORY.md) — 165 готових неопублікованих рендерів (116 справжніх кандидатів): стиль, теги, актуальність, ідея адаптації, топ-10. Самі відео не викладаємо.
+
 ## Що зроблено (обсяги даних)
 
 | Що | Обсяг | Де |

@@ -1,0 +1,575 @@
+{
+ "id": "t14_01",
+ "title": "Mbappé needed 4 minutes. Arsenal had not done this since 1963",
+ "topic": "ARSENAL 2-4 MADRID",
+ "hook": {
+  "text": "MBAPPÉ NEEDED FOUR MINUTES.",
+  "source": "ESPN match report",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "dot-electro-dreams",
+  "start_s": 5.75,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S1 DOT CLASSIC XL",
+  "accent": "ember",
+  "accent_hex": "#FF5620",
+  "drift": 0.03
+ },
+ "quiz": {
+  "type": "date_or_count",
+  "question": "WHEN DID ARSENAL LAST CONCEDE 4 IN A HOME FIRST HALF?",
+  "question_short": "ARSENAL: LAST TIME?",
+  "options": [
+   {
+    "key": "A",
+    "text": "1987"
+   },
+   {
+    "key": "B",
+    "text": "2008"
+   },
+   {
+    "key": "C",
+    "text": "1963"
+   }
+  ],
+  "correct": "C",
+  "answer_text": "1963",
+  "answer_source": "ESPN, 9 Dec 2026 (“for the first time since October 1963”)",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Kylian Mbappé needed four minutes to break Arsenal.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "UEFA/BT Sport/Real Madrid official highlights, Arsenal 2-4 Real Madrid, 9 Dec 2026",
+      "moment": "Mbappé opener, strike + celebration",
+      "tc": "~2'"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 3.13,
+    "words": 8
+   },
+   "v14_text": {
+    "hook": "MBAPPÉ NEEDED FOUR MINUTES.",
+    "status": "CONFIRMED",
+    "sub": "Champions League · 9 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "посадка хук-тайтлу на перше слово",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 2,
+   "vo": "When did Arsenal last concede four in a home first half? A, nineteen eighty-seven. B, two thousand and eight. C, nineteen sixty-three.",
+   "lead_s": 0.08,
+   "gap_s": 0.9,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "same highlights",
+      "moment": "Arsenal players heads down after 2nd goal",
+      "tc": "~4'"
+     }
+    },
+    {
+     "clip": "03",
+     "plan": {
+      "source": "same",
+      "moment": "Arteta on touchline",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 3.13,
+    "t1": 12.11,
+    "words": 22
+   },
+   "v14_text": {
+    "quiz_card": "WHEN DID ARSENAL LAST CONCEDE 4 IN A HOME FIRST HALF?",
+    "options": "A 1987 · B 2008 · C 1963"
+   },
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "when": "at A/B/C",
+     "purpose": "по 1 тіку на появу кожного рядка (-28 dB)",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "Arsenal arrived top of the league. Madrid arrived five from five in Europe.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "Premier League official / Arsenal archive, Nov–Dec 2026",
+      "moment": "Arsenal celebration earlier this season",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "05",
+     "plan": {
+      "source": "UEFA archive",
+      "moment": "Madrid team line-up pre-match, 9 Dec",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 12.11,
+    "t1": 17.06,
+    "words": 13
+   },
+   "v14_text": {
+    "kicker": "Before kick-off",
+    "hero": "5/5",
+    "sub": "Madrid in the league phase · UEFA · 9 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "halftone"
+   },
+   "hero": {
+    "kicker": "Before kick-off",
+    "word": "5/5",
+    "sub": "Madrid in the league phase · UEFA · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Inside four minutes it was two-nil: Mbappé, then Diomande after Camavinga's run.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "official highlights",
+      "moment": "Camavinga run + Diomande tap-in",
+      "tc": "~4'"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 17.06,
+    "t1": 21.64,
+    "words": 12
+   },
+   "v14_text": {
+    "kicker": "Minute four",
+    "hero": "2-0",
+    "sub": "ESPN · 9 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "hero": {
+    "kicker": "Minute four",
+    "word": "2-0",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "dot_wipe на межі біту",
+     "gain": -22
+    },
+    {
+     "name": "crowd_swell",
+     "when": "goal frame",
+     "purpose": "лише якщо звук трансляції вимкнено; -20 dB",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Minute nineteen: one Valverde long ball, Mbappé outran Konsa and finished. Mourinho's verdict: crazy, crazy.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "official highlights",
+      "moment": "Valverde ball → Mbappé solo → finish",
+      "tc": "19'"
+     }
+    },
+    {
+     "clip": "08",
+     "plan": {
+      "source": "TNT Sports post-match (ref 8bH3oPVvWm4)",
+      "moment": "Mourinho \"crazy, crazy\" — 1.2 s, captioned",
+      "tc": "post-match"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 21.64,
+    "t1": 27.31,
+    "words": 15
+   },
+   "v14_text": {
+    "kicker": "The solo goal",
+    "hero": "19'",
+    "sub": "Mourinho to TNT · 9 Dec 2026"
+   },
+   "hero": {
+    "kicker": "The solo goal",
+    "word": "19'",
+    "sub": "Mourinho to TNT · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "ball_kick",
+     "when": "strike frame",
+     "purpose": "тільки якщо в кліпі немає власного звуку удару; -14 dB",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "Ødegaard and Gyökeres pulled two back, then Bellingham scored on half-time. Four conceded before the break.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "official highlights",
+      "moment": "Ødegaard 13' / Gyökeres 38' quick pair",
+      "tc": "13', 38'"
+     }
+    },
+    {
+     "clip": "10",
+     "plan": {
+      "source": "official highlights",
+      "moment": "Bellingham 45' goal",
+      "tc": "45'"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 27.31,
+    "t1": 33.35,
+    "words": 16
+   },
+   "v14_text": {
+    "kicker": "Half-time",
+    "hero": "2-4",
+    "sub": "ESPN · 9 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "streak"
+   },
+   "hero": {
+    "kicker": "Half-time",
+    "word": "2-4",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "Madrid are six from six. Arsenal are winless in six, out of the top eight, and somehow still four points clear in the league.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "UEFA",
+      "moment": "Madrid players at full time",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "12",
+     "plan": {
+      "source": "Sky/PL graphics-free shot",
+      "moment": "Emirates empty seats / Arteta walking off",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 33.35,
+    "t1": 42.3,
+    "words": 24
+   },
+   "v14_text": {
+    "kicker": "The table",
+    "hero": "+4",
+    "sub": "PL table after 14 games · ESPN · 11 Dec 2026"
+   },
+   "hero": {
+    "kicker": "The table",
+    "word": "+4",
+    "sub": "PL table after 14 games · ESPN · 11 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "13",
+     "plan": {
+      "source": "same",
+      "moment": "Mbappé freeze, slow push-in",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 42.3,
+    "t1": 43.97,
+    "words": 4
+   },
+   "v14_text": {}
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "13",
+     "plan": {
+      "source": "same",
+      "moment": "freeze continues (hourglass)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 43.97,
+    "t1": 46.47,
+    "words": 0
+   },
+   "v14_text": {},
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "The answer is C. Nineteen sixty-three. Sixty-three years, gone in forty-five minutes.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "14",
+     "plan": {
+      "source": "archive photo/clip of Highbury 1963 — only if public-domain/licensed; else halftone typographic card",
+      "moment": "1963 card",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 46.47,
+    "t1": 51.06,
+    "words": 12
+   },
+   "v14_text": {
+    "answer": "C · 1963",
+    "sub": "ESPN · 9 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "when": "reveal-0.15",
+     "purpose": "-16 dB, атака до голосу",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Did you pick C?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo of frame 1 (loop)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 51.06,
+    "t1": 53.93,
+    "words": 4
+   },
+   "v14_text": {}
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n01",
+   "name": "ESPN match report",
+   "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "claim": "n02",
+   "name": "ESPN Mbappé goal / Mourinho",
+   "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
+   "date": "2026-12-10",
+   "show": true
+  },
+  {
+   "claim": "n03",
+   "name": "ESPN Arsenal winless six",
+   "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league",
+   "date": "2026-12-09",
+   "show": false
+  },
+  {
+   "claim": "n61",
+   "name": "ESPN PL table",
+   "url": "https://www.espn.com/soccer/standings/_/league/eng.1",
+   "date": "2026-12-11",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Premier League official / Arsenal archive, Nov–Dec 2026",
+  "Sky/PL graphics-free shot",
+  "TNT Sports post-match (ref 8bH3oPVvWm4)",
+  "UEFA",
+  "UEFA archive",
+  "UEFA/BT Sport/Real Madrid official highlights, Arsenal 2-4 Real Madrid, 9 Dec 2026",
+  "archive photo/clip of Highbury 1963 — only if public-domain/licensed; else halftone typographic card",
+  "official highlights",
+  "same",
+  "same highlights"
+ ],
+ "v14": {
+  "logline": "Mbappé і Мадрид забивають Арсеналу 4 голи в першому таймі на «Емірейтс» — уперше вдома з жовтня 1963; глядач угадує рік.",
+  "why_now": "Матч 9 грудня 2026 (2 дні тому); Mbappé — топ-герой каналу (медіана 707); Арсенал — лідер АПЛ, UK-аудиторія.",
+  "heroes": "Kylian Mbappé (головний), Jude Bellingham, Yan Diomande, Mikel Arteta, José Mourinho",
+  "format": "news/result + quiz (v13 DOT формула)",
+  "distinct_element": "Найближче до Vinícius p05: ink-панелі, червона крапка, hero-слова 260 px (на 30 % більші за v13), A/B/C quiz; унікальний елемент — хафтон-флешбек «1963» (чорно-білий растр) і великий лічильник років 1963→2026.",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/VWyiCc129zY",
+    "label": "About Football p05 (own), 2026-12-07, 839",
+    "what": "весь каркас: claim → A/B/C → story → lock-in → 2.5 с тиші → reveal; quiz-картка з пігулкою; hero-слова з крапкою",
+    "ours": "беремо як є, але hero-шрифт Anton 260 px замість Poppins 200, пігулка питання — вище (y 150–230), кожна відповідь має неонову обводку ember 2 px з glow 12 px"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/4nVlKgzaY0U",
+    "label": "UEFA «Mbappé cooked», 2026-12-10, 1.46M, 11 s",
+    "what": "однокадровий payoff: дриблінг повністю в кадрі, без склейок, реакція в назві",
+    "ours": "для голу 19': один безперервний шот 3.5 с, speed-ramp 1.0→0.55 за 0.4 с до удару, ball_marker на Mbappé; без склейки всередині дії"
+   }
+  ],
+  "music_cue": {
+   "track": "dot-electro-dreams",
+   "title": "Electro Dreams",
+   "artist": "Arulo",
+   "bpm": 120,
+   "link": "https://mixkit.co/free-stock-music/tag/electronic/",
+   "file": "v13/music/dot-electro-dreams.mp3",
+   "licence": "Mixkit Stock Music Free License, no attribution",
+   "mood": "minimal tech pulse, build+drop",
+   "start_s": 5.75,
+   "plan": "drop (15.75 s у треку) лягає на 10.0 s відео — момент «2-0 за 4 хвилини»; другий підйом — у think-паузі (+6 dB гап-рівень), стоп-хіт на reveal."
+  },
+  "publish": {
+   "title": "Mbappé needed 4 minutes. Arsenal had not done this since 1963",
+   "description": "Real Madrid scored four first-half goals at the Emirates on 9 Dec 2026. Guess the year before the end.\nSources: ESPN, 9 Dec 2026 (match report); ESPN, 10 Dec 2026 (Mourinho quote); PL table via ESPN, 11 Dec 2026.\nFootage: short excerpts for news reporting and commentary; rights remain with the owners.\nMusic: \"Electro Dreams\" — Arulo (Mixkit).",
+   "tags": [
+    "Mbappe",
+    "Real Madrid",
+    "Arsenal",
+    "Champions League",
+    "Bellingham",
+    "Arteta",
+    "football quiz",
+    "shorts"
+   ],
+   "pinned": "Did you get it before the reveal? A, B or C 👇 Next quiz drops tomorrow."
+  },
+  "rights_notes": "Матчеві кадри — короткі (≤ 3.5 с) уривки офіційних хайлайтів UEFA/клубів для новинного коментаря; не більше 6 уривків, без звуку коментатора довше 1 с; 1963 — лише ліцензоване/PD фото, інакше типографічна картка. Content ID-ризик: середній (UEFA). Цитата Mourinho — 1.2 с з TNT із підписом джерела.",
+  "est_duration_s": 53.93,
+  "vo_words": 130,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

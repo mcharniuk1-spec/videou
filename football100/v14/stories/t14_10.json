@@ -1,0 +1,545 @@
+{
+ "id": "t14_10",
+ "title": "United fans blocked the bus. How late did kick-off start?",
+ "topic": "UNITED · PROTEST",
+ "hook": {
+  "text": "UNITED COULD NOT REACH THEIR OWN STADIUM.",
+  "source": "ESPN Neville / protest",
+  "date": "2026-12-07"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-05",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "orch-aggressor",
+  "start_s": 0.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S10 CONTROL ROOM TICKER",
+  "accent": "amber",
+  "accent_hex": "#FFAA1E",
+  "drift": 0.03
+ },
+ "quiz": {
+  "type": "number",
+  "question": "HOW LATE DID KICK-OFF START?",
+  "question_short": "DELAY: HOW LONG?",
+  "options": [
+   {
+    "key": "A",
+    "text": "25 MIN"
+   },
+   {
+    "key": "B",
+    "text": "95 MIN"
+   },
+   {
+    "key": "C",
+    "text": "45 MIN"
+   }
+  ],
+  "correct": "B",
+  "answer_text": "95 MINUTES",
+  "answer_source": "ESPN, 7 Dec 2026",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Manchester United's players could not get to their own stadium.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "broadcaster/news agency clip (Sky/PA) of bus blocked, 5 Dec 2026 — licensed or ≤2 s",
+      "moment": "fans around team bus",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 3.86,
+    "words": 10
+   },
+   "v14_text": {
+    "hook": "UNITED COULD NOT REACH THEIR OWN STADIUM.",
+    "status": "CONFIRMED",
+    "sub": "ESPN · 7 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "хук",
+     "gain": -18
+    },
+    {
+     "name": "clock_tick",
+     "when": "ticker in",
+     "purpose": "тік таймера, -28 dB, лише 2 с",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 2,
+   "vo": "How late did kick-off against Coventry start? A, twenty-five minutes. B, ninety-five. C, forty-five.",
+   "lead_s": 0.08,
+   "gap_s": 0.9,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Old Trafford exterior/stands waiting",
+      "moment": "empty pitch, crowd waiting",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 3.86,
+    "t1": 9.93,
+    "words": 14
+   },
+   "v14_text": {
+    "quiz_card": "HOW LATE DID KICK-OFF START?",
+    "options": "A 25 MIN · B 95 MIN · C 45 MIN"
+   },
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "when": "at A/B/C",
+     "purpose": "-28 dB",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "On the fifth of December, a fan group blocked the team bus at Carrington, then again on the road to Old Trafford.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "news clip",
+      "moment": "bus surrounded, Carrington",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "04",
+     "plan": {
+      "source": "news clip",
+      "moment": "road blockade",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 9.93,
+    "t1": 18.15,
+    "words": 22
+   },
+   "v14_text": {
+    "kicker": "5 December",
+    "hero": "BLOCKED",
+    "sub": "ESPN · 7 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "streak"
+   },
+   "hero": {
+    "kicker": "5 December",
+    "word": "BLOCKED",
+    "sub": "ESPN · 7 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "chant_bed",
+     "when": "crowd",
+     "purpose": "натуральний гул/скандування -26 dB, 2 с",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Two police officers were injured. Avram Glazer said he does not blame the fans.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "news clip",
+      "moment": "police line (no injured persons shown)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 18.15,
+    "t1": 23.46,
+    "words": 14
+   },
+   "v14_text": {
+    "kicker": "Owner",
+    "hero": "\"NO BLAME\"",
+    "sub": "Avram Glazer via ESPN · 7 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Owner",
+    "word": "\"NO BLAME\"",
+    "sub": "Avram Glazer via ESPN · 7 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "When the game finally started, United won three-one. Pochettino's first win, and their first league win since August.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "PL highlights Man United 3-1 Coventry",
+      "moment": "Cunha / Fernandes goals",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "07",
+     "plan": {
+      "source": "same",
+      "moment": "Pochettino fist pump",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 23.46,
+    "t1": 30.22,
+    "words": 18
+   },
+   "v14_text": {
+    "kicker": "Result",
+    "hero": "3-1",
+    "sub": "v Coventry · ESPN · 5 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "hero": {
+    "kicker": "Result",
+    "word": "3-1",
+    "sub": "v Coventry · ESPN · 5 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "crowd_swell",
+     "when": "goal",
+     "purpose": "-22 dB",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "The table is still brutal: nineteenth, eleven points, and a club-record seventeen games without a clean sheet.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "typographic table",
+      "moment": "PL bottom three, red zone",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 30.22,
+    "t1": 36.63,
+    "words": 17
+   },
+   "v14_text": {
+    "kicker": "Table",
+    "hero": "19th",
+    "sub": "ESPN · 10 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Table",
+    "word": "19th",
+    "sub": "ESPN · 10 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "And the new hundred-thousand-seat stadium? Lord Coe says it goes ahead even if they go down.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Man United/Foster + Partners official renders",
+      "moment": "stadium render (credited)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 36.63,
+    "t1": 42.66,
+    "words": 16
+   },
+   "v14_text": {
+    "kicker": "Lord Coe",
+    "hero": "100,000",
+    "sub": "seats · ESPN (PA) · 9 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Lord Coe",
+    "word": "100,000",
+    "sub": "seats · ESPN (PA) · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "same",
+      "moment": "stands freeze; timer frozen",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 42.66,
+    "t1": 44.34,
+    "words": 4
+   },
+   "v14_text": {}
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "same",
+      "moment": "timer blinks",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 44.34,
+    "t1": 46.84,
+    "words": 0
+   },
+   "v14_text": {},
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "The answer is B. Ninety-five minutes. Longer than the match itself.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "bus, timer reads 95:00",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 46.84,
+    "t1": 51.06,
+    "words": 11
+   },
+   "v14_text": {
+    "answer": "B · 95 MIN",
+    "sub": "ESPN · 7 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "when": "reveal-0.15",
+     "purpose": "-16 dB",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Protest that works, or protest that hurts the team?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo frame 1",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 51.06,
+    "t1": 55.75,
+    "words": 9
+   },
+   "v14_text": {}
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n15",
+   "name": "ESPN Neville / protest",
+   "url": "https://www.espn.com/soccer/story/_/id/50712806/gary-neville-man-united-fan-protest-coventry-bus-training",
+   "date": "2026-12-07",
+   "show": true
+  },
+  {
+   "claim": "n14",
+   "name": "ESPN 3-1 Coventry",
+   "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
+   "date": "2026-12-05",
+   "show": true
+  },
+  {
+   "claim": "n16",
+   "name": "ESPN United record",
+   "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
+   "date": "2026-12-10",
+   "show": false
+  },
+  {
+   "claim": "n17",
+   "name": "ESPN (PA) Lord Coe",
+   "url": "https://www.espn.com/soccer/story/_/id/50729832/man-united-old-trafford-lord-coe",
+   "date": "2026-12-09",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Man United/Foster + Partners official renders",
+  "Old Trafford exterior/stands waiting",
+  "PL highlights Man United 3-1 Coventry",
+  "broadcaster/news agency clip (Sky/PA) of bus blocked, 5 Dec 2026 — licensed or ≤2 s",
+  "news clip",
+  "same",
+  "typographic table"
+ ],
+ "v14": {
+  "logline": "Фанати Юнайтед заблокували автобус команди — старт матчу з Ковентрі затримали; глядач угадує, на скільки.",
+  "why_now": "5 грудня + наслідки (рекорд без «сухих», стадіон за £-млрд «навіть у разі вильоту» 8–9 грудня); Rio Ferdinand 7 грудня підтримав протест — подкасти гудуть.",
+  "heroes": "Manchester United fans, Mauricio Pochettino, Avram Glazer, Lord Coe",
+  "format": "conflict + quiz",
+  "distinct_element": "«Диспетчерська»: таймер 00:00→95:00, що біжить, біжучий рядок LIVE (amber), рамка як у камер спостереження з таймкодом у куті, легкі скан-лінії 3 %; quiz-картка стилізована під табло затримки рейсів.",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/JqiKio6Jpzk",
+    "label": "Men in Blazers «Pochettino's conversation with a Man United fan protesting», 2026-12-05, 161k, 70 s",
+    "what": "конфлікт: тренер і протестувальник, реальний момент",
+    "ours": "показуємо зіткнення першим кадром (автобус/фанати), підписи «хто є хто», джерело й дата"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/_s0YEHTZfJo",
+    "label": "talkSPORT «The Glazers WILL SELL Man United in 2027», 2026-12-08, 144k, 22 s",
+    "what": "гостра заява + CAPS-заголовок",
+    "ours": "біжучий рядок LIVE з ключовими фактами; заяви — лише з позначкою статусу"
+   }
+  ],
+  "music_cue": {
+   "track": "orch-aggressor",
+   "title": "Aggressor",
+   "artist": "Kevin MacLeod",
+   "bpm": 150,
+   "link": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700051",
+   "file": "v13/music/orch-aggressor.mp3",
+   "licence": "CC BY 4.0 — attribution REQUIRED: \"Aggressor\" Kevin MacLeod (incompetech.com), Licensed under CC BY 4.0",
+   "mood": "orchestral tension, 150 BPM locked grid",
+   "start_s": 0.0,
+   "plan": "оркестрова напруга 150 BPM; таймер «тікає» на восьмих; ducking −14 dB; у think — тільки струнний остінато (гап-рівень), без ударних."
+  },
+  "publish": {
+   "title": "United fans blocked the bus. How late did kick-off start?",
+   "description": "Man United v Coventry, 5 Dec 2026: the protest, the result, the table. Guess the delay before the end.\nSources: ESPN, 5–10 Dec 2026; ESPN (PA), 9 Dec 2026 (Lord Coe).\nMusic: \"Aggressor\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+   "tags": [
+    "Man United",
+    "Pochettino",
+    "Glazers",
+    "Old Trafford",
+    "Coventry",
+    "fan protest",
+    "football quiz",
+    "shorts"
+   ],
+   "pinned": "Protest that works, or protest that hurts the team? 👇"
+  },
+  "rights_notes": "Протестні кадри — агенційні/новинні, лише короткі уривки або ліцензовані; не показувати травмованих поліцейських і впізнавані обличчя приватних осіб крупно (блюр). Не закликати до протестів. Рендери стадіону — з офіційного релізу з підписом.",
+  "est_duration_s": 55.75,
+  "vo_words": 135,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

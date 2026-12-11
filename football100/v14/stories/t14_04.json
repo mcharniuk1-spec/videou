@@ -1,0 +1,525 @@
+{
+ "id": "t14_04",
+ "title": "Messi scored in 7 straight World Cup games. How many goals in 2026?",
+ "topic": "MESSI · 2026",
+ "hook": {
+  "text": "MESSI SCORED IN SEVEN STRAIGHT WORLD CUP GAMES.",
+  "source": "ESPN Messi 2026 tracker",
+  "date": "2026-11-27"
+ },
+ "status": {
+  "tag": "REPORTED",
+  "color": "#FFAA1E"
+ },
+ "news_date": "2026-12-10",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "dot-digital-clouds",
+  "start_s": 10.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S4 SPLIT-FLAP LEDGER",
+  "accent": "ice",
+  "accent_hex": "#5CE1FF",
+  "drift": 0.03
+ },
+ "quiz": {
+  "type": "number",
+  "question": "HOW MANY GOALS DID MESSI SCORE IN 2026?",
+  "question_short": "MESSI 2026 GOALS?",
+  "options": [
+   {
+    "key": "A",
+    "text": "29"
+   },
+   {
+    "key": "B",
+    "text": "41"
+   },
+   {
+    "key": "C",
+    "text": "52"
+   }
+  ],
+  "correct": "B",
+  "answer_text": "41",
+  "answer_source": "ESPN Messi 2026 tracker, 27 Nov 2026 (REPORTED tally: 49 games, 41 goals, 19 assists)",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Lionel Messi scored in seven straight World Cup games. He still lost the final.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "FIFA official World Cup 2026 highlights",
+      "moment": "Messi goal montage 3 × 0.7 s",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "02",
+     "plan": {
+      "source": "FIFA",
+      "moment": "final whistle, Spain celebrate, Messi walking",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 5.31,
+    "words": 14
+   },
+   "v14_text": {
+    "hook": "MESSI SCORED IN 7 STRAIGHT WORLD CUP GAMES.",
+    "status": "REPORTED",
+    "sub": "ESPN tracker · 27 Nov 2026"
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "хук",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 2,
+   "vo": "So how many goals did he score in twenty twenty-six? A, twenty-nine. B, forty-one. C, fifty-two.",
+   "lead_s": 0.08,
+   "gap_s": 0.9,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "Inter Miami official",
+      "moment": "Messi celebration MLS 2026",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 5.31,
+    "t1": 12.11,
+    "words": 16
+   },
+   "v14_text": {
+    "quiz_card": "HOW MANY GOALS DID MESSI SCORE IN 2026?",
+    "options": "A 29 · B 41 · C 52"
+   },
+   "sfx": [
+    {
+     "name": "split_flap",
+     "when": "at A/B/C",
+     "purpose": "перегортання кожного рядка -26 dB",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "This summer he became the outright all-time World Cup top scorer.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "FIFA",
+      "moment": "record goal + scoreboard",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 12.11,
+    "t1": 16.33,
+    "words": 11
+   },
+   "v14_text": {
+    "kicker": "World Cup",
+    "hero": "No.1",
+    "sub": "All-time scorer · ESPN · 27 Nov 2026"
+   },
+   "transition_in": {
+    "kind": "card"
+   },
+   "hero": {
+    "kicker": "World Cup",
+    "word": "No.1",
+    "sub": "All-time scorer · ESPN · 27 Nov 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Then, on the nineteenth of July, Spain beat Argentina one-nil after extra time.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "FIFA",
+      "moment": "Spain winner in extra time",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "06",
+     "plan": {
+      "source": "FIFA",
+      "moment": "Messi on knees / medal walk",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 16.33,
+    "t1": 21.28,
+    "words": 13
+   },
+   "v14_text": {
+    "kicker": "19 July",
+    "hero": "0-1",
+    "sub": "Final, a.e.t. · ESPN · 27 Nov 2026"
+   },
+   "hero": {
+    "kicker": "19 July",
+    "word": "0-1",
+    "sub": "Final, a.e.t. · ESPN · 27 Nov 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "crowd_groan",
+     "when": "winner frame",
+     "purpose": "-22 dB, тільки якщо звук трансляції вимкнено",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Back in Miami, the playoffs lasted two games: three-nil and one-nil defeats to Columbus.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "MLS official highlights",
+      "moment": "Columbus v Miami, 21 & 27 Nov",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 21.28,
+    "t1": 26.59,
+    "words": 14
+   },
+   "v14_text": {
+    "kicker": "MLS playoffs",
+    "hero": "0-3 · 0-1",
+    "sub": "v Columbus · ESPN · 10 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "streak"
+   },
+   "hero": {
+    "kicker": "MLS playoffs",
+    "word": "0-3 · 0-1",
+    "sub": "v Columbus · ESPN · 10 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "Forty-nine games this year, and nineteen assists on top.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Inter Miami/Argentina archive",
+      "moment": "Messi assist montage 3 × 0.6 s",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 26.59,
+    "t1": 30.08,
+    "words": 9
+   },
+   "v14_text": {
+    "kicker": "2026",
+    "hero": "49",
+    "sub": "games · 19 assists · ESPN · 27 Nov 2026"
+   },
+   "hero": {
+    "kicker": "2026",
+    "word": "49",
+    "sub": "games · 19 assists · ESPN · 27 Nov 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "split_flap",
+     "when": "hero",
+     "purpose": "",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "Now Miami are still negotiating with Luis Suárez, who is thirty-nine and produced seventeen goals and twelve assists.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Inter Miami official",
+      "moment": "Messi & Suárez celebrating together",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 30.08,
+    "t1": 36.85,
+    "words": 18
+   },
+   "v14_text": {
+    "kicker": "Still talking",
+    "hero": "SUÁREZ",
+    "sub": "17G 12A · ESPN · 10 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Still talking",
+    "word": "SUÁREZ",
+    "sub": "17G 12A · ESPN · 10 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "Inter Miami",
+      "moment": "Messi close-up freeze",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 36.85,
+    "t1": 38.52,
+    "words": 4
+   },
+   "v14_text": {}
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "10",
+     "plan": {
+      "source": "same",
+      "moment": "freeze; split-flap board idles",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 38.52,
+    "t1": 41.02,
+    "words": 0
+   },
+   "v14_text": {},
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "The answer is B. Forty-one goals in forty-nine games. At thirty-nine.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "same",
+      "moment": "Messi celebration",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 41.02,
+    "t1": 45.24,
+    "words": 11
+   },
+   "v14_text": {
+    "answer": "B · 41",
+    "sub": "ESPN tracker · 27 Nov 2026"
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "when": "reveal-0.15",
+     "purpose": "-16 dB",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Rate his year out of ten.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo frame 1",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 45.24,
+    "t1": 48.84,
+    "words": 6
+   },
+   "v14_text": {}
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n31",
+   "name": "ESPN Messi 2026 tracker",
+   "url": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats",
+   "date": "2026-11-27",
+   "show": true
+  },
+  {
+   "claim": "n30",
+   "name": "ESPN Suárez negotiations",
+   "url": "https://www.espn.com/soccer/story/_/id/50746442/inter-miami-negotiations-luis-suarez-new-contract",
+   "date": "2026-12-10",
+   "show": true
+  }
+ ],
+ "footage_credits": [
+  "FIFA",
+  "FIFA official World Cup 2026 highlights",
+  "Inter Miami",
+  "Inter Miami official",
+  "Inter Miami/Argentina archive",
+  "MLS official highlights",
+  "same"
+ ],
+ "v14": {
+  "logline": "Рік Messi: рекорд чемпіонатів світу, програний фінал Іспанії, виліт Маямі в плей-оф — і скільки голів за рік?",
+  "why_now": "Підсумок року (ESPN tracker 27 Nov), новина про переговори Маямі з Suárez 10 грудня; Messi — медіана 503 на каналі.",
+  "heroes": "Lionel Messi (головний), Luis Suárez, Argentina, Spain",
+  "format": "personal story / season ledger + quiz",
+  "distinct_element": "Табло з механічними пластинками (split-flap) у кольорі ice-blue: усі числа «перегортаються»; рядки сезону складаються в «гросбух» 2026; quiz-варіанти теж на пластинках.",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/PYdxBlPGBz4",
+    "label": "GOAL «Harry Kane's legendary football knockout game», 2026-10-27, 2.37M, 57 s",
+    "what": "швидкий ритм питань, варіанти один за одним, рішення без пауз",
+    "ours": "варіанти A/B/C читаються в рівному ритмі 0.9 с, кожен перегортається пластинкою; рядки сезону — так само швидко"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/0ZvqqGgtCk4",
+    "label": "ESPN FC «Messi on extending his Inter Miami contract», 2026-12-08, 26k",
+    "what": "реакція Messi на питання про контракт",
+    "ours": "1.2 с реакції як фінальний «emotion shot» перед lock-in (з підписом джерела) — якщо Content ID дозволить; інакше архів Маямі"
+   }
+  ],
+  "music_cue": {
+   "track": "dot-digital-clouds",
+   "title": "Digital Clouds",
+   "artist": "Alejandro Magaña (A. M.)",
+   "bpm": 129,
+   "link": "https://mixkit.co/free-stock-music/tag/electronic/",
+   "file": "v13/music/dot-digital-clouds.mp3",
+   "licence": "Mixkit Stock Music Free License, no attribution",
+   "mood": "bright tech house; used on p05 Vinícius (839)",
+   "start_s": 10.0,
+   "plan": "трек p05 (найкраще відео); drop (29.9 s) — на 19.9 s відео = «Spain beat Argentina»: удар музики на поразці; гап-рівень у think; reveal — без нового хіта, лише ding."
+  },
+  "publish": {
+   "title": "Messi scored in 7 straight World Cup games. How many goals in 2026?",
+   "description": "Record, final, playoffs: Messi's 2026 in 50 seconds. Guess his goal total before the end.\nSources: ESPN Messi 2026 tracker, 27 Nov 2026; ESPN (Suárez talks), 10 Dec 2026.\nFootage: short excerpts for commentary; rights with owners.\nMusic: \"Digital Clouds\" — Alejandro Magaña (Mixkit).",
+   "tags": [
+    "Messi",
+    "Inter Miami",
+    "Argentina",
+    "World Cup",
+    "Suarez",
+    "MLS",
+    "football quiz",
+    "shorts"
+   ],
+   "pinned": "Your rating for Messi's 2026: out of 10 👇"
+  },
+  "rights_notes": "Кадри FIFA World Cup — високий Content ID-ризик: ≤ 2.5 с на уривок, максимум 4 уривки FIFA, решта — MLS/Inter Miami. Альтернатива: фото з ліцензією + typographic. Статус підсумку — REPORTED (трекер ESPN).",
+  "est_duration_s": 48.84,
+  "vo_words": 116,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

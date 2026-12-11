@@ -1,0 +1,396 @@
+{
+ "id": "t14_06",
+ "title": "Emi Martínez spent six years at Villa. His verdict on Birmingham: a cemetery",
+ "topic": "EMI MARTÍNEZ",
+ "hook": {
+  "text": "\"BIRMINGHAM IS A CEMETERY.\"",
+  "source": "ESPN Emi Martínez",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "REPORTED",
+  "color": "#FFAA1E"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "latin-a-sexy-assassin",
+  "start_s": 0.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S6 PAPER QUOTE-STAMP",
+  "accent": "ember-on-paper",
+  "accent_hex": "#FF5620",
+  "drift": 0.03
+ },
+ "quiz": null,
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Emi Martínez spent six seasons at Aston Villa. His review of Birmingham: a cemetery.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Aston Villa official archive",
+      "moment": "Martínez save + celebration at Villa Park",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 5.31,
+    "words": 14
+   },
+   "v14_text": {
+    "hook": "\"BIRMINGHAM IS A CEMETERY.\"",
+    "status": "REPORTED",
+    "sub": "Agustín Creevy YouTube via ESPN · 9 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "stamp_thud",
+     "when": "0.00",
+     "purpose": "штамп цитати, -16 dB",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "The Chelsea goalkeeper said it on Agustín Creevy's YouTube channel: a cemetery, very ugly.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Chelsea official 2026-27",
+      "moment": "Martínez in Chelsea kit, training",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 5.31,
+    "t1": 10.62,
+    "words": 14
+   },
+   "v14_text": {
+    "quote": "\"A cemetery, very ugly.\"",
+    "sub": "ESPN · 9 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "card"
+   },
+   "sfx": [
+    {
+     "name": "paper_flip",
+     "when": "quote card",
+     "purpose": "-24 dB",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "He says he prefers London, and would never stay in England after he retires. Not exactly a tourism advert.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "B-roll London skyline (licensed stock, e.g. Pexels)",
+      "moment": "London",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "04",
+     "plan": {
+      "source": "B-roll Birmingham city centre (licensed stock)",
+      "moment": "Birmingham",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 10.62,
+    "t1": 17.75,
+    "words": 19
+   },
+   "v14_text": {
+    "split": "BIRMINGHAM | LONDON",
+    "sub": "ESPN · 9 Dec 2026"
+   }
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "This is the man who won the World Cup, and the Golden Glove, while playing for Villa.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "FIFA 2022 archive",
+      "moment": "Martínez with Golden Glove / final save",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 17.75,
+    "t1": 24.15,
+    "words": 17
+   },
+   "v14_text": {
+    "kicker": "2022",
+    "hero": "WORLD CUP",
+    "sub": "Argentina · while at Villa"
+   },
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "hero": {
+    "kicker": "2022",
+    "word": "WORLD CUP",
+    "sub": "Argentina · while at Villa",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Villa fans sang his name for six seasons. They gave him a stadium that adored him. Now they get a travel review.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Aston Villa official",
+      "moment": "Holte End crowd singing (crowd wide)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 24.15,
+    "t1": 32.37,
+    "words": 22
+   },
+   "v14_text": {
+    "kicker": "Six seasons",
+    "hero": "6",
+    "sub": "Aston Villa · ESPN · 9 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Six seasons",
+    "word": "6",
+    "sub": "Aston Villa · ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "crowd_swell",
+     "when": "crowd",
+     "purpose": "-24 dB, натуральний спів трибун",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "He joined Chelsea on a three-year deal, so London gets him for a while yet.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "Chelsea official",
+      "moment": "Martínez unveiling photo/clip",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 32.37,
+    "t1": 38.05,
+    "words": 15
+   },
+   "v14_text": {
+    "kicker": "Chelsea",
+    "hero": "3 YRS",
+    "sub": "contract · ESPN · 9 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Chelsea",
+    "word": "3 YRS",
+    "sub": "contract · ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "My read: his next visit to Villa Park will not be quiet, and the Holte End will have a song ready.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Villa Park exterior (official/stock)",
+      "moment": "stadium at night",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 38.05,
+    "t1": 45.9,
+    "words": 21
+   },
+   "v14_text": {
+    "kicker": "My read",
+    "hero": "VILLA PARK",
+    "sub": "opinion"
+   },
+   "hero": {
+    "kicker": "My read",
+    "word": "VILLA PARK",
+    "sub": "opinion",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Fair comment or friendly fire? Birmingham, your move.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo frame 1; stamp returns",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 45.9,
+    "t1": 50.23,
+    "words": 8
+   },
+   "v14_text": {
+    "hero": "YOUR MOVE.",
+    "sub": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n56",
+   "name": "ESPN Emi Martínez",
+   "url": "https://www.espn.com/soccer/story/_/id/50730919/emi-martinez-aston-villa-birmingham-chelsea-argentina",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "claim": "wiki",
+   "name": "Wikipedia — Emiliano Martínez (2022 World Cup, Golden Glove; accessed 2026-12-11)",
+   "url": "https://en.wikipedia.org/wiki/Emiliano_Mart%C3%ADnez",
+   "date": "2026-12-11",
+   "show": true
+  }
+ ],
+ "footage_credits": [
+  "Aston Villa official",
+  "Aston Villa official archive",
+  "B-roll Birmingham city centre (licensed stock)",
+  "B-roll London skyline (licensed stock, e.g. Pexels)",
+  "Chelsea official",
+  "Chelsea official 2026-27",
+  "FIFA 2022 archive",
+  "Villa Park exterior (official/stock)",
+  "same"
+ ],
+ "v14": {
+  "logline": "Воротар «Челсі» Емі Мартінес, шість сезонів в «Астон Віллі», назвав Бірмінгем «кладовищем, дуже потворним» на YouTube-каналі Агустіна Кревея.",
+  "why_now": "Цитата 9 грудня; гарантована реакція UK-аудиторії (Villa, Birmingham); Martínez у нас — відео про сейв 123' (999).",
+  "heroes": "Emiliano Martínez (головний), Aston Villa fans, Chelsea",
+  "format": "interview / conflict (без quiz)",
+  "distinct_element": "Єдине світле відео серії: тема paper (#EDEDED), чорний Anton, величезні червоні лапки, «штамп» REPORTED, вертикальний спліт «BIRMINGHAM | LONDON» з листівковими рамками.",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/B7JEhwXGw5A",
+    "label": "talkSPORT «Simon Jordan is not the biggest fan of I'm A Celeb», 2026-12-08, 149k, 33 s",
+    "what": "гостра думка першою фразою, одна людина, жорсткий вердикт",
+    "ours": "наша версія: цитата Martínez — перший кадр як штамп на папері, далі контекст і «fair comment?»"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/9V9NBkrnTHM",
+    "label": "CBS Golazo «Why'd you have to do that…», 2026-12-10, 3.04M, 12 s",
+    "what": "дружній «roast» між гравцем і студією, сміх",
+    "ours": "тон — дружній roast, без образ; закриваємо питанням до Бірмінгема"
+   }
+  ],
+  "music_cue": {
+   "track": "latin-a-sexy-assassin",
+   "title": "A Sexy Assassin",
+   "artist": "Michael Ramir C.",
+   "bpm": 90,
+   "link": "https://mixkit.co/free-stock-music/",
+   "file": "v13/music/latin-a-sexy-assassin.mp3",
+   "licence": "Mixkit Stock Music Free License, no attribution",
+   "mood": "reggaeton/dembow swagger",
+   "start_s": 0.0,
+   "plan": "реггетон-свагер 90 BPM під аргентинського героя; бас-удар на кожну «штамп»-появу; −14 dB під VO; на «Villa fans sang his name» музика падає (контраст), повертається на «Fair comment»."
+  },
+  "publish": {
+   "title": "Emi Martínez spent six years at Villa. His verdict on Birmingham: a cemetery",
+   "description": "The Chelsea keeper's words, in context. Fair comment or friendly fire?\nSource: ESPN, 9 Dec 2026, citing Martínez on Agustín Creevy's YouTube channel (REPORTED).\nMusic: \"A Sexy Assassin\" — Michael Ramir C. (Mixkit).",
+   "tags": [
+    "Emi Martinez",
+    "Aston Villa",
+    "Birmingham",
+    "Chelsea",
+    "Argentina",
+    "Premier League",
+    "football news",
+    "shorts"
+   ],
+   "pinned": "Birmingham, defend your city 👇 (keep it friendly)"
+  },
+  "rights_notes": "Відео з каналу Creevy не використовуємо (немає ліцензії) — лише цитата з підписом. Міські B-roll — стокові ліцензовані (Pexels/Pixabay video, записати ID). Модерація коментарів: без образ міста/людей.",
+  "est_duration_s": 50.23,
+  "vo_words": 130,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

@@ -1,0 +1,598 @@
+[
+ {
+  "handle_requested_or_used": "433",
+  "resolution": "@433 (ok)",
+  "channel_name": "433",
+  "subscribers": 318000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 2438.5,
+  "median_views_last_45d": 2438.5,
+  "max_views_last_45d": 624144,
+  "sample_date_range": [
+   "20261202",
+   "20261211"
+  ],
+  "notes": "low views vs reputation: max 624k; subs 318k as reported by yt-dlp (this appears to be the shorts-page-level count - treat as unreliable)",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "CBSSportsGolazo",
+  "resolution": "@CBSSportsGolazo (ok)",
+  "channel_name": "CBS Sports Golazo",
+  "subscribers": 3170000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 64679.0,
+  "median_views_last_45d": 64679.0,
+  "max_views_last_45d": 3037330,
+  "sample_date_range": [
+   "20261209",
+   "20261211"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "ChampionsLeague",
+  "resolution": "@UEFA (requested @ChampionsLeague: 404 on /shorts; UEFA channel hosts UCL shorts)",
+  "channel_name": "UEFA",
+  "subscribers": 7410000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 202997.0,
+  "median_views_last_45d": 202997.0,
+  "max_views_last_45d": 4301294,
+  "sample_date_range": [
+   "20261127",
+   "20261210"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "ESPNFC",
+  "resolution": "@ESPNFC (ok)",
+  "channel_name": "ESPN FC",
+  "subscribers": 5430000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 23338.5,
+  "median_views_last_45d": 23338.5,
+  "max_views_last_45d": 368008,
+  "sample_date_range": [
+   "20261115",
+   "20261208"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "FCBarcelona",
+  "resolution": "@FCBarcelona (ok)",
+  "channel_name": "FC Barcelona",
+  "subscribers": 28100000,
+  "shorts_sampled": 35,
+  "shorts_in_last_45d": 35,
+  "median_views_all_sampled": 125338,
+  "median_views_last_45d": 125338,
+  "max_views_last_45d": 1826036,
+  "sample_date_range": [
+   "20261202",
+   "20261211"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "FabrizioRomano",
+  "resolution": "@FabrizioRomanoYT (requested @FabrizioRomano / @fabrizioromano: 'does not have a shorts tab')",
+  "channel_name": "Fabrizio Romano",
+  "subscribers": 3310000,
+  "shorts_sampled": 39,
+  "shorts_in_last_45d": 9,
+  "median_views_all_sampled": 85901,
+  "median_views_last_45d": 20997,
+  "max_views_last_45d": 11799624,
+  "sample_date_range": [
+   "20260317",
+   "20261207"
+  ],
+  "notes": "Shorts tab is mostly sparse/promotional; top recent are paid 'HERE WE GO' Higgsfield AI promos and a 11.8M viral dribble clip; real news posts mostly live on IG/X",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "LFC",
+  "resolution": "@liverpoolfc (requested @LFC: no shorts tab)",
+  "channel_name": "Liverpool FC",
+  "subscribers": 12700000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 306041.5,
+  "median_views_last_45d": 306041.5,
+  "max_views_last_45d": 1512898,
+  "sample_date_range": [
+   "20261123",
+   "20261209"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "ManUtd",
+  "resolution": "@ManUtd (ok)",
+  "channel_name": "Manchester United",
+  "subscribers": 11600000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 105587.0,
+  "median_views_last_45d": 105587.0,
+  "max_views_last_45d": 795698,
+  "sample_date_range": [
+   "20261127",
+   "20261210"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "MeninBlazers",
+  "resolution": "@MeninBlazers (ok)",
+  "channel_name": "Men in Blazers",
+  "subscribers": 451000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 2833.5,
+  "median_views_last_45d": 2833.5,
+  "max_views_last_45d": 160858,
+  "sample_date_range": [
+   "20261120",
+   "20261211"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "OneFootball",
+  "resolution": "@OneFootball (ok)",
+  "channel_name": "OneFootball English",
+  "subscribers": 618000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 0,
+  "median_views_all_sampled": 4655.5,
+  "median_views_last_45d": null,
+  "max_views_last_45d": null,
+  "sample_date_range": [
+   "20230123",
+   "20250717"
+  ],
+  "notes": "@OneFootball English: no uploads in shorts tab newer than Feb 2023 (inactive); 1 stale reference record only",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "Pubity",
+  "resolution": "@Pubity is NOT football-focused (celebrity/film clips) - sampled but excluded from shorts.json",
+  "channel_name": "Pubity",
+  "subscribers": 33400,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 4830.5,
+  "median_views_last_45d": 4830.5,
+  "max_views_last_45d": 841502,
+  "sample_date_range": [
+   "20261118",
+   "20261210"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "RioFerdinandPresents",
+  "resolution": "@RioFerdinandPresents (ok)",
+  "channel_name": "Rio Ferdinand Presents",
+  "subscribers": 1900000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 7911.5,
+  "median_views_last_45d": 7911.5,
+  "max_views_last_45d": 456964,
+  "sample_date_range": [
+   "20261126",
+   "20261211"
+  ],
+  "notes": "podcast/live-stream clips with hashtags in title",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "SPORTbible",
+  "resolution": "@SPORTbible (ok)",
+  "channel_name": "SPORTbible",
+  "subscribers": 163000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 6642.0,
+  "median_views_last_45d": 6642.0,
+  "max_views_last_45d": 520747,
+  "sample_date_range": [
+   "20261112",
+   "20261211"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "SkySportsFootball",
+  "resolution": "@SkySportsFootball (ok)",
+  "channel_name": "Sky Sports Football",
+  "subscribers": 912000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 20,
+  "median_views_all_sampled": 51071.0,
+  "median_views_last_45d": 56338.0,
+  "max_views_last_45d": 178996,
+  "sample_date_range": [
+   "20260827",
+   "20261210"
+  ],
+  "notes": "20 of 40 samples within 45d; slow cadence",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "TNTSportsFootball",
+  "resolution": "@TNTSportsFootball (ok)",
+  "channel_name": "TNT Sports Football",
+  "subscribers": 6520000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 39022.0,
+  "median_views_last_45d": 39022.0,
+  "max_views_last_45d": 563397,
+  "sample_date_range": [
+   "20261125",
+   "20261209"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "TheOverlap",
+  "resolution": "@TheOverlap (ok)",
+  "channel_name": "The Overlap",
+  "subscribers": 1830000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 154158.0,
+  "median_views_last_45d": 154158.0,
+  "max_views_last_45d": 1557081,
+  "sample_date_range": [
+   "20261125",
+   "20261210"
+  ],
+  "notes": "Stick to Football x Ronaldo Nazario (Disney+) dominated the window",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "Transfermarkt",
+  "resolution": "@Transfermarkt (ok)",
+  "channel_name": "Transfermarkt",
+  "subscribers": 133000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 5999.5,
+  "median_views_last_45d": 5999.5,
+  "max_views_last_45d": 14601,
+  "sample_date_range": [
+   "20261027",
+   "20261210"
+  ],
+  "notes": "German-language quiz shorts, 1.7-2.7 min long, ~10-15k views",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "DAZNFootball",
+  "resolution": "@DAZNFootball (ok)",
+  "channel_name": "DAZN Football",
+  "subscribers": 3170000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 5446.0,
+  "median_views_last_45d": 5446.0,
+  "max_views_last_45d": 141456,
+  "sample_date_range": [
+   "20261203",
+   "20261210"
+  ],
+  "notes": "interview/news clips",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "FIFA",
+  "resolution": "@FIFA (ok)",
+  "channel_name": "FIFA",
+  "subscribers": 36200000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 40814.0,
+  "median_views_last_45d": 40814.0,
+  "max_views_last_45d": 187192,
+  "sample_date_range": [
+   "20261120",
+   "20261211"
+  ],
+  "notes": "World Cup 2026 highlights",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "MarkGoldbridge",
+  "resolution": "@MarkGoldbridge (ok)",
+  "channel_name": "Mark Goldbridge",
+  "subscribers": 441000,
+  "shorts_sampled": 5,
+  "shorts_in_last_45d": 0,
+  "median_views_all_sampled": 30625,
+  "median_views_last_45d": null,
+  "max_views_last_45d": null,
+  "sample_date_range": [
+   "20230924",
+   "20260212"
+  ],
+  "notes": "only 5 shorts, last 2023",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "SoccerAM",
+  "resolution": "@SoccerAM (ok)",
+  "channel_name": "Soccer AM",
+  "subscribers": 1250000,
+  "shorts_sampled": 18,
+  "shorts_in_last_45d": 0,
+  "median_views_all_sampled": 90617.0,
+  "median_views_last_45d": null,
+  "max_views_last_45d": null,
+  "sample_date_range": [
+   "20210326",
+   "20221230"
+  ],
+  "notes": "inactive (2021)",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "SpencerFC",
+  "resolution": "@SpencerFC (ok)",
+  "channel_name": "Spencer FC",
+  "subscribers": 1920000,
+  "shorts_sampled": 34,
+  "shorts_in_last_45d": 4,
+  "median_views_all_sampled": 18878.5,
+  "median_views_last_45d": 8863.5,
+  "max_views_last_45d": 10473,
+  "sample_date_range": [
+   "20221111",
+   "20261112"
+  ],
+  "notes": "creator; low views (<11k) in window",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "StephenHowson",
+  "resolution": "@StephenHowson (ok)",
+  "channel_name": "Stephen Howson",
+  "subscribers": 326000,
+  "shorts_sampled": 36,
+  "shorts_in_last_45d": 5,
+  "median_views_all_sampled": 26941.5,
+  "median_views_last_45d": 1506,
+  "max_views_last_45d": 175533,
+  "sample_date_range": [
+   "20210721",
+   "20261210"
+  ],
+  "notes": "creator channel; mostly long shorts (>2min) rants; few recent",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "TheAthletic",
+  "resolution": "@TheAthletic (ok)",
+  "channel_name": "The Athletic",
+  "subscribers": 65700,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 3756.0,
+  "median_views_last_45d": 3756.0,
+  "max_views_last_45d": 156937,
+  "sample_date_range": [
+   "20261103",
+   "20261210"
+  ],
+  "notes": "mostly US sports (MLB/NFL); 1 football-adjacent",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "Tifo",
+  "resolution": "@Tifo (ok)",
+  "channel_name": "Tifo Football by The Athletic",
+  "subscribers": 1830000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 24,
+  "median_views_all_sampled": 464987.0,
+  "median_views_last_45d": 519166.5,
+  "max_views_last_45d": 1966560,
+  "sample_date_range": [
+   "20261006",
+   "20261210"
+  ],
+  "notes": "creator-grade; 'Who's on my head' format 1.0-2.0M views but 2-3 min long (Shorts up to 3 min now)",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "adidasfootball",
+  "resolution": "@adidasfootball (ok)",
+  "channel_name": "adidas Football",
+  "subscribers": 1690000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 8,
+  "median_views_all_sampled": 42515.5,
+  "median_views_last_45d": 40980.5,
+  "max_views_last_45d": 99650,
+  "sample_date_range": [
+   "20260603",
+   "20261204"
+  ],
+  "notes": "8 of 40 samples within 45d",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "copa90",
+  "resolution": "@copa90 (ok)",
+  "channel_name": "COPA90",
+  "subscribers": 1340000,
+  "shorts_sampled": 37,
+  "shorts_in_last_45d": 0,
+  "median_views_all_sampled": 5892,
+  "median_views_last_45d": null,
+  "max_views_last_45d": null,
+  "sample_date_range": [
+   "20250415",
+   "20260721"
+  ],
+  "notes": "inactive (newest Apr 2025)",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "nikefootball",
+  "resolution": "@nikefootball (ok)",
+  "channel_name": "Nike Football",
+  "subscribers": 3010000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 3,
+  "median_views_all_sampled": 32083.5,
+  "median_views_last_45d": 5900,
+  "max_views_last_45d": 22719,
+  "sample_date_range": [
+   "20250727",
+   "20261123"
+  ],
+  "notes": "only 3 of 40 within 45d; very low views",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "talkSPORT",
+  "resolution": "@talkSPORT (ok)",
+  "channel_name": "talkSPORT",
+  "subscribers": 1990000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 16067.5,
+  "median_views_last_45d": 16067.5,
+  "max_views_last_45d": 149310,
+  "sample_date_range": [
+   "20261207",
+   "20261211"
+  ],
+  "notes": "studio debate clips",
+  "added_as": "extra/creator-or-brand"
+ },
+ {
+  "handle_requested_or_used": "brfootball",
+  "resolution": "@brfootball (ok)",
+  "channel_name": "B/R Football",
+  "subscribers": 3820000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 7132.5,
+  "median_views_last_45d": 7132.5,
+  "max_views_last_45d": 46486,
+  "sample_date_range": [
+   "20261127",
+   "20261210"
+  ],
+  "notes": "B/R Football: low views (max 46k) despite 3.8M subs",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "footballdaily",
+  "resolution": "@footballdaily (ok)",
+  "channel_name": "Football Daily",
+  "subscribers": 1890000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 0,
+  "median_views_all_sampled": 20892.0,
+  "median_views_last_45d": null,
+  "max_views_last_45d": null,
+  "sample_date_range": [
+   "20231006",
+   "20240526"
+  ],
+  "notes": "@footballdaily: shorts tab inactive (newest Feb 2024); 1 stale reference record only",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "goal",
+  "resolution": "@goal (ok)",
+  "channel_name": "GOAL",
+  "subscribers": 3540000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 24,
+  "median_views_all_sampled": 5243.0,
+  "median_views_last_45d": 7107.0,
+  "max_views_last_45d": 2372200,
+  "sample_date_range": [
+   "20260918",
+   "20261208"
+  ],
+  "notes": "24 of 40 samples within 45d; Ballon d'Or/Kane content dominates",
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "premierleague",
+  "resolution": "@premierleague (ok)",
+  "channel_name": "Premier League",
+  "subscribers": 10300000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 416161.0,
+  "median_views_last_45d": 416161.0,
+  "max_views_last_45d": 3423156,
+  "sample_date_range": [
+   "20261128",
+   "20261210"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "realmadrid",
+  "resolution": "@realmadrid (ok)",
+  "channel_name": "Real Madrid",
+  "subscribers": 21800000,
+  "shorts_sampled": 40,
+  "shorts_in_last_45d": 40,
+  "median_views_all_sampled": 95424.5,
+  "median_views_last_45d": 95424.5,
+  "max_views_last_45d": 5857540,
+  "sample_date_range": [
+   "20261202",
+   "20261210"
+  ],
+  "notes": null,
+  "added_as": "requested"
+ },
+ {
+  "handle_requested_or_used": "StickToFootball",
+  "resolution": "NOT FOUND as own shorts tab; covered via @TheOverlap (Stick to Football is an Overlap show; its clips are on The Overlap channel)",
+  "shorts_sampled": 0,
+  "notes": "failure - see resolution"
+ },
+ {
+  "handle_requested_or_used": "HITCSevens",
+  "resolution": "@HITCSevens has no shorts tab (also /channel/UCi9SqUCnW_flgsrl6_PRJFQ/shorts returned nothing); no HITC records; HITC Sevens search returned only long-form lists",
+  "shorts_sampled": 0,
+  "notes": "failure - see resolution"
+ },
+ {
+  "handle_requested_or_used": "SPORTbibleFootball",
+  "resolution": "404; used @SPORTbible instead",
+  "shorts_sampled": 0,
+  "notes": "failure - see resolution"
+ }
+]

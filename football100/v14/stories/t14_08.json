@@ -1,0 +1,451 @@
+{
+ "id": "t14_08",
+ "title": "Rooney is King of the Jungle. United are 19th",
+ "topic": "ROONEY · I'M A CELEB",
+ "hook": {
+  "text": "KING OF THE JUNGLE. UNITED: 19TH.",
+  "source": "Capital FM",
+  "date": "2026-12-07"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-07",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "synth-sun-in-your-eyes",
+  "start_s": 0.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S8 SHOWBIZ CROWN SPLIT",
+  "accent": "champagne",
+  "accent_hex": "#E8C77A",
+  "drift": 0.03
+ },
+ "quiz": null,
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Wayne Rooney is King of the Jungle. Manchester United are nineteenth.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Man United archive (Premier League era)",
+      "moment": "Rooney bicycle kick v City 2011 (iconic, 1.5 s)",
+      "tc": "2011"
+     }
+    },
+    {
+     "clip": "02",
+     "plan": {
+      "source": "PL Dec 2026",
+      "moment": "United dejected",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 4.22,
+    "words": 11
+   },
+   "v14_text": {
+    "hook": "KING OF THE JUNGLE. UNITED: 19TH.",
+    "status": "CONFIRMED",
+    "sub": "ITV final 7 Dec 2026 · PL table 11 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "хук",
+     "gain": -18
+    },
+    {
+     "name": "sparkle",
+     "when": "crown",
+     "purpose": "одне мерехтіння корони, -26 dB",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "On the seventh of December, Rooney won I'm A Celebrity, ahead of Chloe Burrows and Leigh Francis.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "press photo with licence (PA/ITV press) or typographic podium",
+      "moment": "1-2-3 podium card",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 4.22,
+    "t1": 10.62,
+    "words": 17
+   },
+   "v14_text": {
+    "kicker": "7 December",
+    "hero": "KING",
+    "sub": "ahead of Burrows, Francis · Capital FM · 7 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "card"
+   },
+   "hero": {
+    "kicker": "7 December",
+    "word": "KING",
+    "sub": "ahead of Burrows, Francis · Capital FM · 7 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "applause",
+     "when": "podium",
+     "purpose": "-24 dB, 1.2 с",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "He was crowned by last year's winner, Angry Ginge, and said he wanted people to see Wayne the human, not the footballer.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "Man United official (ref B_YcT1wAVj4)",
+      "moment": "Angry Ginge at Carrington, 1.5 s, credited",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Rooney archive",
+      "moment": "Rooney interview, smiling",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 10.62,
+    "t1": 18.84,
+    "words": 22
+   },
+   "v14_text": {
+    "quote": "\"Wayne the human, not the footballer.\"",
+    "sub": "Capital FM · 7 Dec 2026"
+   }
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "The papers put his fee at around eight hundred thousand pounds. That figure is not official, but it buys a lot of bugs.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "typographic card",
+      "moment": "£800k with REPORTED stamp",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 18.84,
+    "t1": 27.43,
+    "words": 23
+   },
+   "v14_text": {
+    "kicker": "Press reports",
+    "hero": "£800K?",
+    "sub": "not official · Capital FM · 7 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Press reports",
+    "word": "£800K?",
+    "sub": "not official · Capital FM · 7 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Meanwhile, back at his old club: nineteenth, eleven points, and a club-record seventeen games without a clean sheet.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "PL highlights Dec 2026",
+      "moment": "United concede",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "08",
+     "plan": {
+      "source": "typographic table (Remotion)",
+      "moment": "PL table bottom 3",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 27.43,
+    "t1": 34.19,
+    "words": 18
+   },
+   "v14_text": {
+    "kicker": "United",
+    "hero": "17",
+    "sub": "games without a clean sheet · ESPN · 10 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "split_move"
+   },
+   "hero": {
+    "kicker": "United",
+    "word": "17",
+    "sub": "games without a clean sheet · ESPN · 10 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "split flips",
+     "purpose": "межа спліту їде вгору, -22 dB",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "United's record goalscorer survived the jungle. United's defence could not keep out Coventry.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Man United archive",
+      "moment": "Rooney 250th goal celebration",
+      "tc": "2017"
+     }
+    },
+    {
+     "clip": "10",
+     "plan": {
+      "source": "PL highlights 5 Dec 2026",
+      "moment": "Coventry goal v United (3-1)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 34.19,
+    "t1": 39.14,
+    "words": 13
+   },
+   "v14_text": {
+    "kicker": "Record scorer",
+    "hero": "253",
+    "sub": "United goals · Wikipedia (accessed 11 Dec 2026)"
+   },
+   "hero": {
+    "kicker": "Record scorer",
+    "word": "253",
+    "sub": "United goals · Wikipedia (accessed 11 Dec 2026)",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "Two hundred and fifty-three goals for United, a record that still stands, and now a crown.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "archive",
+      "moment": "Rooney waving to Old Trafford",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 39.14,
+    "t1": 45.18,
+    "words": 16
+   },
+   "v14_text": {
+    "kicker": "Career",
+    "hero": "👑",
+    "sub": ""
+   },
+   "hero": {
+    "kicker": "Career",
+    "word": "👑",
+    "sub": "",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Should United call him? Coach, or contestant?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo frame 1 with crown overlay",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 45.18,
+    "t1": 49.14,
+    "words": 7
+   },
+   "v14_text": {
+    "hero": "COACH OR CONTESTANT?",
+    "sub": ""
+   }
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n19",
+   "name": "Capital FM",
+   "url": "https://www.capitalfm.com/news/tv-film/im-a-celebrity/2026-who-won-winner-wayne-rooney/",
+   "date": "2026-12-07",
+   "show": true
+  },
+  {
+   "claim": "n16",
+   "name": "ESPN United record",
+   "url": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
+   "date": "2026-12-10",
+   "show": true
+  },
+  {
+   "claim": "n14",
+   "name": "ESPN United 3-1 Coventry",
+   "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
+   "date": "2026-12-05",
+   "show": false
+  },
+  {
+   "claim": "wiki",
+   "name": "Wikipedia — Wayne Rooney (United goals 253; accessed 2026-12-11)",
+   "url": "https://en.wikipedia.org/wiki/Wayne_Rooney",
+   "date": "2026-12-11",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Man United archive",
+  "Man United archive (Premier League era)",
+  "Man United official (ref B_YcT1wAVj4)",
+  "PL Dec 2026",
+  "PL highlights 5 Dec 2026",
+  "PL highlights Dec 2026",
+  "Rooney archive",
+  "archive",
+  "press photo with licence (PA/ITV press) or typographic podium",
+  "same",
+  "typographic card",
+  "typographic table (Remotion)"
+ ],
+ "v14": {
+  "logline": "Вейн Руні виграв I'm A Celebrity, поки його колишній клуб — 19-й з клубним антирекордом без «сухих» матчів.",
+  "why_now": "Фінал шоу 7 грудня; TNT-кліп з Angry Ginge — 563k (9 грудня); UK-аудиторія; формат «шоу/поява» — топ у конкурентів.",
+  "heroes": "Wayne Rooney (головний), Angry Ginge, Man United",
+  "format": "show/appearance + contrast (без quiz)",
+  "distinct_element": "Горизонтальний спліт: зверху — «шоу-світ» (шампань-золото, мерехтливий хафтон-глітер, корона-гліф), знизу — «футбол» (ink + таблиця АПЛ з червоною зоною); межа спліту рухається за сюжетом.",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/mB4ZV5W6uqA",
+    "label": "TNT Sports «Angry Ginge updates Wayne Rooney on Man United», 2026-12-09, 563k, 20 s",
+    "what": "шоубіз-зірка + футбольна реальність, сміх",
+    "ours": "беремо контраст «шоу ↔ таблиця», але візуально спліт-екраном; відео TNT/ITV не використовуємо"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/B_YcT1wAVj4",
+    "label": "Manchester United «Angry Ginge talks all things I'm A Celebrity», 2026-12-07, 52k",
+    "what": "клуб сам підхоплює шоу-тему",
+    "ours": "тон теплий, без глузування з Руні; жарт — про ситуацію клубу"
+   }
+  ],
+  "music_cue": {
+   "track": "synth-sun-in-your-eyes",
+   "title": "Sun in Your Eyes",
+   "artist": "Alejandro Magaña (A. M.)",
+   "bpm": 100,
+   "link": "https://mixkit.co/free-stock-music/tag/synth/",
+   "file": "v13/music/synth-sun-in-your-eyes.mp3",
+   "licence": "Mixkit Stock Music Free License, no attribution",
+   "mood": "synthwave night-drive, showbiz glow",
+   "start_s": 0.0,
+   "plan": "synthwave «шоу-ніч» під верхню половину; на «Meanwhile, back at his old club» (≈20 s) — фільтр low-pass 800 Гц на 1 біт (контраст «футбол»), далі повертається."
+  },
+  "publish": {
+   "title": "Rooney is King of the Jungle. United are 19th",
+   "description": "Wayne Rooney won I'm A Celebrity on 7 Dec 2026. His old club? Not so much.\nSources: Capital FM, 7 Dec 2026 (result, quote; fee is a press report, not official); ESPN, 10–11 Dec 2026 (United record, table); Wikipedia (Rooney United goals).\nMusic: \"Sun in Your Eyes\" — Alejandro Magaña (Mixkit).",
+   "tags": [
+    "Wayne Rooney",
+    "Im A Celebrity",
+    "Man United",
+    "Angry Ginge",
+    "Premier League",
+    "football news",
+    "shorts"
+   ],
+   "pinned": "Rooney back at United: coach or contestant? 👇"
+  },
+  "rights_notes": "Кадри ITV з шоу НЕ використовуємо (немає права; високий ризик) — лише ліцензоване прес-фото або типографіка. Архів Руні — короткі офіційні уривки PL/United. Кліп Angry Ginge — ≤ 1.5 с з офіційного каналу United з підписом, або замінити фото.",
+  "est_duration_s": 49.14,
+  "vo_words": 127,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

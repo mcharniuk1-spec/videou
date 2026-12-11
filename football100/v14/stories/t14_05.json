@@ -1,0 +1,424 @@
+{
+ "id": "t14_05",
+ "title": "\"Too old, too much\": United said no to Kane and Rice",
+ "topic": "MCCLAREN · KANE · RICE",
+ "hook": {
+  "text": "UNITED SAID KANE WAS TOO OLD.",
+  "source": "ESPN McClaren",
+  "date": "2026-12-09"
+ },
+ "status": {
+  "tag": "REPORTED",
+  "color": "#FFAA1E"
+ },
+ "news_date": "2026-12-09",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "drill-king-paranoia",
+  "start_s": 0.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S5 PODCAST STUDIO",
+  "accent": "magenta",
+  "accent_hex": "#FF3EA5",
+  "drift": 0.03
+ },
+ "quiz": null,
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Manchester United said Harry Kane and Declan Rice were too old and too expensive.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Bayern/Ballon d'Or archive (Kane), Arsenal official (Rice)",
+      "moment": "split-screen Kane | Rice, both celebrating",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 5.31,
+    "words": 14
+   },
+   "v14_text": {
+    "hook": "\"TOO OLD, TOO MUCH.\"",
+    "status": "REPORTED",
+    "sub": "McClaren via ESPN · 9 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "tape_start",
+     "when": "0.00",
+     "purpose": "старт подкасту, -22 dB",
+     "gain": -22
+    },
+    {
+     "name": "stamp_thud",
+     "when": "stamp 1",
+     "purpose": "«TOO OLD» -18 dB",
+     "gain": -18
+    },
+    {
+     "name": "stamp_thud",
+     "when": "stamp 2",
+     "purpose": "«TOO MUCH» -18 dB",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "That is Steve McClaren, Erik ten Hag's assistant at Old Trafford, in an interview recorded for The Jeff Stelling Show.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "Man United archive 2022–23",
+      "moment": "McClaren on touchline with Ten Hag",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 5.31,
+    "t1": 12.8,
+    "words": 20
+   },
+   "v14_text": {
+    "kicker": "Who said it",
+    "hero": "McCLAREN",
+    "sub": "Ten Hag's assistant · ESPN · 9 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "card"
+   },
+   "hero": {
+    "kicker": "Who said it",
+    "word": "McCLAREN",
+    "sub": "Ten Hag's assistant · ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "He says the coaches wanted both players. He claims the Glazers blocked the moves.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "Old Trafford exterior / protest banners archive",
+      "moment": "Glazers banner (no faces of private persons)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 12.8,
+    "t1": 18.11,
+    "words": 14
+   },
+   "v14_text": {
+    "kicker": "He claims",
+    "hero": "BLOCKED",
+    "sub": "REPORTED · ESPN · 9 Dec 2026"
+   },
+   "hero": {
+    "kicker": "He claims",
+    "word": "BLOCKED",
+    "sub": "REPORTED · ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "The verdict from above, in his words: too old, too much.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "typographic card on magenta waveform",
+      "moment": "quote card full-bleed",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 18.11,
+    "t1": 22.33,
+    "words": 11
+   },
+   "v14_text": {
+    "quote": "\"Too old, too much.\"",
+    "sub": "Steve McClaren · ESPN · 9 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "stamp_thud",
+     "when": "quote",
+     "purpose": "",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "Kane went on to score seventy-three goals in a season and win the Ballon d'Or.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Bayern official highlights 2025-26",
+      "moment": "Kane goals 3 × 0.6 s",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Ballon d'Or ceremony (Sky ref XGjby0y9T9A)",
+      "moment": "Kane lifting trophy 1.5 s",
+      "tc": "26 Oct 2026"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 22.33,
+    "t1": 28.01,
+    "words": 15
+   },
+   "v14_text": {
+    "kicker": "Kane since",
+    "hero": "73",
+    "sub": "goals in a season · Ballon d'Or 2026 · ESPN · 9 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "streak"
+   },
+   "hero": {
+    "kicker": "Kane since",
+    "word": "73",
+    "sub": "goals in a season · Ballon d'Or 2026 · ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "applause",
+     "when": "trophy lift",
+     "purpose": "-24 dB, 1 с",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "Rice became the engine of the Arsenal side that is top of the league today.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "Arsenal official",
+      "moment": "Rice tackle + celebration 2026-27",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 28.01,
+    "t1": 33.68,
+    "words": 15
+   },
+   "v14_text": {
+    "kicker": "Rice since",
+    "hero": "1st",
+    "sub": "Arsenal, PL table · ESPN · 11 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Rice since",
+    "word": "1st",
+    "sub": "Arsenal, PL table · ESPN · 11 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "United? Nineteenth, with eleven points from fourteen games, and a club-record run without a clean sheet.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "PL/Man United highlights Dec 2026",
+      "moment": "United concede, players dejected",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 33.68,
+    "t1": 39.72,
+    "words": 16
+   },
+   "v14_text": {
+    "kicker": "United now",
+    "hero": "19th",
+    "sub": "11 pts after 14 · ESPN · 11 Dec 2026"
+   },
+   "hero": {
+    "kicker": "United now",
+    "word": "19th",
+    "sub": "11 pts after 14 · ESPN · 11 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "The full interview is out on the twentieth of January. United fans may want to sit down for it. Which miss hurts more, Kane or Rice?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "split-screen echo",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 39.72,
+    "t1": 50.6,
+    "words": 26
+   },
+   "v14_text": {
+    "hero": "KANE | RICE?",
+    "sub": "Jeff Stelling Show · 20 Jan"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n57",
+   "name": "ESPN McClaren",
+   "url": "https://www.espn.com/soccer/story/_/id/50730499/man-united-harry-kane-declan-rice-steve-mcclaren",
+   "date": "2026-12-09",
+   "show": true
+  },
+  {
+   "claim": "n06",
+   "name": "Al Jazeera Kane 73-goal season",
+   "url": "https://aljazeera.com/sports/2026/9/18/kane-not-focused-on-ballon-dor-despite-73-goal-season",
+   "date": "2026-09-18",
+   "show": true
+  },
+  {
+   "claim": "n61",
+   "name": "ESPN PL table",
+   "url": "https://www.espn.com/soccer/standings/_/league/eng.1",
+   "date": "2026-12-11",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Arsenal official",
+  "Ballon d'Or ceremony (Sky ref XGjby0y9T9A)",
+  "Bayern official highlights 2025-26",
+  "Bayern/Ballon d'Or archive (Kane), Arsenal official (Rice)",
+  "Man United archive 2022–23",
+  "Old Trafford exterior / protest banners archive",
+  "PL/Man United highlights Dec 2026",
+  "same",
+  "typographic card on magenta waveform"
+ ],
+ "v14": {
+  "logline": "Колишній асистент Ten Hag Стів Макларен каже: Юнайтед відмовився від Кейна й Райса, бо «too old, too much». Кейн потім забив 73 і виграв «Золотий м'яч», Арсенал Райса — лідер.",
+  "why_now": "Цитати опубліковані ESPN 9 грудня (інтерв'ю для The Jeff Stelling Show, вихід 20 січня); Юнайтед 19-й — гаряча UK-тема; формат подкаст-кліпу — топ у конкурентів (Overlap 1.56M).",
+  "heroes": "Harry Kane, Declan Rice, Steve McClaren, Erik ten Hag (згадка), Glazers",
+  "format": "podcast clip (без quiz)",
+  "distinct_element": "Подкаст-рамка: живий аудіо-waveform magenta внизу кадру, іконка мікрофона, картки цитат із підписом спікера, спліт-екран 50/50 Kane | Rice зі штампом «TOO OLD» / «TOO MUCH».",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/YX7A47g1alQ",
+    "label": "Rio Ferdinand Presents «Man Utd 0-4 Brentford — Rio Reacts», 2026-11-28, 457k, 61 s",
+    "what": "вердикт першим реченням, студійний план, обличчя спікера",
+    "ours": "вердикт-цитата — перший кадр як картка (без відео Rio); студійна рамка = наша magenta waveform-смуга і мікрофон"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/u2D5ygFkXM0",
+    "label": "The Overlap «R9 names the BEST team he played for!», 2026-11-27, 1.56M, 95 s",
+    "what": "ім'я + суперлатив у назві, серійний брендинг",
+    "ours": "серійна плашка «ABOUT FOOTBALL · ON THE RECORD» (наша), назва = цитата"
+   }
+  ],
+  "music_cue": {
+   "track": "drill-king-paranoia",
+   "title": "King Paranoia",
+   "artist": "Michael Ramir C.",
+   "bpm": 120,
+   "link": "https://mixkit.co/free-stock-music/mood/ominous/",
+   "file": "v13/music/drill-king-paranoia.mp3",
+   "licence": "Mixkit Stock Music Free License, no attribution",
+   "mood": "sparse sub-heavy drill-lite, hot-take",
+   "start_s": 0.0,
+   "plan": "розріджений drill: бас-удари синхронні зі штампами «TOO OLD» (≈6 s) і «TOO MUCH» (≈7 s); музика глушиться до −20 dB під цитату Макларена, повертається на «Kane went on…»."
+  },
+  "publish": {
+   "title": "\"Too old, too much\": United said no to Kane and Rice",
+   "description": "Steve McClaren says Man United passed on Harry Kane and Declan Rice. Then look what happened.\nSources: ESPN, 9 Dec 2026 (McClaren quotes, interview for The Jeff Stelling Show, due 20 Jan) — REPORTED; ESPN PL table, 11 Dec 2026.\nMusic: \"King Paranoia\" — Michael Ramir C. (Mixkit).",
+   "tags": [
+    "Man United",
+    "Harry Kane",
+    "Declan Rice",
+    "McClaren",
+    "Ten Hag",
+    "Glazers",
+    "Premier League",
+    "shorts"
+   ],
+   "pinned": "Kane or Rice: which one would have changed United more? 👇"
+  },
+  "rights_notes": "Аудіо подкасту не використовуємо (не вийшов; і без ліцензії) — цитати читає наш голос із підписом «REPORTED · ESPN». Кадри — короткі офіційні уривки. Твердження про Glazers — лише як «he claims».",
+  "est_duration_s": 50.6,
+  "vo_words": 131,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

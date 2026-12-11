@@ -1,0 +1,435 @@
+{
+ "id": "t14_03",
+ "title": "RONALDO IS 12 GOALS FROM 1,000. THE NERVOUS MOMENT WAS NOT A MATCH",
+ "topic": "RONALDO · 1000",
+ "hook": {
+  "text": "RONALDO: 12 FROM 1,000.",
+  "source": "ESPN goal tracker",
+  "date": "2026-12-04"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-04",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "orch-killers",
+  "start_s": 0.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S3 ODOMETER",
+  "accent": "chrome",
+  "accent_hex": "#D9DEE5",
+  "drift": 0.03
+ },
+ "quiz": null,
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Cristiano Ronaldo is twelve goals from one thousand.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Al Nassr/SPL official highlights, Al Nassr 1-0 Al Qadsiah, 4 Dec 2026",
+      "moment": "header goal 988 + celebration",
+      "tc": "61'"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 3.13,
+    "words": 8
+   },
+   "v14_text": {
+    "hook": "RONALDO: 12 FROM 1,000.",
+    "status": "CONFIRMED",
+    "counter": "988 → 1000"
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "хук",
+     "gain": -18
+    },
+    {
+     "name": "mech_roll",
+     "when": "counter",
+     "purpose": "перекат лічильника, -24 dB",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 2,
+   "vo": "Goal nine hundred and eighty-eight came on the fourth of December: a João Félix corner, a header, sixty-first minute.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "same",
+      "moment": "Félix corner delivery",
+      "tc": "60'"
+     }
+    },
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "header from second angle",
+      "tc": "61'"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 3.13,
+    "t1": 10.26,
+    "words": 19
+   },
+   "v14_text": {
+    "kicker": "Goal",
+    "hero": "988",
+    "sub": "v Al Qadsiah · ESPN tracker · 4 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "streak"
+   },
+   "hero": {
+    "kicker": "Goal",
+    "word": "988",
+    "sub": "v Al Qadsiah · ESPN tracker · 4 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "He is forty-one, and he has scored thirty-one goals in twenty twenty-six alone. Most strikers would take that as a career season.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "Al Nassr/Portugal 2026 archive",
+      "moment": "quick 3-goal montage 2026 (3 × 0.8 s)",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 10.26,
+    "t1": 18.48,
+    "words": 22
+   },
+   "v14_text": {
+    "kicker": "In 2026",
+    "hero": "31",
+    "sub": "ESPN goal tracker · 4 Dec 2026"
+   },
+   "hero": {
+    "kicker": "In 2026",
+    "word": "31",
+    "sub": "ESPN goal tracker · 4 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "mech_roll",
+     "when": "montage",
+     "purpose": "",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "He is also the first player to score at six World Cups.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "FIFA archive 2006–2026",
+      "moment": "six World Cup goals, 0.5 s each",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 18.48,
+    "t1": 23.06,
+    "words": 12
+   },
+   "v14_text": {
+    "kicker": "World Cups",
+    "hero": "6",
+    "sub": "ESPN · 4 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "card"
+   },
+   "hero": {
+    "kicker": "World Cups",
+    "word": "6",
+    "sub": "ESPN · 4 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "But the most nervous he has looked all season was not in a match.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Al Nassr training (official)",
+      "moment": "Ronaldo watching from side, arms folded",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 23.06,
+    "t1": 28.37,
+    "words": 14
+   },
+   "v14_text": {
+    "kicker": "Then",
+    "hero": "NERVOUS",
+    "sub": ""
+   },
+   "hero": {
+    "kicker": "Then",
+    "word": "NERVOUS",
+    "sub": "",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "Coach Ange Postecoglou says Ronaldo was visibly nervous watching his son, sixteen, train with the first team. Junior plays for the under-seventeens. Dad has scored at six World Cups, and watching was apparently harder.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Al Nassr official social/training clip",
+      "moment": "Ronaldo Jr in training (only official club footage)",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "07",
+     "plan": {
+      "source": "press-conference",
+      "moment": "Postecoglou 1.5 s",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 28.37,
+    "t1": 40.96,
+    "words": 34
+   },
+   "v14_text": {
+    "kicker": "Postecoglou",
+    "hero": "16",
+    "sub": "Ronaldo Jr, U17 · ESPN · 4 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Postecoglou",
+    "word": "16",
+    "sub": "Ronaldo Jr, U17 · ESPN · 4 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "whoosh_soft",
+     "when": "beat start",
+     "purpose": "м'який перехід, -24 dB",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "My maths: at his twenty twenty-six rate, goal one thousand arrives around April.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Al Nassr archive",
+      "moment": "Ronaldo celebration \"siu\" wide",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 40.96,
+    "t1": 45.9,
+    "words": 13
+   },
+   "v14_text": {
+    "kicker": "My estimate",
+    "hero": "APRIL?",
+    "sub": "31 goals in ~330 days = 1 per ~11 days · our calc"
+   },
+   "hero": {
+    "kicker": "My estimate",
+    "word": "APRIL?",
+    "sub": "31 goals in ~330 days = 1 per ~11 days · our calc",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Twelve to go. Before April or after? Your call.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo frame 1, counter 988 pulses",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 45.9,
+    "t1": 50.6,
+    "words": 9
+   },
+   "v14_text": {
+    "hero": "12",
+    "sub": "TO GO"
+   },
+   "sfx": [
+    {
+     "name": "impact_hit",
+     "when": "last word",
+     "purpose": "один хіт на «12», -18 dB",
+     "gain": -18
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n25",
+   "name": "ESPN goal tracker",
+   "url": "https://www.espn.com/soccer/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals",
+   "date": "2026-12-04",
+   "show": true
+  },
+  {
+   "claim": "n26",
+   "name": "ESPN Ronaldo Jr training",
+   "url": "https://www.espn.com/soccer/story/_/id/50683033/cristiano-ronaldo-jr-al-nassr-training",
+   "date": "2026-12-04",
+   "show": true
+  }
+ ],
+ "footage_credits": [
+  "Al Nassr archive",
+  "Al Nassr official social/training clip",
+  "Al Nassr training (official)",
+  "Al Nassr/Portugal 2026 archive",
+  "Al Nassr/SPL official highlights, Al Nassr 1-0 Al Qadsiah, 4 Dec 2026",
+  "FIFA archive 2006–2026",
+  "press-conference",
+  "same"
+ ],
+ "v14": {
+  "logline": "Ronaldo забив 988-й гол; до тисячі — 12. Але найбільше він хвилювався, дивлячись, як тренується його 16-річний син.",
+  "why_now": "Гол 4 грудня; цитата Postecoglou 3–4 грудня; наступні матчі Al Nassr — щотижня; Ronaldo — найчастіший герой каналу (макс 1242 — теж про 1000).",
+  "heroes": "Cristiano Ronaldo (головний), Cristiano Ronaldo Jr, Ange Postecoglou, João Félix",
+  "format": "record countdown + personal story (без quiz)",
+  "distinct_element": "Гігантський механічний лічильник 988→1000 (хромовані цифри з ember-підсвіткою), вертикальна «рейка прогресу» праворуч, що заповнюється; кожен біт = перекат цифри. Без quiz: відкрита петля «12 to go».",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/af6hbHyQn34",
+    "label": "FIFA «Record Breaker! Mbappé becomes France's all-time top scorer», 2026-12-04, 117k, 37 s",
+    "what": "коментар трансляції + велике «рекордне» число",
+    "ours": "замість статичного супера — механічний odometer, що перекочується на кожне спокене число; коментаторський звук не використовуємо"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/kGiPcLxJoNY",
+    "label": "Panenka Shorts «Bellingham heartwarming moment with brother», 2026-11-13, 93k",
+    "what": "сімейний момент як емоційний поворот",
+    "ours": "поворот на синові: тихий біт, музика падає до −20 dB, лічильник гасне до 30 %"
+   }
+  ],
+  "music_cue": {
+   "track": "orch-killers",
+   "title": "Killers",
+   "artist": "Kevin MacLeod",
+   "bpm": 105,
+   "link": "https://incompetech.com/music/royalty-free/music.html",
+   "file": "v13/music/orch-killers.mp3",
+   "licence": "CC BY 4.0 — attribution REQUIRED in description: \"Killers\" Kevin MacLeod (incompetech.com), Licensed under CC BY 4.0",
+   "mood": "epic orchestral-rock, starts big",
+   "start_s": 0.0,
+   "plan": "трек «починається великим» — стартуємо з 0 s під хук; ducking −14 dB під VO; підйом у паузі перед «But the most nervous…» (≈16 s) і фінальний акорд на «Twelve to go»."
+  },
+  "publish": {
+   "title": "RONALDO IS 12 GOALS FROM 1,000. THE NERVOUS MOMENT WAS NOT A MATCH",
+   "description": "Goal 988 came on 4 Dec 2026. Then his coach revealed what really made Ronaldo nervous.\nSources: ESPN goal tracker, 4 Dec 2026; ESPN (Postecoglou on Ronaldo Jr), 4 Dec 2026. Estimate of the date of goal 1,000 is our own calculation, not a forecast.\nMusic: \"Killers\" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+   "tags": [
+    "Ronaldo",
+    "Cristiano Ronaldo",
+    "1000 goals",
+    "Al Nassr",
+    "Ronaldo Jr",
+    "Saudi Pro League",
+    "football",
+    "shorts"
+   ],
+   "pinned": "Goal 1,000: before April or after? 👇"
+  },
+  "rights_notes": "Кадри SPL/Al Nassr — короткі уривки; Ronaldo Jr — неповнолітній: лише офіційні кадри клубу з тренування, без крупних планів обличчя довше 1 с, без приватних/сімейних фото. Підрахунок «April» — позначено як наш розрахунок.",
+  "est_duration_s": 50.6,
+  "vo_words": 131,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

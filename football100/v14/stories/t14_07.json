@@ -1,0 +1,516 @@
+{
+ "id": "t14_07",
+ "title": "Yamal is 19 and worth €220M. Only one player matches him",
+ "topic": "YAMAL · VALUE",
+ "hook": {
+  "text": "YAMAL: €220M AT 19.",
+  "source": "Archysport (Transfermarkt values)",
+  "date": "2026-12-11"
+ },
+ "status": {
+  "tag": "REPORTED",
+  "color": "#FFAA1E"
+ },
+ "news_date": "2026-12-11",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "dot-tech-house-vibes",
+  "start_s": 0.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S7 PRICE-TAG LEADERBOARD",
+  "accent": "volt",
+  "accent_hex": "#D4FF3A",
+  "drift": 0.03
+ },
+ "quiz": {
+  "type": "who",
+  "question": "WHO SHARES THE TOP VALUE WITH YAMAL?",
+  "question_short": "WHO MATCHES YAMAL?",
+  "options": [
+   {
+    "key": "A",
+    "text": "MBAPPÉ"
+   },
+   {
+    "key": "B",
+    "text": "OLISE"
+   },
+   {
+    "key": "C",
+    "text": "HAALAND"
+   }
+  ],
+  "correct": "C",
+  "answer_text": "HAALAND · €220M",
+  "answer_source": "Transfermarkt values via Archysport, 11 Dec 2026 (REPORTED; re-check transfermarkt.com on publish day)",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Lamine Yamal is nineteen and worth two hundred and twenty million euros.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Barcelona official highlights 2026-27",
+      "moment": "Yamal dribble + goal at Atlético (pre-injury)",
+      "tc": "3 Dec 2026"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 4.58,
+    "words": 12
+   },
+   "v14_text": {
+    "hook": "YAMAL: €220M AT 19.",
+    "status": "REPORTED",
+    "sub": "Transfermarkt via Archysport · 11 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "хук",
+     "gain": -18
+    },
+    {
+     "name": "ui_tick",
+     "when": "price tag",
+     "purpose": "бирка «дзенькає» — не гроші! -26 dB",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 2,
+   "vo": "Only one player matches him. A, Kylian Mbappé. B, Michael Olise. C, Erling Haaland.",
+   "lead_s": 0.08,
+   "gap_s": 0.9,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "club official archives",
+      "moment": "three silhouettes (Mbappé, Olise, Haaland), darkened",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 4.58,
+    "t1": 10.65,
+    "words": 14
+   },
+   "v14_text": {
+    "quiz_card": "WHO SHARES THE TOP VALUE WITH YAMAL?",
+    "options": "A MBAPPÉ · B OLISE · C HAALAND"
+   },
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "when": "at A/B/C",
+     "purpose": "-28 dB",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "These are Transfermarkt's latest values, reported on the eleventh of December.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "typographic leaderboard (Remotion)",
+      "moment": "bars rising",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 10.65,
+    "t1": 14.87,
+    "words": 11
+   },
+   "v14_text": {
+    "kicker": "Market values",
+    "hero": "TOP 10",
+    "sub": "Transfermarkt via Archysport · 11 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "streak"
+   },
+   "hero": {
+    "kicker": "Market values",
+    "word": "TOP 10",
+    "sub": "Transfermarkt via Archysport · 11 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Jude Bellingham sits at one hundred and sixty. Vinícius has slipped to one hundred and thirty, tenth.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "Real Madrid official",
+      "moment": "Bellingham celebration",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "05",
+     "plan": {
+      "source": "Real Madrid official",
+      "moment": "Vinícius warm-up",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 14.87,
+    "t1": 21.28,
+    "words": 17
+   },
+   "v14_text": {
+    "kicker": "Further down",
+    "hero": "€160M",
+    "sub": "Bellingham · Vinícius €130M (10th) · 11 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Further down",
+    "word": "€160M",
+    "sub": "Bellingham · Vinícius €130M (10th) · 11 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "And the timing hurts. Yamal strained his hamstring right after scoring at Atlético.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "06",
+     "plan": {
+      "source": "Barcelona highlights",
+      "moment": "Yamal goal then grabbing hamstring",
+      "tc": "3 Dec 2026"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 21.28,
+    "t1": 26.22,
+    "words": 13
+   },
+   "v14_text": {
+    "kicker": "3 December",
+    "hero": "HAMSTRING",
+    "sub": "Barcelona / SI · 3 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "dot_wipe"
+   },
+   "hero": {
+    "kicker": "3 December",
+    "word": "HAMSTRING",
+    "sub": "Barcelona / SI · 3 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "impact_hit",
+     "when": "injury frame",
+     "purpose": "глухий хіт, -20 dB",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "Barcelona say he will not play again in twenty twenty-six. A return against Espanyol on the third of January is possible.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "Barcelona official",
+      "moment": "Yamal leaving pitch / on bench in tracksuit",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 26.22,
+    "t1": 34.08,
+    "words": 21
+   },
+   "v14_text": {
+    "kicker": "Back?",
+    "hero": "3 JAN",
+    "sub": "v Espanyol, possible · SI · 3 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Back?",
+    "word": "3 JAN",
+    "sub": "v Espanyol, possible · SI · 3 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "So the most valuable teenager in football finishes his year watching.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "Barcelona official",
+      "moment": "Yamal in stands / bench",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 34.08,
+    "t1": 38.3,
+    "words": 11
+   },
+   "v14_text": {
+    "kicker": "2026",
+    "hero": "WATCHING",
+    "sub": ""
+   },
+   "hero": {
+    "kicker": "2026",
+    "word": "WATCHING",
+    "sub": "",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "same",
+      "moment": "silhouettes, freeze",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 38.3,
+    "t1": 39.97,
+    "words": 4
+   },
+   "v14_text": {}
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "02",
+     "plan": {
+      "source": "same",
+      "moment": "price tag swings like a pendulum",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 39.97,
+    "t1": 42.47,
+    "words": 0
+   },
+   "v14_text": {},
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "The answer is C. Erling Haaland, also two hundred and twenty million. Mbappé is third.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Man City official",
+      "moment": "Haaland celebration",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 42.47,
+    "t1": 48.15,
+    "words": 15
+   },
+   "v14_text": {
+    "answer": "C · HAALAND €220M",
+    "sub": "Transfermarkt via Archysport · 11 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "when": "reveal-0.15",
+     "purpose": "-16 dB",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Who would you pay it for: Yamal or Haaland?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo frame 1",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 48.15,
+    "t1": 52.84,
+    "words": 9
+   },
+   "v14_text": {}
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n52",
+   "name": "Archysport (Transfermarkt values)",
+   "url": "https://www.archysport.com/2026/12/erling-haaland-and-lamine-yamal-each-have-a-market-value-of-e220-million/",
+   "date": "2026-12-11",
+   "show": true
+  },
+  {
+   "claim": "n53",
+   "name": "Sports Illustrated Yamal injury",
+   "url": "https://www.si.com/soccer/lamine-yamal-injury-progress-potential-return-date-barcelona-superstar-december-2026/app/",
+   "date": "2026-12-03",
+   "show": true
+  }
+ ],
+ "footage_credits": [
+  "Barcelona highlights",
+  "Barcelona official",
+  "Barcelona official highlights 2026-27",
+  "Man City official",
+  "Real Madrid official",
+  "club official archives",
+  "same",
+  "typographic leaderboard (Remotion)"
+ ],
+ "v14": {
+  "logline": "Transfermarkt оцінює 19-річного Ямаля в €220 млн — це вершина ринку разом з ще одним гравцем; тим часом Ямаль травмований до кінця 2026.",
+  "why_now": "Значення Transfermarkt опубліковані 11 грудня (сьогодні); травма Ямаля — 3 грудня, пропускає матчі 12 і 19 грудня; Ямаль — наш найкращий герой (1598).",
+  "heroes": "Lamine Yamal (головний), Erling Haaland (відповідь), Mbappé, Bellingham, Vinícius, Hansi Flick",
+  "format": "data / leaderboard + quiz",
+  "distinct_element": "Лідерборд: вертикальні бари вартості з вирізаними фігурами гравців, «цінник-бирка» volt, що гойдається на нитці; quiz-відповідь — це «друга бирка», яка з'являється поруч із Yamal.",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/9mMUyDo_0WY",
+    "label": "Real Madrid «Can you guess WHO SCORED THIS BANGER?», 2026-12-04, 218k, 6 s",
+    "what": "guess-механіка в першому кадрі, питання як заголовок",
+    "ours": "питання «only one player matches him» — уже на 2-й секунді, силуети трьох кандидатів затемнені до reveal"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/TytJMOVYn7Q",
+    "label": "Tifo «Who's on my head?», 2026-11-01, 1.97M",
+    "what": "дедукція за підказками",
+    "ours": "у story даємо підказки (не називаємо гравців A і B), щоб глядач міг вивести відповідь"
+   }
+  ],
+  "music_cue": {
+   "track": "dot-tech-house-vibes",
+   "title": "Tech House vibes",
+   "artist": "Alejandro Magaña (A. M.)",
+   "bpm": 122,
+   "link": "https://mixkit.co/free-stock-music/tag/house/",
+   "file": "v13/music/dot-tech-house-vibes.mp3",
+   "licence": "Mixkit Stock Music Free License, no attribution",
+   "mood": "driving house, confident",
+   "start_s": 0.0,
+   "plan": "house 122 BPM; drop (14.3 s) = «the timing hurts» (≈14 s): поворот на травму; бари лідерборду ростуть на біт (кожен бар = 2 удари)."
+  },
+  "publish": {
+   "title": "Yamal is 19 and worth €220M. Only one player matches him",
+   "description": "The new market values are out, and Yamal is injured for the rest of 2026. Guess who matches him.\nSources: Transfermarkt values via Archysport, 11 Dec 2026 (REPORTED); Sports Illustrated, 3 Dec 2026 (injury). Market values are estimates, not fees.\nMusic: \"Tech House vibes\" — Alejandro Magaña (Mixkit).",
+   "tags": [
+    "Lamine Yamal",
+    "Haaland",
+    "Mbappe",
+    "Barcelona",
+    "Transfermarkt",
+    "market value",
+    "football quiz",
+    "shorts"
+   ],
+   "pinned": "Yamal or Haaland — who is worth €220M to you? 👇"
+  },
+  "rights_notes": "Ліга/клубні кадри — короткі уривки; вирізки гравців для лідерборду — з власних кадрів (не з фото агенцій без ліцензії). Перед публікацією звірити значення напряму на transfermarkt.com (первинне джерело; тут — через вторинне).",
+  "est_duration_s": 52.84,
+  "vo_words": 127,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

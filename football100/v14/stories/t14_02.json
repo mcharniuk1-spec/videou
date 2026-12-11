@@ -1,0 +1,548 @@
+{
+ "id": "t14_02",
+ "title": "Vinícius tied Puskás. Two weeks later: how many minutes did he play?",
+ "topic": "VINÍCIUS · BENCH",
+ "hook": {
+  "text": "VINÍCIUS DID NOT GET OFF THE BENCH.",
+  "source": "ESPN Courtois/Vinícius",
+  "date": "2026-12-10"
+ },
+ "status": {
+  "tag": "CONFIRMED",
+  "color": "#2ECC71"
+ },
+ "news_date": "2026-12-11",
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.15
+ },
+ "music": {
+  "track": "synth-cyberpunk-city",
+  "start_s": 0.0,
+  "level": 0
+ },
+ "style": {
+  "renderer": "lux14",
+  "variant": "S2 SPOTLIGHT MONO",
+  "accent": "ember",
+  "accent_hex": "#FF5620",
+  "drift": 0.03
+ },
+ "quiz": {
+  "type": "number",
+  "question": "HOW MANY MINUTES DID VINÍCIUS PLAY?",
+  "question_short": "VINI: MINUTES?",
+  "options": [
+   {
+    "key": "A",
+    "text": "0"
+   },
+   {
+    "key": "B",
+    "text": "12"
+   },
+   {
+    "key": "C",
+    "text": "31"
+   }
+  ],
+  "correct": "A",
+  "answer_text": "0 MINUTES",
+  "answer_source": "ESPN, 10 Dec 2026 (unused substitute)",
+  "trigger_words": {
+   "A": "A",
+   "B": "B",
+   "C": "C"
+  },
+  "think_s": 2.5,
+  "kicker": "ABOUT FOOTBALL · QUIZ"
+ },
+ "lines": [
+  {
+   "role": "claim",
+   "beat": 1,
+   "vo": "Two weeks ago Vinícius tied Puskás. On Wednesday he never left the bench.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "Real Madrid/UEFA archive, Real Madrid 5-1 PSV, 24 Nov 2026",
+      "moment": "Vinícius 87' finish (callback to p05)",
+      "tc": "87'"
+     }
+    },
+    {
+     "clip": "02",
+     "plan": {
+      "source": "UEFA/broadcaster highlights Arsenal 2-4 Madrid",
+      "moment": "Madrid bench wide shot, Vinícius in bib",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 0.0,
+    "t1": 4.95,
+    "words": 13
+   },
+   "v14_text": {
+    "hook": "VINÍCIUS DID NOT GET OFF THE BENCH.",
+    "status": "CONFIRMED",
+    "sub": "Arsenal 2-4 Real Madrid · 9 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "sub_drop",
+     "when": "0.00",
+     "purpose": "хук",
+     "gain": -18
+    },
+    {
+     "name": "boot_steps",
+     "when": "cut to bench",
+     "purpose": "тихі кроки/тиша лави, -24 dB, 0.8 с",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "role": "quiz_q",
+   "beat": 2,
+   "vo": "How many minutes did he play as Madrid won four-two at Arsenal? A, zero. B, twelve. C, thirty-one.",
+   "lead_s": 0.08,
+   "gap_s": 0.9,
+   "shots": [
+    {
+     "clip": "03",
+     "plan": {
+      "source": "same",
+      "moment": "Madrid celebrating 4-2, Vinícius not in frame",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 4.95,
+    "t1": 12.47,
+    "words": 18
+   },
+   "v14_text": {
+    "quiz_card": "HOW MANY MINUTES DID VINÍCIUS PLAY?",
+    "options": "A 0 · B 12 · C 31"
+   },
+   "sfx": [
+    {
+     "name": "ui_tick",
+     "when": "at A/B/C",
+     "purpose": "3 тіки -28 dB",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 3,
+   "vo": "Mbappé scored twice. Bellingham scored. Even Yan Diomande scored.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "04",
+     "plan": {
+      "source": "official highlights",
+      "moment": "Mbappé goal",
+      "tc": "2', 19'"
+     }
+    },
+    {
+     "clip": "05",
+     "plan": {
+      "source": "same",
+      "moment": "Bellingham goal",
+      "tc": "45'"
+     }
+    },
+    {
+     "clip": "06",
+     "plan": {
+      "source": "same",
+      "moment": "Diomande tap-in",
+      "tc": "~4'"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 12.47,
+    "t1": 15.97,
+    "words": 9
+   },
+   "v14_text": {
+    "kicker": "Madrid's scorers",
+    "hero": "4",
+    "sub": "ESPN · 9 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "iris"
+   },
+   "hero": {
+    "kicker": "Madrid's scorers",
+    "word": "4",
+    "sub": "ESPN · 9 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 4,
+   "vo": "Mourinho said he had no room for Vinícius, Endrick, Brahim or Bernardo Silva, and apologised.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "07",
+     "plan": {
+      "source": "broadcaster post-match",
+      "moment": "Mourinho at press conference (1.5 s, no audio), quote as text",
+      "tc": "post-match"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 15.97,
+    "t1": 21.64,
+    "words": 15
+   },
+   "v14_text": {
+    "kicker": "Mourinho",
+    "hero": "NO ROOM",
+    "sub": "Post-match · ESPN · 10 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Mourinho",
+    "word": "NO ROOM",
+    "sub": "Post-match · ESPN · 10 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   },
+   "sfx": [
+    {
+     "name": "camera_shutter",
+     "when": "quote card",
+     "purpose": "прес-цитата як фото-картка, -22 dB",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "role": "story",
+   "beat": 5,
+   "vo": "This season: three goals and three assists in seventeen games. His ninth season in Madrid.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "08",
+     "plan": {
+      "source": "LaLiga/UEFA highlights 2026-27",
+      "moment": "Vinícius miss / frustration moment",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 21.64,
+    "t1": 27.31,
+    "words": 15
+   },
+   "v14_text": {
+    "kicker": "2026-27",
+    "hero": "3+3",
+    "sub": "17 games · ESPN · 10 Dec 2026"
+   },
+   "transition_in": {
+    "kind": "iris"
+   },
+   "hero": {
+    "kicker": "2026-27",
+    "word": "3+3",
+    "sub": "17 games · ESPN · 10 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 6,
+   "vo": "This week, The Athletic reported Arsenal had dropped interest. ESPN says a fee above one hundred and thirty million euros was the obstacle.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "09",
+     "plan": {
+      "source": "Arsenal/PL archive",
+      "moment": "Emirates exterior / Arsenal crest (no player)",
+      "tc": "TBD"
+     }
+    },
+    {
+     "clip": "10",
+     "plan": {
+      "source": "Real Madrid archive",
+      "moment": "Vinícius close-up, training",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 27.31,
+    "t1": 35.9,
+    "words": 23
+   },
+   "v14_text": {
+    "kicker": "REPORTED",
+    "hero": "€130M+",
+    "sub": "The Athletic via Sky Sports · 11 Dec 2026 · ESPN"
+   },
+   "hero": {
+    "kicker": "REPORTED",
+    "word": "€130M+",
+    "sub": "The Athletic via Sky Sports · 11 Dec 2026 · ESPN",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "story",
+   "beat": 7,
+   "vo": "Courtois says he has not suddenly lost his quality. Mourinho says he plays against Osasuna on Sunday.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "11",
+     "plan": {
+      "source": "Real Madrid official",
+      "moment": "Courtois + Vinícius together, celebration archive",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 35.9,
+    "t1": 42.3,
+    "words": 17
+   },
+   "v14_text": {
+    "kicker": "Next",
+    "hero": "SUNDAY",
+    "sub": "v Osasuna · ESPN · 10 Dec 2026"
+   },
+   "hero": {
+    "kicker": "Next",
+    "word": "SUNDAY",
+    "sub": "v Osasuna · ESPN · 10 Dec 2026",
+    "dot": "period",
+    "pos": "upper",
+    "len": 2.4
+   }
+  },
+  {
+   "role": "lock_in",
+   "beat": 8,
+   "vo": "Lock in your answer.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "12",
+     "plan": {
+      "source": "same",
+      "moment": "Vinícius on bench, freeze, spotlight closes",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 42.3,
+    "t1": 43.97,
+    "words": 4
+   },
+   "v14_text": {}
+  },
+  {
+   "role": "think",
+   "beat": 8,
+   "vo": "",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "12",
+     "plan": {
+      "source": "same",
+      "moment": "freeze, spotlight ring breathes",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 43.97,
+    "t1": 46.47,
+    "words": 0
+   },
+   "v14_text": {},
+   "hold_s": 2.5
+  },
+  {
+   "role": "reveal",
+   "beat": 8,
+   "vo": "The answer is A. Zero minutes. Unused substitute.",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "12",
+     "plan": {
+      "source": "same",
+      "moment": "spotlight snaps to full red ring",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 46.47,
+    "t1": 49.6,
+    "words": 8
+   },
+   "v14_text": {
+    "answer": "A · 0 MINUTES",
+    "sub": "ESPN · 10 Dec 2026"
+   },
+   "sfx": [
+    {
+     "name": "card_ding",
+     "when": "reveal-0.15",
+     "purpose": "-16 dB",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "role": "closer",
+   "beat": 8,
+   "vo": "Sunday, Osasuna. Does he start? Yes or no?",
+   "lead_s": 0.08,
+   "gap_s": 0.14,
+   "shots": [
+    {
+     "clip": "01",
+     "plan": {
+      "source": "same",
+      "moment": "echo frame 1",
+      "tc": "TBD"
+     }
+    }
+   ],
+   "v14_timing_est": {
+    "t0": 49.6,
+    "t1": 53.93,
+    "words": 8
+   },
+   "v14_text": {}
+  }
+ ],
+ "sources": [
+  {
+   "claim": "n04",
+   "name": "ESPN Courtois/Vinícius",
+   "url": "https://www.espn.com/soccer/story/_/id/50741115/thibaut-courtois-vinicius-junior-real-madrid",
+   "date": "2026-12-10",
+   "show": true
+  },
+  {
+   "claim": "n36",
+   "name": "Sky Sports paper talk (The Athletic)",
+   "url": "https://www.skysports.com/football/transfer-paper-talk",
+   "date": "2026-12-11",
+   "show": true
+  },
+  {
+   "claim": "n01",
+   "name": "ESPN match report",
+   "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+   "date": "2026-12-09",
+   "show": false
+  }
+ ],
+ "footage_credits": [
+  "Arsenal/PL archive",
+  "LaLiga/UEFA highlights 2026-27",
+  "Real Madrid archive",
+  "Real Madrid official",
+  "Real Madrid/UEFA archive, Real Madrid 5-1 PSV, 24 Nov 2026",
+  "UEFA/broadcaster highlights Arsenal 2-4 Madrid",
+  "broadcaster post-match",
+  "official highlights",
+  "same"
+ ],
+ "v14": {
+  "logline": "Через два тижні після того, як Vinícius зрівнявся з Пушкашем, він не вийшов на поле в перемозі 4-2 над Арсеналом, а Арсенал, за повідомленнями, відмовився від трансферу.",
+  "why_now": "Матч 9 грудня, цитати Courtois 10 грудня, звіт The Athletic через Sky — 11 грудня (сьогодні). Пряме продовження найуспішнішого відео v13.",
+  "heroes": "Vinícius Júnior (головний), José Mourinho, Thibaut Courtois, Mbappé (фон)",
+  "format": "personal story / conflict + quiz",
+  "distinct_element": "Чорно-біла (desat 90 %) картинка, єдиний колір у кадрі — червоне неонове кільце-прожектор навколо Vinícius; переходи — «iris» (коло прожектора стискається до крапки і відкривається на наступному шоті).",
+  "reference_videos": [
+   {
+    "url": "https://www.youtube.com/shorts/8bH3oPVvWm4",
+    "label": "TNT Sports «Mourinho's brilliant response on Mbappé», 2026-12-09, 295k, 46 s",
+    "what": "прес-конференція: питання репортера → відповідь, субтитри вшиті",
+    "ours": "беремо структуру «питання → відповідь Mourinho» для цитати «no room», але як текстову цитату на чорному тлі з прожектором (без відео прес-конференції довше 1.5 с)"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/VWyiCc129zY",
+    "label": "About Football p05 (own), 839",
+    "what": "quiz-механіка, Vinícius як герой",
+    "ours": "той самий герой, інша емоція: замість голу — лава; quiz-картка в моно-версії (біла на чорному, правильна відповідь — червона)"
+   }
+  ],
+  "music_cue": {
+   "track": "synth-cyberpunk-city",
+   "title": "Cyberpunk City",
+   "artist": "Alejandro Magaña (A. M.)",
+   "bpm": 100,
+   "link": "https://mixkit.co/free-stock-music/tag/synth/",
+   "file": "v13/music/synth-cyberpunk-city.mp3",
+   "licence": "Mixkit Stock Music Free License, no attribution",
+   "mood": "dark synth, moody, pulsed bass after ~20 s",
+   "start_s": 0.0,
+   "plan": "темний синт; пульсований бас після ~20 s треку припадає на «The Athletic reported» (≈20 s відео) — підйом напруги; у think-паузі бас лишається, хай-хет зникає."
+  },
+  "publish": {
+   "title": "Vinícius tied Puskás. Two weeks later: how many minutes did he play?",
+   "description": "Real Madrid won 4-2 at Arsenal on 9 Dec 2026. Where was Vinícius? Guess before the end.\nSources: ESPN, 9–10 Dec 2026; The Athletic via Sky Sports paper talk, 11 Dec 2026 (REPORTED).\nFootage: short excerpts for commentary; rights with owners.\nMusic: \"Cyberpunk City\" — Alejandro Magaña (Mixkit).",
+   "tags": [
+    "Vinicius",
+    "Real Madrid",
+    "Arsenal",
+    "Mourinho",
+    "Champions League",
+    "transfer news",
+    "football quiz",
+    "shorts"
+   ],
+   "pinned": "Does Vinícius start on Sunday? 👇 Yes or no."
+  },
+  "rights_notes": "Як T01; кадри лави — 2–3 с з трансляції/офіційних хайлайтів. Трансферна частина — REPORTED (плашка амбер). Без зображень Vinícius у приватному житті.",
+  "est_duration_s": 53.93,
+  "vo_words": 130,
+  "schema_note": "v13 SCHEMA + v14 fields (role hook→claim, shots[].plan, v14_text, sfx[].when, style.variant). build13 validator caps SFX at 2 — v14 raises to <=7 cues (see MONTAGE_ARCHITECTURE.md §6)."
+ }
+}

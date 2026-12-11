@@ -6,3 +6,4 @@
 - [Football100 YouTube publish + GitHub](football100-youtube-publish.md) — 9/100 public, daily limit, repo pushed, how to continue
 - [Football100 v12 BallBlitz batch](football100-v12-ballblitz.md) — 10 new-style Shorts public 2026-12-05, pipeline, Studio publish lessons
 - [Football100 v13 quiz + playbook](football100-v13-quiz-playbook.md) — broadcast-luxury rules, A/B/C quiz hook, where PLAYBOOK.md lives
+- [videou GitHub archive](videou-github-archive.md) — public repo, perf stats + article guide, MIT/CC BY, how to refresh stats and re-export
